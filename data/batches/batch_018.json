@@ -1,0 +1,377 @@
+[
+  {
+    "id": "contemplate_verb",
+    "word": "contemplate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To think deeply and carefully about something, especially a future choice or possibility.",
+    "examples": [
+      "After five years in the city, she began to contemplate moving to the coast.",
+      "He sat quietly on the wooden bench to contemplate his next career step.",
+      "We cannot even contemplate buying a larger house until our savings grow."
+    ],
+    "explanation": "Formal verb often followed by a gerund ('contemplate leaving') or a noun ('contemplate the future'). Never followed by a 'to'-infinitive.",
+    "ru": "обдумывать, созерцать, размышлять",
+    "review": false
+  },
+  {
+    "id": "contempt_noun",
+    "word": "contempt",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong feeling that someone or something deserves no respect and is worthless.",
+    "examples": [
+      "She spoke with open contempt about leaders who break their public promises.",
+      "Ignoring basic safety rules shows complete contempt for other drivers on the road.",
+      "The witness risked being fined for contempt of court by refusing to answer."
+    ],
+    "explanation": "Uncountable noun commonly used with 'for' ('contempt for rules') or 'with' ('treat someone with contempt'). Also a legal term: 'contempt of court'.",
+    "ru": "презрение, пренебрежение",
+    "review": false
+  },
+  {
+    "id": "contend_verb",
+    "word": "contend",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To compete strongly for something, or to state firmly that something is true in an argument.",
+    "examples": [
+      "Three top swimmers will contend for the gold medal in tonight's final race.",
+      "Defense lawyers contend that the new witness statement is not reliable enough.",
+      "Hikers had to contend with sudden fog and steep, slippery rocks near the peak."
+    ],
+    "explanation": "Formal verb with three main patterns: 'contend for' (compete), 'contend with' (deal with a difficulty), and 'contend that' (argue a point).",
+    "ru": "соперничать, утверждать, бороться",
+    "review": false
+  },
+  {
+    "id": "contender_noun",
+    "word": "contender",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or team that has a real chance of winning a competition or prize.",
+    "examples": [
+      "After winning three tournaments, the young chess player became a serious title contender.",
+      "This lightweight electric bicycle is a strong contender for best urban commuter vehicle.",
+      "Every contender in the baking contest had to finish decorating within two hours."
+    ],
+    "explanation": "Countable noun common in sports, politics, and product reviews. Frequently paired with adjectives like 'serious', 'strong', or 'leading' and 'for'.",
+    "ru": "претендент, соперник",
+    "review": false
+  },
+  {
+    "id": "content_adjective",
+    "word": "content",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happy and satisfied with what you have or with the current situation.",
+    "examples": [
+      "My grandfather seemed completely content reading his morning newspaper in the sunny garden.",
+      "Are you content with the hotel room, or should we ask for a quieter floor?",
+      "Many employees are content to work from home twice a week instead of daily."
+    ],
+    "explanation": "Usually follows linking verbs like 'be', 'feel', or 'seem' rather than appearing before a noun. Common patterns: 'content with' and 'content to do'.",
+    "ru": "довольный, удовлетворённый",
+    "review": false
+  },
+  {
+    "id": "contention_noun",
+    "word": "contention",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong disagreement between people, or an idea someone argues for in a debate.",
+    "examples": [
+      "Parking fees remained the main point of contention during the town hall meeting.",
+      "It is the scientist's main contention that cleaner rivers depend on stricter farm rules.",
+      "With one match left, our city club is still in contention for the trophy."
+    ],
+    "explanation": "Formal noun often used in phrases like 'a bone of contention', 'a point of contention', and 'in contention for' (having a chance to win).",
+    "ru": "спор, разногласие, утверждение",
+    "review": false
+  },
+  {
+    "id": "continually_adverb",
+    "word": "continually",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Repeatedly and very frequently, often in an annoying way, or without stopping for long.",
+    "examples": [
+      "The faulty smoke alarm beeped continually until we finally replaced the old battery.",
+      "Software engineers continually update the mobile app to fix small bugs and improve speed.",
+      "Our neighbor's dog barked continually throughout the afternoon thunderstorm yesterday."
+    ],
+    "explanation": "Often describes repeated events with short breaks, whereas 'continuously' strictly means without any pause at all.",
+    "ru": "постоянно, непрерывно, то и дело",
+    "review": false
+  },
+  {
+    "id": "contractor_noun",
+    "word": "contractor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or company hired under a formal agreement to do specific work, especially building.",
+    "examples": [
+      "We hired a licensed electrical contractor to rewire the kitchen before painting the walls.",
+      "The city asked an outside contractor to repair the damaged wooden bridge quickly.",
+      "As an independent contractor, she sends monthly invoices and manages her own taxes."
+    ],
+    "explanation": "Countable noun widely used in construction ('building contractor') and business ('independent contractor', 'defense contractor').",
+    "ru": "подрядчик, исполнитель по договору",
+    "review": false
+  },
+  {
+    "id": "contrary_adjective",
+    "word": "contrary",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Completely different from or opposite to something else.",
+    "examples": [
+      "Building a noisy warehouse near the school goes contrary to the neighborhood's wishes.",
+      "Despite contrary opinions from two analysts, the small bookstore became profitable within a year.",
+      "Contrary to popular belief, bats are not blind and actually see quite well."
+    ],
+    "explanation": "Commonly used in the formal phrase 'contrary to' ('contrary to expectations', 'contrary to popular belief').",
+    "ru": "противоположный, противоречащий",
+    "review": false
+  },
+  {
+    "id": "contrary_noun",
+    "word": "contrary",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The exact opposite of what was just said or thought.",
+    "examples": [
+      "I did not hate the long train trip; on the contrary, I enjoyed the scenery.",
+      "Unless we hear anything to the contrary, our weekly meeting starts at nine sharp.",
+      "She claimed the test was easy, though her nervous expression suggested the exact contrary."
+    ],
+    "explanation": "Almost always used in fixed expressions: 'on the contrary' (contradicting a negative statement) and 'to the contrary'.",
+    "ru": "противоположность, обратное",
+    "review": false
+  },
+  {
+    "id": "contributor_noun",
+    "word": "contributor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Someone who gives money, ideas, or written work to help make something succeed.",
+    "examples": [
+      "She works as a regular contributor to an online magazine about sustainable home gardening.",
+      "Lack of sleep is a major contributor to daytime fatigue and poor concentration.",
+      "Every financial contributor to the museum campaign received an invitation to the opening night."
+    ],
+    "explanation": "Countable noun usually followed by 'to'. Used for writers, donors, and factors that cause a result ('a major contributor to').",
+    "ru": "участник, автор, жертвователь, фактор",
+    "review": false
+  },
+  {
+    "id": "controversial_adjective",
+    "word": "controversial",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Causing strong public disagreement and lively debate because people hold opposing views.",
+    "examples": [
+      "The mayor's controversial plan to ban private cars downtown sparked heated local debate.",
+      "Critics praised the director's bold film even though several scenes proved deeply controversial.",
+      "Raising university tuition fees is always a controversial topic among students and parents."
+    ],
+    "explanation": "Can appear before a noun ('a controversial decision') or after a linking verb ('become controversial').",
+    "ru": "спорный, противоречивый, скандальный",
+    "review": false
+  },
+  {
+    "id": "controversy_noun",
+    "word": "controversy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Strong public disagreement or argument over a topic that many people care about.",
+    "examples": [
+      "The referee's late penalty call caused huge controversy among fans after the match.",
+      "New rules for city bike lanes have sparked controversy across several busy neighborhoods.",
+      "The author prefers to stay out of political controversy and focus on writing novels."
+    ],
+    "explanation": "Can be uncountable ('cause controversy') or countable ('a major controversy'). Common verbs: 'spark', 'cause', 'surround'.",
+    "ru": "спор, полемика, скандал",
+    "review": false
+  },
+  {
+    "id": "convenience_noun",
+    "word": "convenience",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The quality of being easy, quick, and practical to use without causing trouble.",
+    "examples": [
+      "Many busy shoppers love the convenience of ordering groceries online before leaving work.",
+      "There is a small convenience store around the corner that stays open until midnight.",
+      "Please reply with your travel dates at your earliest convenience so we can book."
+    ],
+    "explanation": "Usually uncountable ('for your convenience', 'at your convenience'). Also used before 'food' or 'store' ('convenience store').",
+    "ru": "удобство, комфорт",
+    "review": false
+  },
+  {
+    "id": "convention_noun",
+    "word": "convention",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large formal meeting of people with a shared job or interest, or a traditional social custom.",
+    "examples": [
+      "Thousands of comic book fans attended the annual weekend convention at the city hall.",
+      "By social convention, guests usually bring a small gift when visiting someone's home.",
+      "International nations signed a new environmental convention to protect migrating ocean birds."
+    ],
+    "explanation": "Countable for events and formal treaties; countable or uncountable for accepted customs ('social convention').",
+    "ru": "съезд, конвенция, обычай, традиция",
+    "review": false
+  },
+  {
+    "id": "conventional_adjective",
+    "word": "conventional",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Traditional and ordinary, following the usual methods rather than new or unusual ones.",
+    "examples": [
+      "Many patients combine conventional medicine with gentle stretching exercises to relieve back pain.",
+      "The architect avoided conventional square windows and designed tall curved glass frames instead.",
+      "Electric scooters cost less to run than conventional petrol motorcycles in busy cities."
+    ],
+    "explanation": "Neutral or slightly critical when contrasting traditional methods with modern or creative alternatives.",
+    "ru": "обычный, традиционный, стандартный",
+    "review": false
+  },
+  {
+    "id": "conversion_noun",
+    "word": "conversion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of changing something from one form, use, system, or belief into another.",
+    "examples": [
+      "The conversion of the old textile factory into bright apartments took eighteen months.",
+      "A quick currency conversion app helps travelers check local prices while shopping abroad.",
+      "Heating engineers completed the home's conversion from oil boilers to electric heat pumps."
+    ],
+    "explanation": "Countable or uncountable, often followed by 'from ... to/into ...'. Used in architecture, finance, computing, and religion.",
+    "ru": "преобразование, переоборудование, конверсия",
+    "review": false
+  },
+  {
+    "id": "convey_verb",
+    "word": "convey",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To communicate feelings, ideas, or information clearly, or to carry something from one place to another.",
+    "examples": [
+      "A warm smile can often convey friendliness much faster than a long speech.",
+      "The museum poster uses bold colors to convey the excitement of modern dance.",
+      "Underground pipelines convey fresh mountain water directly to farms across the dry valley."
+    ],
+    "explanation": "Formal or neutral verb common in writing ('convey a message', 'convey emotion', 'convey meaning').",
+    "ru": "передавать, выражать, доносить",
+    "review": false
+  },
+  {
+    "id": "convict_verb",
+    "word": "convict",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To decide officially in a law court that someone is guilty of a crime.",
+    "examples": [
+      "The jury needed only two hours to convict the driver of reckless speeding.",
+      "Without clear video evidence, prosecutors could not convict the suspect of the theft.",
+      "Courts rarely convict anyone solely on a single rumor without supporting facts."
+    ],
+    "explanation": "Legal verb usually followed by 'of' + the crime ('convict someone of fraud'). Stress falls on the second syllable (con-VICT).",
+    "ru": "признавать виновным, осуждать",
+    "review": false
+  },
+  {
+    "id": "conviction_noun",
+    "word": "conviction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong belief or opinion, or an official court decision that someone is guilty.",
+    "examples": [
+      "She spoke with deep conviction about the value of free public libraries for children.",
+      "A previous driving conviction made his annual car insurance policy much more expensive.",
+      "Nothing could shake his firm conviction that honest hard work eventually brings success."
+    ],
+    "explanation": "Has two distinct uses: strong personal belief ('speak with conviction') and legal guilt ('a criminal conviction').",
+    "ru": "убеждение, уверенность, обвинительный приговор",
+    "review": false
+  },
+  {
+    "id": "convincing_adjective",
+    "word": "convincing",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Making you believe that something is true, real, or likely to happen.",
+    "examples": [
+      "The sales team gave a very convincing presentation supported by clear customer data.",
+      "Our goalkeeper made three great saves during a convincing victory over the league leaders.",
+      "His excuse for arriving two hours late did not sound very convincing to anyone."
+    ],
+    "explanation": "Used for arguments, evidence, acting, and victories ('a convincing win', 'a convincing reason').",
+    "ru": "убедительный, правдоподобный",
+    "review": false
+  },
+  {
+    "id": "cooperate_verb",
+    "word": "cooperate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To work together with someone else in order to achieve a shared goal.",
+    "examples": [
+      "Neighboring towns agreed to cooperate on a shared recycling program to cut costs.",
+      "The witness promised to cooperate fully with investigators searching for the missing truck.",
+      "Team members must cooperate closely so that the software release finishes on schedule."
+    ],
+    "explanation": "Intransitive verb used with 'with' (person/group) and 'on' or 'in' (task/project).",
+    "ru": "сотрудничать, взаимодействовать",
+    "review": false
+  },
+  {
+    "id": "cooperation_noun",
+    "word": "cooperation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of working together with other people or groups to achieve something helpful.",
+    "examples": [
+      "Building the community garden required months of patient cooperation among local families.",
+      "The police thanked shop owners for their prompt cooperation during the safety check.",
+      "Close international cooperation helps scientists track rare ocean currents more accurately."
+    ],
+    "explanation": "Uncountable noun. Common collocations: 'in cooperation with', 'close cooperation', 'thank someone for their cooperation'.",
+    "ru": "сотрудничество, содействие",
+    "review": false
+  },
+  {
+    "id": "cooperative_adjective",
+    "word": "cooperative",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Willing to work helpfully with other people and do what they ask.",
+    "examples": [
+      "The hotel clerk was extremely cooperative when we needed to change rooms at midnight.",
+      "Group science projects teach young students valuable cooperative skills for future workplaces.",
+      "Fortunately, the injured hiker remained calm and cooperative throughout the mountain rescue."
+    ],
+    "explanation": "Describes helpful behavior ('be cooperative') or shared activities ('cooperative learning'). Opposite is 'uncooperative'.",
+    "ru": "готовый к сотрудничеству, совместный, отзывчивый",
+    "review": false
+  },
+  {
+    "id": "coordinate_verb",
+    "word": "coordinate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To organize different people or parts of an activity so they work smoothly together.",
+    "examples": [
+      "A project manager will coordinate schedules between the designers and the printing company.",
+      "Emergency teams had to coordinate closely to deliver clean water after the storm.",
+      "She chose pale blue curtains to coordinate nicely with the soft gray living room sofa."
+    ],
+    "explanation": "Used for organizing complex events or tasks ('coordinate efforts'), and also in fashion/design for matching colors ('coordinate with').",
+    "ru": "координировать, согласовывать",
+    "review": false
+  }
+]

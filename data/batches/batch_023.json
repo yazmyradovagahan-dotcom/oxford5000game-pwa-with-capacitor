@@ -1,0 +1,377 @@
+[
+  {
+    "id": "depict_verb",
+    "word": "depict",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To show or describe someone or something in a painting, book, or film.",
+    "examples": [
+      "Her oil paintings vividly depict quiet autumn mornings along narrow village canals.",
+      "Modern novels often depict working parents balancing busy jobs and home life.",
+      "Ancient stone carvings on the temple wall depict sailors rowing wooden boats."
+    ],
+    "explanation": "Formal verb common in art reviews and essays ('depict a scene', 'depict someone as a hero'). Often used in the passive ('is depicted as').",
+    "ru": "изображать, описывать, показывать",
+    "review": false
+  },
+  {
+    "id": "deploy_verb",
+    "word": "deploy",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move troops or equipment into position for use, or launch software tools.",
+    "examples": [
+      "The city will deploy extra snowplows before midnight when heavy winter storms arrive.",
+      "Software engineers plan to deploy the faster search feature next Tuesday morning.",
+      "Emergency agencies often deploy mobile medical tents after major coastal earthquakes."
+    ],
+    "explanation": "Transitive verb common in military, emergency response, and software engineering ('deploy troops', 'deploy resources', 'deploy an update').",
+    "ru": "развёртывать, размещать, задействовать",
+    "review": false
+  },
+  {
+    "id": "deployment_noun",
+    "word": "deployment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The organized movement of troops, staff, or technology into active use.",
+    "examples": [
+      "Rapid deployment of portable solar generators restored electricity to three rural clinics.",
+      "The team scheduled software deployment for Sunday night when fewer shoppers visit.",
+      "Her six-month overseas deployment taught her how to manage stressful medical emergencies."
+    ],
+    "explanation": "Uncountable or countable noun used in military service ('overseas deployment'), disaster aid, and software releases.",
+    "ru": "развёртывание, переброска, внедрение",
+    "review": false
+  },
+  {
+    "id": "deposit_noun",
+    "word": "deposit",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A first partial payment to reserve something, money put in a bank, or layer.",
+    "examples": [
+      "Landlords usually require a refundable security deposit before handing over apartment keys.",
+      "You can make a cash deposit at any branch ATM during weekends.",
+      "Geologists discovered a rich copper deposit deep beneath the dry mountain ridge."
+    ],
+    "explanation": "Countable noun with three clear uses: down payments/security deposits, bank deposits, and mineral layers ('mineral deposit').",
+    "ru": "залог, депозит, вклад, залежь",
+    "review": false
+  },
+  {
+    "id": "deposit_verb",
+    "word": "deposit",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To put money into a bank account, or place or leave something somewhere.",
+    "examples": [
+      "Use the mobile app to deposit paper checks without visiting the bank.",
+      "Floodwaters often deposit rich dark mud across valley farmlands every spring.",
+      "Please deposit empty glass bottles in the green recycling bin outside."
+    ],
+    "explanation": "Transitive verb used in banking ('deposit cash'), geology/nature ('rivers deposit sand'), and formal instructions ('deposit bags here').",
+    "ru": "вносить на счёт, класть, откладывать",
+    "review": false
+  },
+  {
+    "id": "depression_noun",
+    "word": "depression",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A medical illness causing lasting sadness and low energy, or severe economic decline.",
+    "examples": [
+      "Talking openly with a trained counselor helps many people recover from deep depression.",
+      "During the 1930s economic depression, millions of factory workers struggled to find jobs.",
+      "Warm rain collected inside a shallow muddy depression beside the gravel road."
+    ],
+    "explanation": "Usually uncountable in mental health ('suffer from depression') and countable for major economic slumps ('the Great Depression') or sunken spots in land.",
+    "ru": "депрессия, спад, впадина",
+    "review": false
+  },
+  {
+    "id": "deprive_verb",
+    "word": "deprive",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To take away or prevent someone from having something important they need.",
+    "examples": [
+      "Noisy late-night construction outside can deprive exhausted hospital patients of healing sleep.",
+      "Cutting school music programs would deprive young learners of creative joy.",
+      "Heavy clouds seemed to deprive the valley of sunlight for two straight weeks."
+    ],
+    "explanation": "Always follows the pattern 'deprive someone/something of something' (use 'of', never 'from'). Frequently used in the passive ('sleep-deprived').",
+    "ru": "лишать, отнимать",
+    "review": false
+  },
+  {
+    "id": "deputy_noun",
+    "word": "deputy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The second-highest person in rank who acts when the main leader is away.",
+    "examples": [
+      "When the principal travels, her experienced deputy leads morning school staff meetings.",
+      "A county sheriff's deputy directed traffic safely around the fallen oak tree.",
+      "The new deputy mayor focused closely on improving rural public bus schedules."
+    ],
+    "explanation": "Countable noun (plural 'deputies'). Often placed before another title ('deputy director', 'deputy minister') as a modifier.",
+    "ru": "заместитель, помощник, депутат",
+    "review": false
+  },
+  {
+    "id": "derive_verb",
+    "word": "derive",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To get or obtain something from a source, or come originally from something.",
+    "examples": [
+      "Many modern English medical words derive directly from ancient Greek and Latin roots.",
+      "Gardeners derive deep satisfaction from eating fresh tomatoes they grew themselves.",
+      "Chemists can derive clean cooking fuel from recycled plant oils today."
+    ],
+    "explanation": "Formal verb always paired with 'from' ('derive A from B' or 'be derived from'). Very common in academic and science writing.",
+    "ru": "происходить от, получать, извлекать",
+    "review": false
+  },
+  {
+    "id": "descend_verb",
+    "word": "descend",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move downward from a higher place to a lower one, or grow darker.",
+    "examples": [
+      "Hikers began to descend the steep rocky path slowly before afternoon rain arrived.",
+      "Night started to descend quietly over the valley as cabin lights flickered on.",
+      "Passengers waited for the elevator to descend to the underground subway platform."
+    ],
+    "explanation": "Formal synonym of 'go down' or 'climb down'. Also used in 'be descended from' when talking about family ancestors.",
+    "ru": "спускаться, опускаться, происходить",
+    "review": false
+  },
+  {
+    "id": "descent_noun",
+    "word": "descent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of moving downward, or a person's family background and ancestry.",
+    "examples": [
+      "The pilot announced our smooth final descent toward Chicago twenty minutes before landing.",
+      "My neighbor is of Irish descent and visits Dublin every second summer.",
+      "Careful footing kept the tired climbers safe during their icy mountain descent."
+    ],
+    "explanation": "Countable for going down ('a steep descent') and uncountable for family origin ('of Italian descent'). Opposite: 'ascent'.",
+    "ru": "спуск, снижение, происхождение",
+    "review": false
+  },
+  {
+    "id": "designate_verb",
+    "word": "designate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially choose or mark someone or something for a specific purpose or name.",
+    "examples": [
+      "City planners will designate two downtown streets as pedestrian-only zones on weekends.",
+      "Each tour group should designate one calm person to hold extra trail maps.",
+      "Yellow signs clearly designate safe bicycle parking areas beside the library entrance."
+    ],
+    "explanation": "Formal verb ('designate as', 'designated driver', 'designated smoking area'). Common in laws, signs, and official instructions.",
+    "ru": "назначать, обозначать, выделять",
+    "review": false
+  },
+  {
+    "id": "desirable_adjective",
+    "word": "desirable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Worth having or wanting because it is attractive, pleasant, or useful.",
+    "examples": [
+      "Quiet tree-lined streets make this sunny neighborhood one of the most desirable areas.",
+      "Previous customer service experience is helpful and desirable, though full training is provided.",
+      "Keeping regular sleep hours is clearly desirable for healthy teenage concentration."
+    ],
+    "explanation": "Formal adjective used in real estate ('desirable location'), job ads ('desirable skills'), and opinions ('it is desirable that'). Opposite: 'undesirable'.",
+    "ru": "желательный, желанный, привлекательный",
+    "review": false
+  },
+  {
+    "id": "desktop_noun",
+    "word": "desktop",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large personal computer designed for a desk, or the main computer screen.",
+    "examples": [
+      "Video editors still prefer a powerful desktop computer with two wide monitors.",
+      "Keep your computer desktop tidy by moving downloaded PDF files into labeled folders.",
+      "Click the blue calendar icon sitting on your screen desktop to check dates."
+    ],
+    "explanation": "Countable noun in computing. Often used before 'computer' or 'publishing' ('desktop computer'), or alone for the main home screen.",
+    "ru": "настольный компьютер, рабочий стол",
+    "review": false
+  },
+  {
+    "id": "desperately_adverb",
+    "word": "desperately",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Extremely strongly, or in a hopeless situation where you urgently need help.",
+    "examples": [
+      "The dry summer garden desperately needs three hours of steady rain tonight.",
+      "Rescuers searched desperately through snowdrifts before finding the lost hiker's bright tent.",
+      "She wanted so desperately to pass the driving test on her first try."
+    ],
+    "explanation": "Commonly modifies verbs like 'need', 'want', 'try', and 'search' to show extreme urgency or strong desire.",
+    "ru": "отчаянно, крайне, страшно",
+    "review": false
+  },
+  {
+    "id": "destruction_noun",
+    "word": "destruction",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of damaging something so badly that it no longer exists or works.",
+    "examples": [
+      "Wildfires left widespread destruction across thousands of acres of northern pine forest.",
+      "Environmental groups work hard to stop the rapid destruction of coral reefs.",
+      "Earthquake safety codes protect modern stone buildings from total destruction."
+    ],
+    "explanation": "Uncountable noun (never 'a destruction'). Common collocations: 'cause destruction', 'widespread destruction', and 'environmental destruction'.",
+    "ru": "разрушение, уничтожение",
+    "review": false
+  },
+  {
+    "id": "destructive_adjective",
+    "word": "destructive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Causing severe physical damage or ruining relationships, plans, or progress.",
+    "examples": [
+      "Coastal towns built higher stone walls after last year's destructive winter storm.",
+      "Constant angry blame can be deeply destructive to family trust over time.",
+      "Bored puppies can become surprisingly destructive around leather shoes and wooden chairs."
+    ],
+    "explanation": "Formal adjective; opposite of 'constructive'. Often followed by 'to' ('destructive to habitats') or used before nouns ('destructive power').",
+    "ru": "разрушительный, губительный",
+    "review": false
+  },
+  {
+    "id": "detain_verb",
+    "word": "detain",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To keep someone under police guard, or delay someone politely from leaving.",
+    "examples": [
+      "Border officers had to detain the traveler briefly to verify his damaged passport.",
+      "I do not want to detain you long because your train leaves soon.",
+      "Police can only detain a suspect for twenty-four hours without formal charges."
+    ],
+    "explanation": "Formal verb used mainly in legal/police reports ('detain a suspect') and very polite apologies ('sorry to detain you').",
+    "ru": "задерживать, удерживать",
+    "review": false
+  },
+  {
+    "id": "detection_noun",
+    "word": "detection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of discovering or noticing something hidden, dangerous, or hard to see.",
+    "examples": [
+      "Early detection of skin cancer makes medical treatment much simpler and more effective.",
+      "Smoke alarms provide quick fire detection while families are sleeping upstairs.",
+      "The quiet owl relies on sharp hearing for mouse detection in dark fields."
+    ],
+    "explanation": "Uncountable noun common in medicine ('early detection'), security ('escape detection'), and science/technology ('leak detection').",
+    "ru": "обнаружение, выявление",
+    "review": false
+  },
+  {
+    "id": "detention_noun",
+    "word": "detention",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Keeping someone locked up officially, or making a student stay after school as punishment.",
+    "examples": [
+      "Human rights lawyers questioned the lengthy detention of protesters without court hearings.",
+      "Talking loudly during the math quiz earned Leo thirty minutes of after-school detention.",
+      "The airport opened a clean temporary detention area for passengers with invalid visas."
+    ],
+    "explanation": "Uncountable noun used both in criminal/immigration law ('held in detention') and schools ('get detention').",
+    "ru": "задержание, арест, оставление после уроков",
+    "review": false
+  },
+  {
+    "id": "deteriorate_verb",
+    "word": "deteriorate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become steadily worse in quality, health, strength, or condition.",
+    "examples": [
+      "Mountain weather can deteriorate rapidly from bright sunshine to freezing sleet within minutes.",
+      "Without regular painting, wooden window frames begin to deteriorate in damp coastal air.",
+      "Relations between the two neighbors continued to deteriorate after their fence dispute."
+    ],
+    "explanation": "Formal intransitive verb (never 'deteriorate something'). Common subjects: 'health', 'weather', 'relations', and 'conditions'. Opposite: 'improve'.",
+    "ru": "ухудшаться, портиться, приходить в упадок",
+    "review": false
+  },
+  {
+    "id": "determination_noun",
+    "word": "determination",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The firm will to keep trying until you succeed, even when things are hard.",
+    "examples": [
+      "With quiet determination, she practiced violin two hours daily until joining the orchestra.",
+      "Running a full marathon in heavy rain showed remarkable mental determination.",
+      "The small rescue team worked with fierce determination throughout the cold night."
+    ],
+    "explanation": "Usually uncountable ('sheer determination', 'determination to succeed'). In formal/legal writing, it can also mean an official decision.",
+    "ru": "решимость, целеустремлённость, упорство",
+    "review": false
+  },
+  {
+    "id": "devastate_verb",
+    "word": "devastate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To destroy a place completely, or shock and upset someone deeply.",
+    "examples": [
+      "A strong coastal hurricane can devastate small wooden fishing harbors in hours.",
+      "Closing the town's main hospital would devastate elderly residents needing nearby care.",
+      "Hearing that their family dog went missing seemed to devastate the children."
+    ],
+    "explanation": "Strong transitive verb often used in the passive ('be devastated by') to describe emotional shock or massive physical ruin.",
+    "ru": "опустошать, разорять, потрясать",
+    "review": false
+  },
+  {
+    "id": "devastating_adjective",
+    "word": "devastating",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Causing terrible destruction and damage, or deep emotional shock and grief.",
+    "examples": [
+      "Spring floods had a devastating impact on corn harvests across the river valley.",
+      "Losing decades of family photo albums in the house fire was devastating news.",
+      "The runner suffered a devastating ankle injury just one week before Olympic trials."
+    ],
+    "explanation": "Extreme adjective ('devastating effect', 'devastating blow', 'devastating fire'). Do not use 'very' before it; use 'truly' or 'utterly'.",
+    "ru": "разрушительный, сокрушительный, ужасный",
+    "review": false
+  },
+  {
+    "id": "devil_noun",
+    "word": "devil",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The chief evil spirit in many religions, or a very mischievous or difficult person.",
+    "examples": [
+      "Traditional folk tales often feature a clever farmer tricking an angry devil.",
+      "That energetic puppy is a little devil whenever he steals slippers from closets.",
+      "Fixing the tiny watch spring was a real devil of a job."
+    ],
+    "explanation": "Countable noun. Capitalized with 'the' ('the Devil') in religious contexts; lowercase in idioms like 'the devil is in the details'.",
+    "ru": "дьявол, чёрт, шалун",
+    "review": false
+  }
+]

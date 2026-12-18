@@ -1,0 +1,377 @@
+[
+  {
+    "id": "courtesy_noun",
+    "word": "courtesy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Polite, respectful behavior toward other people, or a small polite act or favor.",
+    "examples": [
+      "Always treat hotel staff and fellow travelers with basic courtesy and patience.",
+      "Please have the courtesy to call ahead if you are running thirty minutes late.",
+      "The hotel offers a free courtesy shuttle bus to the airport every hour."
+    ],
+    "explanation": "Usually uncountable ('show courtesy', 'out of courtesy'), though countable for a polite act ('common courtesies'). Also used before nouns ('courtesy car').",
+    "ru": "вежливость, любезность, учтивость",
+    "review": false
+  },
+  {
+    "id": "coverage_noun",
+    "word": "coverage",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The reporting of news events in the media, or protection provided by insurance.",
+    "examples": [
+      "Live television coverage of the championship final reached millions of fans worldwide.",
+      "Check whether your health insurance includes dental coverage before booking an appointment.",
+      "Poor mobile phone coverage in the mountains made calling for a ride difficult."
+    ],
+    "explanation": "Uncountable noun used in media ('news coverage'), insurance ('medical coverage'), and telecoms ('network coverage'). Never say 'a coverage'.",
+    "ru": "освещение, покрытие, страховое покрытие",
+    "review": false
+  },
+  {
+    "id": "cowboy_noun",
+    "word": "cowboy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person in western North America who rides horses and herds cattle on ranches.",
+    "examples": [
+      "The skilled cowboy rode slowly across the dusty plain guiding cattle toward water.",
+      "My nephew wore leather cowboy boots and a wide hat to the fair.",
+      "Classic western movies often show a lonely cowboy riding into a quiet town."
+    ],
+    "explanation": "Countable noun. In informal British English, 'cowboy builder' means a dishonest or careless worker who does poor repairs.",
+    "ru": "ковбой, пастух",
+    "review": false
+  },
+  {
+    "id": "crack_verb",
+    "word": "crack",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To break or split slightly without coming apart completely, or solve a puzzle.",
+    "examples": [
+      "Be careful not to crack the porcelain tea cup when pouring boiling water.",
+      "Dry summer heat caused old mud bricks along the garden wall to crack.",
+      "Detectives worked all night trying to crack the complicated safe lock code."
+    ],
+    "explanation": "Works with or without an object ('ice cracked' or 'crack an egg'). Also used in 'crack a joke' and 'crack a code'.",
+    "ru": "трескаться, раскалывать, взламывать",
+    "review": false
+  },
+  {
+    "id": "crack_noun",
+    "word": "crack",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A thin narrow line where something has broken, or a narrow opening between parts.",
+    "examples": [
+      "Small green weeds pushed through a narrow crack in the sunny stone sidewalk.",
+      "Check the car windshield carefully after a pebble leaves even one tiny crack.",
+      "Cold winter wind whistled steadily through the crack beneath our wooden front door."
+    ],
+    "explanation": "Countable noun ('a crack in the glass'). Idiom: 'at the crack of dawn' means very early right at sunrise.",
+    "ru": "трещина, щель, зазор",
+    "review": false
+  },
+  {
+    "id": "craft_noun",
+    "word": "craft",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An activity making things skillfully by hand, or a small boat or aircraft.",
+    "examples": [
+      "Traditional pottery remains a respected local craft passed down through village families.",
+      "Children painted paper masks at the busy craft table during the street fair.",
+      "Coast guard crews guided the small fishing craft safely back into calm water."
+    ],
+    "explanation": "Countable for a handmade skill ('arts and crafts') or a boat/spacecraft (plural 'craft' for vehicles, never 'crafts').",
+    "ru": "ремесло, мастерство, судно",
+    "review": false
+  },
+  {
+    "id": "craft_verb",
+    "word": "craft",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make an object, story, or plan carefully using great skill and attention.",
+    "examples": [
+      "Artisans in this valley craft sturdy oak chairs entirely by hand without nails.",
+      "Take enough time to craft a clear, polite cover letter for that role.",
+      "The playwright spent three winters helping craft honest dialogue for every character."
+    ],
+    "explanation": "Formal and positive verb used both for handmade items ('craft leather bags') and careful writing or policy ('craft a message').",
+    "ru": "мастерить, искусно создавать, разрабатывать",
+    "review": false
+  },
+  {
+    "id": "crawl_verb",
+    "word": "crawl",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move forward slowly on your hands and knees, or move very slowly.",
+    "examples": [
+      "Our baby learned to crawl across the soft living room rug last week.",
+      "Morning rush-hour cars began to crawl slowly through the narrow bridge tunnel.",
+      "Inspectors had to crawl beneath the wooden porch to check the water pipes."
+    ],
+    "explanation": "Intransitive verb used for babies, insects, people on hands and knees, and slow traffic ('crawl along').",
+    "ru": "ползать, ползти, плестись",
+    "review": false
+  },
+  {
+    "id": "creativity_noun",
+    "word": "creativity",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The ability to use your imagination to produce original ideas, art, or solutions.",
+    "examples": [
+      "Free play outdoors helps young children develop natural curiosity and artistic creativity.",
+      "Solving tough engineering problems often demands just as much creativity as technical math.",
+      "Our music teacher encourages creativity by letting students write short melodies."
+    ],
+    "explanation": "Uncountable noun (never 'a creativity' or 'creativities'). Common verbs: 'encourage creativity', 'spark creativity', 'express creativity'.",
+    "ru": "творчество, креативность, творческий потенциал",
+    "review": false
+  },
+  {
+    "id": "creator_noun",
+    "word": "creator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who invents, designs, or produces something original.",
+    "examples": [
+      "The famous comic creator signed books for smiling fans at the city library.",
+      "Each online video creator learns how to edit crisp sound and lighting quickly.",
+      "As the original creator of this puzzle game, she still tests every level."
+    ],
+    "explanation": "Countable noun ('content creator', 'film creator'). Often followed by 'of' ('the creator of the series').",
+    "ru": "создатель, творец, автор",
+    "review": false
+  },
+  {
+    "id": "credibility_noun",
+    "word": "credibility",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of being trusted and believed because you are honest and reliable.",
+    "examples": [
+      "Checking every source carefully helps a young reporter build lasting professional credibility.",
+      "One careless false claim can quickly destroy a respected scientist's public credibility.",
+      "The witness lost credibility when her story changed three times under questioning."
+    ],
+    "explanation": "Uncountable noun common in media, science, and politics ('gain credibility', 'lose credibility', 'lack credibility').",
+    "ru": "достоверность, доверие, авторитет",
+    "review": false
+  },
+  {
+    "id": "credible_adjective",
+    "word": "credible",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Able to be believed or trusted because it seems reasonable, honest, and real.",
+    "examples": [
+      "Always rely on credible medical sources rather than unverified social media posts.",
+      "The employee gave a credible explanation for why the delivery arrived two hours late.",
+      "Without credible financial backing, the small airline could not start winter flights."
+    ],
+    "explanation": "Formal adjective ('credible witness', 'credible threat', 'credible source'). Opposite is 'incredible' (hard to believe, or informally 'amazing').",
+    "ru": "заслуживающий доверия, убедительный, правдоподобный",
+    "review": false
+  },
+  {
+    "id": "creep_verb",
+    "word": "creep",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move very slowly and quietly, often so that nobody notices you.",
+    "examples": [
+      "The cat began to creep toward the small bird in the tall grass.",
+      "We had to creep past the sleeping dog to reach the front door.",
+      "Mist started to creep across the quiet valley just before the sun rose."
+    ],
+    "explanation": "Often followed by prepositions of direction like 'toward', 'into', or 'up'. Do not confuse it with 'crawl', which means moving on hands and knees.",
+    "ru": "красться, подкрадываться, ползти",
+    "review": false
+  },
+  {
+    "id": "critically_adverb",
+    "word": "critically",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a serious or dangerous condition, or by judging strengths and weaknesses carefully.",
+    "examples": [
+      "College writing classes teach students to read online news articles critically every day.",
+      "Two passengers were critically injured when the night bus slid off icy pavement.",
+      "A critically acclaimed documentary about ocean coral won top festival honors last month."
+    ],
+    "explanation": "Has three common uses: 'critically ill/injured' (dangerously), 'think critically' (analytically), and 'critically acclaimed' (praised by reviewers).",
+    "ru": "критически, серьёзно, взыскательно",
+    "review": false
+  },
+  {
+    "id": "critique_noun",
+    "word": "critique",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A detailed written or spoken evaluation examining the strengths and flaws of something.",
+    "examples": [
+      "Our architecture professor gave each student a thoughtful critique of their bridge model.",
+      "The essay offers a sharp critique of wasteful plastic packaging in modern supermarkets.",
+      "Constructive peer critique helps young writers polish awkward paragraphs before publishing."
+    ],
+    "explanation": "Formal countable noun ('offer a critique of'). Unlike 'criticism', a critique is usually balanced, analytical, and constructive.",
+    "ru": "критический разбор, рецензия, критика",
+    "review": false
+  },
+  {
+    "id": "crown_noun",
+    "word": "crown",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A circular jewel-covered headpiece worn by a king or queen, or a top championship.",
+    "examples": [
+      "Visitors admired the ancient gold crown displayed inside a guarded glass museum case.",
+      "The young tennis champion defended her national singles crown for a second year.",
+      "A dentist placed a protective ceramic crown over my cracked back tooth."
+    ],
+    "explanation": "Countable noun used for royal headpieces, major sports titles, top parts of trees/heads/hats, and dental caps.",
+    "ru": "корона, венец, титул чемпиона",
+    "review": false
+  },
+  {
+    "id": "crude_adjective",
+    "word": "crude",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Simple and roughly made without fine skill, rude, or unrefined like raw oil.",
+    "examples": [
+      "Hikers built a crude wooden shelter from fallen branches before the rain started.",
+      "That early crude sketch gave our builders a rough idea of kitchen size.",
+      "Global prices for crude oil dropped slightly after mild winter weather arrived."
+    ],
+    "explanation": "Has three common senses: roughly made ('crude map'), impolite/vulgar ('crude joke'), and natural/unprocessed ('crude oil').",
+    "ru": "грубый, примитивный, сырой, необработанный",
+    "review": false
+  },
+  {
+    "id": "cruise_noun",
+    "word": "cruise",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A vacation journey on a large passenger ship visiting different coastal ports.",
+    "examples": [
+      "My grandparents booked a sunny seven-day Mediterranean cruise for their wedding anniversary.",
+      "We took a peaceful evening boat cruise along the river past lit bridges.",
+      "Every summer cruise stops at two quiet island villages for fresh seafood."
+    ],
+    "explanation": "Countable noun ('go on a cruise', 'river cruise', 'cruise ship'). Note 'cruise control' is the car feature keeping steady speed.",
+    "ru": "круиз, морская прогулка",
+    "review": false
+  },
+  {
+    "id": "cruise_verb",
+    "word": "cruise",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To travel smoothly at a steady comfortable speed, or win very easily.",
+    "examples": [
+      "Modern passenger jets cruise smoothly at thirty-five thousand feet above thick storm clouds.",
+      "Our local soccer team looks ready to cruise into the regional semifinal round.",
+      "On Sunday afternoons, classic cars cruise slowly along the sunny coastal boulevard."
+    ],
+    "explanation": "Intransitive verb used for steady effortless movement ('cruise along the highway') and easy sports victories ('cruise to victory').",
+    "ru": "плыть, ехать на ровной скорости, легко побеждать",
+    "review": false
+  },
+  {
+    "id": "crush_verb",
+    "word": "crush",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To press something so hard that it breaks, flattens, or turns into powder.",
+    "examples": [
+      "Use the flat side of a wide knife to crush fresh garlic cloves.",
+      "Always crush empty aluminum cans before tossing them into the garage recycling bag.",
+      "Heavy wet snow can crush fragile greenhouse roofs if nobody sweeps it off."
+    ],
+    "explanation": "Transitive verb used physically ('crush ice', 'crush grapes') and figuratively for defeating hopes or opponents completely ('crush expectations').",
+    "ru": "давить, раздавливать, сокрушать",
+    "review": false
+  },
+  {
+    "id": "cryptocurrency_noun",
+    "word": "cryptocurrency",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Digital money protected by encryption and tracked online without a central bank.",
+    "examples": [
+      "Investors should understand sharp price swings before buying any popular cryptocurrency online.",
+      "Only a few neighborhood cafes currently accept cryptocurrency as payment at the counter.",
+      "Financial regulators introduced new reporting rules covering cryptocurrency exchanges this year."
+    ],
+    "explanation": "Countable or uncountable noun (plural 'cryptocurrencies'). Common short form in casual speech is 'crypto'.",
+    "ru": "криптовалюта",
+    "review": false
+  },
+  {
+    "id": "crystal_noun",
+    "word": "crystal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A clear solid mineral with flat natural sides, or fine clear glass.",
+    "examples": [
+      "Children grew a sparkling blue salt crystal inside a warm jar for science.",
+      "Guests raised delicate crystal wine glasses during the New Year dinner toast.",
+      "Under a microscope, every winter snowflake forms an intricate six-sided ice crystal."
+    ],
+    "explanation": "Countable for mineral shapes or snowflakes ('ice crystal') and uncountable for fine glass tableware ('lead crystal').",
+    "ru": "кристалл, хрусталь",
+    "review": false
+  },
+  {
+    "id": "cue_noun",
+    "word": "cue",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A signal telling someone when to speak or act, or a long pool stick.",
+    "examples": [
+      "The nervous young actor waited behind the curtain for her stage entrance cue.",
+      "Dimming house lights gave the noisy audience a clear cue to grow quiet.",
+      "He chalked the wooden tip of his pool cue before breaking the balls."
+    ],
+    "explanation": "Countable noun ('take your cue from someone', 'right on cue'). Note: do not confuse with 'queue' (a waiting line, pronounced the same).",
+    "ru": "сигнал, реплика, кий",
+    "review": false
+  },
+  {
+    "id": "cult_noun",
+    "word": "cult",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small extreme religious or social group, or intense devotion to a movie or star.",
+    "examples": [
+      "The documentary examined how young people escaped a secretive desert cult years ago.",
+      "That quirky low-budget comedy slowly gained a loyal cult following among college fans.",
+      "Critics warned against the growing cult of celebrity worship on social media."
+    ],
+    "explanation": "Countable noun. Outside extreme groups, 'a cult following' or 'cult of...' describes intense, devoted popularity.",
+    "ru": "культ, секта",
+    "review": false
+  },
+  {
+    "id": "cult_adjective",
+    "word": "cult",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Admired intensely by a devoted, smaller group of loyal fans rather than everyone.",
+    "examples": [
+      "Midnight theaters still screen that bizarre 1980s cult movie every single October.",
+      "A tiny downtown noodle bar became a cult favorite among late-night musicians.",
+      "Collectors eagerly hunt down rare issues of the cult science fiction comic."
+    ],
+    "explanation": "Always used directly before nouns ('cult classic', 'cult film', 'cult hit', 'cult hero'). Positive or quirky in arts/entertainment contexts.",
+    "ru": "культовый",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "surge_noun",
+    "word": "surge",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sudden powerful rise or forward rush in numbers, feelings, or water.",
+    "examples": [
+      "Hot July weather brought a sudden surge in cold lemonade sales downtown.",
+      "Use a quality surge protector strip to shield desktop computers during summer lightning.",
+      "A joyful surge of applause swept across the theater after the final note."
+    ],
+    "explanation": "Countable singular noun ('a surge in demand', 'power surge', 'storm surge').",
+    "ru": "резкий скачок, всплеск, волна",
+    "review": false
+  },
+  {
+    "id": "surge_verb",
+    "word": "surge",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move forward powerfully in a crowd or wave, or rise suddenly and steeply.",
+    "examples": [
+      "Excited fans began to surge toward the concert gate as doors opened.",
+      "Hotel bookings always surge sharply across coastal towns during sunny August holiday weeks.",
+      "Heavy river waters began to surge past wooden docks after three days of rain."
+    ],
+    "explanation": "Intransitive verb ('prices surged', 'crowds surged forward'). Stronger and faster than 'increase'.",
+    "ru": "хлынуть, резко возрасти, взлететь",
+    "review": false
+  },
+  {
+    "id": "surgeon_noun",
+    "word": "surgeon",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A specially trained medical doctor who performs operations inside a hospital.",
+    "examples": [
+      "A skilled orthopedic surgeon repaired my sister's torn knee ligament cleanly yesterday.",
+      "Every careful surgeon washes hands thoroughly and reviews scans before entering operating rooms.",
+      "The calm heart surgeon explained every step of recovery clearly to family."
+    ],
+    "explanation": "Countable medical noun ('heart surgeon', 'plastic surgeon'). Related noun for the operation/room: 'surgery'.",
+    "ru": "хирург",
+    "review": false
+  },
+  {
+    "id": "surgical_adjective",
+    "word": "surgical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with medical operations, or extremely precise and exact.",
+    "examples": [
+      "Nurses wore sterile blue surgical masks and gloves throughout the morning operation.",
+      "Modern hospital surgical tools are sterilized carefully under high steam heat daily.",
+      "Our soccer striker passed the ball with surgical precision between two defenders."
+    ],
+    "explanation": "Used in healthcare ('surgical ward', 'surgical tape') and figuratively for extreme accuracy ('surgical precision').",
+    "ru": "хирургический, точный",
+    "review": false
+  },
+  {
+    "id": "surpass_verb",
+    "word": "surpass",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To do or be much better, greater, or higher than a goal or rival.",
+    "examples": [
+      "Warm community generosity helped our school bake sale surpass its fundraising target easily.",
+      "Her calm watercolor landscapes soon began to surpass even her teacher's finest work.",
+      "Summer strawberry harvests look set to surpass every record from recent years."
+    ],
+    "explanation": "Formal transitive verb ('surpass expectations', 'surpass a record'). Synonym of 'exceed' or 'outperform'.",
+    "ru": "превосходить, превышать",
+    "review": false
+  },
+  {
+    "id": "surplus_noun",
+    "word": "surplus",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An extra amount left over beyond what is needed, spent, or used.",
+    "examples": [
+      "Local farms donate every weekly apple surplus directly to neighborhood food banks.",
+      "Careful city budgeting produced a welcome tax surplus used for repairing playground swings.",
+      "Solar roofs generate a sunny midday power surplus stored inside home batteries."
+    ],
+    "explanation": "Countable or uncountable noun ('budget surplus', 'trade surplus', 'in surplus'). Opposite: 'deficit' or 'shortage'. Also used before nouns ('surplus food').",
+    "ru": "излишек, избыток, профицит",
+    "review": false
+  },
+  {
+    "id": "surrender_verb",
+    "word": "surrender",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stop fighting and admit defeat, or give up control of something.",
+    "examples": [
+      "Surrounded soldiers chose to surrender peacefully rather than risk needless loss of life.",
+      "Never surrender your creative hobbies completely just because office work feels busy.",
+      "Passengers must surrender large bottles of water before passing airport security gates."
+    ],
+    "explanation": "Intransitive for giving up in war/games ('surrender to the enemy') and transitive for handing something over ('surrender your passport').",
+    "ru": "сдаваться, уступать, отдавать",
+    "review": false
+  },
+  {
+    "id": "surveillance_noun",
+    "word": "surveillance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Close, continuous watching of a place or people using cameras or guards.",
+    "examples": [
+      "Clear store surveillance cameras helped police identify the bicycle thief within two hours.",
+      "Citizens debated strict privacy rules limiting government digital surveillance in public parks.",
+      "Hospital nurses keep recovering heart patients under close electronic surveillance all night."
+    ],
+    "explanation": "Uncountable noun ('under surveillance', 'surveillance camera', 'video surveillance'). Spelling watch: '-e-i-l-l-' ('s-u-r-v-e-i-l-l-a-n-c-e').",
+    "ru": "наблюдение, слежка, видеонаблюдение",
+    "review": false
+  },
+  {
+    "id": "survival_noun",
+    "word": "survival",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Continuing to live or exist, especially after danger, sickness, or hardship.",
+    "examples": [
+      "Packing dry wool socks and a whistle boosts winter mountain survival chances greatly.",
+      "Clean river wetlands are essential for the long-term survival of migrating water birds.",
+      "Small independent bookstores fight daily for financial survival against huge online shops."
+    ],
+    "explanation": "Uncountable noun ('fight for survival', 'survival skills', 'survival kit'). Related verb: 'survive'.",
+    "ru": "выживание",
+    "review": false
+  },
+  {
+    "id": "survivor_noun",
+    "word": "survivor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who stays alive after a dangerous accident, disaster, or serious illness.",
+    "examples": [
+      "Rescue dogs located every trapped mountain hiker and guided each grateful survivor down.",
+      "As a cheerful cancer survivor, she mentors newly diagnosed patients at clinic.",
+      "Every shipboard survivor received warm dry blankets upon reaching the harbor pier."
+    ],
+    "explanation": "Countable noun ('cancer survivor', 'sole survivor'). Spelling watch: ends with '-or' (NOT '-er').",
+    "ru": "выживший, уцелевший",
+    "review": false
+  },
+  {
+    "id": "suspend_verb",
+    "word": "suspend",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To stop something temporarily, remove someone briefly, or hang from above.",
+    "examples": [
+      "Heavy ice forced transit crews to suspend evening ferry boats until sunrise.",
+      "Principals may temporarily suspend students who repeatedly bully classmates during lunch breaks.",
+      "Workers used strong steel cables to suspend bright festival lanterns above main street."
+    ],
+    "explanation": "Transitive verb with three clear senses: pause ('suspend service'), ban temporarily ('suspend a player'), and hang ('suspend from the ceiling').",
+    "ru": "приостанавливать, отстранять, подвешивать",
+    "review": false
+  },
+  {
+    "id": "suspension_noun",
+    "word": "suspension",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A temporary pause or ban, car shock springs, or a cable bridge style.",
+    "examples": [
+      "Tourists walked across the famous red steel suspension bridge overlooking the windy bay.",
+      "Repeated foul play earned the angry defender an immediate two-game league suspension.",
+      "Winter storms caused a brief service suspension along two northern rural rail lines."
+    ],
+    "explanation": "Uncountable or countable noun ('suspension of rules', 'car suspension', 'suspension bridge').",
+    "ru": "приостановка, отстранение, подвеска, висячий (мост)",
+    "review": false
+  },
+  {
+    "id": "suspicion_noun",
+    "word": "suspicion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A feeling or belief that someone may be guilty or dishonest without proof.",
+    "examples": [
+      "Neighbors viewed the sudden midnight moving truck with quiet curiosity and suspicion.",
+      "Police held the suspect on strong suspicion of stealing expensive bikes from garages.",
+      "She had a sneaking suspicion that friends were hiding a birthday surprise."
+    ],
+    "explanation": "Uncountable or countable noun ('under suspicion', 'arouse suspicion', 'sneaking suspicion' = mild hunch).",
+    "ru": "подозрение, недоверие",
+    "review": false
+  },
+  {
+    "id": "suspicious_adjective",
+    "word": "suspicious",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Causing distrust because something seems wrong, or feeling doubtful about others.",
+    "examples": [
+      "Never open suspicious email attachments asking you to retype bank passwords quickly.",
+      "Report any suspicious unattended suitcase near train platforms to station staff immediately.",
+      "Older shoppers sometimes feel suspicious of deals that sound far too cheap."
+    ],
+    "explanation": "Works two ways: describing shady things ('suspicious behavior') and distrustful people ('suspicious of strangers').",
+    "ru": "подозрительный, недоверчивый",
+    "review": false
+  },
+  {
+    "id": "sustain_verb",
+    "word": "sustain",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To keep something going steadily over time, support life, or suffer injury.",
+    "examples": [
+      "Healthy breakfast oats sustain steady study energy all morning until lunch arrives.",
+      "Volunteers need steady community donations to sustain free weekend soup kitchens year-round.",
+      "Strong padded helmets help cyclists avoid severe harm should they sustain falls."
+    ],
+    "explanation": "Formal transitive verb ('sustain life', 'sustain growth', 'sustain an injury' = suffer an injury).",
+    "ru": "поддерживать, сохранять, получать (травму)",
+    "review": false
+  },
+  {
+    "id": "sustainability_noun",
+    "word": "sustainability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Using natural resources carefully today without harming nature for future generations.",
+    "examples": [
+      "Refillable glass milk bottles support environmental sustainability and cut neighborhood plastic trash.",
+      "Our campus sustainability club planted native wildflowers and built wooden compost bins.",
+      "Coffee buyers look for clear sustainability labels guaranteeing fair wages for small growers."
+    ],
+    "explanation": "Uncountable noun very common in climate, farming, and business policy ('environmental sustainability').",
+    "ru": "экологическая устойчивость, рациональное природопользование",
+    "review": false
+  },
+  {
+    "id": "sustainable_adjective",
+    "word": "sustainable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Able to continue steadily long-term without exhausting resources or harming nature.",
+    "examples": [
+      "Riding bicycles and taking electric trains are sustainable daily habits for clean cities.",
+      "Farmers rotate crops carefully to maintain sustainable, fertile dark soil for decades.",
+      "Working twelve hours daily without rest is never a sustainable study pace."
+    ],
+    "explanation": "Used in environmental topics ('sustainable energy', 'sustainable farming') and personal pace/budgets ('sustainable growth'). Opposite: 'unsustainable'.",
+    "ru": "устойчивый, экологичный, жизнеспособный",
+    "review": false
+  },
+  {
+    "id": "swallow_verb",
+    "word": "swallow",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To move food, drink, or pills down your throat, or hide emotion.",
+    "examples": [
+      "Drink plenty of cool water to help you swallow large vitamin tablets smoothly.",
+      "Chew crunchy raw carrots thoroughly before trying to swallow each small bite.",
+      "He had to swallow his pride and ask a classmate for algebra help."
+    ],
+    "explanation": "Everyday verb ('swallow food', 'swallow your pride'). Also means believing a lie too easily ('swallow a story'). As a noun, a small migratory bird.",
+    "ru": "глотать, проглатывать, сдерживать (обиду)",
+    "review": false
+  },
+  {
+    "id": "swing_verb",
+    "word": "swing",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move smoothly back and forth from a hanging point, or change suddenly.",
+    "examples": [
+      "Happy children love to swing high under sunny oak trees at the park.",
+      "Hold the wooden kitchen door so windy drafts do not swing it shut.",
+      "Public mood can swing quickly when sudden rain spoils big holiday plans."
+    ],
+    "explanation": "Irregular verb ('swung', 'swung'). Used for playgrounds, bats/arms ('swing a bat'), doors, and shifting opinions ('swing from A to B').",
+    "ru": "качаться, размахивать, резко меняться",
+    "review": false
+  },
+  {
+    "id": "swing_noun",
+    "word": "swing",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A hanging playground seat, a sudden shift in mood/votes, or smooth jazz rhythm.",
+    "examples": [
+      "Push your little sister gently on the wooden park swing after school.",
+      "Cold morning rain caused a sharp swing from warm sunny plans to indoor games.",
+      "Lively 1930s swing dancing fills our community hall with brass music Fridays."
+    ],
+    "explanation": "Countable for playground seats and opinion shifts ('mood swing'), and uncountable for jazz dance music ('in full swing' = already very active).",
+    "ru": "качели, резкое изменение, свинг",
+    "review": false
+  },
+  {
+    "id": "sword_noun",
+    "word": "sword",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long sharp metal blade weapon with a handle used in historic battles.",
+    "examples": [
+      "Museum visitors admired an ornate medieval steel sword displayed behind thick glass.",
+      "Fencing athletes practice quick footwork using a flexible blunt safety sword safely.",
+      "Old proverbs remind writers that the pen stays mightier than the sword."
+    ],
+    "explanation": "Countable historical and fantasy noun. Pronunciation watch: the 'w' is completely silent ('sord').",
+    "ru": "меч, шпага",
+    "review": false
+  },
+  {
+    "id": "symbolic_adjective",
+    "word": "symbolic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Standing for a deeper idea, value, or feeling rather than practical utility.",
+    "examples": [
+      "Planting an olive tree together served as a warm symbolic gesture of friendship.",
+      "White doves remain a widely recognized symbolic image of peace across cultures.",
+      "Although the fine was only one symbolic dollar, the court ruling mattered deeply."
+    ],
+    "explanation": "Formal adjective ('symbolic value', 'symbolic gesture', 'symbolic of'). Related noun: 'symbol'.",
+    "ru": "символический, символизирующий",
+    "review": false
+  },
+  {
+    "id": "sympathetic_adjective",
+    "word": "sympathetic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Kind and understanding toward someone who is sad, worried, or struggling.",
+    "examples": [
+      "A sympathetic neighbor listened patiently while Maya talked about losing her old cat.",
+      "The kind librarian remained very sympathetic when I explained my flooded backpack.",
+      "Teachers gave a sympathetic nod to nervous students entering their first speaking exam."
+    ],
+    "explanation": "Careful false friend! In English, 'sympathetic' means 'feeling sorry for / supportive of someone' (NOT 'likable/nice' like Russian 'симпатичный' or French 'sympathique').",
+    "ru": "сочувствующий, участливый, благожелательный",
+    "review": false
+  },
+  {
+    "id": "syndrome_noun",
+    "word": "syndrome",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A specific group of medical symptoms occurring together, or a troubling pattern.",
+    "examples": [
+      "Wrist stretches help office typists prevent painful carpal tunnel syndrome during busy weeks.",
+      "Doctors recognized a rare breathing syndrome early thanks to clear patient test notes.",
+      "Many bright students feel impostor syndrome before starting their first big job."
+    ],
+    "explanation": "Countable medical and psychological noun ('Down syndrome', 'burnout syndrome'). Always has two syllables ('SIN-drohm').",
+    "ru": "синдром",
+    "review": false
+  },
+  {
+    "id": "systematic_adjective",
+    "word": "systematic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Done carefully step by step following a clear, thorough, organized plan.",
+    "examples": [
+      "Keep a systematic alphabetical notebook to review tricky new spelling words every week.",
+      "Mechanics ran a systematic check of every brake wire, hose, and battery cell.",
+      "Consistent systematic practice beats frantic last-minute cramming before difficult language exams."
+    ],
+    "explanation": "Positive formal adjective ('systematic approach', 'systematic review'). Compare with 'systemic' (built into an entire system, often used for problems).",
+    "ru": "систематический, планомерный, упорядоченный",
+    "review": false
+  }
+]

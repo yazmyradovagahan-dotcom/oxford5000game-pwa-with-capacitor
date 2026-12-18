@@ -1,0 +1,377 @@
+[
+  {
+    "id": "abolish_verb",
+    "word": "abolish",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially end a law, system, or long-standing practice.",
+    "examples": [
+      "Lawmakers voted last night to abolish the outdated tax on small local farms.",
+      "Several European countries plan to abolish plastic packaging for fresh fruit soon.",
+      "Student groups protested on campus to abolish mandatory attendance in large lectures."
+    ],
+    "explanation": "Used in formal, legal, or political contexts for ending rules, taxes, or institutions rather than physical things. Common collocations include 'abolish a law' and 'abolish the death penalty'.",
+    "ru": "отменять, упразднять",
+    "review": false
+  },
+  {
+    "id": "abortion_noun",
+    "word": "abortion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A medical procedure that ends a pregnancy before a baby is born.",
+    "examples": [
+      "The new health clinic provides counseling and safe abortion care for local women.",
+      "Public debates about abortion laws often divide voters before national elections.",
+      "Doctors explained the medical risks of an early abortion during the consultation."
+    ],
+    "explanation": "Can be countable or uncountable depending on whether it refers to a specific procedure or the general topic. Often collocates with 'have an abortion' or 'abortion rights'.",
+    "ru": "аборт, прерывание беременности",
+    "review": false
+  },
+  {
+    "id": "absence_noun",
+    "word": "absence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of not being present in a place or of lacking something.",
+    "examples": [
+      "Her sudden absence from the morning meeting surprised everyone in the office.",
+      "In the absence of clear evidence, the judge dismissed the case immediately.",
+      "Students must bring a doctor's note after any long absence from school."
+    ],
+    "explanation": "Commonly used with 'from' for places or events, and in the fixed phrase 'in the absence of'. Opposite of 'presence'.",
+    "ru": "отсутствие",
+    "review": false
+  },
+  {
+    "id": "absent_adjective",
+    "word": "absent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not in the place where you are expected to be, or not existing.",
+    "examples": [
+      "Three players were absent from team practice because of the winter flu.",
+      "Why was your manager absent when the clients arrived for the presentation?",
+      "Strict rules are completely absent in this relaxed creative design studio."
+    ],
+    "explanation": "Usually follows linking verbs like 'be' and pairs with 'from' when naming a place or event. Also used in 'absent-minded' to describe someone forgetful.",
+    "ru": "отсутствующий",
+    "review": false
+  },
+  {
+    "id": "absorb_verb",
+    "word": "absorb",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To take in liquid, gas, heat, or information slowly and naturally.",
+    "examples": [
+      "Dry kitchen towels quickly absorb spilled coffee from the wooden dining table.",
+      "Young children seem to absorb new foreign words without any conscious effort.",
+      "Thick bedroom curtains help absorb street noise during busy weekday nights."
+    ],
+    "explanation": "Used both literally for liquids and energy, and figuratively for knowledge, shock, or costs. Often passive when describing deep focus: 'be absorbed in a book'.",
+    "ru": "поглощать, впитывать, усваивать",
+    "review": false
+  },
+  {
+    "id": "abstract_adjective",
+    "word": "abstract",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Existing as an idea or feeling rather than a physical object; also describing non-realistic art.",
+    "examples": [
+      "Freedom and justice are abstract concepts that young students sometimes find hard.",
+      "The gallery displayed bright abstract paintings made of bold shapes and lines.",
+      "Let us stop talking in abstract terms and discuss our real budget."
+    ],
+    "explanation": "Opposite of 'concrete' or 'realistic'. Common collocations include 'abstract art', 'abstract idea', and 'abstract noun'.",
+    "ru": "абстрактный, отвлечённый",
+    "review": false
+  },
+  {
+    "id": "absurd_adjective",
+    "word": "absurd",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Completely unreasonable, silly, or impossible to take seriously.",
+    "examples": [
+      "Paying twenty dollars for a bottle of tap water sounds totally absurd.",
+      "It is absurd to blame the new intern for a computer system crash.",
+      "She laughed at the absurd rumor that the mayor was secretly leaving town."
+    ],
+    "explanation": "Stronger and slightly more formal than 'silly' or 'ridiculous'. Frequently used in the pattern 'it is absurd to do something'.",
+    "ru": "абсурдный, нелепый",
+    "review": false
+  },
+  {
+    "id": "abuse_noun",
+    "word": "abuse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Cruel or violent treatment of someone, or the unfair use of power or substances.",
+    "examples": [
+      "The report uncovered serious abuse of power inside the city housing department.",
+      "Online abuse forced the young journalist to close her public social media account.",
+      "Doctors warned that long-term alcohol abuse damages both the liver and heart."
+    ],
+    "explanation": "Usually uncountable, though plural 'abuses' is used for separate bad acts by officials. Common phrases include 'substance abuse', 'child abuse', and 'verbal abuse'.",
+    "ru": "злоупотребление, насилие, оскорбление",
+    "review": false
+  },
+  {
+    "id": "abuse_verb",
+    "word": "abuse",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To use something badly or unfairly, or to treat a person or animal cruelly.",
+    "examples": [
+      "Public officials who abuse taxpayer trust should resign from office right away.",
+      "Nobody should ever abuse animals or leave pets without food and water.",
+      "Some visitors tried to abuse the free return policy at the store."
+    ],
+    "explanation": "Notice the pronunciation difference: the verb ends with a /z/ sound, while the noun ends with /s/. Often collocates with 'power', 'trust', or 'drugs'.",
+    "ru": "злоупотреблять, оскорблять, жестоко обращаться",
+    "review": false
+  },
+  {
+    "id": "academy_noun",
+    "word": "academy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A school for special training, or an official society of experts and artists.",
+    "examples": [
+      "He trained for four years at the national police academy before patrolling.",
+      "My cousin won a full scholarship to a famous music academy in Vienna.",
+      "Members of the science academy meet every autumn to award research prizes."
+    ],
+    "explanation": "Countable noun with plural 'academies'. Often used in institutional names such as 'military academy' or 'Academy of Sciences'.",
+    "ru": "академия, училище",
+    "review": false
+  },
+  {
+    "id": "accelerate_verb",
+    "word": "accelerate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To start moving faster, or to make a process happen more quickly.",
+    "examples": [
+      "The driver pressed the pedal to accelerate smoothly onto the busy morning highway.",
+      "Warm ocean water can accelerate the melting of coastal ice during summer months.",
+      "New artificial intelligence tools continue to accelerate medical research around the world."
+    ],
+    "explanation": "Can be used with or without an object ('the car accelerated' or 'accelerate the process'). Opposite of 'decelerate' or 'slow down'.",
+    "ru": "ускоряться, ускорять",
+    "review": false
+  },
+  {
+    "id": "accent_noun",
+    "word": "accent",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A particular way of pronouncing words that shows which country or region someone comes from.",
+    "examples": [
+      "Even after ten years abroad, my uncle still speaks with a strong accent.",
+      "Actors spend weeks with voice coaches to learn a convincing Scottish accent.",
+      "I could tell by her soft accent that she grew up in Ireland."
+    ],
+    "explanation": "Typically follows 'have a' or 'speak with a' plus an adjective like 'strong', 'slight', or 'regional'. Also means a mark over a letter, or emphasis.",
+    "ru": "акцент, ударение",
+    "review": false
+  },
+  {
+    "id": "acceptance_noun",
+    "word": "acceptance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of agreeing to an offer, situation, or person as valid and welcome.",
+    "examples": [
+      "She jumped with joy when her college acceptance letter arrived in the mail.",
+      "Slowly, public acceptance of electric vehicles has grown across smaller rural towns.",
+      "True acceptance of a difficult loss often takes months of quiet reflection."
+    ],
+    "explanation": "Usually uncountable, though 'acceptance letter' is a common compound phrase. Pairs with 'of' when naming what is accepted.",
+    "ru": "принятие, признание, согласие",
+    "review": false
+  },
+  {
+    "id": "accessible_adjective",
+    "word": "accessible",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Easy to reach, enter, use, or understand by everyone.",
+    "examples": [
+      "Every train station in the city should be accessible to wheelchair users.",
+      "The professor writes accessible science books that ordinary readers genuinely enjoy.",
+      "Mountain trails are barely accessible after heavy snow covers the narrow roads."
+    ],
+    "explanation": "Often followed by 'to' ('accessible to the public'). Used for physical access, digital usability, and clear writing style.",
+    "ru": "доступный, понятный",
+    "review": false
+  },
+  {
+    "id": "accessory_noun",
+    "word": "accessory",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An extra item worn with clothes or added to a device to make it better.",
+    "examples": [
+      "A bright silk scarf is my favorite accessory for plain winter coats.",
+      "This electronics shop sells phone cases, chargers, and every other useful accessory.",
+      "Leather belts and sunglasses are displayed in the accessory section upstairs."
+    ],
+    "explanation": "Often used in the plural ('fashion accessories', 'car accessories'). In law, it can also mean someone who helps commit a crime.",
+    "ru": "аксессуар, принадлежность",
+    "review": false
+  },
+  {
+    "id": "accidentally_adverb",
+    "word": "accidentally",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "By chance and without planning or intending to do something.",
+    "examples": [
+      "I accidentally deleted the whole folder while cleaning up my desktop files.",
+      "He stepped backward and accidentally knocked the ceramic vase off the shelf.",
+      "Did you accidentally leave your house keys inside the locked front hallway?"
+    ],
+    "explanation": "Usually placed right before the main verb or after an auxiliary verb. Opposite of 'deliberately' or 'on purpose'.",
+    "ru": "случайно, нечаянно",
+    "review": false
+  },
+  {
+    "id": "accommodate_verb",
+    "word": "accommodate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To provide a place to stay or have enough space for people, or to adapt to someone's needs.",
+    "examples": [
+      "The seaside hotel can accommodate up to two hundred guests during peak summer.",
+      "Our teacher changed the exam schedule to accommodate students taking part in sports.",
+      "Older bridges were not built to accommodate heavy modern freight trucks safely."
+    ],
+    "explanation": "Note the double 'c' and double 'm' spelling. Formal synonym for 'hold', 'house', or 'adapt to'.",
+    "ru": "размещать, вмещать, приспосабливать",
+    "review": false
+  },
+  {
+    "id": "accommodation_noun",
+    "word": "accommodation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A place where someone lives or stays temporarily, such as a room, flat, or hotel.",
+    "examples": [
+      "Finding affordable student accommodation near the university takes patience in September.",
+      "The tour price includes airport transfers, breakfast, and comfortable hotel accommodation.",
+      "Local families offered temporary accommodation to travelers stranded by the snowstorm."
+    ],
+    "explanation": "Uncountable in British English ('book accommodation'), whereas American English often uses the plural 'accommodations'. Watch the double 'c' and double 'm'.",
+    "ru": "жильё, размещение, номер",
+    "review": false
+  },
+  {
+    "id": "accomplish_verb",
+    "word": "accomplish",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To succeed in finishing or achieving something difficult after effort.",
+    "examples": [
+      "With steady teamwork, we managed to accomplish all our goals before Friday.",
+      "What do you hope to accomplish during your first year at this company?",
+      "Small daily habits often help people accomplish more than rare bursts of work."
+    ],
+    "explanation": "Slightly more formal than 'achieve' or 'finish'. Frequently pairs with objects like 'a goal', 'a task', or 'a mission'.",
+    "ru": "выполнять, достигать, совершать",
+    "review": false
+  },
+  {
+    "id": "accomplishment_noun",
+    "word": "accomplishment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something impressive that has been achieved successfully through hard work or skill.",
+    "examples": [
+      "Running a full marathon after knee surgery was a remarkable personal accomplishment.",
+      "The manager listed every major accomplishment from the past year in her review.",
+      "Learning to play the cello well gave him a deep sense of accomplishment."
+    ],
+    "explanation": "Countable for specific achievements, or uncountable in the phrase 'a sense of accomplishment'. Synonym of 'achievement'.",
+    "ru": "достижение, успех",
+    "review": false
+  },
+  {
+    "id": "accordingly_adverb",
+    "word": "accordingly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In a way that matches or responds properly to a particular situation or fact.",
+    "examples": [
+      "Temperatures will drop sharply tonight, so please dress warmly and plan accordingly.",
+      "Our travel budget was cut, and we adjusted our hotel plans accordingly.",
+      "The rules were updated last month, and staff must behave accordingly."
+    ],
+    "explanation": "Usually placed at the end of a clause or sentence after verbs like 'act', 'adjust', or 'plan'. Can also mean 'therefore' at the start of a formal sentence.",
+    "ru": "соответственно, должным образом",
+    "review": false
+  },
+  {
+    "id": "accountability_noun",
+    "word": "accountability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The duty to explain your actions and accept responsibility for the results.",
+    "examples": [
+      "Voters are demanding greater financial accountability from city council leaders this year.",
+      "Clear project roles create strong accountability when strict deadlines are missed.",
+      "Without independent audits, corporate accountability quickly weakens inside large organizations."
+    ],
+    "explanation": "Uncountable abstract noun common in business, politics, and management. Often collocates with 'demand accountability' or 'lack of accountability'.",
+    "ru": "подотчётность, ответственность",
+    "review": false
+  },
+  {
+    "id": "accountable_adjective",
+    "word": "accountable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Responsible for your decisions or actions and expected to explain them.",
+    "examples": [
+      "Senior managers must be held accountable when safety rules are ignored.",
+      "Elected leaders are directly accountable to the citizens who voted for them.",
+      "Every department head is accountable for staying within the annual budget."
+    ],
+    "explanation": "Usually used after 'be' or 'hold someone'. Pattern: 'accountable to someone for something'.",
+    "ru": "подотчётный, ответственный",
+    "review": false
+  },
+  {
+    "id": "accountant_noun",
+    "word": "accountant",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A trained person whose job is to keep and check financial records and taxes.",
+    "examples": [
+      "Our family accountant prepares our tax forms every spring before the deadline.",
+      "She studied finance at college and became a certified accountant in Chicago.",
+      "Small business owners often hire an accountant to track monthly expenses accurately."
+    ],
+    "explanation": "Countable job noun. Related to 'accounting' (the field) and 'account' (financial record).",
+    "ru": "бухгалтер",
+    "review": false
+  },
+  {
+    "id": "accumulate_verb",
+    "word": "accumulate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To gradually collect or increase in amount over a period of time.",
+    "examples": [
+      "Dust and old magazines tend to accumulate quickly under the living room sofa.",
+      "Workers slowly accumulate paid vacation days for each month they stay employed.",
+      "Over ten years, the museum managed to accumulate thousands of rare coins."
+    ],
+    "explanation": "Can be used with an object (collect things) or without an object (build up naturally). Common collocations include 'accumulate wealth' and 'accumulate debt'.",
+    "ru": "накапливать, накапливаться, собирать",
+    "review": false
+  }
+]

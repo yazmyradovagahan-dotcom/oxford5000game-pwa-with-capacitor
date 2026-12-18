@@ -1,0 +1,377 @@
+[
+  {
+    "id": "frustration_noun",
+    "word": "frustration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The feeling of being annoyed or upset because you cannot achieve or solve something.",
+    "examples": [
+      "Commuters expressed growing frustration over repeated train delays during the icy winter.",
+      "She sighed in quiet frustration after dropping her keys behind the heavy cabinet.",
+      "Taking a brisk walk outside helps clear away stress and workplace frustration."
+    ],
+    "explanation": "Usually uncountable when describing the emotion, though countable 'frustrations' is used for specific annoying problems. Often pairs with 'in' or 'out of'.",
+    "ru": "разочарование, досада, раздражение",
+    "review": false
+  },
+  {
+    "id": "fulfill_verb",
+    "word": "fulfill",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To achieve something you hoped for, or to carry out a duty or promise.",
+    "examples": [
+      "Students must complete three lab courses to fulfill the science graduation requirement.",
+      "Moving to the mountains helped Elena fulfill her childhood dream of painting landscapes.",
+      "The online shop worked overtime to fulfill every holiday order before Friday."
+    ],
+    "explanation": "American English spelling; British English uses 'fulfil'. Common objects include 'a dream', 'a promise', 'a requirement', and 'an order'.",
+    "ru": "выполнять, исполнять, осуществлять",
+    "review": false
+  },
+  {
+    "id": "full-time_adjective",
+    "word": "full-time",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Involving the complete standard number of working or study hours each week.",
+    "examples": [
+      "After finishing her internship, Maya received an offer for a full-time position.",
+      "Raising twin infants quickly became a full-time responsibility for both tired parents.",
+      "Full-time university students usually take four or five courses during each semester."
+    ],
+    "explanation": "Placed before a noun with a hyphen. Often contrasted with 'part-time'. Common collocations: 'full-time job', 'full-time student'.",
+    "ru": "штатный, очный, на полный день",
+    "review": false
+  },
+  {
+    "id": "full-time_adverb",
+    "word": "full-time",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "For the whole standard number of hours in a normal workweek or school week.",
+    "examples": [
+      "Marco plans to work full-time at the clinic once he passes his exams.",
+      "She decided to study full-time instead of balancing evening classes with office shifts.",
+      "Two retired teachers now volunteer full-time at the neighborhood literacy center."
+    ],
+    "explanation": "Used after verbs like 'work', 'study', 'teach', or 'train' without a preposition. Note that both the adjective and adverb keep the hyphen.",
+    "ru": "на полную ставку, полный рабочий день",
+    "review": false
+  },
+  {
+    "id": "functional_adjective",
+    "word": "functional",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Designed to be practical and useful rather than decorative, or working properly.",
+    "examples": [
+      "The hotel room was small and simple, yet completely clean and functional.",
+      "Technicians confirmed that the backup generator is fully functional after today's repairs.",
+      "Scandinavian furniture often favors functional shapes over heavy carved decoration."
+    ],
+    "explanation": "Can mean 'working properly' (the opposite of broken) or 'practical rather than stylish'. Common collocation: 'fully functional'.",
+    "ru": "функциональный, практичный, исправный",
+    "review": false
+  },
+  {
+    "id": "fundraising_noun",
+    "word": "fundraising",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The activity of collecting money for a charity, school, event, or political cause.",
+    "examples": [
+      "Parents organized a weekend bake sale for school band fundraising this spring.",
+      "Online campaigns have transformed charity fundraising by reaching donors around the world.",
+      "Our animal shelter relies on community fundraising to cover winter veterinary bills."
+    ],
+    "explanation": "Uncountable noun that also frequently modifies other nouns, as in 'fundraising event' or 'fundraising campaign'.",
+    "ru": "сбор средств, фандрайзинг",
+    "review": false
+  },
+  {
+    "id": "funeral_noun",
+    "word": "funeral",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A ceremony held after someone dies to honor them and bury or cremate the body.",
+    "examples": [
+      "Friends and relatives traveled from across the country to attend grandfather's funeral.",
+      "Everyone wore dark, quiet clothing out of respect during the afternoon funeral.",
+      "The town flags flew at half-mast before the retired firefighter's funeral."
+    ],
+    "explanation": "Refers specifically to the formal ceremony for a person who has died. Common verbs: 'attend', 'hold', and 'arrange'.",
+    "ru": "похороны, погребение",
+    "review": false
+  },
+  {
+    "id": "furious_adjective",
+    "word": "furious",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely angry, or full of violent energy and speed.",
+    "examples": [
+      "Passengers became furious when the airline canceled the flight without offering hotel vouchers.",
+      "My neighbor was furious about the loud construction noise at six in the morning.",
+      "Both teams played at a furious pace during the final minutes of overtime."
+    ],
+    "explanation": "Stronger than 'angry'. Because it is already an extreme adjective, use 'absolutely' or 'utterly' rather than 'very' in careful writing. Pairs with 'at', 'with', or 'about'.",
+    "ru": "разъярённый, взбешённый, яростный",
+    "review": false
+  },
+  {
+    "id": "gallon_noun",
+    "word": "gallon",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A unit for measuring liquid volume, equal to about 3.8 liters in the US.",
+    "examples": [
+      "Dad picked up a plastic gallon of fresh milk on his way home.",
+      "One gallon of wall paint usually covers a small bedroom with two coats.",
+      "How much does a gallon of regular gasoline cost at that corner station?"
+    ],
+    "explanation": "Note that a US gallon (3.785 liters) is smaller than an imperial UK gallon (4.546 liters). Commonly used for milk, paint, water, and fuel.",
+    "ru": "галлон",
+    "review": false
+  },
+  {
+    "id": "gambling_noun",
+    "word": "gambling",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The activity of risking money on games, races, or uncertain events to win more.",
+    "examples": [
+      "Strict age limits exist to prevent teenagers from getting into online gambling.",
+      "He lost half his savings to sports gambling before finally seeking professional help.",
+      "City voters rejected a proposal to allow casino gambling along the riverfront."
+    ],
+    "explanation": "Uncountable noun covering casinos, betting on sports, and lotteries. Common collocations: 'gambling addiction', 'online gambling'.",
+    "ru": "азартные игры, игра на деньги",
+    "review": false
+  },
+  {
+    "id": "gaming_noun",
+    "word": "gaming",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The activity of playing video games on computers, consoles, or mobile devices.",
+    "examples": [
+      "Teenagers often spend Saturday evenings in online gaming sessions with distant friends.",
+      "A fast internet connection reduces lag during competitive multiplayer gaming tournaments.",
+      "The electronics shop opened a separate corner for gaming chairs and headphones."
+    ],
+    "explanation": "Uncountable noun most often used for video games today, though in legal contexts it can also refer to casino betting.",
+    "ru": "видеоигры, гейминг, компьютерные игры",
+    "review": false
+  },
+  {
+    "id": "gathering_noun",
+    "word": "gathering",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A meeting or social event where a group of people come together.",
+    "examples": [
+      "Every Sunday, our extended family hosts a warm dinner gathering at grandmother's house.",
+      "The mayor spoke to a peaceful gathering of neighbors outside the city library.",
+      "Local rules restrict any outdoor gathering of more than two hundred people."
+    ],
+    "explanation": "Neutral countable noun that sounds softer and less formal than 'assembly' or 'conference'. Common collocations: 'family gathering', 'social gathering'.",
+    "ru": "собрание, встреча, сборище",
+    "review": false
+  },
+  {
+    "id": "gay_adjective",
+    "word": "gay",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Romantically or sexually attracted to people of the same gender, especially men.",
+    "examples": [
+      "Thousands of people marched through downtown streets during the annual gay pride parade.",
+      "The drama tells the honest story of a young gay artist finding confidence.",
+      "City officials funded a community center offering support for local gay youth."
+    ],
+    "explanation": "Standard, neutral word in modern English for same-sex attraction (often referring to men, or used broadly for the LGBTQ+ community). Older literature uses it to mean 'cheerful'.",
+    "ru": "гомосексуальный, однополый",
+    "review": false
+  },
+  {
+    "id": "gaze_noun",
+    "word": "gaze",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long, steady look at someone or something, often showing interest or thought.",
+    "examples": [
+      "She turned her gaze toward the distant lighthouse as fog rolled across the bay.",
+      "The speaker held the audience's attention with a calm and steady gaze.",
+      "He felt uncomfortable under the stranger's fixed gaze on the crowded subway."
+    ],
+    "explanation": "Literary or descriptive singular noun. Common verbs used with it include 'turn', 'avert', 'meet', and 'hold'.",
+    "ru": "пристальный взгляд, взор",
+    "review": false
+  },
+  {
+    "id": "gaze_verb",
+    "word": "gaze",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To look steadily at someone or something for a long time in wonder or thought.",
+    "examples": [
+      "Travelers stood on the balcony to gaze at the snow-covered mountain peaks.",
+      "Children love to gaze up at bright stars through a telescope on clear nights.",
+      "Sometimes I gaze out the office window while thinking through a tricky problem."
+    ],
+    "explanation": "Intransitive verb almost always followed by a preposition such as 'at', 'into', 'out of', or 'up at'. Softer and more thoughtful than 'stare'.",
+    "ru": "пристально смотреть, вглядываться, любоваться",
+    "review": false
+  },
+  {
+    "id": "gear_noun",
+    "word": "gear",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Equipment needed for a specific activity, or a vehicle setting controlling engine speed.",
+    "examples": [
+      "Pack waterproof camping gear in dry bags before crossing the mountain stream.",
+      "Shift into a lower gear before climbing the steep gravel hill in your car.",
+      "Hikers checked every piece of climbing gear carefully at base camp."
+    ],
+    "explanation": "Uncountable when meaning equipment ('camping gear', 'sports gear'), and countable when referring to mechanical toothed wheels or transmission settings in vehicles.",
+    "ru": "снаряжение, экипировка, передача",
+    "review": false
+  },
+  {
+    "id": "gene_noun",
+    "word": "gene",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A tiny unit of DNA passed from parents to children that shapes physical traits.",
+    "examples": [
+      "Scientists identified a specific gene linked to a rare inherited eye condition.",
+      "Each plant carries a different gene controlling flower color and leaf shape.",
+      "Doctors explained how one altered gene can increase sensitivity to certain medicines."
+    ],
+    "explanation": "Core biology term, often seen in plural ('genes'). Do not confuse pronunciation or spelling with 'jean' (denim trousers).",
+    "ru": "ген",
+    "review": false
+  },
+  {
+    "id": "generic_adjective",
+    "word": "generic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Shared by a whole group rather than specific, or sold without a famous brand name.",
+    "examples": [
+      "Pharmacists often suggest a cheaper generic medicine containing the exact same active ingredient.",
+      "Avoid writing generic cover letters; mention specific projects at the company you want.",
+      "The website uses a generic greeting instead of addressing each customer by name."
+    ],
+    "explanation": "Used neutrally in healthcare and retail ('generic drugs', 'generic brands'), and slightly negatively for writing or ideas that lack originality.",
+    "ru": "общий, непатентованный, шаблонный",
+    "review": false
+  },
+  {
+    "id": "genetic_adjective",
+    "word": "genetic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Relating to inherited biological traits passed from parents to offspring through DNA.",
+    "examples": [
+      "Early genetic testing helps doctors detect certain inherited illnesses much sooner.",
+      "Height and hair color depend on a mix of genetic factors and nutrition.",
+      "Researchers mapped the genetic code of several endangered sea turtles."
+    ],
+    "explanation": "Used mainly before nouns in medicine, science, and agriculture. Common collocations: 'genetic testing', 'genetic research', 'genetic makeup'.",
+    "ru": "генетический, наследственный",
+    "review": false
+  },
+  {
+    "id": "genius_noun",
+    "word": "genius",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Exceptional natural intelligence or creative skill, or a person who possesses it.",
+    "examples": [
+      "The young violinist played with a quiet genius that amazed the entire audience.",
+      "You do not need to be a math genius to manage a household budget.",
+      "Simple design is often a sign of true engineering genius."
+    ],
+    "explanation": "Used both as an uncountable quality ('creative genius') and a countable noun for a person ('a musical genius'). Plural for people is 'geniuses'.",
+    "ru": "гений, гениальность",
+    "review": false
+  },
+  {
+    "id": "genocide_noun",
+    "word": "genocide",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The deliberate killing of a large number of people from a particular nation or ethnic group.",
+    "examples": [
+      "The museum built a quiet memorial room dedicated to victims of genocide.",
+      "International courts prosecute leaders accused of planning genocide during wartime conflicts.",
+      "History courses examine how propaganda and hatred can lead societies toward genocide."
+    ],
+    "explanation": "Serious legal and historical term, usually uncountable. Frequently appears in news, human rights reports, and history textbooks.",
+    "ru": "геноцид",
+    "review": false
+  },
+  {
+    "id": "genuine_adjective",
+    "word": "genuine",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Real and authentic rather than fake, or sincere and honest in feelings.",
+    "examples": [
+      "An expert confirmed that the antique silver coin was completely genuine.",
+      "Her warm smile showed genuine happiness when old college friends surprised her.",
+      "The leather bag costs more because it is crafted from genuine Italian hide."
+    ],
+    "explanation": "Used for both real physical objects (opposite of fake/imitation) and honest emotions (opposite of pretended). Pronounced with a short 'i' at the end.",
+    "ru": "подлинный, настоящий, искренний",
+    "review": false
+  },
+  {
+    "id": "genuinely_adverb",
+    "word": "genuinely",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a sincere, honest, and truly felt way rather than pretending.",
+    "examples": [
+      "I am genuinely sorry that my late email caused confusion for your team.",
+      "Neighbors seemed genuinely excited about planting new shade trees along the street.",
+      "He genuinely cares about helping first-year students adjust to college life."
+    ],
+    "explanation": "Commonly modifies emotion adjectives ('genuinely happy', 'genuinely surprised') or mental verbs ('care', 'believe', 'appreciate') to emphasize sincerity.",
+    "ru": "искренне, по-настоящему, действительно",
+    "review": false
+  },
+  {
+    "id": "gesture_noun",
+    "word": "gesture",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A movement of your hands or head to show meaning, or an action showing kindness.",
+    "examples": [
+      "Raising two fingers in a peace sign is a widely recognized hand gesture.",
+      "Sending flowers after the surgery was a thoughtful gesture from her coworkers.",
+      "The waiter made a polite gesture toward an empty table near the window."
+    ],
+    "explanation": "Used both physically ('hand gesture') and socially for a kind or symbolic act ('a nice gesture', 'a gesture of goodwill').",
+    "ru": "жест, знак внимания, поступок",
+    "review": false
+  },
+  {
+    "id": "gig_noun",
+    "word": "gig",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A live performance by musicians or comedians, or a short-term freelance job.",
+    "examples": [
+      "The jazz band booked a Saturday night gig at a cozy downtown club.",
+      "Working as a delivery driver started as a temporary gig between summer semesters.",
+      "She was nervous before her first solo comedy gig in front of strangers."
+    ],
+    "explanation": "Informal word originally from live music, now widely used in business too, especially in the phrase 'gig economy' (freelance app-based work).",
+    "ru": "выступление, концерт, подработка",
+    "review": false
+  }
+]

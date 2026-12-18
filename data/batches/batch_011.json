@@ -1,0 +1,377 @@
+[
+  {
+    "id": "bulk_noun",
+    "word": "bulk",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The main or largest part of something, or its large physical size and weight.",
+    "examples": [
+      "The bulk of our household budget goes toward monthly rent and fresh food.",
+      "Schools save money by buying printer paper and notebooks in bulk.",
+      "Despite the large bulk of the wooden wardrobe, two movers carried it easily."
+    ],
+    "explanation": "Usually singular or uncountable. Common phrases are 'the bulk of' (most of) and 'in bulk' (in large quantities at a lower price).",
+    "ru": "большая часть, объём, масса",
+    "review": false
+  },
+  {
+    "id": "bundle_noun",
+    "word": "bundle",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A group of objects tied or wrapped tightly together, or a large amount of money.",
+    "examples": [
+      "The postman left a neat bundle of letters tied with rubber bands.",
+      "My uncle carried a heavy bundle of dry firewood into the mountain cottage.",
+      "Repairing the damaged car roof after the storm cost us a bundle."
+    ],
+    "explanation": "Countable noun often followed by 'of' ('a bundle of clothes', 'a bundle of energy'). Informally, 'cost a bundle' means to be very expensive.",
+    "ru": "связка, пачка, узел",
+    "review": false
+  },
+  {
+    "id": "bundle_verb",
+    "word": "bundle",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To push or hurry someone quickly into a place, or to tie items together or sell them as one package.",
+    "examples": [
+      "Parents often bundle young children into warm coats before walking to school.",
+      "Software companies like to bundle a free antivirus tool with new laptops.",
+      "Security guards tried to bundle the noisy fan quickly out of the stadium."
+    ],
+    "explanation": "Often used in phrasal verbs like 'bundle up' (dress warmly) or 'bundle together' (group things into a single offer).",
+    "ru": "связывать в пачку, укутывать, объединять",
+    "review": false
+  },
+  {
+    "id": "burden_noun",
+    "word": "burden",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A heavy load that is carried, or a difficult duty or worry that causes stress.",
+    "examples": [
+      "High student debt places a heavy financial burden on many young graduates.",
+      "My grandmother never wanted to become a burden to her busy adult children.",
+      "The donkey walked slowly up the rocky trail under its heavy burden."
+    ],
+    "explanation": "Countable noun mostly used figuratively for responsibilities or costs. Common verbs include 'ease', 'bear', 'share', and 'carry' ('ease the burden').",
+    "ru": "бремя, ноша, обуза",
+    "review": false
+  },
+  {
+    "id": "burial_noun",
+    "word": "burial",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act or ceremony of placing a dead body into a grave in the ground.",
+    "examples": [
+      "Friends and relatives gathered quietly at the village church for the morning burial.",
+      "Archaeologists discovered an ancient royal burial site hidden beneath the desert sand.",
+      "In many traditions, the burial takes place within two days after death."
+    ],
+    "explanation": "Can be countable ('a traditional burial') or uncountable ('ready for burial'). Also modifies nouns in phrases like 'burial ground' or 'burial site'.",
+    "ru": "похороны, погребение, захоронение",
+    "review": false
+  },
+  {
+    "id": "burst_verb",
+    "word": "burst",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break open suddenly and violently from inside pressure, or to move or show emotion suddenly.",
+    "examples": [
+      "Frozen water can make old copper pipes burst during severe winter frost.",
+      "Do not blow too much air into the balloon or it will burst.",
+      "The funny joke made everyone in the quiet library burst out laughing."
+    ],
+    "explanation": "Irregular verb (burst, burst, burst). Very common in fixed expressions: 'burst into tears', 'burst out laughing', and 'burst into the room'.",
+    "ru": "лопаться, прорываться, разразиться",
+    "review": false
+  },
+  {
+    "id": "buzz_verb",
+    "word": "buzz",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a continuous low humming sound like a bee, or to be full of lively activity.",
+    "examples": [
+      "Bees love to buzz around bright lavender flowers in our backyard garden.",
+      "My phone started to buzz quietly inside my coat pocket during the meeting.",
+      "The downtown streets always buzz with excited shoppers before the winter holidays."
+    ],
+    "explanation": "Used for insects, vibrating phones, doorbells ('buzz someone in'), and lively places ('buzz with excitement').",
+    "ru": "жужжать, вибрировать, гудеть",
+    "review": false
+  },
+  {
+    "id": "buzz_noun",
+    "word": "buzz",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A low continuous humming sound, or a strong feeling of excitement and public interest.",
+    "examples": [
+      "We heard the faint buzz of a mosquito near the open bedroom window.",
+      "There was an incredible buzz of excitement before the rock concert started.",
+      "That clever comedy series created a huge media buzz across social networks."
+    ],
+    "explanation": "Usually singular ('a buzz'). In marketing and informal speech, 'buzz' describes lively chatter and excitement about a new event or product.",
+    "ru": "жужжание, гул, ажиотаж",
+    "review": false
+  },
+  {
+    "id": "cabin_noun",
+    "word": "cabin",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small wooden house in the countryside, or an enclosed area for passengers in an aircraft or ship.",
+    "examples": [
+      "Our family rented a cozy wooden cabin beside a quiet pine forest lake.",
+      "Please store your small backpack under the seat inside the aircraft cabin.",
+      "The ship's captain invited us into his neat cabin for warm tea."
+    ],
+    "explanation": "Countable noun with two main contexts: rustic small houses ('log cabin') and passenger/crew spaces on planes, boats, or trucks ('cabin crew').",
+    "ru": "хижина, домик, каюта, салон",
+    "review": false
+  },
+  {
+    "id": "cabinet_noun",
+    "word": "cabinet",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A piece of furniture with shelves and doors for storage, or a group of senior government ministers.",
+    "examples": [
+      "We keep plates, bowls, and drinking glasses inside the tall kitchen cabinet.",
+      "The prime minister called an emergency cabinet meeting to discuss rising fuel costs.",
+      "Important medical supplies are locked safely inside the white bathroom cabinet."
+    ],
+    "explanation": "Countable noun. In politics, 'the Cabinet' is often capitalized when referring to a specific country's senior government team.",
+    "ru": "шкаф, шкафчик, кабинет министров",
+    "review": false
+  },
+  {
+    "id": "calculation_noun",
+    "word": "calculation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of using numbers and mathematics to find an amount, or careful planning of results.",
+    "examples": [
+      "A tiny mistake in the engineer's calculation caused the bridge budget to double.",
+      "Please check every calculation on your tax form before sending it online.",
+      "By my rough calculation, we need three more hours to reach the coast."
+    ],
+    "explanation": "Countable or uncountable noun. Common phrases include 'do a calculation', 'make a calculation', and 'by my calculation'.",
+    "ru": "расчёт, вычисление, подсчёт",
+    "review": false
+  },
+  {
+    "id": "canal_noun",
+    "word": "canal",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A long narrow waterway dug through land for boats and ships, or to carry water to fields.",
+    "examples": [
+      "Tourists enjoy taking slow boat rides along every historic canal in Venice.",
+      "Heavy cargo ships save weeks of travel by passing through the Panama canal.",
+      "Farmers built an irrigation canal to bring river water to dry fields."
+    ],
+    "explanation": "Countable noun for artificial waterways (unlike a natural 'river'). Note also the anatomical phrase 'ear canal'.",
+    "ru": "канал",
+    "review": false
+  },
+  {
+    "id": "cancellation_noun",
+    "word": "cancellation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A decision that a planned event, trip, or agreement will not happen or continue.",
+    "examples": [
+      "Heavy fog caused the sudden cancellation of five morning flights at Heathrow.",
+      "Patients must give twenty-four hours notice for a dental appointment cancellation.",
+      "Always read the hotel cancellation policy carefully before paying with your credit card."
+    ],
+    "explanation": "Countable or uncountable noun. Frequently used before nouns in travel and business ('cancellation fee', 'cancellation policy').",
+    "ru": "отмена, аннулирование",
+    "review": false
+  },
+  {
+    "id": "candle_noun",
+    "word": "candle",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A stick of wax with a string inside that burns to give light.",
+    "examples": [
+      "When the electricity went out, we lit a tall white candle on the table.",
+      "The birthday child made a secret wish and blew out each bright candle.",
+      "A scented vanilla candle made the living room smell warm and welcoming."
+    ],
+    "explanation": "Countable noun. Common verbs used with it are 'light', 'burn', and 'blow out'.",
+    "ru": "свеча, свечка",
+    "review": false
+  },
+  {
+    "id": "canvas_noun",
+    "word": "canvas",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong, heavy woven cloth used for tents, sails, bags, or painting pictures on.",
+    "examples": [
+      "The young artist stretched clean white canvas across a sturdy wooden frame.",
+      "Our heavy canvas tent stayed completely dry during the sudden mountain rainstorm.",
+      "She prefers carrying groceries in a reusable canvas bag instead of plastic."
+    ],
+    "explanation": "Uncountable when referring to the fabric itself ('a canvas backpack') and countable when referring to an oil painting ('several large canvases').",
+    "ru": "холст, парусина, брезент",
+    "review": false
+  },
+  {
+    "id": "capability_noun",
+    "word": "capability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The power, skill, or ability needed to do something effectively.",
+    "examples": [
+      "This new smartphone has the capability to record clear video in low light.",
+      "Regular training improves a rescue team's capability to respond during severe floods.",
+      "That complex software task was well beyond my basic computer capability."
+    ],
+    "explanation": "Formal countable or uncountable noun, often plural ('defense capabilities', 'technical capabilities') and commonly followed by 'to' + infinitive or 'of' + -ing.",
+    "ru": "способность, возможность, потенциал",
+    "review": false
+  },
+  {
+    "id": "capitalism_noun",
+    "word": "capitalism",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An economic system in which businesses and property are privately owned and run for profit.",
+    "examples": [
+      "Our economics professor gave a clear lecture on the history of modern capitalism.",
+      "Critics argue that unregulated capitalism can widen the gap between rich and poor.",
+      "Free competition among private shops is a central feature of market capitalism."
+    ],
+    "explanation": "Uncountable abstract noun used in politics, history, and economics. Never takes a plural form.",
+    "ru": "капитализм",
+    "review": false
+  },
+  {
+    "id": "capitalist_adjective",
+    "word": "capitalist",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Based on an economic system of private ownership, free markets, and making profit.",
+    "examples": [
+      "Private banks play a central role in every modern capitalist economy.",
+      "In a capitalist society, consumers choose from many competing brands and prices.",
+      "Historians compared early capitalist factories with traditional family workshops in Europe."
+    ],
+    "explanation": "Usually placed before nouns such as 'economy', 'system', 'society', or 'country'. Can also function as a countable noun for a wealthy business owner.",
+    "ru": "капиталистический",
+    "review": false
+  },
+  {
+    "id": "caption_noun",
+    "word": "caption",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Short text printed below a picture, photograph, or video to explain what it shows.",
+    "examples": [
+      "Always write a clear caption beneath every photograph in the school magazine.",
+      "A funny caption turned an ordinary cat photo into an internet hit.",
+      "Read the small caption under the map to check the mountain's height."
+    ],
+    "explanation": "Countable noun common in publishing, social media, and television ('closed captions' for subtitles).",
+    "ru": "подпись к фото, заголовок, субтитр",
+    "review": false
+  },
+  {
+    "id": "caption_verb",
+    "word": "caption",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To add a short written description or title to a photograph, drawing, or video.",
+    "examples": [
+      "Online creators should caption every video so deaf viewers can follow easily.",
+      "Please help me caption these holiday photos before posting them on our blog.",
+      "Journalists must carefully caption news images with accurate dates and place names."
+    ],
+    "explanation": "Transitive verb often used in the passive ('the photo was captioned') in journalism and digital accessibility.",
+    "ru": "подписывать фото, добавлять субтитры",
+    "review": false
+  },
+  {
+    "id": "carbon_noun",
+    "word": "carbon",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A common chemical element found in all living things, coal, and diamonds, or fuel emissions.",
+    "examples": [
+      "Planting more urban trees helps absorb harmful carbon from the city air.",
+      "Racing bicycles use lightweight carbon frames to help cyclists climb hills faster.",
+      "Many countries aim to cut their total carbon emissions before twenty fifty."
+    ],
+    "explanation": "Uncountable noun used in chemistry and environmental news. Very common in compounds like 'carbon dioxide', 'carbon footprint', and 'carbon emissions'.",
+    "ru": "углерод, углекислые выбросы",
+    "review": false
+  },
+  {
+    "id": "cargo_noun",
+    "word": "cargo",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Goods or products carried from one place to another by ship, aircraft, train, or truck.",
+    "examples": [
+      "Dock workers spent all night unloading fresh fruit cargo from the large ship.",
+      "The heavy cargo plane carried emergency food and tents to the island.",
+      "Rough ocean waves damaged some delicate electronic cargo inside the steel containers."
+    ],
+    "explanation": "Usually uncountable ('carry cargo', 'a ship's cargo'), though plural 'cargoes' exists for separate loads. Often modifies nouns ('cargo ship', 'cargo plane').",
+    "ru": "груз, фрахт",
+    "review": false
+  },
+  {
+    "id": "carriage_noun",
+    "word": "carriage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A separate passenger section of a train, or an old vehicle pulled by horses.",
+    "examples": [
+      "We found two quiet window seats in the front carriage of the train.",
+      "Tourists rode through the historic old town inside an open horse-drawn carriage.",
+      "Please keep your luggage clear of the narrow aisle inside this railway carriage."
+    ],
+    "explanation": "Countable noun. In British English, 'train carriage' is standard; American English usually uses 'train car'.",
+    "ru": "вагон, карета, экипаж",
+    "review": false
+  },
+  {
+    "id": "carve_verb",
+    "word": "carve",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cut shapes or patterns into wood, stone, or ice, or to slice cooked meat.",
+    "examples": [
+      "Local craftspeople carve beautiful wooden birds from fallen branches in the forest.",
+      "My father likes to carve the roast turkey neatly at our holiday dinner.",
+      "Tourists were asked not to carve their initials onto ancient stone temple walls."
+    ],
+    "explanation": "Regular transitive verb. Also used figuratively in 'carve out a career/niche' (create a successful role through hard work).",
+    "ru": "вырезать, высекать, нарезать",
+    "review": false
+  },
+  {
+    "id": "casino_noun",
+    "word": "casino",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A public building or room where people play card games and machines for money.",
+    "examples": [
+      "Bright neon lights shone above the entrance to the grand seaside casino.",
+      "Tourists often visit a famous casino simply to admire its historic architecture.",
+      "Strict rules require every guest to show identification before entering the casino."
+    ],
+    "explanation": "Countable noun (plural 'casinos'). Used both for physical gambling venues and online platforms ('online casino').",
+    "ru": "казино",
+    "review": false
+  }
+]

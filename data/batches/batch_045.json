@@ -1,0 +1,377 @@
+[
+  {
+    "id": "jury_noun",
+    "word": "jury",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A group of ordinary citizens chosen to decide guilt in court, or contest judges.",
+    "examples": [
+      "Twelve local citizens served on the jury during the three-day bank fraud trial.",
+      "After five hours of quiet discussion, the jury returned a fair unanimous verdict.",
+      "An international film jury awarded top festival honors to the quiet Estonian drama."
+    ],
+    "explanation": "Countable noun (plural 'juries'). Can take a singular or plural verb depending on whether you mean the body or its members ('jury duty').",
+    "ru": "жюри, присяжные, суд присяжных",
+    "review": false
+  },
+  {
+    "id": "just_adjective",
+    "word": "just",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Morally fair, honest, and right according to laws or shared fairness.",
+    "examples": [
+      "Every worker deserves a just wage and safe indoor heating during winter shifts.",
+      "The judge handed down a firm yet completely just sentence after hearing witnesses.",
+      "People marched peacefully demanding a more just housing system for young families."
+    ],
+    "explanation": "Formal adjective meaning 'fair' ('just society', 'just cause', 'just reward'). Unrelated to the common adverb 'just' (only / recently).",
+    "ru": "справедливый, законный, обоснованный",
+    "review": false
+  },
+  {
+    "id": "justification_noun",
+    "word": "justification",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A clear, reasonable excuse or good moral reason explaining why something was done.",
+    "examples": [
+      "There is zero justification for shouting rudely at busy hospital reception staff.",
+      "Managers asked for a written budget justification before approving new office laptops.",
+      "In full justification of her late arrival, a fallen tree blocked the highway."
+    ],
+    "explanation": "Uncountable or countable noun ('without justification', 'justification for'). Related verb: 'justify'.",
+    "ru": "оправдание, обоснование, причина",
+    "review": false
+  },
+  {
+    "id": "keen_adjective",
+    "word": "keen",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very eager and enthusiastic, sharp-minded, or very strong and sharp.",
+    "examples": [
+      "My niece is a keen birdwatcher who wakes up at dawn every Sunday.",
+      "Eagles rely on their keen eyesight to spot tiny mice from high branches.",
+      "She was keen to try rock climbing during our sunny autumn mountain camp."
+    ],
+    "explanation": "Common in British English for 'eager' ('keen on gardening', 'keen to help'), and globally for sharp senses/minds ('keen interest', 'keen sense of smell').",
+    "ru": "увлечённый, острый, проницательный",
+    "review": false
+  },
+  {
+    "id": "kidnap_verb",
+    "word": "kidnap",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To take a person away illegally by force and hold them prisoner, often for money.",
+    "examples": [
+      "Detectives rescued the business owner unharmed after criminals tried to kidnap him.",
+      "Strict security guards prevented armed gangs from attempting to kidnap aid workers.",
+      "In the adventure film, pirates kidnap the island governor's clever young daughter."
+    ],
+    "explanation": "Transitive verb ('kidnap someone'). Note US spelling can be 'kidnapped' or 'kidnaped' ('kidnapped' is standard everywhere).",
+    "ru": "похищать (человека)",
+    "review": false
+  },
+  {
+    "id": "kidney_noun",
+    "word": "kidney",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "One of two bean-shaped organs in your lower back that filter waste from blood.",
+    "examples": [
+      "Drinking plenty of plain water daily helps keep every healthy human kidney working smoothly.",
+      "Doctors performed a successful kidney transplant between two generous twin sisters yesterday.",
+      "Red kidney beans add hearty protein and bright color to warm chili bowls."
+    ],
+    "explanation": "Countable anatomy noun (usually plural 'kidneys'). Also names oval red beans ('kidney beans') shaped like the organ.",
+    "ru": "почка",
+    "review": false
+  },
+  {
+    "id": "kindergarten_noun",
+    "word": "kindergarten",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A school class or early learning center for young children around age five.",
+    "examples": [
+      "Our five-year-old daughter loves painting rainbows and singing songs at kindergarten daily.",
+      "Parents packed small backpacks nervously before the very first morning of kindergarten.",
+      "A patient kindergarten teacher knows how to turn shoe-tying into a cheerful game."
+    ],
+    "explanation": "Uncountable when talking about attending ('in kindergarten') and countable for buildings/classes. Borrowed from German ('children's garden'; spelled with '-t-' at the end, NOT '-d-').",
+    "ru": "детский сад, подготовительный класс",
+    "review": false
+  },
+  {
+    "id": "kingdom_noun",
+    "word": "kingdom",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A country ruled by a king or queen, or a major natural biological group.",
+    "examples": [
+      "Ancient stone castles still mark the borders of that small mountain kingdom.",
+      "Biology students classify mushrooms in the fungi kingdom rather than with green plants.",
+      "Fair laws brought thirty years of peace across the entire coastal kingdom."
+    ],
+    "explanation": "Countable noun used in history/fairy tales ('United Kingdom'), biology ('animal kingdom', 'plant kingdom'), and religion.",
+    "ru": "королевство, царство",
+    "review": false
+  },
+  {
+    "id": "kit_noun",
+    "word": "kit",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A set of tools, bandages, or parts packed together for a particular activity.",
+    "examples": [
+      "Always pack a small first-aid kit inside your hiking backpack before mountain walks.",
+      "We bought a beginner watercolor kit with twelve bright pans and two brushes.",
+      "Every cyclist should carry a spare tire patch kit under the bike seat."
+    ],
+    "explanation": "Countable noun ('first-aid kit', 'repair kit', 'model kit'). In British English, 'kit' also means sports uniform/gear ('football kit').",
+    "ru": "набор, комплект, аптечка, экипировка",
+    "review": false
+  },
+  {
+    "id": "ladder_noun",
+    "word": "ladder",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A climbing frame with two long side rails and steps for reaching high places.",
+    "examples": [
+      "Hold the wooden ladder steady at the bottom while I clean rain gutters.",
+      "Firefighters raised a tall metal ladder toward the smoky third-floor apartment window.",
+      "Hard work and mentoring helped her climb the company career ladder steadily."
+    ],
+    "explanation": "Countable noun used literally ('step ladder', 'extension ladder') and figuratively ('career ladder', 'social ladder').",
+    "ru": "лестница, стремянка, карьерная лестница",
+    "review": false
+  },
+  {
+    "id": "landing_noun",
+    "word": "landing",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The moment an airplane or bird touches down safely, or a flat floor between stairs.",
+    "examples": [
+      "Passengers clapped warmly after the pilot made a smooth landing despite gusty winds.",
+      "Leave muddy boots neatly on the wooden landing right outside our apartment door.",
+      "Astronauts celebrated a gentle ocean landing after six months orbiting Earth."
+    ],
+    "explanation": "Countable noun ('safe landing', 'emergency landing', 'crash landing') and the flat area at the top or middle of a staircase.",
+    "ru": "посадка, приземление, лестничная площадка",
+    "review": false
+  },
+  {
+    "id": "landlord_noun",
+    "word": "landlord",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or company that owns a house, apartment, or shop and rents it out.",
+    "examples": [
+      "Call your landlord immediately if the apartment heating stops working during freezing weather.",
+      "Our kind landlord painted the kitchen walls fresh white before we moved in.",
+      "Monthly rent checks are due directly to the building landlord by the fifth."
+    ],
+    "explanation": "Countable noun used in renting; 'landlady' is also used for a woman, though 'landlord' is now common for any owner/company. Opposite: 'tenant'.",
+    "ru": "арендодатель, владелец жилья",
+    "review": false
+  },
+  {
+    "id": "landmark_noun",
+    "word": "landmark",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A famous recognizable building or natural sight, or an important turning-point event.",
+    "examples": [
+      "The tall red suspension bridge is the most famous landmark along our city's bay.",
+      "Judges delivered a landmark ruling protecting clean drinking water for small rural towns.",
+      "Tourists used the clock tower as a helpful landmark while walking without maps."
+    ],
+    "explanation": "Countable noun used in geography/travel ('historic landmark') and law/history as a modifier ('landmark decision', 'landmark case').",
+    "ru": "достопримечательность, ориентир, веха",
+    "review": false
+  },
+  {
+    "id": "lane_noun",
+    "word": "lane",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A narrow country road, one marked traffic strip on a highway, or swimming/bowling strip.",
+    "examples": [
+      "Stay in the right highway lane unless passing slower delivery trucks safely ahead.",
+      "New green bike lane paint protects morning commuters riding toward downtown offices.",
+      "We strolled down a quiet shady country lane lined with wild blackberry bushes."
+    ],
+    "explanation": "Countable noun ('fast lane', 'bike lane', 'bus lane', 'bowling lane', 'swimming lane'). Narrower than an avenue or street.",
+    "ru": "полоса движения, переулок, дорожка",
+    "review": false
+  },
+  {
+    "id": "lap_noun",
+    "word": "lap",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The flat upper legs when sitting down, or one complete trip around a race track.",
+    "examples": [
+      "Our sleepy tabby cat curled up warmly on my lap while I read.",
+      "Runners sprinted hard during the final lap around the stadium track yesterday.",
+      "Place your cloth napkin neatly across your lap before dinner service begins."
+    ],
+    "explanation": "Countable noun with two main senses: your knees/thighs while seated ('on your lap', whence 'laptop') and one full circuit in swimming/running/racing.",
+    "ru": "колени, круг (на трассе)",
+    "review": false
+  },
+  {
+    "id": "large-scale_adjective",
+    "word": "large-scale",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Involving huge numbers of people, vast areas, or high production amounts.",
+    "examples": [
+      "Engineers designed a large-scale solar farm capable of powering forty thousand nearby homes.",
+      "Large-scale food waste drops sharply when supermarkets donate unsold bread every evening.",
+      "Volunteers organized a large-scale beach cleanup drawing five hundred neighbors on Sunday."
+    ],
+    "explanation": "Compound adjective usually hyphenated before a noun ('large-scale production', 'large-scale study'). Opposite: 'small-scale'.",
+    "ru": "крупномасштабный, массовый",
+    "review": false
+  },
+  {
+    "id": "laser_noun",
+    "word": "laser",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A device producing a very narrow, powerful beam of concentrated light.",
+    "examples": [
+      "Checkout scanners read grocery bar codes instantly using a safe red laser beam.",
+      "Eye surgeons use precise laser pulses to help patients see clearly without glasses.",
+      "Our office color laser printer produces crisp black text faster than inkjet models."
+    ],
+    "explanation": "Countable noun ('laser beam', 'laser printer', 'laser surgery'). Originally an acronym (Light Amplification by Stimulated Emission of Radiation), now a standard lowercase word.",
+    "ru": "лазер",
+    "review": false
+  },
+  {
+    "id": "lately_adverb",
+    "word": "lately",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "During the recent past up to right now; recently.",
+    "examples": [
+      "Have you read any good mystery novels or travel books lately?",
+      "Gas prices have been dropping steadily lately across most neighborhood stations.",
+      "I have felt much more energetic lately since starting morning twenty-minute walks."
+    ],
+    "explanation": "Commonly placed at the end of questions and negative or present-perfect sentences ('Have you seen her lately?'). Synonym: 'recently'.",
+    "ru": "в последнее время, недавно",
+    "review": false
+  },
+  {
+    "id": "latter_adjective",
+    "word": "latter",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Referring to the second of two things just mentioned, or near the end of a period.",
+    "examples": [
+      "We can travel by train or bus, though the latter option takes longer.",
+      "Heavy autumn rains arrived during the latter half of October this year.",
+      "In his latter years, the retired painter lived quietly near coastal cliffs."
+    ],
+    "explanation": "Formal adjective paired with 'the former' (first of two) vs 'the latter' (second of two). Remember: double 't' in 'latter' (unlike 'later').",
+    "ru": "последний (из двух упомянутых), поздний",
+    "review": false
+  },
+  {
+    "id": "latter_noun",
+    "word": "latter",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The second of two people or things just mentioned.",
+    "examples": [
+      "Both coffee and green tea wake me up, though I prefer the latter.",
+      "Between staying indoors or walking in snow, our dog always chooses the latter.",
+      "She offered soup or fresh salad, and every guest chose the latter."
+    ],
+    "explanation": "Always used with 'the' ('the latter') to avoid repeating the second noun from a pair of two items.",
+    "ru": "последний, второй (из двух)",
+    "review": false
+  },
+  {
+    "id": "lawmaker_noun",
+    "word": "lawmaker",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An elected member of a parliament or congress whose job is making national or local laws.",
+    "examples": [
+      "Every local lawmaker voted in favor of repairing crumbling rural school roofs.",
+      "Citizens wrote letters urging their regional lawmaker to support safer bicycle crossings.",
+      "A senior lawmaker introduced new clean air rules during Monday's morning session."
+    ],
+    "explanation": "Countable noun common in American journalism as a clear synonym for 'legislator' or 'member of Congress/Parliament'.",
+    "ru": "законодатель",
+    "review": false
+  },
+  {
+    "id": "lawn_noun",
+    "word": "lawn",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An area of short, neatly cut green grass around a house, park, or building.",
+    "examples": [
+      "My neighbor mows his sunny front lawn every Saturday morning after breakfast.",
+      "Children ran barefoot across the soft wet lawn chasing colorful soap bubbles.",
+      "Guests set up folding picnic chairs on the shaded museum lawn for jazz."
+    ],
+    "explanation": "Countable or uncountable noun ('mow the lawn', 'lawn mower', 'keep off the lawn'). Note: grass in wild fields is 'meadow' or 'field', not 'lawn'.",
+    "ru": "газон, лужайка",
+    "review": false
+  },
+  {
+    "id": "lawsuit_noun",
+    "word": "lawsuit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A legal claim brought by one person or company against another in a civil court.",
+    "examples": [
+      "Neighbors filed a lawsuit against the noisy factory for breaking late-night rules.",
+      "Both software firms settled the expensive copyright lawsuit privately outside court yesterday.",
+      "Clear safety labels help small toy makers avoid a costly injury lawsuit."
+    ],
+    "explanation": "Countable noun ('file a lawsuit', 'drop a lawsuit', 'win/lose a lawsuit'). Used for non-criminal civil court disputes.",
+    "ru": "судебный иск, тяжба",
+    "review": false
+  },
+  {
+    "id": "layout_noun",
+    "word": "layout",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The way rooms, streets, pages, or screen buttons are arranged and designed.",
+    "examples": [
+      "Our apartment has a smart open layout that lets morning sunlight fill kitchens.",
+      "Check the magazine page layout carefully before sending final files to print.",
+      "New subway station maps follow a cleaner color layout so tourists navigate fast."
+    ],
+    "explanation": "Countable noun ('keyboard layout', 'page layout', 'room layout'). Note the noun is one word ('layout'), while the phrasal verb is two words ('lay out').",
+    "ru": "планировка, макет, расположение",
+    "review": false
+  },
+  {
+    "id": "leak_verb",
+    "word": "leak",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To let liquid or gas escape accidentally through a hole, or tell secret news.",
+    "examples": [
+      "Our old kitchen roof began to leak steadily during heavy October rainstorms.",
+      "Never leave plastic water bottles open because caps can leak inside backpacks.",
+      "Anonymous sources chose to leak early draft budget numbers to morning newspapers."
+    ],
+    "explanation": "Works without an object ('the pipe leaked') or with an object ('leak oil', 'leak confidential documents').",
+    "ru": "протекать, пропускать, сливать (информацию)",
+    "review": false
+  }
+]

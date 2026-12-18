@@ -1,0 +1,377 @@
+[
+  {
+    "id": "scandal_noun",
+    "word": "scandal",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A shocking dishonest or immoral event that causes widespread public anger and gossip.",
+    "examples": [
+      "A bribery scandal inside the city housing office forced two directors to resign.",
+      "Unfair safety shortcuts turned into a major national scandal after reporters leaked memos.",
+      "Our quiet neighborhood rarely sees anything as dramatic as a real estate scandal."
+    ],
+    "explanation": "Countable or uncountable noun ('corruption scandal', 'spark a scandal'). Common idiom: 'it's a scandal that...' (it's shocking/outrageous).",
+    "ru": "скандал, позор",
+    "review": false
+  },
+  {
+    "id": "scare_verb",
+    "word": "scare",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make someone or an animal suddenly feel frightened or worried.",
+    "examples": [
+      "Loud July fireworks often scare family dogs, so keep nervous pets safely indoors.",
+      "Do not sneak up behind quiet readers and yell just to scare them!",
+      "Steep rocky trails did not scare experienced hikers away from reaching summit cabins."
+    ],
+    "explanation": "Everyday transitive verb ('scare someone'). Compare 'scared' (feeling afraid: 'I'm scared') vs 'scary' (causing fear: 'a scary movie').",
+    "ru": "пугать, напугать",
+    "review": false
+  },
+  {
+    "id": "scare_noun",
+    "word": "scare",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sudden brief fright or panic about a possible illness, danger, or bad event.",
+    "examples": [
+      "The smoky toaster gave everyone in the office kitchen a brief morning scare.",
+      "Thankfully, his minor chest pain scare turned out to be simple heartburn.",
+      "A sudden food safety scare led supermarkets to check every spinach bag quickly."
+    ],
+    "explanation": "Countable noun ('give someone a scare', 'health scare', 'bomb scare').",
+    "ru": "испуг, переполох, паника",
+    "review": false
+  },
+  {
+    "id": "scattered_adjective",
+    "word": "scattered",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Spread far apart across an area without pattern, or happening only in places.",
+    "examples": [
+      "Weather forecasts predict sunny skies with scattered afternoon rain showers near northern hills.",
+      "Only a few scattered wooden farmhouses stood along the wide golden wheat valley.",
+      "Volunteers swept up scattered autumn leaves blowing across the quiet stone courtyard."
+    ],
+    "explanation": "Used in weather ('scattered showers', 'scattered clouds') and geography ('scattered islands', 'scattered settlements').",
+    "ru": "разбросанный, рассеянный, местами (о дожде)",
+    "review": false
+  },
+  {
+    "id": "scenario_noun",
+    "word": "scenario",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An imagined future sequence of events, or a written plan of possible situations.",
+    "examples": [
+      "Emergency nurses practice every possible storm scenario during annual hospital safety drills.",
+      "In the worst-case scenario, heavy snow delays morning flights until early tomorrow afternoon.",
+      "Economists modeled a hopeful green-growth scenario alongside two cautious budget forecasts."
+    ],
+    "explanation": "Countable noun (plural 'scenarios'). Very common phrases: 'best-case scenario', 'worst-case scenario', 'likely scenario'.",
+    "ru": "сценарий, вариант развития событий",
+    "review": false
+  },
+  {
+    "id": "scholar_noun",
+    "word": "scholar",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A learned person who deeply studies an academic subject, or wins a study grant.",
+    "examples": [
+      "A visiting Greek history scholar gave a fascinating evening lecture at the library.",
+      "Every careful literary scholar reads primary letters before drawing conclusions about old poems.",
+      "Our proud high school celebrated a graduating Rhodes scholar heading abroad next autumn."
+    ],
+    "explanation": "Countable noun ('legal scholar', 'visiting scholar'). Note the 'ch' is pronounced like 'k' ('SKOL-er').",
+    "ru": "учёный, стипендиат, знаток",
+    "review": false
+  },
+  {
+    "id": "scholarship_noun",
+    "word": "scholarship",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Money awarded to help a talented student pay for college, or serious academic study.",
+    "examples": [
+      "Winning a full music scholarship allowed her to study cello in Vienna free.",
+      "Hundreds of seniors applied early for our town's annual science college scholarship.",
+      "Her carefully researched book represents years of patient, honest historical scholarship."
+    ],
+    "explanation": "Countable for study grants ('win a scholarship', 'full scholarship') and uncountable for serious university research.",
+    "ru": "стипендия, грант на обучение, учёность",
+    "review": false
+  },
+  {
+    "id": "scope_noun",
+    "word": "scope",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The range of topics, areas, or freedom covered by a project, rule, or study.",
+    "examples": [
+      "Keep your weekend essay focused so the topic stays within a manageable scope.",
+      "Fixing plumbing leaks falls outside the narrow scope of our roof repair contract.",
+      "There is plenty of scope for creative illustration inside this children's cookbook."
+    ],
+    "explanation": "Usually uncountable or singular ('broad scope', 'beyond the scope of', 'scope for improvement'). Also short for 'microscope/telescope' in informal speech.",
+    "ru": "масштаб, рамки, охват, простор",
+    "review": false
+  },
+  {
+    "id": "scrap_verb",
+    "word": "scrap",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cancel a plan or rule completely, or throw away an old broken machine.",
+    "examples": [
+      "City officials decided to scrap the unpopular downtown toll plan after public hearings.",
+      "Mechanics had to scrap our rusty twenty-year-old delivery van after its frame cracked.",
+      "We should scrap that complicated opening slide and start with one clear question."
+    ],
+    "explanation": "Informal/journalistic transitive verb ('scrap a project', 'scrap old cars'). Double 'p' in 'scrapped' and 'scrapping'.",
+    "ru": "отменять, отказываться от, сдавать в утиль",
+    "review": false
+  },
+  {
+    "id": "scrap_noun",
+    "word": "scrap",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A tiny leftover piece of paper, cloth, or metal, or a quick minor fight.",
+    "examples": [
+      "Jot down your phone number on this small scrap of paper before leaving.",
+      "Quilt makers sew colorful cotton scraps together, wasting not even one tiny scrap.",
+      "There was not a scrap of solid evidence linking the baker to rumors."
+    ],
+    "explanation": "Countable for small leftover pieces ('scrap of paper', 'food scraps') and uncountable for recycled old metal ('scrap iron'). Idiom: 'not a scrap of' (none at all).",
+    "ru": "клочок, обрывок, металлолом, крупица",
+    "review": false
+  },
+  {
+    "id": "scratch_verb",
+    "word": "scratch",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To rub itchy skin with nails, or cut a light mark on a smooth surface.",
+    "examples": [
+      "Try not to scratch itchy mosquito bites because fingernails can cause skin infections.",
+      "Place felt pads beneath heavy chair legs so they never scratch oak floors.",
+      "Our orange cat loves to scratch its tall rope post every morning."
+    ],
+    "explanation": "Transitive or intransitive verb ('scratch your head' when puzzled, 'scratch a car door').",
+    "ru": "царапать, чесать, оцарапать",
+    "review": false
+  },
+  {
+    "id": "scratch_noun",
+    "word": "scratch",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A thin shallow mark or cut on a surface, or starting completely from zero.",
+    "examples": [
+      "Inspect your rental car carefully for any small bumper scratch before driving away.",
+      "Grandmother bakes flaky apple pies completely from scratch using fresh farm apples.",
+      "The brave cyclist stood up with barely a scratch after sliding onto grass."
+    ],
+    "explanation": "Countable for surface marks ('without a scratch'). Key idiom: 'start from scratch' (build from the very beginning with nothing prepared).",
+    "ru": "царапина, с нуля",
+    "review": false
+  },
+  {
+    "id": "screening_noun",
+    "word": "screening",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Medical tests checking healthy people early, security checks, or showing a movie.",
+    "examples": [
+      "Free annual breast cancer screening saves thousands of lives through early detection.",
+      "We attended a special evening preview screening of the local mountain documentary.",
+      "Airport security screening lines moved quickly thanks to three newly opened baggage lanes."
+    ],
+    "explanation": "Uncountable or countable noun used in healthcare ('health screening'), airports ('passenger screening'), hiring ('applicant screening'), and cinema.",
+    "ru": "скрининг, обследование, досмотр, кинопоказ",
+    "review": false
+  },
+  {
+    "id": "screw_verb",
+    "word": "screw",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To fasten wood or metal using a threaded metal pin, or twist a cap tight.",
+    "examples": [
+      "Remember to screw the metal jar lid tightly shut before shaking salad dressing.",
+      "Use a cordless drill to screw wooden deck boards firmly onto support beams.",
+      "Do not screw up your weekend plans by forgetting to set your alarm!"
+    ],
+    "explanation": "Used in DIY/carpentry ('screw together', 'screw on a cap'). Note informal phrasal verb 'screw up' means make a clumsy mistake (avoid in formal writing).",
+    "ru": "прикручивать, завинчивать, напартачить",
+    "review": false
+  },
+  {
+    "id": "screw_noun",
+    "word": "screw",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small pointed metal pin with a spiral ridge turned into wood or metal.",
+    "examples": [
+      "Tighten that loose brass hinge screw with a tiny kitchen screwdriver before doors sag.",
+      "Keep spare furniture assembly screws safely inside a labeled jar, adding each screw carefully.",
+      "One missing laptop bottom screw rattled inside my canvas backpack all week."
+    ],
+    "explanation": "Countable hardware noun. Unlike a 'nail' (hit with a hammer), a 'screw' is twisted in with a screwdriver.",
+    "ru": "винт, шуруп",
+    "review": false
+  },
+  {
+    "id": "scrutiny_noun",
+    "word": "scrutiny",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Very careful, close, and critical inspection of details, behavior, or records.",
+    "examples": [
+      "City spending contracts came under close public scrutiny after bridge costs doubled.",
+      "Every published medical paper must survive strict scientific scrutiny from independent peer reviewers.",
+      "His weak travel excuse fell apart quickly under polite questioning and scrutiny."
+    ],
+    "explanation": "Uncountable formal noun ('under scrutiny', 'close scrutiny', 'bear scrutiny'). Related verb: 'scrutinize'.",
+    "ru": "пристальное изучение, проверка, надзор",
+    "review": false
+  },
+  {
+    "id": "seal_verb",
+    "word": "seal",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To close an envelope, jar, or crack tightly, or make an agreement final.",
+    "examples": [
+      "Press the envelope flap firmly to seal your tax forms before mailing them.",
+      "A late second-half goal helped seal our soccer team's thrilling home victory.",
+      "Painters used clear waterproof caulk to seal tiny gaps around bathroom shower tiles."
+    ],
+    "explanation": "Transitive verb used for closing containers ('seal a bag'), sealing cracks, and finalizing deals or wins ('seal the deal', 'seal a victory').",
+    "ru": "запечатывать, герметизировать, скреплять",
+    "review": false
+  },
+  {
+    "id": "seal_noun",
+    "word": "seal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A tight rubber or wax closure, an official stamp, or a swimming sea mammal.",
+    "examples": [
+      "Check the plastic safety seal around medicine bottle caps before opening new pills.",
+      "A playful gray harbor seal popped its whiskered head above cold coastal waves.",
+      "Ancient kings pressed gold rings into warm red wax leaving a royal seal."
+    ],
+    "explanation": "Countable noun with three distinct meanings: airtight gasket/tamper seal, official embossed emblem, and the marine animal.",
+    "ru": "печать, уплотнитель, тюлень",
+    "review": false
+  },
+  {
+    "id": "seasonal_adjective",
+    "word": "seasonal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening, available, or changing only during one particular time of the year.",
+    "examples": [
+      "Eating crisp seasonal apples in October tastes far sweeter than winter imports.",
+      "Many coastal ice-cream shops hire friendly seasonal teen workers every sunny June.",
+      "Doctors recommend getting an updated seasonal flu shot before cold autumn rains begin."
+    ],
+    "explanation": "Used before nouns ('seasonal fruit', 'seasonal allergies', 'seasonal jobs'). Opposite: 'year-round'.",
+    "ru": "сезонный",
+    "review": false
+  },
+  {
+    "id": "secondly_adverb",
+    "word": "secondly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Used to introduce the second point, reason, or item in a clear list.",
+    "examples": [
+      "First, wash your hands thoroughly; secondly, rinse fresh berries under cool water.",
+      "Firstly, train travel cuts emissions, and secondly, reading aboard feels wonderfully relaxing.",
+      "Secondly, check your battery cable whenever a quiet desk lamp suddenly refuses light."
+    ],
+    "explanation": "Formal discourse marker paired with 'firstly' (or 'first') to organize structured arguments cleanly.",
+    "ru": "во-вторых",
+    "review": false
+  },
+  {
+    "id": "secular_adjective",
+    "word": "secular",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not connected with religion or spiritual matters.",
+    "examples": [
+      "Public schools in the country follow a strictly secular curriculum for all students.",
+      "Many families enjoy winter holidays in a purely secular way with warm meals.",
+      "The festival features both traditional church hymns and lively secular folk songs."
+    ],
+    "explanation": "Formal adjective used in politics, history, and education, usually placed before a noun. Its direct opposite is 'religious'.",
+    "ru": "светский, нерелигиозный",
+    "review": false
+  },
+  {
+    "id": "seeker_noun",
+    "word": "seeker",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who is actively searching or asking for something such as work or safety.",
+    "examples": [
+      "Every polite job seeker should prepare two thoughtful questions before meeting hiring managers.",
+      "Free community legal clinics help each vulnerable asylum seeker file protection paperwork safely.",
+      "Quiet mountain trails welcome any adventure seeker hoping to escape noisy weekend crowds."
+    ],
+    "explanation": "Countable noun almost always used in compound pairs ('job seeker', 'asylum seeker', 'thrill seeker', 'truth seeker').",
+    "ru": "искатель, соискатель",
+    "review": false
+  },
+  {
+    "id": "seemingly_adverb",
+    "word": "seemingly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In a way that appears to be true at first, though it may not be.",
+    "examples": [
+      "A seemingly simple math puzzle kept the entire classroom busy for an hour.",
+      "She stayed calm during the interview despite a seemingly endless list of hard questions.",
+      "The two strangers became close friends after a seemingly random meeting on a train."
+    ],
+    "explanation": "Usually placed right before an adjective (such as 'seemingly impossible' or 'seemingly effortless'). Common in journalism and formal writing.",
+    "ru": "на первый взгляд, по-видимому, как кажется",
+    "review": false
+  },
+  {
+    "id": "segment_noun",
+    "word": "segment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "One distinct section, slice, or portion separated out from a larger whole.",
+    "examples": [
+      "Peel the sweet mandarin and hand each child one juicy bright orange segment.",
+      "Our morning radio show airs a lively five-minute cooking segment every Tuesday.",
+      "Road crews repaved the bumpy northern segment of the bike path last week."
+    ],
+    "explanation": "Countable noun used for citrus fruit wedges, TV/radio parts, market groups ('customer segment'), and geometry line parts.",
+    "ru": "сегмент, часть, долька, отрезок",
+    "review": false
+  },
+  {
+    "id": "seize_verb",
+    "word": "seize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To grab or take hold of something suddenly and firmly, or capture legally.",
+    "examples": [
+      "Customs officers moved fast to seize illegal ivory carvings at the harbor port.",
+      "Be brave enough to seize rare travel opportunities when they knock unexpectedly.",
+      "Old car engines can seize up completely if drivers forget changing motor oil."
+    ],
+    "explanation": "Formal and dramatic verb ('seize power', 'seize an opportunity', 'seize goods'). Spelling watch: 'e' before 'i' ('s-e-i-z-e').",
+    "ru": "хватать, захватывать, изымать, воспользоваться",
+    "review": false
+  }
+]

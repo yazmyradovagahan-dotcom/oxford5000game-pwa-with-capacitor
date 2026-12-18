@@ -1,0 +1,377 @@
+[
+  {
+    "id": "bounce_verb",
+    "word": "bounce",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To spring back quickly after hitting a hard surface, or to jump up and down.",
+    "examples": [
+      "Children love to bounce colorful rubber balls against the sunny backyard wall.",
+      "Do not bounce up and down on the old wooden sofa.",
+      "Your email message might bounce back if you type the wrong address."
+    ],
+    "explanation": "Can be transitive ('bounce a ball') or intransitive ('the ball bounced'). Also used in 'bounce back' meaning to recover quickly from difficulty.",
+    "ru": "отскакивать, подпрыгивать, отбивать",
+    "review": false
+  },
+  {
+    "id": "bound_adjective",
+    "word": "bound",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Certain or very likely to happen, or forced by law, duty, or a promise.",
+    "examples": [
+      "With dark clouds overhead, it is bound to rain before evening arrives.",
+      "By signing this paper, you are legally bound to protect customer privacy.",
+      "Passengers waited at gate four for the train bound for Edinburgh."
+    ],
+    "explanation": "Commonly used in 'be bound to' (certain to happen) and 'be bound for' (travelling toward a destination). Never placed before a noun in these meanings.",
+    "ru": "неизбежный, обязанный, направляющийся",
+    "review": false
+  },
+  {
+    "id": "boundary_noun",
+    "word": "boundary",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A real or imaginary line that marks the edge or limit of an area or subject.",
+    "examples": [
+      "An old stone wall marks the natural boundary between the two neighboring farms.",
+      "Teachers should establish a clear boundary between friendly support and personal life.",
+      "The river serves as the eastern boundary of the national wildlife park."
+    ],
+    "explanation": "Countable noun used both geographically ('national boundaries') and figuratively ('personal boundaries', 'push the boundaries').",
+    "ru": "граница, рубеж, предел",
+    "review": false
+  },
+  {
+    "id": "bout_noun",
+    "word": "bout",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A short period of intense activity, strong feeling, or illness, or a boxing match.",
+    "examples": [
+      "A sudden bout of winter flu kept Maria in bed for five days.",
+      "Before his final exam, he suffered a brief bout of nervous worry.",
+      "Thousands of fans watched the heavyweight title bout on live television."
+    ],
+    "explanation": "Countable noun usually followed by 'of' when describing illness or emotion ('a bout of coughing', 'a bout of depression').",
+    "ru": "приступ, период, поединок",
+    "review": false
+  },
+  {
+    "id": "bow_verb",
+    "word": "bow",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To bend your head or upper body forward as a sign of respect, greeting, or thanks.",
+    "examples": [
+      "All the actors stepped forward to bow together after the final curtain fell.",
+      "In many Asian countries, guests politely bow when greeting older hosts.",
+      "The soldiers stood quietly and chose to bow their heads in remembrance."
+    ],
+    "explanation": "Regular verb (bow, bowed, bowed), pronounced like 'now'. Often used with 'to' ('bow to the audience') or in the idiom 'bow to pressure' (give in).",
+    "ru": "кланяться, наклоняться, склоняться",
+    "review": false
+  },
+  {
+    "id": "bow_noun",
+    "word": "bow",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of bending your head or upper body forward to show respect or greet an audience.",
+    "examples": [
+      "The violinist smiled warmly and gave a deep bow to the cheering crowd.",
+      "With a polite bow, the young waiter welcomed us into the quiet dining room.",
+      "The dancers linked hands and took one final bow before leaving the stage."
+    ],
+    "explanation": "Countable noun pronounced like 'now' in this sense. Common collocations are 'take a bow' and 'give a deep bow'.",
+    "ru": "поклон",
+    "review": false
+  },
+  {
+    "id": "brake_noun",
+    "word": "brake",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A device in a vehicle or bicycle that makes it slow down or stop moving.",
+    "examples": [
+      "Always test each bicycle brake before riding down a steep mountain road.",
+      "The driver pressed hard on the foot brake to avoid hitting the dog.",
+      "Don't forget to pull up the hand brake when parking on a hill."
+    ],
+    "explanation": "Countable noun often used in the plural ('the car's brakes') when talking about a vehicle's stopping system as a whole.",
+    "ru": "тормоз",
+    "review": false
+  },
+  {
+    "id": "brake_verb",
+    "word": "brake",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make a vehicle or bicycle slow down or stop by pressing a stopping mechanism.",
+    "examples": [
+      "When the traffic light turned red, she had to brake smoothly at the corner.",
+      "Drivers must brake early on icy winter roads to avoid skidding sideways.",
+      "Never brake suddenly in the middle of a busy highway without good reason."
+    ],
+    "explanation": "Usually intransitive ('the truck braked sharply'). Note the spelling difference from the homophone 'break'.",
+    "ru": "тормозить, притормаживать",
+    "review": false
+  },
+  {
+    "id": "breach_noun",
+    "word": "breach",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An action that breaks a law, rule, contract, or security barrier.",
+    "examples": [
+      "Sharing private client files online is a serious breach of company policy.",
+      "The bank apologized immediately after a major data breach exposed user passwords.",
+      "Builders were fined for working at night in breach of local noise rules."
+    ],
+    "explanation": "Formal countable noun often used in legal, business, and technology contexts. Common phrases include 'breach of contract', 'data breach', and 'in breach of'.",
+    "ru": "нарушение, прорыв, брешь",
+    "review": false
+  },
+  {
+    "id": "breach_verb",
+    "word": "breach",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break an agreement, law, or rule, or to force a way through a barrier.",
+    "examples": [
+      "Hackers tried to breach the hospital's secure computer network late last night.",
+      "Posting another artist's song without permission will breach international copyright law.",
+      "Rising floodwaters threatened to breach the old earthen dam near the village."
+    ],
+    "explanation": "Formal transitive verb used in legal and security writing ('breach an agreement', 'breach security', 'breach defenses').",
+    "ru": "нарушать, прорывать, взламывать",
+    "review": false
+  },
+  {
+    "id": "breakdown_noun",
+    "word": "breakdown",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A failure of a machine, system, or relationship, or a detailed list of separate figures.",
+    "examples": [
+      "An engine breakdown on the morning train left hundreds of commuters waiting.",
+      "The accountant sent a clear breakdown of our monthly travel and food expenses.",
+      "A complete breakdown in communication caused the two partners to cancel the deal."
+    ],
+    "explanation": "Countable noun with three common meanings: vehicle failure, collapse of talks/health ('nervous breakdown'), and an itemized list ('cost breakdown').",
+    "ru": "поломка, срыв, разбивка",
+    "review": false
+  },
+  {
+    "id": "breakthrough_noun",
+    "word": "breakthrough",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An important new discovery or sudden progress after a long period of difficulty.",
+    "examples": [
+      "Medical researchers announced a major breakthrough in treating rare childhood allergies.",
+      "After months of slow talks, diplomats finally achieved a peaceful breakthrough.",
+      "Solar battery design saw a huge technological breakthrough during the past decade."
+    ],
+    "explanation": "Countable noun common in science, medicine, and politics. Typical verbs paired with it are 'make', 'achieve', and 'announce'.",
+    "ru": "прорыв, важное достижение",
+    "review": false
+  },
+  {
+    "id": "breed_verb",
+    "word": "breed",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To keep animals so they produce young, to reproduce, or to cause a feeling or problem.",
+    "examples": [
+      "My grandparents used to breed working sheepdogs on their small mountain farm.",
+      "Wild sea turtles return to this quiet beach every summer to breed.",
+      "Unfair rules in an office often breed anger and distrust among employees."
+    ],
+    "explanation": "Irregular verb (breed, bred, bred). Used literally for animals and figuratively with abstract nouns like 'resentment', 'fear', or 'success'.",
+    "ru": "разводить, размножаться, порождать",
+    "review": false
+  },
+  {
+    "id": "breed_noun",
+    "word": "breed",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A particular type or variety of animal, especially a dog, cat, horse, or farm animal.",
+    "examples": [
+      "A golden retriever is a gentle breed of dog for young families.",
+      "That rare mountain horse is an ancient breed known for great strength.",
+      "She represents a new breed of young leaders focused on clean energy."
+    ],
+    "explanation": "Countable noun mainly for domesticated animals ('dog breed'). Figuratively, 'a new breed of' means a modern type of person or product.",
+    "ru": "порода, сорт, тип",
+    "review": false
+  },
+  {
+    "id": "brick_noun",
+    "word": "brick",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A hard rectangular block of baked clay used for building walls and houses.",
+    "examples": [
+      "Each heavy red brick was carefully laid by hand along the garden wall.",
+      "The old factory was built of dark brick over one hundred years ago.",
+      "My little nephew dropped a wooden toy brick onto the kitchen floor."
+    ],
+    "explanation": "Countable when referring to individual blocks ('ten bricks') and uncountable when referring to the building material ('a brick house', 'made of brick').",
+    "ru": "кирпич",
+    "review": false
+  },
+  {
+    "id": "briefly_adverb",
+    "word": "briefly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "For a very short period of time, or using only a few clear words.",
+    "examples": [
+      "We stopped briefly at a roadside cafe to buy coffee and fresh sandwiches.",
+      "Let me explain briefly how the new online scheduling tool works.",
+      "The sun appeared briefly between dark clouds before the rain began again."
+    ],
+    "explanation": "Usually placed after the verb or at the beginning of a sentence when summarizing ('Briefly, the plan has three steps').",
+    "ru": "кратко, ненадолго, вкратце",
+    "review": false
+  },
+  {
+    "id": "broadband_noun",
+    "word": "broadband",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A high-speed internet connection that stays active all the time and carries large amounts of data.",
+    "examples": [
+      "Fast fiber broadband lets everyone in our house stream videos without delay.",
+      "Rural villages often wait years to receive reliable high-speed broadband service.",
+      "Working from home became much easier once we upgraded our home broadband."
+    ],
+    "explanation": "Uncountable noun widely used in technology and telecommunications, often modifying another noun ('broadband connection', 'broadband speed').",
+    "ru": "широкополосный интернет",
+    "review": false
+  },
+  {
+    "id": "broadcaster_noun",
+    "word": "broadcaster",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A company or person that sends out television or radio programs to the public.",
+    "examples": [
+      "The national public broadcaster will show every Olympic swimming final live tonight.",
+      "A famous radio broadcaster interviewed the winning author during the morning program.",
+      "An independent broadcaster won the exclusive rights to air the football league."
+    ],
+    "explanation": "Countable noun referring both to media organizations (like the BBC) and to individual TV or radio presenters.",
+    "ru": "телерадиовещательная компания, ведущий",
+    "review": false
+  },
+  {
+    "id": "broadly_adverb",
+    "word": "broadly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a general way without small details, or with a wide happy smile.",
+    "examples": [
+      "The two rival political parties broadly agree on improving local public transport.",
+      "She smiled broadly when the judge announced her name as the winner.",
+      "Broadly speaking, winter weather here stays mild until late December."
+    ],
+    "explanation": "Common in the fixed phrase 'broadly speaking' (in general) and before verbs like 'agree' or 'smile' ('smile broadly').",
+    "ru": "в общих чертах, широко",
+    "review": false
+  },
+  {
+    "id": "browser_noun",
+    "word": "browser",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A computer or phone program that lets you open and read websites on the internet.",
+    "examples": [
+      "Clear your web browser history if the shopping page fails to load properly.",
+      "Most people keep several open tabs inside their browser while researching online.",
+      "Please update your internet browser regularly to protect your account from viruses."
+    ],
+    "explanation": "Countable noun in everyday computing ('web browser', 'open a browser'). Also occasionally used for a shopper looking casually in a store.",
+    "ru": "браузер, веб-обозреватель",
+    "review": false
+  },
+  {
+    "id": "brutal_adjective",
+    "word": "brutal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely cruel and violent, or very harsh, severe, and unpleasant.",
+    "examples": [
+      "The film depicts the brutal conditions faced by sailors during arctic expeditions.",
+      "My coach gave me a brutal workout after our team lost the game.",
+      "Surviving a brutal winter without central heating requires plenty of dry firewood."
+    ],
+    "explanation": "Used for extreme violence ('brutal attack'), harsh weather ('brutal cold'), or blunt honesty ('brutal honesty').",
+    "ru": "жестокий, суровый, беспощадный",
+    "review": false
+  },
+  {
+    "id": "buck_noun",
+    "word": "buck",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An informal word for one American, Canadian, or Australian dollar, or a male deer.",
+    "examples": [
+      "I bought a hot cup of black coffee at the corner cart for one buck.",
+      "Could you lend me one buck for the parking meter outside?",
+      "A large buck with tall antlers stepped quietly out of the pine forest."
+    ],
+    "explanation": "Informal countable noun in North American English for 'dollar' (plural 'bucks', though singular 'buck' follows 'a' or 'one'). Also used in 'pass the buck' (blame someone else).",
+    "ru": "доллар, бакс, самец оленя",
+    "review": false
+  },
+  {
+    "id": "buddy_noun",
+    "word": "buddy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An informal word for a close friend or a partner in an activity.",
+    "examples": [
+      "I went fishing at the lake with my old college buddy last weekend.",
+      "Every new swimmer gets a swimming buddy to ensure safety in deep water.",
+      "Thanks for helping me carry those heavy boxes up the stairs, buddy."
+    ],
+    "explanation": "Informal countable noun especially common in American English. Also used as a friendly form of address between men or boys.",
+    "ru": "приятель, дружище, напарник",
+    "review": false
+  },
+  {
+    "id": "buffer_noun",
+    "word": "buffer",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something that protects against harm or sudden change, or temporary computer memory.",
+    "examples": [
+      "Keeping extra savings in the bank acts as a buffer against unexpected bills.",
+      "A wide strip of trees serves as a quiet buffer beside the highway.",
+      "Wait a few seconds for the video buffer to fill before pressing play."
+    ],
+    "explanation": "Countable noun often used in 'act as a buffer against' and in computing ('memory buffer').",
+    "ru": "буфер, защита, смягчающий фактор",
+    "review": false
+  },
+  {
+    "id": "bug_noun",
+    "word": "bug",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small insect, a mild illness going around, or an error in a computer program.",
+    "examples": [
+      "A tiny green bug landed right on my notebook while we ate outside.",
+      "Software engineers worked late to fix an annoying bug in the banking app.",
+      "Half of my office caught a nasty stomach bug earlier this week."
+    ],
+    "explanation": "Informal countable noun with three common meanings: an insect, a software error, or an infectious minor illness ('catch a bug').",
+    "ru": "жук, ошибка, вирус",
+    "review": false
+  }
+]

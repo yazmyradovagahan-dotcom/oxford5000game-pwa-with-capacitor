@@ -1,0 +1,377 @@
+[
+  {
+    "id": "glance_noun",
+    "word": "glance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A very quick, brief look at someone or something.",
+    "examples": [
+      "A quick glance at the kitchen clock showed we had ten minutes left.",
+      "At first glance, the two handwritten signatures appeared completely identical to us.",
+      "She caught a friendly glance from her classmate across the quiet library hall."
+    ],
+    "explanation": "Countable noun. Very common phrases: 'at first glance' (initially) and 'take/cast a glance at'.",
+    "ru": "быстрый взгляд, мельком брошенный взгляд",
+    "review": false
+  },
+  {
+    "id": "glance_verb",
+    "word": "glance",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To look quickly and briefly at someone or something, then look away.",
+    "examples": [
+      "Wait until traffic lights turn red before you glance down at your map.",
+      "He paused to glance over his speaking notes right before walking onstage.",
+      "Passengers tend to glance nervously up at storm clouds before boarding small boats."
+    ],
+    "explanation": "Intransitive verb always needing a preposition like 'at', 'over', 'down', or 'through' ('glance at your watch').",
+    "ru": "мельком взглянуть, пробежать глазами",
+    "review": false
+  },
+  {
+    "id": "glimpse_noun",
+    "word": "glimpse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A brief incomplete look at something, or a quick partial understanding of something.",
+    "examples": [
+      "Tourists waited patiently beside the river hoping to catch a glimpse of otters.",
+      "Old family letters offer a fascinating glimpse into everyday village life long ago.",
+      "Through parting trees, hikers got one sudden glimpse of the snowy summit."
+    ],
+    "explanation": "Countable noun, most commonly paired with 'catch' or 'get' ('catch a glimpse of'). Note: a 'glimpse' is often accidental, whereas a 'glance' is intentional.",
+    "ru": "беглый взгляд, проблеск, мимолётное представление",
+    "review": false
+  },
+  {
+    "id": "globalization_noun",
+    "word": "globalization",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The process by which businesses, cultures, and trade connect worldwide across borders.",
+    "examples": [
+      "Modern economic globalization lets shoppers buy winter berries grown thousands of miles away.",
+      "Fast container shipping and digital tools drove rapid globalization over recent decades.",
+      "College debates often examine how globalization affects small local craft workshops."
+    ],
+    "explanation": "Uncountable noun common in economics, geography, and essays. British spelling can use '-isation' ('globalisation').",
+    "ru": "глобализация",
+    "review": false
+  },
+  {
+    "id": "globe_noun",
+    "word": "globe",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The planet Earth, or a round ball-shaped model showing a map of the world.",
+    "examples": [
+      "Our geography teacher spun the dusty classroom globe to point out New Zealand.",
+      "Migrating sea birds travel across the globe every autumn seeking warmer coastal waters.",
+      "Visitors bought a glass snow globe showing tiny pine trees inside city hall."
+    ],
+    "explanation": "Countable noun ('around the globe' = all over the world; 'classroom globe'). Related adjective: 'global'.",
+    "ru": "глобус, земной шар, планета",
+    "review": false
+  },
+  {
+    "id": "glorious_adjective",
+    "word": "glorious",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely beautiful, bright, or wonderful, or deserving great admiration and honor.",
+    "examples": [
+      "We ate fresh peaches outside under a glorious bright blue September sky.",
+      "The orchestra gave a glorious performance that brought everyone up cheering warmly.",
+      "Old stone arches remind visitors of the harbor city's glorious maritime past."
+    ],
+    "explanation": "Expressive positive adjective ('glorious sunshine', 'glorious victory'). Do not use 'very' before it.",
+    "ru": "славный, великолепный, прекрасный",
+    "review": false
+  },
+  {
+    "id": "glory_noun",
+    "word": "glory",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Great public fame, praise, and honor, or impressive natural beauty.",
+    "examples": [
+      "The retired striker looked back fondly on past soccer glory with old teammates.",
+      "Spring cherry trees stood in full pink glory along the sunny river walk.",
+      "Team players share hard work quietly rather than chasing personal glory alone."
+    ],
+    "explanation": "Usually uncountable ('in all its glory', 'win glory'). Countable 'glories' means famous treasures or achievements ('past glories').",
+    "ru": "слава, триумф, великолепие",
+    "review": false
+  },
+  {
+    "id": "golden_adjective",
+    "word": "golden",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Bright yellow-gold in color, made of gold, or unusually happy and lucky.",
+    "examples": [
+      "Bake the flaky apple pie until its crust turns crisp and golden brown.",
+      "Spending summers by the lake gave us many golden childhood memories together.",
+      "Accepting that library internship was a golden opportunity to learn rare skills."
+    ],
+    "explanation": "Used for color ('golden hair', 'golden leaves') and special times/chances ('golden opportunity', 'golden age'). For objects actually made of the metal, 'gold' is more common ('a gold ring').",
+    "ru": "золотой, золотистый, счастливый",
+    "review": false
+  },
+  {
+    "id": "goodness_noun",
+    "word": "goodness",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The quality of being morally kind and helpful, or healthy nutrition in food.",
+    "examples": [
+      "Neighbors donated blankets out of pure goodness after the winter power outage.",
+      "Slow cooking preserves the natural goodness and fresh flavor of garden vegetables.",
+      "Thank goodness we remembered to pack umbrellas before the heavy afternoon shower!"
+    ],
+    "explanation": "Uncountable noun. Very common in polite exclamations of surprise or relief ('Thank goodness!', 'Oh my goodness!').",
+    "ru": "доброта, польза, благо",
+    "review": false
+  },
+  {
+    "id": "gorgeous_adjective",
+    "word": "gorgeous",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely beautiful, pleasant, or attractive in appearance, weather, or taste.",
+    "examples": [
+      "What a gorgeous orange sunset reflecting across the quiet harbor water tonight!",
+      "She wore a gorgeous hand-knitted wool sweater to the autumn craft fair.",
+      "We spent a gorgeous warm Sunday afternoon rowing boats around the lake."
+    ],
+    "explanation": "Strong everyday adjective (stronger than 'pretty' or 'nice'). Never say 'very gorgeous'—use 'absolutely gorgeous'.",
+    "ru": "великолепный, потрясающий, прекрасный",
+    "review": false
+  },
+  {
+    "id": "governance_noun",
+    "word": "governance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The system and rules by which a country, city, or organization is managed.",
+    "examples": [
+      "Open budgets and public meetings strengthen fair local governance in small towns.",
+      "Corporate boards follow strict governance rules to protect shareholders from hidden risks.",
+      "Students elected a council to share responsibility for everyday school governance."
+    ],
+    "explanation": "Formal uncountable noun ('corporate governance', 'good governance') referring to how authority and accountability work, whereas 'government' is the group of rulers.",
+    "ru": "управление, система управления",
+    "review": false
+  },
+  {
+    "id": "grace_noun",
+    "word": "grace",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Smooth, elegant movement, polite calm kindness, or a short extra time allowed.",
+    "examples": [
+      "The ice skater glided across the rink with effortless balance and quiet grace.",
+      "She handled the unfair criticism with remarkable calm grace during the live interview.",
+      "Our landlord gave us a three-day grace period when the bank transfer lagged."
+    ],
+    "explanation": "Usually uncountable ('with grace', 'saving grace'). Also used in 'grace period' (extra days allowed without penalty) and saying a short prayer before meals.",
+    "ru": "грация, изящество, благородство, отсрочка",
+    "review": false
+  },
+  {
+    "id": "graphic_adjective",
+    "word": "graphic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with drawing and visual design, or showing very clear, shocking details.",
+    "examples": [
+      "My older brother works as a graphic designer creating clean labels for coffee.",
+      "The film carried a brief warning before showing graphic medical surgery scenes.",
+      "Readers were moved by her graphic description of surviving the coastal earthquake."
+    ],
+    "explanation": "Has two distinct meanings: visual arts/design ('graphic design', 'graphic novel') and vivid/disturbing detail ('graphic violence').",
+    "ru": "графический, наглядный, откровенный",
+    "review": false
+  },
+  {
+    "id": "graphics_noun",
+    "word": "graphics",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Digital images, charts, or visual animations shown on a computer or television screen.",
+    "examples": [
+      "Crisp three-dimensional graphics make modern weather maps easy for viewers to read.",
+      "New laptop chips deliver smooth game graphics without draining the battery too fast.",
+      "Clear website graphics help shoppers understand how the folding tent sets up."
+    ],
+    "explanation": "Plural-only noun when referring to visual screen images ('computer graphics are realistic'), though uncountable when meaning the design field.",
+    "ru": "графика, изображения",
+    "review": false
+  },
+  {
+    "id": "grasp_verb",
+    "word": "grasp",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hold something firmly with your hand, or suddenly understand a difficult idea.",
+    "examples": [
+      "Hold the icy iron railing firmly to grasp it while walking down stairs.",
+      "Young learners quickly grasp new words when teachers act them out clearly.",
+      "She was ready to grasp the rare scholarship opportunity without any hesitation."
+    ],
+    "explanation": "Transitive verb used physically ('grasp a handle'), mentally ('grasp a concept'), and for opportunities ('grasp the chance').",
+    "ru": "схватывать, крепко держать, понимать",
+    "review": false
+  },
+  {
+    "id": "grasp_noun",
+    "word": "grasp",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A tight physical hold, or a clear understanding or control of something.",
+    "examples": [
+      "The slippery fish slipped straight out of the fisherman's wet grasp.",
+      "Having a solid grasp of basic fractions makes high school algebra much easier.",
+      "After six steady wins, the league championship finally seemed within our grasp."
+    ],
+    "explanation": "Usually singular ('within your grasp', 'beyond my grasp', 'a firm grasp of grammar').",
+    "ru": "хватка, понимание, досягаемость",
+    "review": false
+  },
+  {
+    "id": "grave_noun",
+    "word": "grave",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A place dug in the ground where a dead person's body is buried.",
+    "examples": [
+      "Family members laid fresh white lilies gently beside their grandmother's quiet grave.",
+      "A smooth gray stone marks the historic poet's grave near the village chapel.",
+      "Visitors walked quietly along narrow grassy paths around each old stone grave."
+    ],
+    "explanation": "Countable noun ('dig a grave', 'visit a grave'). Idiom: 'take a secret to the grave' means never tell anyone.",
+    "ru": "могила",
+    "review": false
+  },
+  {
+    "id": "grave_adjective",
+    "word": "grave",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very serious, dangerous, and causing deep worry or quiet solemnity.",
+    "examples": [
+      "Doctors warned that ignoring persistent chest pain puts patients in grave danger.",
+      "A grave expression crossed the captain's face when radio signals dropped suddenly.",
+      "City engineers expressed grave concern over deep cracks beneath the old pier."
+    ],
+    "explanation": "Formal adjective used with serious nouns ('grave concern', 'grave danger', 'grave mistake', 'grave expression'). Unrelated in meaning to the burial noun.",
+    "ru": "серьёзный, тяжёлый, мрачный",
+    "review": false
+  },
+  {
+    "id": "gravity_noun",
+    "word": "gravity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The natural force pulling objects toward Earth, or extreme seriousness of a problem.",
+    "examples": [
+      "In physics class, students dropped heavy and light balls to test Earth's gravity.",
+      "Astronauts float effortlessly inside space stations where gravity feels nearly zero.",
+      "Few young drivers fully understand the gravity of texting while driving fast."
+    ],
+    "explanation": "Uncountable noun in science ('pull of gravity') and formal speech ('the gravity of the situation' = how serious it is).",
+    "ru": "гравитация, притяжение, серьёзность",
+    "review": false
+  },
+  {
+    "id": "greatly_adverb",
+    "word": "greatly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Very much or to a very large degree.",
+    "examples": [
+      "Adding clearer road signs greatly improved safety around the busy elementary school.",
+      "Your kind help during moving weekend was greatly appreciated by our whole family.",
+      "Winter heating costs can vary greatly depending on old window insulation."
+    ],
+    "explanation": "Formal synonym of 'very much'. Often pairs with verbs like 'appreciate', 'improve', 'reduce', 'benefit', and 'vary'. Never used before simple adjectives like 'greatly good'.",
+    "ru": "очень сильно, значительно, весьма",
+    "review": false
+  },
+  {
+    "id": "greenhouse_noun",
+    "word": "greenhouse",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A glass or clear plastic building that stays warm inside for growing plants.",
+    "examples": [
+      "My neighbor grows sweet red tomatoes inside a sunny backyard greenhouse all winter.",
+      "Burning coal releases greenhouse gases that trap extra heat inside Earth's atmosphere.",
+      "Volunteers painted wooden shelves inside the botanical garden's tropical glass greenhouse."
+    ],
+    "explanation": "Countable noun ('glass greenhouse'). Also very common as a modifier in climate science ('greenhouse effect', 'greenhouse gases').",
+    "ru": "теплица, оранжерея, парниковый",
+    "review": false
+  },
+  {
+    "id": "grid_noun",
+    "word": "grid",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A regular pattern of crossed horizontal and vertical lines, or power network.",
+    "examples": [
+      "Downtown streets follow a neat square grid that makes walking directions super simple.",
+      "Solar panels send extra afternoon electricity straight back into the national power grid.",
+      "Draw a six-by-six square grid on graph paper before plotting your math points."
+    ],
+    "explanation": "Countable noun used in geometry/maps ('grid pattern'), energy ('power grid', 'off the grid'), and racing ('starting grid').",
+    "ru": "сетка, решётка, энергосеть",
+    "review": false
+  },
+  {
+    "id": "grief_noun",
+    "word": "grief",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Very deep sadness and pain felt especially when someone you love dies.",
+    "examples": [
+      "Friends brought warm cooked meals to comfort the family during their grief.",
+      "Writing quiet journal entries helped him process heavy grief after losing his father.",
+      "Neighbors shared in the small town's grief following the sudden summer flood."
+    ],
+    "explanation": "Uncountable noun (never 'a grief'). Stronger and deeper than 'sadness'. Informal idiom: 'give someone grief' means annoy or criticize someone.",
+    "ru": "горе, скорбь, глубокая печаль",
+    "review": false
+  },
+  {
+    "id": "grind_verb",
+    "word": "grind",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To crush hard beans or grain into fine powder, or rub surfaces noisily.",
+    "examples": [
+      "We always grind fresh roasted coffee beans right before brewing breakfast espresso.",
+      "Some stressed sleepers unconsciously grind their teeth tightly together during deep sleep.",
+      "Heavy afternoon traffic seemed to grind slowly to a halt near construction lanes."
+    ],
+    "explanation": "Irregular verb ('ground', 'ground'). Common uses: 'grind coffee/pepper', 'grind your teeth', and 'grind to a halt' (stop gradually).",
+    "ru": "молоть, измельчать, скрежетать",
+    "review": false
+  },
+  {
+    "id": "grip_noun",
+    "word": "grip",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A tight hold with your hand, control over feelings, or tire traction on roads.",
+    "examples": [
+      "Keep a firm grip on your wet umbrella during strong autumn gusts.",
+      "Fresh rubber soles give hiking boots much better grip on slippery wet stones.",
+      "Take a deep breath and get a grip before answering tough interview questions."
+    ],
+    "explanation": "Usually singular ('tight grip', 'lose your grip', 'get a grip on yourself' = calm down and take control).",
+    "ru": "хватка, сцепление, контроль",
+    "review": false
+  }
+]

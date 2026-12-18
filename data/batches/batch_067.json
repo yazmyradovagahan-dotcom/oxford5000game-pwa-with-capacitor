@@ -1,0 +1,377 @@
+[
+  {
+    "id": "retirement_noun",
+    "word": "retirement",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The stage of life when you permanently stop working after reaching an older age.",
+    "examples": [
+      "My uncle plans to travel across coastal Spain during his peaceful early retirement.",
+      "Teachers threw a joyful party to celebrate our principal's well-earned retirement.",
+      "Starting a monthly retirement savings fund early helps young workers stay comfortable later."
+    ],
+    "explanation": "Uncountable or countable noun ('early retirement', 'retirement age', 'take retirement'). Related verb: 'retire'.",
+    "ru": "выход на пенсию, пенсия, отставка",
+    "review": false
+  },
+  {
+    "id": "retreat_noun",
+    "word": "retreat",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Moving backward away from danger or battle, or a quiet peaceful vacation place.",
+    "examples": [
+      "Early snowstorms forced mountain hikers into a rapid retreat toward warm valley inns.",
+      "Writers booked a quiet weekend retreat inside a sunlit forest cabin near lakes.",
+      "Strong ocean tides signaled a quick afternoon retreat away from wet coastal rocks."
+    ],
+    "explanation": "Countable or uncountable noun used in military/danger ('make a retreat', 'sound the retreat') and peaceful getaways ('yoga retreat', 'mountain retreat').",
+    "ru": "отступление, отход, уединённое место",
+    "review": false
+  },
+  {
+    "id": "retreat_verb",
+    "word": "retreat",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move backward away from danger, defeat, or noise to a safer spot.",
+    "examples": [
+      "Rising river water forced riverside campers to retreat safely up higher grassy slopes.",
+      "Loud rain made outdoor dinner guests retreat inside the warm wooden dining porch.",
+      "Heavy autumn fog made the exhausted soldiers retreat before nightfall."
+    ],
+    "explanation": "Intransitive verb ('retreat from', 'retreat into silence'). Also used in sports/weather ('floodwaters retreated').",
+    "ru": "отступать, уединяться, отходить",
+    "review": false
+  },
+  {
+    "id": "retrieve_verb",
+    "word": "retrieve",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To find and bring back something lost, stored, or left behind.",
+    "examples": [
+      "Our golden dog loves to retrieve orange tennis balls thrown far into tall grass.",
+      "I ran back upstairs to retrieve my forgotten house keys from the kitchen counter.",
+      "Simple backup tools let engineers retrieve deleted customer spreadsheets within five minutes."
+    ],
+    "explanation": "Formal transitive verb ('retrieve data', 'retrieve a lost bag'). Related dog breed 'retriever' gets its name from fetching game birds.",
+    "ru": "возвращать, доставать, извлекать (данные)",
+    "review": false
+  },
+  {
+    "id": "revelation_noun",
+    "word": "revelation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A surprising hidden fact suddenly made known, or an eye-opening discovery.",
+    "examples": [
+      "News of the mayor's secret land deal came as a shocking political revelation.",
+      "Tasting fresh homemade sourdough bread warm from the oven was a delicious revelation.",
+      "Old diary letters offered historians a rare revelation about early sea voyages."
+    ],
+    "explanation": "Countable or uncountable noun ('a shocking revelation', 'come as a revelation'). Related verb: 'reveal'.",
+    "ru": "разоблачение, откровение, неожиданное открытие",
+    "review": false
+  },
+  {
+    "id": "revenge_noun",
+    "word": "revenge",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Deliberately hurting someone back because they harmed or upset you earlier.",
+    "examples": [
+      "Seeking angry revenge rarely heals hurt feelings or solves old neighborhood arguments.",
+      "In the thrilling adventure film, the young hero refuses cruel revenge and chooses peace.",
+      "Our rival basketball team wanted sweet sporting revenge after last winter's narrow loss."
+    ],
+    "explanation": "Uncountable noun ('take revenge on someone', 'out of revenge', 'in revenge for'). Note: verb form is 'avenge' or 'get revenge'.",
+    "ru": "месть, реванш",
+    "review": false
+  },
+  {
+    "id": "revenue_noun",
+    "word": "revenue",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Total money earned by a company from sales, or by a government from taxes.",
+    "examples": [
+      "Sunny summer tourism brings vital seasonal tax revenue to small island bakeries.",
+      "Higher ticket sales lifted regional railway revenue by twelve percent over last spring.",
+      "Every business must grow steady revenue while keeping daily operating costs carefully controlled."
+    ],
+    "explanation": "Uncountable business and government noun ('tax revenue', 'annual revenue'). Revenue is total income BEFORE subtracting costs (whereas 'profit' is what remains after costs).",
+    "ru": "доход, выручка, поступления",
+    "review": false
+  },
+  {
+    "id": "reverse_verb",
+    "word": "reverse",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To change something to its opposite, cancel an earlier decision, or drive backward.",
+    "examples": [
+      "Look carefully behind your car before you reverse slowly out of narrow driveways.",
+      "New appeals judges voted unanimously to reverse the unfair local parking penalty.",
+      "Planting native wildflowers helped reverse the sharp decline in neighborhood garden bees."
+    ],
+    "explanation": "Works with an object ('reverse a policy', 'reverse a trend') or without one when driving ('reverse into the spot').",
+    "ru": "отменять, менять на противоположное, ехать назад",
+    "review": false
+  },
+  {
+    "id": "reverse_noun",
+    "word": "reverse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The exact opposite of something, the back side, or backward car gear.",
+    "examples": [
+      "Put the car smoothly into reverse and check both mirrors while backing out.",
+      "I expected freezing weather, yet the exact reverse happened with warm spring sunshine.",
+      "Print the return postal address clearly on the reverse of the white postcard."
+    ],
+    "explanation": "Singular noun ('the reverse is true', 'in reverse' = backward, 'on the reverse' = on the back side).",
+    "ru": "противоположность, обратная сторона, задний ход",
+    "review": false
+  },
+  {
+    "id": "reverse_adjective",
+    "word": "reverse",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Opposite to the usual direction, order, or expected arrangement.",
+    "examples": [
+      "Read the numbered attendance list in reverse order starting from the bottom name.",
+      "Warm desert winds blew in the reverse direction from yesterday's cool sea breeze.",
+      "Students practiced spelling hard words in reverse letter order as a memory challenge."
+    ],
+    "explanation": "Used directly before nouns ('reverse order', 'reverse side', 'reverse gear'). Never placed after 'be'.",
+    "ru": "обратный, противоположный",
+    "review": false
+  },
+  {
+    "id": "revision_noun",
+    "word": "revision",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Changing and improving written work or plans, or reviewing notes for exams.",
+    "examples": [
+      "Every thoughtful essay needs at least one careful revision before turning it in.",
+      "Set aside two quiet evening hours for vocabulary revision before Friday's spelling test.",
+      "City planners published a minor map revision adding three new suburban bus stops."
+    ],
+    "explanation": "Countable for updated versions ('draft revision') and uncountable for editing or (in UK English) studying old lessons before tests.",
+    "ru": "пересмотр, исправление, повторение материала",
+    "review": false
+  },
+  {
+    "id": "revival_noun",
+    "word": "revival",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A return to strength, popularity, health, or active interest after declining.",
+    "examples": [
+      "Local craft fairs sparked a joyful revival of traditional hand-woven wool blankets.",
+      "Warm spring festivals helped bring a welcome economic revival to quiet harbor shops.",
+      "Classic Broadway theaters staged a lively revival of the 1960s musical this autumn."
+    ],
+    "explanation": "Countable or uncountable noun ('economic revival', 'cultural revival', 'stage a revival'). Related verb: 'revive'.",
+    "ru": "возрождение, оживление, новая постановка",
+    "review": false
+  },
+  {
+    "id": "revive_verb",
+    "word": "revive",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To bring someone back to consciousness, or make something weak strong and popular again.",
+    "examples": [
+      "Cool water and shade helped revive the tired marathon runner near the finish.",
+      "Young musicians teamed up to revive ancient wooden folk flutes across mountain villages.",
+      "Fresh espresso and open sunny windows quickly revive sleepy Monday morning office moods."
+    ],
+    "explanation": "Works with an object ('revive a tradition', 'revive hopes') or without one ('flowers revived after rain').",
+    "ru": "оживлять, возрождать, приводить в чувство",
+    "review": false
+  },
+  {
+    "id": "revolutionary_adjective",
+    "word": "revolutionary",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Involving a complete dramatic new change, or fighting to overthrow a government.",
+    "examples": [
+      "Cheap pocket smartphones brought revolutionary changes to daily photography and navigation worldwide.",
+      "Doctors praised the revolutionary pain-free sensor that checks blood sugar without needles.",
+      "History museums preserve flags and letters from early nineteenth-century revolutionary movements."
+    ],
+    "explanation": "Used in history/politics ('revolutionary war') and strongly in science/tech/design for completely groundbreaking inventions ('revolutionary idea').",
+    "ru": "революционный, передовой, коренной",
+    "review": false
+  },
+  {
+    "id": "rhetoric_noun",
+    "word": "rhetoric",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Persuasive public speaking or writing, often sounding impressive yet lacking real action.",
+    "examples": [
+      "Voters wanted practical bridge repairs rather than empty campaign rhetoric before election day.",
+      "Ancient Greek schools taught clear rhetoric so citizens could debate laws publicly.",
+      "Calm factual figures cut cleanly through angry political rhetoric during evening debates."
+    ],
+    "explanation": "Uncountable noun. Neutral when meaning the formal art of persuasion, and mildly critical when meaning flashy words without substance ('empty rhetoric').",
+    "ru": "риторика, красноречие, громкие слова",
+    "review": false
+  },
+  {
+    "id": "ridiculous_adjective",
+    "word": "ridiculous",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely silly, unreasonable, or impossible to take seriously.",
+    "examples": [
+      "Wearing heavy winter ski boots on a sunny sandy beach looks completely ridiculous.",
+      "Paying ten dollars for one tiny bottle of plain airport water seems ridiculous!",
+      "He laughed at his own ridiculous spelling slip during the friendly family quiz."
+    ],
+    "explanation": "Strong everyday adjective ('a ridiculous price', 'a ridiculous excuse'). Never use 'very' before it—use 'completely' or 'absolutely'.",
+    "ru": "нелепый, смехотворный, абсурдный",
+    "review": false
+  },
+  {
+    "id": "rifle_noun",
+    "word": "rifle",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long-barreled firearm held against the shoulder for accurate long-distance shooting.",
+    "examples": [
+      "Park rangers carry a tranquilizer rifle safely only when relocating wild bears.",
+      "Every licensed hunter must lock any unloaded rifle inside a steel home safe.",
+      "Winter biathlon athletes ski fast laps carrying a lightweight target rifle across backs."
+    ],
+    "explanation": "Countable noun ('hunting rifle', 'biathlon rifle'). Longer and more accurate than a handheld pistol.",
+    "ru": "винтовка, ружьё",
+    "review": false
+  },
+  {
+    "id": "riot_noun",
+    "word": "riot",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A violent, noisy public disturbance by an angry crowd breaking laws or property.",
+    "examples": [
+      "Police closed downtown streets briefly after a sudden riot broke out outside stadiums.",
+      "Spring wildflowers painted a cheerful riot of yellow and purple across hillside meadows.",
+      "Calm community leaders urged angry protesters not to turn peaceful marches into riot."
+    ],
+    "explanation": "Countable or uncountable noun ('spark a riot', 'riot police'). Also used poetically for bright messy color ('a riot of color').",
+    "ru": "бунт, массовые беспорядки, буйство (красок)",
+    "review": false
+  },
+  {
+    "id": "rip_verb",
+    "word": "rip",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To tear cloth, paper, or skin quickly and violently apart.",
+    "examples": [
+      "Be careful not to rip the thin map pages while folding them quickly.",
+      "Sharp thorny rose bushes can easily rip thin summer trousers along garden paths.",
+      "Do not rip open sealed library parcels with keys; use blunt scissors cleanly."
+    ],
+    "explanation": "Works with an object ('rip paper') or without one ('my sleeve ripped'). Phrasal verb: 'rip off' (informal: cheat someone on price).",
+    "ru": "рвать, разрывать, рваться",
+    "review": false
+  },
+  {
+    "id": "risky_adjective",
+    "word": "risky",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Involving serious danger of failure, injury, or losing money.",
+    "examples": [
+      "Driving fast along icy mountain bridges without winter tires is extremely risky.",
+      "Putting all your family savings into one new startup is a risky choice.",
+      "Climbing steep wet rocks alone without ropes remains far too risky for hikers."
+    ],
+    "explanation": "Everyday adjective ('a risky business', 'a risky move'). Comparative: 'riskier', 'riskiest'.",
+    "ru": "рискованный, опасный",
+    "review": false
+  },
+  {
+    "id": "ritual_noun",
+    "word": "ritual",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal religious ceremony, or a comforting daily habit always done the same way.",
+    "examples": [
+      "Brewing fresh green tea at seven every morning is my favorite quiet ritual.",
+      "Anthropologists studied seasonal harvest rituals, including one lively circle dance ritual.",
+      "Reading two chapter pages before sleep creates a calming bedtime ritual for kids."
+    ],
+    "explanation": "Countable or uncountable noun used for sacred ceremonies ('ancient ritual') and comforting personal routines ('morning coffee ritual').",
+    "ru": "ритуал, обряд, привычный порядок",
+    "review": false
+  },
+  {
+    "id": "rival_noun",
+    "word": "rival",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person, business, or team competing directly against you for the same prize.",
+    "examples": [
+      "Our soccer captain shook hands respectfully with her longtime city rival after finals.",
+      "Every online shop watches its closest market rival closely before setting holiday prices.",
+      "Two friendly bakeries compete without hostility even as each remains a serious rival."
+    ],
+    "explanation": "Countable noun ('fierce rival', 'bitter rival'). Opposite: 'ally' or 'partner'.",
+    "ru": "соперник, конкурент",
+    "review": false
+  },
+  {
+    "id": "rival_adjective",
+    "word": "rival",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Competing against another person, team, or group for the same goal or customers.",
+    "examples": [
+      "Supporters from both rival soccer clubs sang loudly from opposite ends of town.",
+      "Two rival coffee chains opened shops directly across the same busy subway exit.",
+      "Scientists from rival university labs teamed up to speed up vaccine testing."
+    ],
+    "explanation": "Always used directly before nouns ('rival team', 'rival company', 'rival candidate'). Never placed after 'be'.",
+    "ru": "конкурирующий, соперничающий",
+    "review": false
+  },
+  {
+    "id": "rob_verb",
+    "word": "rob",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To steal money or property illegally from a person, shop, or bank using force.",
+    "examples": [
+      "Masked thieves tried to rob the corner jewelry store before alarms scared them.",
+      "Bad weather seemed ready to rob outdoor festival guests of sunny afternoon concerts.",
+      "Locking back doors reduces chances anyone will rob empty vacation homes."
+    ],
+    "explanation": "Watch the grammar! You 'rob a bank / a person' (the place or victim), NOT 'rob money'—you 'steal money'. Also 'rob someone of sleep/joy'.",
+    "ru": "грабить, обкрадывать, лишать",
+    "review": false
+  },
+  {
+    "id": "robbery_noun",
+    "word": "robbery",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The crime of stealing money or valuables from someone or a place using force.",
+    "examples": [
+      "Bright street lights outside ATMs help discourage nighttime robbery near downtown banks.",
+      "Witnesses quickly called police after spotting an armed robbery outside a pharmacy.",
+      "Paying fifteen dollars for two tiny airport apples felt like daylight robbery!"
+    ],
+    "explanation": "Countable or uncountable noun (plural 'robberies'). Idiom: 'daylight robbery' (informally charging an outrageously high price).",
+    "ru": "грабёж, ограбление",
+    "review": false
+  }
+]

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Oxford 5000 Spelling</string>
+    <string name="title_activity_main">Oxford 5000 Spelling</string>
+    <string name="package_name">com.agahan.oxford5000</string>
+    <string name="custom_url_scheme">com.agahan.oxford5000</string>
+</resources>

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "hook_verb",
+    "word": "hook",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To attach or fasten something with a curved metal piece, or catch someone's interest.",
+    "examples": [
+      "Please hook the garden hose securely onto the wall bracket after watering roses.",
+      "Great opening chapters hook curious readers within the very first two short paragraphs.",
+      "Campers learned how to hook a small trailer safely behind their family car."
+    ],
+    "explanation": "Commonly used with 'up' ('hook up a printer' = connect cables) and passive 'be hooked on' (be addicted to or crazy about a hobby/show).",
+    "ru": "цеплять, прикреплять, увлекать",
+    "review": false
+  },
+  {
+    "id": "hopeful_adjective",
+    "word": "hopeful",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Feeling positive that good things will happen, or giving encouraging signs of success.",
+    "examples": [
+      "Farmers remain hopeful that steady April rain will save the early wheat crop.",
+      "Doctors shared a hopeful update after the young runner walked smoothly down halls.",
+      "She felt quietly hopeful about landing an interview at the downtown design firm."
+    ],
+    "explanation": "Often followed by 'about' ('hopeful about the future') or 'that' ('hopeful that it will rain'). Opposite: 'hopeless'.",
+    "ru": "полный надежд, обнадёживающий",
+    "review": false
+  },
+  {
+    "id": "hopefully_adverb",
+    "word": "hopefully",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Used to express what you wish or hope will happen, or in a hopeful manner.",
+    "examples": [
+      "Hopefully, the morning fog will clear completely before our ferry leaves at nine.",
+      "Our delayed package should arrive before Friday afternoon, hopefully without any water damage.",
+      "The puppy looked up hopefully toward the kitchen counter while dinner cooked."
+    ],
+    "explanation": "Most often placed at the start of a sentence to mean 'I hope that...' ('Hopefully, it won't rain').",
+    "ru": "будем надеяться, с надеждой",
+    "review": false
+  },
+  {
+    "id": "horizon_noun",
+    "word": "horizon",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The distant line where earth or sea appears to meet the sky.",
+    "examples": [
+      "Sailors watched orange sunlight sink slowly below the flat blue ocean horizon.",
+      "Far on the eastern horizon, dark storm clouds began gathering above the hills.",
+      "Living abroad and learning new languages helps broaden every young student's personal horizon."
+    ],
+    "explanation": "Usually singular ('on the horizon' = where sky meets land, OR likely to happen soon). Figuratively plural: 'broaden your horizons'.",
+    "ru": "горизонт, кругозор",
+    "review": false
+  },
+  {
+    "id": "horn_noun",
+    "word": "horn",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A hard pointed growth on an animal's head, a car warning buzzer, or brass instrument.",
+    "examples": [
+      "Tap your car horn gently only to warn pedestrians of immediate road danger.",
+      "A giant mountain goat stood proudly showing off each curved dark horn.",
+      "The jazz band featured a talented young French horn player from Chicago."
+    ],
+    "explanation": "Countable noun used for animals ('bull's horns'), vehicle signals ('honk the horn'), and brass/wind instruments.",
+    "ru": "рог, автомобильный гудок, горн, валторна",
+    "review": false
+  },
+  {
+    "id": "hospitality_noun",
+    "word": "hospitality",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Warm, friendly welcoming behavior toward guests, or the hotel and food industry.",
+    "examples": [
+      "Thank you so much for your generous hospitality during our rainy weekend visit!",
+      "She studied hotel management because she loves working inside the lively hospitality industry.",
+      "Small mountain villages are famous for warm hospitality toward tired hikers passing through."
+    ],
+    "explanation": "Uncountable noun ('warm hospitality', 'hospitality sector'). Related adjective: 'hospitable'.",
+    "ru": "гостеприимство, сфера гостеприимства",
+    "review": false
+  },
+  {
+    "id": "hostage_noun",
+    "word": "hostage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person captured and kept illegally as a prisoner to force demands.",
+    "examples": [
+      "Trained police negotiators spoke calmly until the armed robber released every bank hostage.",
+      "Families celebrated warmly when the rescued aid worker returned home after months as hostage.",
+      "Security forces surrounded the empty building to ensure no hostage faced danger."
+    ],
+    "explanation": "Countable noun. Key phrases: 'take someone hostage', 'hold someone hostage' (also used figuratively: 'held hostage by traffic').",
+    "ru": "заложник",
+    "review": false
+  },
+  {
+    "id": "hostile_adjective",
+    "word": "hostile",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Unfriendly, angry, and opposing someone, or harsh and difficult for living things.",
+    "examples": [
+      "The speaker stayed polite even when facing a few hostile questions from critics.",
+      "Cacti are among the few hardy plants thriving inside hostile dry desert climates.",
+      "Visiting players expected a noisy, hostile stadium crowd during the championship match."
+    ],
+    "explanation": "Follow with 'to' or 'toward' ('hostile to new ideas'). Also used in business ('hostile takeover').",
+    "ru": "враждебный, недружелюбный, суровый",
+    "review": false
+  },
+  {
+    "id": "hub_noun",
+    "word": "hub",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The busy central place where roads, flights, business, or activities connect.",
+    "examples": [
+      "Our remodeled central train station serves as a bustling transit hub for five lines.",
+      "That sunny courtyard café quickly became a lively community hub for local writers.",
+      "Plug your mouse, keyboard, and flash drive into one compact USB hub."
+    ],
+    "explanation": "Countable noun ('airline hub', 'cultural hub', 'tech hub'). Originally meant the center part of a wheel where spokes meet.",
+    "ru": "центр, узел, концентратор",
+    "review": false
+  },
+  {
+    "id": "hug_verb",
+    "word": "hug",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To put your arms warmly around someone and hold them close with affection.",
+    "examples": [
+      "Grandparents hurried across the airport gate to hug their excited grandchildren tightly.",
+      "Winding coastal highways hug the steep rocky cliffs above breaking ocean waves.",
+      "My younger sister likes to hug her soft stuffed bear before falling asleep."
+    ],
+    "explanation": "Regular verb with double 'g' in 'hugged' and 'hugging'. Also used figuratively when roads or paths stay right next to a coast or hill.",
+    "ru": "обнимать, прижиматься, огибать",
+    "review": false
+  },
+  {
+    "id": "hug_noun",
+    "word": "hug",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An act of putting your arms warmly around someone to show love or comfort.",
+    "examples": [
+      "She gave her nervous little brother a big warm hug before his recital.",
+      "Sometimes a quiet hug helps comfort a crying friend better than long advice.",
+      "Every family goodbye ends with smiling photos and one final group hug."
+    ],
+    "explanation": "Countable everyday noun ('give someone a hug'). Warmer and more casual than 'embrace'.",
+    "ru": "объятие",
+    "review": false
+  },
+  {
+    "id": "humanitarian_adjective",
+    "word": "humanitarian",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Aimed at reducing human suffering and saving lives during wars, hunger, or disasters.",
+    "examples": [
+      "Cargo planes delivered emergency humanitarian aid including clean water and medical tents.",
+      "Brave humanitarian workers stayed near flood zones to distribute warm blankets and bread.",
+      "International humanitarian law protects hospitals, ambulances, and unarmed civilians during armed conflicts."
+    ],
+    "explanation": "Formal adjective used directly before nouns ('humanitarian crisis', 'humanitarian relief', 'humanitarian effort'). Can also be a noun for a person helping others.",
+    "ru": "гуманитарный",
+    "review": false
+  },
+  {
+    "id": "humanity_noun",
+    "word": "humanity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "All human beings together as one species, or kindness and sympathy toward others.",
+    "examples": [
+      "Clean renewable energy protects our shared planet for the future of all humanity.",
+      "Doctors treated injured strangers with extraordinary kindness and deep human humanity.",
+      "History teaches how humanity learned to grow crops and build lasting stone cities."
+    ],
+    "explanation": "Uncountable for people in general or moral kindness. Plural 'the humanities' means university subjects like literature, history, and philosophy.",
+    "ru": "человечество, человечность, гуманность",
+    "review": false
+  },
+  {
+    "id": "humble_adjective",
+    "word": "humble",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Modest and not proud about your achievements, or simple and ordinary in rank.",
+    "examples": [
+      "Even after winning three Olympic medals, the swimmer stayed remarkably kind and humble.",
+      "From humble beginnings in a tiny village bakery, she built a respected company.",
+      "Please accept this humble handmade scarf as a thank-you for your help."
+    ],
+    "explanation": "Positive when describing modest behavior ('humble personality'), and respectful/modest for simple origins ('humble home'). Opposite: 'arrogant'.",
+    "ru": "скромный, смиренный, простой",
+    "review": false
+  },
+  {
+    "id": "hunger_noun",
+    "word": "hunger",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The physical feeling of needing food, severe lack of food, or strong desire.",
+    "examples": [
+      "Warm vegetable soup quickly satisfied our hunger after a long chilly autumn hike.",
+      "Local food banks work every day to fight childhood hunger in our community.",
+      "Young students showed an inspiring hunger for knowledge during the science fair."
+    ],
+    "explanation": "Usually uncountable ('die of hunger', 'end world hunger'). Also used figuratively with 'for' ('hunger for adventure').",
+    "ru": "голод, жажда (знаний, успеха)",
+    "review": false
+  },
+  {
+    "id": "hybrid_adjective",
+    "word": "hybrid",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Made by combining two different elements, such as gas-electric cars or office-home work.",
+    "examples": [
+      "Our family bought a quiet hybrid car that uses far less gasoline downtown.",
+      "Many office teams now follow a hybrid schedule mixing remote and in-person days.",
+      "Gardeners planted hardy hybrid tomatoes bred to resist common summer leaf diseases."
+    ],
+    "explanation": "Used before nouns in technology, cars, work culture ('hybrid work'), and biology ('hybrid plant').",
+    "ru": "гибридный, смешанный",
+    "review": false
+  },
+  {
+    "id": "hybrid_noun",
+    "word": "hybrid",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A vehicle, plant, animal, or style created by mixing two distinct types together.",
+    "examples": [
+      "A mule is a sturdy working hybrid born from a donkey and a horse.",
+      "Switching from an older sedan to a modern hybrid cut our fuel costs.",
+      "That lively folk-jazz album is an inventive musical hybrid from two traditions."
+    ],
+    "explanation": "Countable noun ('a hybrid of A and B'). Often refers directly to gas-electric cars in everyday speech.",
+    "ru": "гибрид, смесь",
+    "review": false
+  },
+  {
+    "id": "hydrogen_noun",
+    "word": "hydrogen",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The lightest chemical element, a colorless gas that combines with oxygen to form water.",
+    "examples": [
+      "Every single molecule of pure drinking water contains two hydrogen atoms and oxygen.",
+      "Engineers are testing clean hydrogen fuel buses that release only harmless water vapor.",
+      "Bright stars shine by fusing lightweight hydrogen gas deep inside their hot cores."
+    ],
+    "explanation": "Uncountable chemistry noun (symbol H). Also used before nouns ('hydrogen fuel', 'hydrogen bomb').",
+    "ru": "водород",
+    "review": false
+  },
+  {
+    "id": "hypothesis_noun",
+    "word": "hypothesis",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sensible scientific guess or proposed explanation tested through experiments and facts.",
+    "examples": [
+      "Before starting lab experiments, write down one clear hypothesis in your science notebook.",
+      "Fresh measurements from deep ocean sensors supported the marine biologist's bold initial hypothesis.",
+      "When test results disagree, honest scientists gladly revise their original hypothesis."
+    ],
+    "explanation": "Academic countable noun (irregular plural: 'hypotheses'). Common verbs: 'form a hypothesis', 'test a hypothesis', 'confirm/reject a hypothesis'.",
+    "ru": "гипотеза, предположение",
+    "review": false
+  },
+  {
+    "id": "icon_noun",
+    "word": "icon",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small picture button on a computer screen, or a famous admired symbol.",
+    "examples": [
+      "Click the tiny printer icon in the top corner to print your ticket.",
+      "The Golden Gate Bridge has become an unmistakable travel icon of San Francisco.",
+      "That classic jazz singer remained a beloved style icon for fifty long years."
+    ],
+    "explanation": "Countable noun used in computing ('app icon', 'trash icon'), fame/culture ('pop icon'), and religious art (sacred painted panels).",
+    "ru": "иконка, значок, символ, кумир",
+    "review": false
+  },
+  {
+    "id": "id_noun",
+    "word": "ID",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official card or document with your photo and name proving who you are.",
+    "examples": [
+      "Please show a valid photo ID at the security desk before entering buildings.",
+      "I always keep my student ID inside my wallet for cheaper museum tickets.",
+      "Airport staff checked every passenger's ID carefully right beside the boarding gate."
+    ],
+    "explanation": "Short for 'identification' (pronounced 'eye-DEE'). Can be uncountable ('carry ID', 'show ID') or countable ('a photo ID', 'two IDs').",
+    "ru": "удостоверение личности, документ",
+    "review": false
+  },
+  {
+    "id": "identical_adjective",
+    "word": "identical",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Exactly the same in every detail so you cannot tell them apart.",
+    "examples": [
+      "My twin cousins wore identical yellow raincoats and fooled their teacher all morning.",
+      "The replacement coffee mug looks almost identical to the cracked one from home.",
+      "Two fingerprints are never completely identical, even between identical biological twins."
+    ],
+    "explanation": "Follow with 'to' (or 'with') when comparing ('identical to the original'). Never say 'very identical'—things are either identical or not.",
+    "ru": "идентичный, одинаковый, тождественный",
+    "review": false
+  },
+  {
+    "id": "identification_noun",
+    "word": "identification",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Official papers proving your identity, or the act of recognizing what something is.",
+    "examples": [
+      "Bring two forms of official identification when opening a new neighborhood bank account.",
+      "Clear color drawings make wildflower identification simple for beginner hikers on trails.",
+      "Every clinic nurse checks patient identification wristbands carefully before giving any medicine."
+    ],
+    "explanation": "Usually uncountable ('carry identification', 'early identification of symptoms'). Often shortened to 'ID' for documents.",
+    "ru": "удостоверение личности, идентификация, распознавание",
+    "review": false
+  },
+  {
+    "id": "ideology_noun",
+    "word": "ideology",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A structured set of political, economic, or social beliefs guiding a group.",
+    "examples": [
+      "Practical mayors focus on fixing broken bridges rather than arguing over political ideology.",
+      "History courses compare how each major twentieth-century ideology shaped European borders.",
+      "Voters often care more about fair local jobs than strict party ideology."
+    ],
+    "explanation": "Countable or uncountable noun (plural 'ideologies') used in politics and sociology. Related adjective: 'ideological'.",
+    "ru": "идеология",
+    "review": false
+  },
+  {
+    "id": "ignorance_noun",
+    "word": "ignorance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A lack of knowledge, education, or awareness about a particular fact or topic.",
+    "examples": [
+      "Travel and honest conversations help replace cultural ignorance with genuine mutual respect.",
+      "Forgive my ignorance, but could you explain how solar water heaters actually work?",
+      "Driving fast without checking local snow rules is dangerous ignorance of road safety."
+    ],
+    "explanation": "Uncountable noun ('out of ignorance', 'in complete ignorance of'). Note: in English, 'ignorance' means not knowing, not rudeness (unlike some languages).",
+    "ru": "невежество, незнание, неосведомлённость",
+    "review": false
+  }
+]

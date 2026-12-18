@@ -1,0 +1,377 @@
+[
+  {
+    "id": "strategic_adjective",
+    "word": "strategic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Carefully planned to achieve a major long-term goal, or placed in a key spot.",
+    "examples": [
+      "The port city sits in a strategic coastal location linking sea and rail routes.",
+      "Our small bookstore made a strategic decision to add evening children's reading hours.",
+      "Every chess opening requires calm strategic thinking rather than rushing quick moves."
+    ],
+    "explanation": "Used in business, military, and games ('strategic plan', 'strategic partner', 'strategic advantage'). Related noun: 'strategy'.",
+    "ru": "стратегический, продуманный",
+    "review": false
+  },
+  {
+    "id": "streaming_noun",
+    "word": "streaming",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Playing audio or video continuously over the internet without downloading full files first.",
+    "examples": [
+      "Fast fiber internet supports smooth high-definition movie streaming without annoying afternoon pauses.",
+      "Music streaming services let listeners explore classic jazz albums from every decade easily.",
+      "Heavy evening video streaming slows down shared home wireless routers during peak hours."
+    ],
+    "explanation": "Uncountable digital media noun ('music streaming', 'live streaming', 'streaming platform'). Related verb: 'stream'.",
+    "ru": "потоковая передача, стриминг",
+    "review": false
+  },
+  {
+    "id": "strengthen_verb",
+    "word": "strengthen",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make something physically, emotionally, or legally stronger, or grow stronger.",
+    "examples": [
+      "Daily walking and light leg exercises help strengthen weak knees after minor sprains.",
+      "Shared neighborhood cleanups help strengthen warm friendship across different age groups.",
+      "Engineers added heavy steel beams to strengthen the century-old wooden railway bridge."
+    ],
+    "explanation": "Works with an object ('strengthen ties', 'strengthen muscles') or without one ('winds strengthened overnight'). Opposite: 'weaken'.",
+    "ru": "укреплять, усиливать, укрепляться",
+    "review": false
+  },
+  {
+    "id": "strictly_adverb",
+    "word": "strictly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a firm, exact way allowing no exceptions, or completely and literally.",
+    "examples": [
+      "Loud phone calls remain strictly forbidden inside every quiet hospital patient ward.",
+      "Follow medicine dosage instructions strictly rather than guessing afternoon spoonfuls.",
+      "Strictly speaking, tomatoes are botanical fruit even though cooks treat them like vegetables."
+    ],
+    "explanation": "Common pairings: 'strictly forbidden', 'strictly confidential', 'strictly speaking' (being completely accurate).",
+    "ru": "строго, точно, исключительно",
+    "review": false
+  },
+  {
+    "id": "striking_adjective",
+    "word": "striking",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Unusual, dramatic, and impressive enough to catch everyone's attention immediately.",
+    "examples": [
+      "The bright red lighthouse makes a striking contrast against dark stormy winter waves.",
+      "She noticed a striking similarity between the two old folk songs from different coasts.",
+      "Our city museum opened inside a striking glass cube overlooking the harbor."
+    ],
+    "explanation": "Positive/emphatic adjective ('striking resemblance', 'striking contrast', 'striking beauty'). Never confuses with 'hit' in this adjective sense.",
+    "ru": "поразительный, яркий, бросающийся в глаза",
+    "review": false
+  },
+  {
+    "id": "strip_noun",
+    "word": "strip",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long, narrow flat piece of paper, cloth, metal, or land.",
+    "examples": [
+      "Tape a narrow white paper strip along the spine of each notebook.",
+      "We planted bright yellow sunflowers down a sunny strip of grass beside fences.",
+      "Cut fresh lemon peel into one thin curly strip for warm evening tea."
+    ],
+    "explanation": "Countable noun ('a strip of land', 'a strip of cloth', 'comic strip'). Note double 'p' in verb forms ('stripped', 'stripping').",
+    "ru": "полоса, полоска, лента",
+    "review": false
+  },
+  {
+    "id": "strip_verb",
+    "word": "strip",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To remove clothes, paint, or an outer covering, or take away rights.",
+    "examples": [
+      "Use warm paint remover gently to strip flaking white paint off old shutters.",
+      "Athletes quickly strip off damp rain jackets right before their sprint race begins.",
+      "Sports officials can strip medals away from players caught breaking fair play rules."
+    ],
+    "explanation": "Used for taking off layers/clothes ('strip off'), removing old paint/bark, and taking away titles ('strip someone of a title'). Double 'p' in 'stripped'.",
+    "ru": "снимать, раздеваться, сдирать, лишать",
+    "review": false
+  },
+  {
+    "id": "strive_verb",
+    "word": "strive",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To try very hard over time to achieve a high or difficult standard.",
+    "examples": [
+      "Honest local bakers strive to use fresh farm butter and stone-ground flour daily.",
+      "Every thoughtful nurse continues to strive for calmer, kinder care on busy shifts.",
+      "Young athletes must strive patiently rather than expecting overnight Olympic medals."
+    ],
+    "explanation": "Formal verb usually followed by 'to do something' or 'for' ('strive for excellence'). Irregular past: 'strove', 'striven' (or regular 'strived').",
+    "ru": "стремиться, стараться, прилагать усилия",
+    "review": false
+  },
+  {
+    "id": "stroke_noun",
+    "word": "stroke",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A serious medical brain blockage, a smooth brush or swimming move, or luck.",
+    "examples": [
+      "Calling an ambulance quickly after sudden face weakness saves lives during a stroke.",
+      "Painters dipped wide brushes to sweep one smooth golden stroke across the canvas.",
+      "By a lucky stroke of fortune, the missed train waited three extra minutes."
+    ],
+    "explanation": "Countable noun with major medical ('suffer a stroke'), art/writing ('brush stroke'), swimming ('backstroke'), and luck ('stroke of luck') meanings.",
+    "ru": "инсульт, мазок, взмах, удар",
+    "review": false
+  },
+  {
+    "id": "structural_adjective",
+    "word": "structural",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with the basic physical frame of a building or deeper system organization.",
+    "examples": [
+      "Engineers inspected every steel beam carefully for structural cracks after the small earthquake.",
+      "High youth unemployment often reflects deeper structural problems inside regional job training.",
+      "Do not remove downstairs wooden pillars without checking structural house blueprints first."
+    ],
+    "explanation": "Used in engineering/architecture ('structural damage', 'structural engineer') and economics/policy ('structural reform').",
+    "ru": "структурный, строительный, конструкционный",
+    "review": false
+  },
+  {
+    "id": "stumble_verb",
+    "word": "stumble",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To trip and nearly fall while walking, hesitate while speaking, or find accidentally.",
+    "examples": [
+      "Watch loose tree roots along dark forest paths so you do not stumble.",
+      "Even confident news anchors sometimes stumble slightly over unfamiliar foreign town names.",
+      "We happened to stumble across a cozy used bookstore tucked behind main street."
+    ],
+    "explanation": "Intransitive verb ('stumble over a rock', 'stumble on/across' = find unexpectedly by chance).",
+    "ru": "спотыкаться, запинаться, случайно наткнуться",
+    "review": false
+  },
+  {
+    "id": "stun_verb",
+    "word": "stun",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To shock or amaze someone so deeply they cannot react or speak at first.",
+    "examples": [
+      "The amateur choir managed to stun seasoned judges with rich harmonies yesterday.",
+      "Sudden winter snowfall in late May seemed to stun everyone across the town.",
+      "Unexpectedly loud thunder can briefly stun small backyard birds sitting in oak trees."
+    ],
+    "explanation": "Transitive verb ('stun crowds', 'be stunned by news'). Double 'n' in 'stunned' and 'stunning'.",
+    "ru": "ошеломлять, потрясать, оглушать",
+    "review": false
+  },
+  {
+    "id": "stunning_adjective",
+    "word": "stunning",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely beautiful, impressive, or astonishingly surprising.",
+    "examples": [
+      "Hikers stopped at the cliff overlook to admire the stunning orange mountain sunset.",
+      "Our underdog youth soccer club pulled off a stunning championship upset on Sunday.",
+      "She looked truly stunning in her hand-embroidered navy linen dress at graduation."
+    ],
+    "explanation": "Strong positive adjective ('stunning view', 'stunning victory'). Never say 'very stunning'—use 'absolutely stunning'.",
+    "ru": "потрясающий, ошеломляющий, великолепный",
+    "review": false
+  },
+  {
+    "id": "submission_noun",
+    "word": "submission",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Handing in a document or entry formally, or accepting someone else's control.",
+    "examples": [
+      "Double-check spelling errors before clicking final essay submission on the college portal.",
+      "Every short story submission for our spring contest must arrive before April tenth.",
+      "Quiet winter rain forced angry garden weeds into brief muddy submission."
+    ],
+    "explanation": "Countable for handed-in entries/proposals ('deadline for submission') and uncountable for yielding/obeying authority ('in submission').",
+    "ru": "подача (документа), заявка, подчинение",
+    "review": false
+  },
+  {
+    "id": "subscribe_verb",
+    "word": "subscribe",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pay regularly for a service or publication, or follow an online channel.",
+    "examples": [
+      "Over two thousand readers subscribe to our free neighborhood garden newsletter each month.",
+      "Click the red bell icon if you want to subscribe to weekly lessons.",
+      "Few modern scientists subscribe to outdated theories lacking clear experimental proof."
+    ],
+    "explanation": "Always followed by 'to' ('subscribe to a magazine', 'subscribe to a view' = agree with an opinion).",
+    "ru": "подписываться, разделять (мнение)",
+    "review": false
+  },
+  {
+    "id": "subscriber_noun",
+    "word": "subscriber",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who pays for or signs up regularly for a service or channel.",
+    "examples": [
+      "Every paid newspaper subscriber receives early digital access before paper delivery arrives.",
+      "Our tiny cooking channel celebrated reaching its thousandth loyal subscriber yesterday afternoon.",
+      "Mobile carriers notify each phone subscriber promptly before monthly data limits run low."
+    ],
+    "explanation": "Countable noun ('paid subscriber', 'email subscriber').",
+    "ru": "подписчик, абонент",
+    "review": false
+  },
+  {
+    "id": "subscription_noun",
+    "word": "subscription",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A regular ongoing payment or signup to receive a magazine, app, or service.",
+    "examples": [
+      "Check your bank statement monthly to cancel any unused streaming app subscription.",
+      "My grandmother renewed her yearly gardening magazine subscription before winter began.",
+      "Our city museum offers an affordable family subscription covering unlimited visits all year."
+    ],
+    "explanation": "Countable or uncountable noun ('annual subscription', 'cancel a subscription', 'by subscription').",
+    "ru": "подписка, абонемент",
+    "review": false
+  },
+  {
+    "id": "subsequent_adjective",
+    "word": "subsequent",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening or coming immediately or later after something else.",
+    "examples": [
+      "The first storm flooded basements, and subsequent freezing nights turned streets into ice.",
+      "In subsequent chapters of the textbook, learners practice harder past tense verbs.",
+      "Early mistakes taught the baker lessons that made every subsequent loaf much lighter."
+    ],
+    "explanation": "Formal adjective usually placed directly before nouns ('subsequent events', 'subsequent years'). Opposite: 'previous' or 'prior'.",
+    "ru": "последующий, дальнейший",
+    "review": false
+  },
+  {
+    "id": "subsequently_adverb",
+    "word": "subsequently",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Afterward; at a later time following an earlier event.",
+    "examples": [
+      "The small village school closed in 1995 and was subsequently rebuilt as apartments.",
+      "She studied biology in Boston and subsequently earned her medical license in Toronto.",
+      "Rain canceled Tuesday's tennis match, which was subsequently rescheduled for sunny Saturday."
+    ],
+    "explanation": "Formal linking adverb common in biographies, news, and history ('and subsequently...').",
+    "ru": "впоследствии, затем, далее",
+    "review": false
+  },
+  {
+    "id": "subsidy_noun",
+    "word": "subsidy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money paid by a government to help lower prices or support vital industries.",
+    "examples": [
+      "A modest city subsidy keeps student metro passes affordable for college commuters.",
+      "Rural dairy farmers received an emergency drought subsidy to buy extra winter hay.",
+      "Clean energy rebates provide a helpful subsidy for families installing heat pumps."
+    ],
+    "explanation": "Countable economics/politics noun (plural 'subsidies'). Related verb: 'subsidize'.",
+    "ru": "субсидия, дотация",
+    "review": false
+  },
+  {
+    "id": "substantial_adjective",
+    "word": "substantial",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Large in amount, size, or importance, or solid and filling.",
+    "examples": [
+      "Insulating old attic roofs led to a substantial drop in winter heating bills.",
+      "Volunteers raised a substantial sum of money for new neighborhood park swings.",
+      "Eat a substantial warm breakfast before hiking six steep miles uphill."
+    ],
+    "explanation": "Formal positive adjective ('substantial progress', 'substantial amount', 'substantial meal').",
+    "ru": "существенный, значительный, солидный",
+    "review": false
+  },
+  {
+    "id": "substantially_adverb",
+    "word": "substantially",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "By a very large, noticeable, or important amount.",
+    "examples": [
+      "Solar battery costs have fallen substantially over the past ten sunny years.",
+      "Daily reading out loud improves spelling speed substantially within just two months.",
+      "This year's winter snowfall stayed substantially lower than normal mountain averages."
+    ],
+    "explanation": "Formal adverb common in reports and comparisons ('substantially higher', 'differ substantially').",
+    "ru": "существенно, значительно, заметно",
+    "review": false
+  },
+  {
+    "id": "substitute_noun",
+    "word": "substitute",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or thing used temporarily instead of the regular one.",
+    "examples": [
+      "Warm applesauce makes a healthy moisture substitute for butter in simple spice muffins.",
+      "Nothing works as a good substitute for eight solid hours of peaceful sleep.",
+      "A friendly substitute teacher led morning spelling practice while Mrs. Lin rested."
+    ],
+    "explanation": "Countable noun ('no substitute for', 'substitute teacher', 'sports substitute').",
+    "ru": "замена, заменитель, запасной игрок",
+    "review": false
+  },
+  {
+    "id": "substitute_verb",
+    "word": "substitute",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To use one person or thing instead of another.",
+    "examples": [
+      "In this cake recipe, you can substitute honey for white sugar without trouble.",
+      "The coach decided to substitute an injured defender just before halftime ended.",
+      "Local restaurants sometimes substitute cheaper fish when fresh salmon becomes too expensive."
+    ],
+    "explanation": "Watch the prepositions carefully: 'substitute A for B' means you use A instead of B, whereas 'replace B with A' has the reverse order.",
+    "ru": "заменять, подменять",
+    "review": false
+  },
+  {
+    "id": "substitution_noun",
+    "word": "substitution",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of replacing one player, ingredient, or item with another.",
+    "examples": [
+      "Our soccer coach made one smart second-half substitution that sparked two quick goals.",
+      "Please tell your waiter about nut allergies instead of requesting secret kitchen substitution.",
+      "Simple ingredient substitution lets vegan bakers enjoy fluffy homemade banana pancakes."
+    ],
+    "explanation": "Countable or uncountable noun common in team sports ('tactical substitution') and cooking/chemistry.",
+    "ru": "замена, подстановка",
+    "review": false
+  }
+]

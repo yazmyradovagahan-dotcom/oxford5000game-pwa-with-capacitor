@@ -1,0 +1,377 @@
+[
+  {
+    "id": "leak_noun",
+    "word": "leak",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small hole or crack letting liquid or gas escape, or secret info revealed.",
+    "examples": [
+      "Plumbers fixed a small water leak behind our dishwasher before flooring warped.",
+      "Smelling rotten eggs indoors can warn families about a dangerous gas leak immediately.",
+      "Investigators searched the ministry office after an embarrassing document leak hit headlines."
+    ],
+    "explanation": "Countable noun ('fix a leak', 'water leak', 'news leak'). Also 'spring a leak' means suddenly start leaking (especially boats).",
+    "ru": "утечка, течь, пробоина, слив информации",
+    "review": false
+  },
+  {
+    "id": "leap_verb",
+    "word": "leap",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To jump high or far suddenly, or rise sharply in number or move eagerly.",
+    "examples": [
+      "Watch the orange fox leap gracefully over our low stone garden wall.",
+      "Healthy salmon leap upstream against strong river currents every single autumn.",
+      "Every student seemed ready to leap at the chance for free science camp."
+    ],
+    "explanation": "Stronger and more sudden than 'jump'. Past tense: 'leaped' (US) or 'leapt' (UK/US). Idiom: 'leap at the chance'.",
+    "ru": "прыгать, перепрыгивать, резко подскакивать",
+    "review": false
+  },
+  {
+    "id": "leap_noun",
+    "word": "leap",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long or high sudden jump, or a huge rapid increase or bold change.",
+    "examples": [
+      "With one athletic leap, the dancer cleared the wooden chair effortlessly onstage.",
+      "Solar battery efficiency took a huge leap forward over the past five years.",
+      "Starting your own bakery feels like a frightening leap of faith at first."
+    ],
+    "explanation": "Countable noun ('giant leap', 'quantum leap', 'leap of faith'). Also used in 'leap year' (366-day year with February 29).",
+    "ru": "прыжок, скачок, прорыв",
+    "review": false
+  },
+  {
+    "id": "legacy_noun",
+    "word": "legacy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something valuable or lasting left behind after a person's life, event, or era.",
+    "examples": [
+      "Our beloved music teacher left a lasting legacy through hundreds of confident students.",
+      "Ancient stone aqueducts remain an impressive engineering legacy across dry Mediterranean hills.",
+      "Clean community parks will be the retiring mayor's proudest civic legacy."
+    ],
+    "explanation": "Countable noun (plural 'legacies'). Used for cultural/historical impact ('lasting legacy') and legal money left in a will. Also in IT ('legacy software' = outdated).",
+    "ru": "наследие, наследство",
+    "review": false
+  },
+  {
+    "id": "legend_noun",
+    "word": "legend",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A famous old traditional story from history, or an extraordinarily admired person.",
+    "examples": [
+      "Local legend says pirate treasure lies buried beneath those three tall coastal oaks.",
+      "Fans cheered wildly when the retired soccer legend walked onto the stadium grass.",
+      "Check the small map legend in the bottom corner to read trail symbols."
+    ],
+    "explanation": "Countable or uncountable noun ('ancient legend', 'local legend'). Also means an icon/hero ('living legend') and the key explaining map symbols.",
+    "ru": "легенда, предание, условные обозначения",
+    "review": false
+  },
+  {
+    "id": "legendary_adjective",
+    "word": "legendary",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely famous and widely admired, or told about in ancient traditional stories.",
+    "examples": [
+      "Grandmother's homemade cherry pies are legendary across our entire neighborhood every summer.",
+      "Visitors climbed rocky trails searching for the legendary knight's ruined hillside castle.",
+      "The legendary jazz pianist played one final quiet encore before leaving stage."
+    ],
+    "explanation": "Used for mythical tales ('legendary hero') and modern fame ('legendary generosity', 'legendary band').",
+    "ru": "легендарный, прославленный",
+    "review": false
+  },
+  {
+    "id": "legislation_noun",
+    "word": "legislation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A law or body of official laws created and passed by a parliament or congress.",
+    "examples": [
+      "Lawmakers introduced strict new legislation to protect personal medical data held online.",
+      "Clean air legislation forced older power plants to cut smoky coal pollution.",
+      "Consumer groups welcomed new legislation requiring clear food nutrition labels on packages."
+    ],
+    "explanation": "Uncountable noun! Never say 'a legislation' or 'legislations' (for single items, say 'a piece of legislation' or 'a law').",
+    "ru": "законодательство, законы",
+    "review": false
+  },
+  {
+    "id": "legislative_adjective",
+    "word": "legislative",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with making laws or the elected body that debates and passes them.",
+    "examples": [
+      "The legislative branch debates and votes on every national budget bill each spring.",
+      "Passing complex health reforms remains the governor's top legislative priority this autumn.",
+      "Students toured the historic legislative assembly hall during their city trip."
+    ],
+    "explanation": "Formal political adjective placed before nouns ('legislative body', 'legislative power', 'legislative session').",
+    "ru": "законодательный",
+    "review": false
+  },
+  {
+    "id": "legislature_noun",
+    "word": "legislature",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An elected official assembly with legal power to write, debate, and pass laws.",
+    "examples": [
+      "Our state legislature meets every January through May inside the domed capitol building.",
+      "Citizens petitioned the national legislature to expand free afternoon bus passes for students.",
+      "Both houses of the legislature approved emergency funds for coastal flood barriers."
+    ],
+    "explanation": "Countable noun common in politics and civics ('state legislature', 'bicameral legislature'). Note pronunciation: 'LEJ-uh-slay-cher'.",
+    "ru": "законодательный орган, парламент",
+    "review": false
+  },
+  {
+    "id": "legitimate_adjective",
+    "word": "legitimate",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Legal, fair, and allowed by rules, or reasonable and genuinely valid.",
+    "examples": [
+      "Parents raised legitimate safety concerns about speeding trucks near the school crosswalk.",
+      "Always verify that an online shop is a legitimate business before entering cards.",
+      "Workers have a legitimate right to safe break rooms and fair overtime pay."
+    ],
+    "explanation": "Used for legality ('legitimate owner') and reasonableness ('legitimate question', 'legitimate excuse'). Opposite: 'illegitimate'.",
+    "ru": "законный, обоснованный, правомерный",
+    "review": false
+  },
+  {
+    "id": "lengthy_adjective",
+    "word": "lengthy",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Continuing for a noticeably long time or covering many pages, often tiringly.",
+    "examples": [
+      "After a lengthy airport security delay, we barely reached our boarding gate.",
+      "The committee published a lengthy sixty-page safety report on aging rural bridges.",
+      "Buying a first home involves a lengthy mortgage approval process with many forms."
+    ],
+    "explanation": "Used for time ('lengthy delay', 'lengthy debate') and documents ('lengthy letter'), NOT physical size like ropes or rivers (use 'long').",
+    "ru": "длительный, продолжительный, пространный",
+    "review": false
+  },
+  {
+    "id": "lens_noun",
+    "word": "lens",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A curved piece of clear glass or plastic used in cameras, glasses, or eyes.",
+    "examples": [
+      "Wipe dust gently off your camera lens with soft cloth before shooting.",
+      "Wearing daily contact lenses, starting with one soft lens, feels easy after practice.",
+      "Biologists adjusted the microscope lens carefully to count tiny swimming pond cells."
+    ],
+    "explanation": "Countable noun (plural 'lenses'). Used in cameras ('zoom lens'), eyewear ('contact lens'), telescopes, and human eyes.",
+    "ru": "линза, объектив, хрусталик",
+    "review": false
+  },
+  {
+    "id": "lesbian_adjective",
+    "word": "lesbian",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Describing a woman who is romantically or sexually attracted to other women.",
+    "examples": [
+      "The independent film festival opened with a warm drama about a lesbian couple.",
+      "Our city library displays diverse books by lesbian and queer writers every June.",
+      "Local community centers host welcoming support groups for lesbian youth and families."
+    ],
+    "explanation": "Standard, neutral adjective used before nouns ('lesbian rights', 'lesbian author') or after linking verbs. Can also be used as a noun.",
+    "ru": "лесбийский",
+    "review": false
+  },
+  {
+    "id": "lesser_adjective",
+    "word": "lesser",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Smaller in size, value, importance, or seriousness compared with another thing.",
+    "examples": [
+      "Taking the rainy scenic road felt like the lesser evil compared with traffic.",
+      "Historians often overlook the lesser known sisters who helped run the printing shop.",
+      "Even a lesser degree of daily exercise still brings meaningful heart benefits."
+    ],
+    "explanation": "Formal comparative adjective placed only directly before a noun ('to a lesser extent', 'lesser known'). Never say 'lesser than'—use 'less than'.",
+    "ru": "меньший, менее значительный",
+    "review": false
+  },
+  {
+    "id": "lethal_adjective",
+    "word": "lethal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Dangerous enough to cause death immediately or very easily.",
+    "examples": [
+      "Carbon monoxide is an invisible, lethal gas, so install home alarms on floors.",
+      "Certain colorful tropical frogs carry a lethal poison inside their bright skin.",
+      "Icy highways combined with thick fog create a lethal mix for fast drivers."
+    ],
+    "explanation": "Formal synonym of 'deadly' ('lethal dose', 'lethal weapon'). Can also be used playfully in sports ('a lethal left-footed shot').",
+    "ru": "смертельный, летальный, губительный",
+    "review": false
+  },
+  {
+    "id": "levy_noun",
+    "word": "levy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official tax, fee, or charge collected by a government or authority.",
+    "examples": [
+      "A tiny five-cent plastic bag levy encouraged shoppers to bring canvas totes.",
+      "City voters approved a temporary property tax levy to rebuild three elementary schools.",
+      "Hotel guests pay a small nightly tourist levy supporting historic bridge upkeep."
+    ],
+    "explanation": "Formal countable noun (plural 'levies') common in economics and local government ('impose a levy on').",
+    "ru": "сбор, налог, пошлина",
+    "review": false
+  },
+  {
+    "id": "levy_verb",
+    "word": "levy",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially demand and collect a tax, fine, or fee by legal authority.",
+    "examples": [
+      "Municipal councils can levy small local fees to fund neighborhood park maintenance.",
+      "Airports sometimes levy extra charges on oversized wooden sports gear bags.",
+      "Regulators warned they would levy heavy fines against factories dumping dirty water."
+    ],
+    "explanation": "Formal transitive verb ('levy a tax on imports', 'levy a fine'). Always requires official or legal authority.",
+    "ru": "взимать, облагать налогом, налагать",
+    "review": false
+  },
+  {
+    "id": "liable_adjective",
+    "word": "liable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Legally responsible for paying or damages, or likely to suffer something.",
+    "examples": [
+      "Dog owners are legally liable for any damage their pets cause inside shops.",
+      "Old rusty garden tools are liable to snap if you pry heavy stones.",
+      "Careful car insurance protects drivers held liable after an accidental parking bump."
+    ],
+    "explanation": "Follow with 'for' for legal responsibility ('liable for damages') and 'to' + verb for likelihood ('liable to break', 'liable to happen').",
+    "ru": "ответственный по закону, подверженный, склонный",
+    "review": false
+  },
+  {
+    "id": "liberal_adjective",
+    "word": "liberal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Open to social reform and new ideas, generous in amounts, or broad in education.",
+    "examples": [
+      "Our neighborhood coffee shop has a liberal policy letting students stay all afternoon.",
+      "Sprinkle a liberal handful of fresh grated cheese over the hot baked pasta.",
+      "She earned a liberal arts degree studying history, literature, and modern languages."
+    ],
+    "explanation": "Has multiple nuances: politically progressive/reform-minded, generous ('liberal amount'), tolerant ('liberal rules'), and 'liberal arts' (broad university studies).",
+    "ru": "либеральный, свободный, щедрый, гуманитарный",
+    "review": false
+  },
+  {
+    "id": "liberal_noun",
+    "word": "liberal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who supports social equality, civil rights, and progressive political reform.",
+    "examples": [
+      "As a lifelong political liberal, she campaigned strongly for free public college.",
+      "Every moderate and liberal on the town council backed the new bike lane.",
+      "He describes himself as an economic conservative yet a social liberal on rights."
+    ],
+    "explanation": "Countable political noun. Note that in Europe and Australia, 'Liberal' parties can be market-focused center-right, while in the US 'liberal' usually means center-left.",
+    "ru": "либерал",
+    "review": false
+  },
+  {
+    "id": "liberty_noun",
+    "word": "liberty",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The legal freedom to live, speak, and act as you choose without unfair control.",
+    "examples": [
+      "Free speech and fair courts protect individual liberty across open democratic societies.",
+      "Tourists took a harbor ferry to admire the famous Statue of Liberty closely.",
+      "I took the liberty of ordering extra garlic bread before you arrived."
+    ],
+    "explanation": "Uncountable or countable noun (plural 'civil liberties'). Useful polite phrase: 'take the liberty of doing something' (do something without asking first).",
+    "ru": "свобода, вольность",
+    "review": false
+  },
+  {
+    "id": "lifelong_adjective",
+    "word": "lifelong",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Lasting or continuing throughout a person's entire life.",
+    "examples": [
+      "Two college roommates stayed lifelong friends even after moving to different continents.",
+      "Libraries encourage lifelong learning for curious adults well past retirement age.",
+      "Playing piano became a lifelong passion after her eighth birthday lesson."
+    ],
+    "explanation": "Always used directly before nouns ('lifelong dream', 'lifelong habit', 'lifelong resident'). Written as one solid word.",
+    "ru": "пожизненный, на всю жизнь",
+    "review": false
+  },
+  {
+    "id": "lifetime_noun",
+    "word": "lifetime",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The whole period of time that a person or thing lives or exists.",
+    "examples": [
+      "Seeing northern lights dance above snowy pines is a memory of a lifetime.",
+      "Within one human lifetime, computers shrank from giant rooms into thin pocket phones.",
+      "This sturdy cast-iron pan comes with a generous lifetime factory warranty."
+    ],
+    "explanation": "Countable singular noun ('once in a lifetime', 'in my lifetime', 'chance of a lifetime'). Written as one word.",
+    "ru": "вся жизнь, время жизни, пожизненный",
+    "review": false
+  },
+  {
+    "id": "lighting_noun",
+    "word": "lighting",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The arrangement, brightness, or equipment of lights inside a room, street, or stage.",
+    "examples": [
+      "Warm soft kitchen lighting makes evening family dinners feel much cozier.",
+      "City crews installed brighter LED street lighting along dark pedestrian park paths.",
+      "Stage designers adjusted blue theater lighting before the winter ballet began."
+    ],
+    "explanation": "Uncountable noun (never 'a lighting' or 'lightings'). Covers indoor lamps, streetlights, and photography/stage illumination.",
+    "ru": "освещение, подсветка",
+    "review": false
+  },
+  {
+    "id": "likelihood_noun",
+    "word": "likelihood",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The chance or degree of probability that something will happen.",
+    "examples": [
+      "Wearing a warm scarf reduces the likelihood of catching a chill outdoors.",
+      "In all likelihood, morning flights will depart smoothly once coastal fog lifts.",
+      "Weather models showed a high likelihood of heavy April thunderstorms this weekend."
+    ],
+    "explanation": "Formal uncountable or singular noun ('in all likelihood' = almost certainly; 'likelihood of').",
+    "ru": "вероятность, возможность",
+    "review": false
+  }
+]

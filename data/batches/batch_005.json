@@ -1,0 +1,377 @@
+[
+  {
+    "id": "angel_noun",
+    "word": "angel",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A spiritual messenger often pictured with wings, or a very kind and helpful person.",
+    "examples": [
+      "A small wooden angel sat proudly at the very top of the holiday tree.",
+      "Thank you for bringing soup while I was sick; you are an angel.",
+      "An angel investor gave the young founders enough money to build their prototype."
+    ],
+    "explanation": "Countable noun used in religion, informal praise ('you're an angel'), and startup finance ('angel investor').",
+    "ru": "ангел, добрейший человек",
+    "review": false
+  },
+  {
+    "id": "animation_noun",
+    "word": "animation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A film or digital technique that makes drawings or models appear to move.",
+    "examples": [
+      "It took three hundred artists two years to finish the computer animation film.",
+      "Smooth screen animation makes mobile weather apps feel much easier to use.",
+      "My younger sister wants to study character animation at an art college."
+    ],
+    "explanation": "Usually uncountable when talking about the film style or art form, and countable when referring to one animated clip.",
+    "ru": "анимация, мультипликация",
+    "review": false
+  },
+  {
+    "id": "annually_adverb",
+    "word": "annually",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Happening once every year, or calculated over a full twelve-month period.",
+    "examples": [
+      "The town holds an outdoor jazz festival annually on the first weekend of June.",
+      "Dentists recommend getting your teeth cleaned and checked at least once annually.",
+      "Company membership fees are billed annually rather than every single month."
+    ],
+    "explanation": "More formal than 'every year' or 'yearly'. Common in business, finance, and official schedules.",
+    "ru": "ежегодно, раз в год",
+    "review": false
+  },
+  {
+    "id": "anonymous_adjective",
+    "word": "anonymous",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Made or done by someone whose name is kept secret or remains unknown.",
+    "examples": [
+      "An anonymous donor paid for twenty new laptops at the local public library.",
+      "Police received an anonymous tip that led them straight to the stolen car.",
+      "Workers filled out an anonymous survey so they could share honest feedback safely."
+    ],
+    "explanation": "Used both before nouns ('anonymous letter') and after verbs ('remain anonymous'). Opposite of 'named' or 'identified'.",
+    "ru": "анонимный, безымянный, неизвестный",
+    "review": false
+  },
+  {
+    "id": "anticipate_verb",
+    "word": "anticipate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To expect that something will happen and often prepare for it in advance.",
+    "examples": [
+      "Airlines anticipate heavy holiday travel and have added extra morning flights this week.",
+      "Good chess players try to anticipate their opponent's next three moves carefully.",
+      "We did not anticipate such cold weather in April, so nobody brought coats."
+    ],
+    "explanation": "Slightly formal verb; can take a noun, a 'that' clause, or a '-ing' form ('anticipate arriving late'), never 'to do'.",
+    "ru": "ожидать, предвидеть, предвкушать",
+    "review": false
+  },
+  {
+    "id": "anxiety_noun",
+    "word": "anxiety",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A strong feeling of worry, nervousness, or fear about what might happen.",
+    "examples": [
+      "Many students feel some test anxiety right before a major university entrance exam.",
+      "Slow breathing and regular morning walks helped reduce her daily work anxiety.",
+      "Rising food prices caused deep anxiety among families living on fixed pensions."
+    ],
+    "explanation": "Usually uncountable ('feel anxiety', 'cause anxiety'), though 'anxieties' can mean specific worries. Often followed by 'about' or 'over'.",
+    "ru": "тревога, беспокойство, волнение",
+    "review": false
+  },
+  {
+    "id": "apology_noun",
+    "word": "apology",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Words or a letter saying that you are sorry for hurting someone or making a mistake.",
+    "examples": [
+      "The hotel manager offered a sincere apology after mixing up our room reservation.",
+      "He owed his neighbor a quick apology for playing loud music past midnight.",
+      "Customers received a polite email apology along with a full refund for shipping."
+    ],
+    "explanation": "Countable noun. Common collocations include 'owe someone an apology', 'offer an apology', 'accept an apology', and 'sincere apology'.",
+    "ru": "извинение, прощение",
+    "review": false
+  },
+  {
+    "id": "apparel_noun",
+    "word": "apparel",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Clothing, especially items sold in stores or designed for sports and business.",
+    "examples": [
+      "The second floor of the department store sells outdoor winter apparel and boots.",
+      "Our local team launched a new line of athletic apparel made from cotton.",
+      "Online sales of children's apparel grew steadily before the start of school."
+    ],
+    "explanation": "Formal and commercial uncountable noun used mostly in retail and business ('sports apparel', 'men's apparel'). Everyday speech uses 'clothes'.",
+    "ru": "одежда, наряд",
+    "review": false
+  },
+  {
+    "id": "appealing_adjective",
+    "word": "appealing",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Attractive, interesting, or pleasant in a way that makes you want it.",
+    "examples": [
+      "Working four days a week sounds very appealing to tired office commuters.",
+      "The bakery displays fresh fruit tarts in an appealing wooden window case.",
+      "Low monthly rent made the quiet studio apartment especially appealing to students."
+    ],
+    "explanation": "Can go before a noun or after 'be', 'look', and 'sound'. Opposite is 'unappealing'.",
+    "ru": "привлекательный, заманчивый, обаятельный",
+    "review": false
+  },
+  {
+    "id": "appetite_noun",
+    "word": "appetite",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The natural physical desire to eat food, or a strong desire for something else.",
+    "examples": [
+      "A long hike through crisp mountain air always gives me a huge appetite.",
+      "The sick puppy lost its appetite for two days before slowly feeling better.",
+      "Young readers showed a strong appetite for short science books with bright pictures."
+    ],
+    "explanation": "Can be countable ('a big appetite') or uncountable ('lose appetite'). Figuratively pairs with 'for' ('an appetite for risk').",
+    "ru": "аппетит, желание, стремление",
+    "review": false
+  },
+  {
+    "id": "applaud_verb",
+    "word": "applaud",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To clap your hands to show enjoyment or praise, or strongly approve an action.",
+    "examples": [
+      "The audience stood up to applaud loudly when the young violinist finished playing.",
+      "We should applaud local volunteers who clean the riverbanks every spring weekend.",
+      "Parents waited for the choir's final note before starting to applaud warmly."
+    ],
+    "explanation": "Works without an object ('everyone applauded') or with an object ('applaud the decision'). Often implies formal public praise.",
+    "ru": "аплодировать, рукоплескать, одобрять",
+    "review": false
+  },
+  {
+    "id": "applicable_adjective",
+    "word": "applicable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relevant and able to be used or enforced in a particular situation.",
+    "examples": [
+      "That student discount is only applicable to rail tickets bought before Friday.",
+      "Please check every applicable box on the medical form before signing below.",
+      "The old parking rule is no longer applicable now that the street changed."
+    ],
+    "explanation": "Formal adjective used in rules, forms, and law. Often followed by 'to' ('applicable to all staff'). Common abbreviation on forms: 'N/A' (not applicable).",
+    "ru": "применимый, подходящий, действующий",
+    "review": false
+  },
+  {
+    "id": "applicant_noun",
+    "word": "applicant",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who makes a formal written request for a job, course, or permit.",
+    "examples": [
+      "Every job applicant must send a short cover letter with their work history.",
+      "The scholarship committee interviewed each top applicant by video call on Monday.",
+      "No single applicant met all five language requirements listed in the job ad."
+    ],
+    "explanation": "Countable noun common in HR and admissions ('job applicant', 'successful applicant'). Often followed by 'for' ('applicant for the role').",
+    "ru": "кандидат, соискатель, заявитель",
+    "review": false
+  },
+  {
+    "id": "appoint_verb",
+    "word": "appoint",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially choose someone for an important job or position of responsibility.",
+    "examples": [
+      "The board will appoint a new hospital director before the end of October.",
+      "The city council decided to appoint an independent expert to review bridge safety.",
+      "Voters expect the president to appoint experienced judges to the highest court."
+    ],
+    "explanation": "Formal verb used for senior or official roles ('appoint someone as manager' or 'appoint someone to a committee'), not casual hiring.",
+    "ru": "назначать, утверждать на должность",
+    "review": false
+  },
+  {
+    "id": "appreciation_noun",
+    "word": "appreciation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A warm feeling of gratitude, or an understanding of something's true value or quality.",
+    "examples": [
+      "Students gave their retiring music teacher flowers to show their deep appreciation.",
+      "Living in another country gave me a greater appreciation for local food traditions.",
+      "Please accept this small gift in appreciation of all your hard work."
+    ],
+    "explanation": "Usually uncountable ('show appreciation', 'express appreciation'). Often followed by 'of' or 'for'.",
+    "ru": "признательность, благодарность, высокая оценка",
+    "review": false
+  },
+  {
+    "id": "architectural_adjective",
+    "word": "architectural",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Related to the design, planning, and style of buildings.",
+    "examples": [
+      "The old train station is famous for its grand arched architectural design.",
+      "Tourists joined a walking tour to admire the city's diverse architectural styles.",
+      "Students studied architectural drawings before building small wooden bridges in class."
+    ],
+    "explanation": "Used directly before nouns ('architectural plans', 'architectural heritage'). Related noun for the field is 'architecture'.",
+    "ru": "архитектурный",
+    "review": false
+  },
+  {
+    "id": "archive_noun",
+    "word": "archive",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A collection of old documents, photos, or digital records kept for reference.",
+    "examples": [
+      "Historians found century-old city maps hidden inside the basement newspaper archive.",
+      "You can search the university's online audio archive for rare folk interviews.",
+      "Our studio moves finished video projects into a cold storage archive every December."
+    ],
+    "explanation": "Countable noun, frequently used in the plural ('national archives') for official historical collections, or singular in computing.",
+    "ru": "архив",
+    "review": false
+  },
+  {
+    "id": "arena_noun",
+    "word": "arena",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large stadium or indoor building for sports and concerts, or an area of activity.",
+    "examples": [
+      "Twenty thousand hockey fans filled the downtown arena for Friday's playoff game.",
+      "Entering the international political arena requires strong speaking skills and patience.",
+      "Workers spent all night setting up stage lights inside the concert arena."
+    ],
+    "explanation": "Countable noun used both literally ('sports arena') and figuratively ('political arena', 'public arena').",
+    "ru": "арена, стадион, сфера деятельности",
+    "review": false
+  },
+  {
+    "id": "arm_verb",
+    "word": "arm",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To supply someone with weapons, or provide useful knowledge and tools for a task.",
+    "examples": [
+      "The museum plans to arm its night guards only with radios and flashlights.",
+      "Good financial classes arm young adults with skills to avoid heavy debt.",
+      "Reporters try to arm themselves with verified facts before asking tough questions."
+    ],
+    "explanation": "Often used in the passive ('armed with...') for both literal weapons and helpful tools or facts ('armed with data').",
+    "ru": "вооружать, оснащать, снабжать",
+    "review": false
+  },
+  {
+    "id": "array_noun",
+    "word": "array",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large, impressive group or wide variety of different things or people.",
+    "examples": [
+      "The Sunday market offered a colorful array of fresh spices, olives, and cheeses.",
+      "Visitors can choose from a broad array of free workshops at the museum.",
+      "Engineers installed a large solar panel array across the factory's flat roof."
+    ],
+    "explanation": "Almost always used in the pattern 'a wide/vast/impressive array of' plus a plural noun. Also a technical term in math and programming.",
+    "ru": "множество, широкий выбор, массив",
+    "review": false
+  },
+  {
+    "id": "arrow_noun",
+    "word": "arrow",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A thin pointed stick shot from a bow, or a line symbol showing direction.",
+    "examples": [
+      "Follow the bright green arrow painted on the wall toward the subway exit.",
+      "The archer aimed carefully and sent her wooden arrow straight into the center.",
+      "Press the right arrow key on your keyboard to view the next photo."
+    ],
+    "explanation": "Countable noun used for archery, road/map signs, and computer keyboard keys ('arrow keys').",
+    "ru": "стрела, стрелка",
+    "review": false
+  },
+  {
+    "id": "articulate_verb",
+    "word": "articulate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To express an idea, feeling, or plan clearly and effectively in words.",
+    "examples": [
+      "Strong leaders know how to articulate a clear vision that inspires their whole team.",
+      "Even nervous speakers can articulate complex thoughts better by using simple examples.",
+      "The report helped residents articulate their concerns about heavy truck traffic."
+    ],
+    "explanation": "Formal verb often paired with 'ideas', 'views', 'feelings', or 'concerns'. Note the pronunciation: the verb ends with '-ate' (like 'late'), while the adjective sounds like '-it'.",
+    "ru": "чётко формулировать, ясно выражать",
+    "review": false
+  },
+  {
+    "id": "artwork_noun",
+    "word": "artwork",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Paintings, drawings, sculptures, or digital images created by an artist.",
+    "examples": [
+      "Children's colorful artwork covers every hallway wall inside the elementary school.",
+      "The gallery wrapped each fragile piece of artwork carefully before shipping it abroad.",
+      "Our graphic designer finished the final album cover artwork just before noon."
+    ],
+    "explanation": "Usually uncountable ('create artwork', 'display artwork'), though 'artworks' is sometimes used when counting separate pieces.",
+    "ru": "произведение искусства, художественная работа, иллюстрация",
+    "review": false
+  },
+  {
+    "id": "ash_noun",
+    "word": "ash",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The soft gray powder that remains after something such as wood or paper burns.",
+    "examples": [
+      "Wait until the campfire ash cools completely before leaving the forest campsite.",
+      "Wind carried fine volcanic ash across nearby farms for several days after eruption.",
+      "She swept gray wood ash out of the stone fireplace on Sunday morning."
+    ],
+    "explanation": "Usually uncountable ('volcanic ash', 'cigarette ash'), though 'ashes' in the plural is used for human remains after cremation or ruins ('rise from the ashes').",
+    "ru": "пепел, зола",
+    "review": false
+  },
+  {
+    "id": "aspiration_noun",
+    "word": "aspiration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong hope or ambition to achieve something great or meaningful in life.",
+    "examples": [
+      "Her main career aspiration is to design affordable clinics in rural mountain villages.",
+      "Parents often want to support every healthy educational aspiration their children share.",
+      "Moving to the capital helped turn his childhood aspiration into a real business."
+    ],
+    "explanation": "Formal countable noun, often used in the plural ('career aspirations', 'political aspirations'). Pairs with verbs like 'have', 'fulfill', and 'achieve'.",
+    "ru": "стремление, чаяние, высокая цель",
+    "review": false
+  }
+]

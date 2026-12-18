@@ -1,0 +1,12 @@
+{
+  "appId": "com.agahan.oxford5000",
+  "appName": "Oxford 5000 Spelling",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK",
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}

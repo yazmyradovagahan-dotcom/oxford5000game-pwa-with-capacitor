@@ -1,0 +1,377 @@
+[
+  {
+    "id": "adolescent_noun",
+    "word": "adolescent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A young person who is developing from a child into an adult, typically a teenager.",
+    "examples": [
+      "Every adolescent needs enough sleep to concentrate well during early school classes.",
+      "The youth counselor helps an anxious adolescent talk openly about peer pressure.",
+      "Moving to a new town can feel especially hard for an adolescent."
+    ],
+    "explanation": "Formal countable noun for a teenager (roughly ages 12 to 18). Also used as an adjective ('adolescent behavior').",
+    "ru": "подросток",
+    "review": false
+  },
+  {
+    "id": "adoption_noun",
+    "word": "adoption",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The legal process of taking another family's child as your own, or starting to use a new idea or policy.",
+    "examples": [
+      "After years of paperwork, the couple finalized the international adoption in May.",
+      "Rapid adoption of solar panels has lowered electricity bills across sunny neighborhoods.",
+      "Several animal shelters encourage pet adoption instead of buying puppies from breeders."
+    ],
+    "explanation": "Used for children, pets, and also for accepting new methods, laws, or technology ('widespread adoption of smartphones').",
+    "ru": "усыновление, удочерение, принятие",
+    "review": false
+  },
+  {
+    "id": "adverse_adjective",
+    "word": "adverse",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Harmful, unfavorable, or making a situation more difficult.",
+    "examples": [
+      "Ferry boats stayed in the harbor because of adverse winter weather conditions.",
+      "Some patients experience adverse side effects when taking two strong medicines together.",
+      "High inflation had an adverse impact on small neighborhood bakeries this year."
+    ],
+    "explanation": "Formal adjective almost always placed before a noun. Common collocations include 'adverse effects', 'adverse weather', and 'adverse impact'. Do not confuse with 'averse'.",
+    "ru": "неблагоприятный, вредный, нежелательный",
+    "review": false
+  },
+  {
+    "id": "advocate_noun",
+    "word": "advocate",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who publicly supports or speaks in favor of a cause, policy, or group.",
+    "examples": [
+      "She has been a passionate advocate for public libraries since her college years.",
+      "As a patient advocate, he helps elderly visitors understand complex hospital forms.",
+      "Every cycling advocate at the meeting asked for wider bike lanes downtown."
+    ],
+    "explanation": "Usually paired with 'for' or 'of' ('an advocate of free education'). Pronounced with /-ət/ at the end, unlike the verb /-eɪt/.",
+    "ru": "сторонник, защитник, поборник",
+    "review": false
+  },
+  {
+    "id": "advocate_verb",
+    "word": "advocate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To publicly support, recommend, or argue in favor of an idea or plan.",
+    "examples": [
+      "Nutrition experts generally advocate eating fresh vegetables and whole grains every day.",
+      "Many urban planners advocate building faster train lines instead of wider highways.",
+      "Community leaders should advocate fair wages for seasonal farm workers in summer."
+    ],
+    "explanation": "Formal verb followed directly by a noun or '-ing' verb ('advocate doing something'). Notice the ending is pronounced /-eɪt/.",
+    "ru": "выступать за, поддерживать, отстаивать",
+    "review": false
+  },
+  {
+    "id": "aesthetic_adjective",
+    "word": "aesthetic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Related to beauty, art, and how pleasing something looks or feels.",
+    "examples": [
+      "The architect balanced practical office space with strong aesthetic appeal in the lobby.",
+      "Choosing wooden window frames was purely an aesthetic decision rather than a structural one.",
+      "Japanese gardens are famous for their calm, balanced, and simple aesthetic design."
+    ],
+    "explanation": "Formal adjective used in art, architecture, and design. Often collocates with 'appeal', 'value', 'design', and 'pleasure'.",
+    "ru": "эстетический, эстетичный",
+    "review": false
+  },
+  {
+    "id": "affection_noun",
+    "word": "affection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A gentle feeling of fondness, warmth, and caring toward someone or something.",
+    "examples": [
+      "The old golden retriever showed quiet affection by resting his head near us.",
+      "Grandma always spoke with deep affection about her childhood summers by the lake.",
+      "Small handwritten notes are an easy way to show affection to family members."
+    ],
+    "explanation": "Usually uncountable ('feel affection for someone', 'show affection'). Milder and warmer than passionate romantic love.",
+    "ru": "привязанность, нежность, любовь",
+    "review": false
+  },
+  {
+    "id": "affordable_adjective",
+    "word": "affordable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Inexpensive enough that ordinary people have enough money to buy or pay for it.",
+    "examples": [
+      "The city needs more affordable apartments near subway stations for young families.",
+      "This cozy corner cafe serves healthy, affordable lunches every weekday until three.",
+      "Solar batteries have become much more affordable over the past ten years."
+    ],
+    "explanation": "Very common positive adjective. Frequent collocations include 'affordable housing', 'affordable price', and 'affordable healthcare'.",
+    "ru": "доступный по цене, недорогой",
+    "review": false
+  },
+  {
+    "id": "aftermath_noun",
+    "word": "aftermath",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The period and situation that follow a major, usually unpleasant event such as a storm or war.",
+    "examples": [
+      "Volunteers delivered clean water to coastal villages in the aftermath of the hurricane.",
+      "Dealing with the financial aftermath of a sudden job loss takes careful planning.",
+      "Engineers inspected every bridge carefully in the immediate aftermath of the earthquake."
+    ],
+    "explanation": "Almost always singular with 'the' and used in the phrase 'in the aftermath of'. Usually refers to disasters, crises, or big conflicts.",
+    "ru": "последствия, период после",
+    "review": false
+  },
+  {
+    "id": "aged_adjective",
+    "word": "aged",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having a specified age, or having lived for a very long time.",
+    "examples": [
+      "The summer swimming camp welcomes local children aged between six and twelve.",
+      "An aged maple tree stood quietly beside the stone wall of the church.",
+      "The chef served aged cheddar cheese with crisp green apples and walnuts."
+    ],
+    "explanation": "When meaning 'of age X', it comes right after a noun ('a boy aged ten') and is pronounced as one syllable /eɪdʒd/. When meaning 'very old' before a noun, it is often pronounced with two syllables /ˈeɪdʒɪd/.",
+    "ru": "в возрасте, пожилой, выдержанный",
+    "review": false
+  },
+  {
+    "id": "aggression_noun",
+    "word": "aggression",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Angry, hostile behavior or feelings that make someone ready to attack or argue.",
+    "examples": [
+      "Proper dog training helps prevent sudden aggression toward strangers on crowded sidewalks.",
+      "The referee warned both hockey teams that physical aggression would mean immediate penalties.",
+      "Loud music and long waits in traffic can increase driver aggression during rush hour."
+    ],
+    "explanation": "Uncountable noun used in psychology, animal behavior, sports, and politics ('military aggression'). Related adjective: 'aggressive'.",
+    "ru": "агрессия, враждебность",
+    "review": false
+  },
+  {
+    "id": "agricultural_adjective",
+    "word": "agricultural",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Related to farming, growing crops, and raising animals for food.",
+    "examples": [
+      "Heavy spring floods damaged thousands of acres of rich agricultural land nearby.",
+      "The annual agricultural fair features prize cattle, tractors, and homemade fruit pies.",
+      "New irrigation pipes help dry agricultural regions save huge amounts of water."
+    ],
+    "explanation": "Used only before nouns ('agricultural workers', 'agricultural products'). Synonym of 'farming' in formal writing.",
+    "ru": "сельскохозяйственный",
+    "review": false
+  },
+  {
+    "id": "agriculture_noun",
+    "word": "agriculture",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The practice and science of farming, cultivating soil, and raising livestock.",
+    "examples": [
+      "Most families in this fertile valley still depend on agriculture for their income.",
+      "Modern agriculture relies on weather forecasts, soil sensors, and efficient harvesting machines.",
+      "She studied sustainable agriculture at university to help protect rural water supplies."
+    ],
+    "explanation": "Uncountable noun referring to farming as an industry or field of study. Do not use 'an' before it.",
+    "ru": "сельское хозяйство, земледелие",
+    "review": false
+  },
+  {
+    "id": "aide_noun",
+    "word": "aide",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official assistant who helps a senior politician, military officer, or important leader.",
+    "examples": [
+      "A senior press aide handed the mayor his notes before the television interview.",
+      "The senator asked her trusted aide to reschedule three morning committee meetings.",
+      "Hospital nurses work closely with each medical aide on the night shift."
+    ],
+    "explanation": "Countable noun common in news writing for political or diplomatic assistants ('top aide', 'presidential aide'). Notice the final 'e', distinguishing it from 'aid'.",
+    "ru": "помощник, референт, адъютант",
+    "review": false
+  },
+  {
+    "id": "alert_verb",
+    "word": "alert",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To warn someone about a danger, problem, or important event so they can act.",
+    "examples": [
+      "Smoke detectors will alert sleeping families immediately if a kitchen fire starts.",
+      "Please alert the front desk staff if you notice any broken hallway lights.",
+      "Coast guard radios quickly alert nearby fishing boats before severe storms arrive."
+    ],
+    "explanation": "Pattern: 'alert someone to something' or 'alert someone that...'. More formal and urgent than 'tell' or 'warn'.",
+    "ru": "предупреждать, оповещать, поднимать по тревоге",
+    "review": false
+  },
+  {
+    "id": "alert_noun",
+    "word": "alert",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official warning about possible danger, or a state of careful readiness.",
+    "examples": [
+      "A bright red weather alert appeared on every phone screen before noon.",
+      "Airport security staff remained on high alert throughout the busy holiday weekend.",
+      "My banking app sends an instant alert whenever my card is charged abroad."
+    ],
+    "explanation": "Countable for a warning message ('send an alert'), or uncountable in the fixed phrase 'on high alert' / 'on the alert'.",
+    "ru": "тревога, предупреждение, оповещение",
+    "review": false
+  },
+  {
+    "id": "alert_adjective",
+    "word": "alert",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Paying full attention and able to notice and react quickly to what is happening.",
+    "examples": [
+      "Drinking cold water helped the night-shift driver stay alert on the highway.",
+      "Parents must remain alert to sudden changes in a young child's fever.",
+      "With bright eyes and raised ears, the sheepdog looked completely alert."
+    ],
+    "explanation": "Often used after 'be', 'stay', or 'remain'. Pattern: 'alert to something' when watching out for a danger or sign.",
+    "ru": "бдительный, внимательный, настороже",
+    "review": false
+  },
+  {
+    "id": "alien_noun",
+    "word": "alien",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A creature from another planet, or in legal terms a foreign resident without citizenship.",
+    "examples": [
+      "The classic science fiction film tells the story of a friendly lost alien.",
+      "My little brother drew a green alien with four arms on his notebook.",
+      "Under older immigration rules, a resident alien had to renew paperwork annually."
+    ],
+    "explanation": "Most common in everyday English for extraterrestrial beings in stories and films. In formal legal language, it means a non-citizen.",
+    "ru": "инопланетянин, пришелец, иностранец",
+    "review": false
+  },
+  {
+    "id": "alien_adjective",
+    "word": "alien",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very strange, unfamiliar, or belonging to another culture or world.",
+    "examples": [
+      "Cheating on an exam was completely alien to his honest nature.",
+      "Astronauts walked across a rocky, alien landscape in the new space documentary.",
+      "Living alone in a huge silent apartment felt like an alien experience."
+    ],
+    "explanation": "Used in two main ways: 'strange/unfamiliar' (often with 'to': 'alien to someone') and 'from outer space'.",
+    "ru": "чужой, чуждый, инопланетный",
+    "review": false
+  },
+  {
+    "id": "algorithm_noun",
+    "word": "algorithm",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A clear set of step-by-step rules that a computer follows to solve a problem or task.",
+    "examples": [
+      "The music app uses a smart algorithm to recommend songs based on your taste.",
+      "Computer science students wrote a fast sorting algorithm during their morning lab.",
+      "A change in the search algorithm suddenly reduced traffic to small independent blogs."
+    ],
+    "explanation": "Countable noun widely used in computing, math, and social media discussions. Collocates with 'search algorithm' and 'recommendation algorithm'.",
+    "ru": "алгоритм",
+    "review": false
+  },
+  {
+    "id": "align_verb",
+    "word": "align",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To place things in a straight line, or to bring plans or beliefs into agreement.",
+    "examples": [
+      "Use a metal ruler to align the picture frames evenly along the wall.",
+      "Our marketing team met on Monday to align their goals with sales.",
+      "The mechanic had to align the front wheels after hitting a deep pothole."
+    ],
+    "explanation": "Used literally for straight positioning and figuratively for matching goals or opinions ('align with someone'). Note the silent 'g'.",
+    "ru": "выравнивать, согласовывать",
+    "review": false
+  },
+  {
+    "id": "alignment_noun",
+    "word": "alignment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of being arranged in a straight line, or agreement between groups or ideas.",
+    "examples": [
+      "Regular wheel alignment keeps car tires wearing evenly and saves fuel.",
+      "Good alignment between school lessons and real job skills helps young graduates.",
+      "After the repairs, all four wooden cabinet doors are finally in alignment."
+    ],
+    "explanation": "Usually uncountable ('in alignment', 'out of alignment'). Common in mechanics, design layout, and business strategy.",
+    "ru": "выравнивание, согласованность, сход-развал",
+    "review": false
+  },
+  {
+    "id": "alike_adverb",
+    "word": "alike",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In the same or a very similar way; equally.",
+    "examples": [
+      "The sunny seaside town attracts young surfers and retired couples alike.",
+      "Even though they are cousins, the two boys dress and talk remarkably alike.",
+      "Fair rules should treat wealthy business owners and ordinary workers alike."
+    ],
+    "explanation": "Often placed after two nouns joined by 'and' to mean 'both equally' ('children and adults alike'), or after verbs like 'look', 'act', and 'think'.",
+    "ru": "одинаково, в равной мере, похоже",
+    "review": false
+  },
+  {
+    "id": "alike_adjective",
+    "word": "alike",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very similar to each other in appearance, character, or style.",
+    "examples": [
+      "My twin sisters look so alike that teachers still mix up their names.",
+      "No two snowflakes are completely alike when viewed under a strong microscope.",
+      "Even best friends are rarely alike in every taste and daily habit."
+    ],
+    "explanation": "Used only after linking verbs such as 'be', 'look', or 'seem' ('they look alike'), never directly before a noun (use 'similar' before a noun).",
+    "ru": "похожий, одинаковый",
+    "review": false
+  },
+  {
+    "id": "allegation_noun",
+    "word": "allegation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A serious public claim that someone did something illegal or wrong, made without proof yet.",
+    "examples": [
+      "The company launched an internal inquiry after a serious allegation of bribery surfaced.",
+      "News reporters cannot publish an allegation without checking basic facts first.",
+      "He strongly denied every allegation made against him during the television debate."
+    ],
+    "explanation": "Countable noun common in journalism and law. Frequently used in the plural ('face allegations of fraud') and paired with 'against' or 'of'.",
+    "ru": "утверждение, голословное обвинение, заявление",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "niche_noun",
+    "word": "niche",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A specialized small market or role suited to one type, or a wall recess.",
+    "examples": [
+      "That tiny bakery found a profitable niche making gluten-free wedding cakes downtown.",
+      "Wait until you discover your own creative niche rather than copying popular trends.",
+      "A small stone statue sat quietly inside an arched niche above the doorway."
+    ],
+    "explanation": "Countable noun ('find your niche', 'market niche'). Often pronounced 'neesh' (common in US/UK) or 'nitch'. Also used before nouns ('niche market').",
+    "ru": "ниша, своя область, углубление",
+    "review": false
+  },
+  {
+    "id": "nickel_noun",
+    "word": "nickel",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A US/Canadian five-cent coin, or a hard silver-white metal.",
+    "examples": [
+      "She dropped a shiny silver nickel into the wooden charity box near checkout.",
+      "Modern coins and stainless steel forks often contain small amounts of strong nickel.",
+      "Two quarters and one nickel will pay for thirty minutes at that meter."
+    ],
+    "explanation": "Countable for the five-cent coin ('two nickels') and uncountable for the chemical metal element (symbol Ni).",
+    "ru": "никель, монета в 5 центов",
+    "review": false
+  },
+  {
+    "id": "nod_verb",
+    "word": "nod",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move your head down and up briefly to say yes, greet, or doze.",
+    "examples": [
+      "Students began to nod thoughtfully as the math teacher explained the final step.",
+      "Always nod politely or wave when meeting neighbors along quiet morning walks.",
+      "Warm rooms after heavy lunches can make tired readers nod off during lectures."
+    ],
+    "explanation": "Intransitive verb ('nod in agreement'). Double 'd' in 'nodded' and 'nodding'. Phrasal verb 'nod off' means fall asleep briefly while sitting.",
+    "ru": "кивать, клевать носом",
+    "review": false
+  },
+  {
+    "id": "nominate_verb",
+    "word": "nominate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially suggest someone for an award, political election, or special job.",
+    "examples": [
+      "Grateful students can nominate their favorite math coach for this year's teaching prize.",
+      "Party delegates gathered in August to nominate their official candidate for city mayor.",
+      "Let us nominate Maria to take clear meeting notes during today's workshop."
+    ],
+    "explanation": "Formal transitive verb ('nominate someone for an award', 'nominate someone as leader').",
+    "ru": "выдвигать, номинировать, назначать",
+    "review": false
+  },
+  {
+    "id": "nomination_noun",
+    "word": "nomination",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The official act of proposing someone's name for an award, office, or role.",
+    "examples": [
+      "Winning an Oscar nomination brought the tiny animated short film worldwide viewer attention.",
+      "Submit every volunteer award nomination form before Friday afternoon at four o'clock.",
+      "She accepted the board chair nomination warmly after twenty years serving local schools."
+    ],
+    "explanation": "Countable or uncountable noun ('receive a nomination', 'accept a nomination').",
+    "ru": "выдвижение, номинация",
+    "review": false
+  },
+  {
+    "id": "nominee_noun",
+    "word": "nominee",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person officially chosen or suggested as a candidate for an election or prize.",
+    "examples": [
+      "Every award nominee smiled nervously while presenters opened the gold winner envelope.",
+      "The party's presidential nominee promised better rural rail routes during her speech.",
+      "Each student nominee gave a short three-minute talk before school voting began."
+    ],
+    "explanation": "Countable noun ('Oscar nominee', 'court nominee'). Note the '-ee' suffix means the person who receives the nomination.",
+    "ru": "номинант, кандидат, выдвиженец",
+    "review": false
+  },
+  {
+    "id": "nonetheless_adverb",
+    "word": "nonetheless",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In spite of what was just mentioned; however or nevertheless.",
+    "examples": [
+      "The mountain hike was tiring and steep; nonetheless, the summit view rewarded everyone.",
+      "Winter tickets cost slightly more, yet the quiet snowy train remains lovely nonetheless.",
+      "We missed our early connection; nonetheless, we reached the wedding before dinner started."
+    ],
+    "explanation": "Formal linking adverb synonymous with 'nevertheless', placed at the start, middle, or end of a contrasting sentence.",
+    "ru": "тем не менее, всё же, однако",
+    "review": false
+  },
+  {
+    "id": "nonprofit_adjective",
+    "word": "nonprofit",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Operating to help people or a cause rather than earn private financial profit.",
+    "examples": [
+      "A local nonprofit clinic offers free dental checkups for uninsured neighborhood seniors.",
+      "Volunteers run our nonprofit community radio station without airing commercial advertisements.",
+      "She left corporate marketing to manage fundraising at a nonprofit wildlife rescue center."
+    ],
+    "explanation": "Used before nouns ('nonprofit organization', 'nonprofit charity'). Can also be used as a noun ('a local nonprofit').",
+    "ru": "некоммерческий, благотворительный",
+    "review": false
+  },
+  {
+    "id": "nonsense_noun",
+    "word": "nonsense",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Ideas, statements, or behavior that are silly, untrue, or have no real meaning.",
+    "examples": [
+      "The witness told the court that the rumor was complete nonsense from start to finish.",
+      "Do not listen to that nonsense about bad luck from breaking a mirror.",
+      "The manager refused to put up with any nonsense during the important meeting."
+    ],
+    "explanation": "Uncountable noun, so never say 'a nonsense' or 'nonsenses'. Common collocations include 'complete nonsense', 'talk nonsense', and 'make nonsense of'.",
+    "ru": "ерунда, чушь, бессмыслица",
+    "review": false
+  },
+  {
+    "id": "noon_noun",
+    "word": "noon",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Twelve o'clock in the middle of the day; midday.",
+    "examples": [
+      "Remember to check out of your hotel room before noon on Sunday morning.",
+      "The bright summer sun sits nearly straight overhead around noon in July.",
+      "Our bakery stops serving warm breakfast pastries sharply at noon every day."
+    ],
+    "explanation": "Uncountable time noun used without 'the' ('at noon', 'before noon', 'by noon'). Avoid confusing 12:00 noon (midday) with 12:00 midnight.",
+    "ru": "полдень",
+    "review": false
+  },
+  {
+    "id": "norm_noun",
+    "word": "norm",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A typical pattern, standard, or expected rule of behavior within a group or society.",
+    "examples": [
+      "Video job interviews have quickly become the everyday norm across many tech firms.",
+      "Removing shoes inside front doorways is a polite social norm in many homes.",
+      "Rainfall this April fell well above the usual thirty-year seasonal norm."
+    ],
+    "explanation": "Countable noun ('the norm', 'social norms', 'break from the norm'). Very common in sociology and workplace culture.",
+    "ru": "норма, правило, стандарт",
+    "review": false
+  },
+  {
+    "id": "notable_adjective",
+    "word": "notable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Important, impressive, or unusual enough to deserve special attention and mention.",
+    "examples": [
+      "Solar energy saw a notable drop in installation costs over the past five years.",
+      "Several notable children's authors will sign books at Saturday's city library fair.",
+      "The museum features a notable collection of nineteenth-century handmade wooden sailing models."
+    ],
+    "explanation": "Formal adjective ('notable exception', 'notable achievement'). Often paired with 'for' ('notable for its quiet gardens').",
+    "ru": "заметный, примечательный, выдающийся",
+    "review": false
+  },
+  {
+    "id": "notably_adverb",
+    "word": "notably",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Especially, remarkably, or in a clear way that stands out from others.",
+    "examples": [
+      "Winter air felt notably cleaner after electric buses replaced smoky old diesel coaches.",
+      "Several European cities, most notably Amsterdam and Copenhagen, prioritize safe bicycle streets.",
+      "Her latest violin recording sounds notably warmer and richer than earlier studio tracks."
+    ],
+    "explanation": "Formal adverb used both before adjectives ('notably absent', 'notably warmer') and to introduce a top example ('most notably').",
+    "ru": "особенно, заметно, в частности",
+    "review": false
+  },
+  {
+    "id": "notebook_noun",
+    "word": "notebook",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small book of blank or lined paper for writing notes, or a compact laptop.",
+    "examples": [
+      "Carry a tiny pocket notebook to jot down interesting new English words daily.",
+      "Our biology teacher checked every student's neat lab notebook before Friday's quiz.",
+      "She packed a lightweight notebook computer inside her backpack for the train ride."
+    ],
+    "explanation": "Countable noun ('spiral notebook', 'notebook computer'). Written as one solid word.",
+    "ru": "тетрадь, блокнот, ноутбук",
+    "review": false
+  },
+  {
+    "id": "notification_noun",
+    "word": "notification",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official written notice, or a brief alert popping up on your phone screen.",
+    "examples": [
+      "Turn off noisy chat notification alerts while studying for tough final spelling tests.",
+      "Tenants must give thirty days' written notification before moving out of apartments.",
+      "I received an instant text notification when our parcel arrived beside the porch."
+    ],
+    "explanation": "Countable or uncountable noun ('push notification', 'advance notification'). Very common in smartphones and formal rental/legal notices.",
+    "ru": "уведомление, оповещение, извещение",
+    "review": false
+  },
+  {
+    "id": "notify_verb",
+    "word": "notify",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To tell or inform someone officially about an event, change, or decision.",
+    "examples": [
+      "Please notify the front office immediately if your home mailing address changes.",
+      "Airlines try to notify passengers by text as soon as gate numbers move.",
+      "Schools must notify parents promptly whenever winter snowstorms force early afternoon closing."
+    ],
+    "explanation": "Formal transitive verb ('notify someone of/about something'). More official than 'tell' or 'let someone know'.",
+    "ru": "уведомлять, извещать, сообщать",
+    "review": false
+  },
+  {
+    "id": "notorious_adjective",
+    "word": "notorious",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Well known and widely talked about specifically for something bad, dangerous, or annoying.",
+    "examples": [
+      "That narrow mountain pass is notorious for sudden thick fog during late autumn.",
+      "Detectives finally caught the notorious art thief hiding inside a quiet coastal hotel.",
+      "Old downtown traffic circles were notorious for confusing tourists until signs improved."
+    ],
+    "explanation": "Always negative! Never use 'notorious' for positive fame (use 'famous' or 'renowned'). Follow with 'for' ('notorious for delays').",
+    "ru": "печально известный, пресловутый",
+    "review": false
+  },
+  {
+    "id": "novel_adjective",
+    "word": "novel",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "New, fresh, and cleverly unusual in a way not seen before.",
+    "examples": [
+      "Students proposed a novel rainwater garden to keep playground puddles from forming.",
+      "Using roasted chickpeas in chocolate cookies turned out to be a novel treat.",
+      "Scientists tested a novel cooling paint that lowers summer indoor roof temperatures."
+    ],
+    "explanation": "Formal positive adjective ('novel approach', 'novel idea'). Unrelated in meaning to the noun 'novel' (a long fiction book).",
+    "ru": "новый, оригинальный, необычный",
+    "review": false
+  },
+  {
+    "id": "novelist_noun",
+    "word": "novelist",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An author whose profession or passion is writing long fictional books.",
+    "examples": [
+      "The bestselling mystery novelist answered reader questions for an hour at the bookstore.",
+      "Every careful novelist revises early drafts dozens of times before printing begins.",
+      "A young Canadian novelist won the national literature prize for her coastal story."
+    ],
+    "explanation": "Countable noun specifically for writers of novels (unlike 'poet' or 'playwright').",
+    "ru": "романист, писатель-прозаик",
+    "review": false
+  },
+  {
+    "id": "nowadays_adverb",
+    "word": "nowadays",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "At the present time, especially when contrasting modern life with earlier decades.",
+    "examples": [
+      "Most travelers buy train tickets online nowadays instead of waiting at station counters.",
+      "Children spend far less time playing freely outdoors nowadays than thirty years ago.",
+      "Nowadays, even small mountain cafes accept quick contactless phone payments at tables."
+    ],
+    "explanation": "Common conversational and essay adverb, always spelled with a final '-s' ('nowadays'). Never say 'in nowadays'.",
+    "ru": "в наши дни, сейчас, нынче",
+    "review": false
+  },
+  {
+    "id": "nursery_noun",
+    "word": "nursery",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sunny room for a baby, a preschool daycare, or a plant-growing shop.",
+    "examples": [
+      "Parents painted soft yellow stars across the quiet baby nursery before spring arrived.",
+      "We bought three young apple trees from a family plant nursery outside town.",
+      "Many working families rely on a trusted neighborhood nursery for toddler care."
+    ],
+    "explanation": "Countable noun (plural 'nurseries') with three everyday meanings: a baby's bedroom, a toddler daycare ('nursery school'), and a garden center growing young plants.",
+    "ru": "детская комната, ясли, питомник растений",
+    "review": false
+  },
+  {
+    "id": "nursing_adjective",
+    "word": "nursing",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with caring for sick or elderly people, or feeding a baby milk.",
+    "examples": [
+      "My sister passed her nursing exams and started working at the city hospital.",
+      "Our family visits grandmother every Sunday afternoon at her sunny neighborhood nursing home.",
+      "Mothers appreciate quiet private nursing rooms inside busy international airport terminals."
+    ],
+    "explanation": "Used before nouns ('nursing staff', 'nursing school', 'nursing home' = care facility for seniors).",
+    "ru": "сестринский, медицинский, по уходу",
+    "review": false
+  },
+  {
+    "id": "nutrition_noun",
+    "word": "nutrition",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The food substances your body needs to grow and stay healthy, or their study.",
+    "examples": [
+      "School lunches improved noticeably after a trained nutrition expert updated weekly menus.",
+      "Good early nutrition helps young children grow strong bones and focus in class.",
+      "Check the printed nutrition label on cereal boxes to compare hidden added sugar."
+    ],
+    "explanation": "Uncountable noun ('good nutrition', 'nutrition facts'). Related adjective: 'nutritious' (healthy and nourishing).",
+    "ru": "питание, пищевая ценность",
+    "review": false
+  },
+  {
+    "id": "obesity_noun",
+    "word": "obesity",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A medical condition involving excessive body fat that can harm long-term health.",
+    "examples": [
+      "Walkable sidewalks and fresh school meals help communities prevent rising childhood obesity.",
+      "Doctors warn that severe obesity increases risks for heart trouble and joint pain.",
+      "Public health clinics offer gentle dietary coaching to address adult obesity safely."
+    ],
+    "explanation": "Uncountable medical noun. Adjective is 'obese' (formal medical term; avoid using it casually as an insult).",
+    "ru": "ожирение",
+    "review": false
+  },
+  {
+    "id": "objection_noun",
+    "word": "objection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A reason or statement saying you oppose, dislike, or disagree with something.",
+    "examples": [
+      "If nobody has any objection, let us move Friday's team meeting to noon.",
+      "Neighbors raised a strong objection against building a loud warehouse beside the park.",
+      "During the courtroom trial, the defense lawyer shouted a quick legal objection."
+    ],
+    "explanation": "Countable or uncountable noun ('have no objection to', 'raise an objection'). Note preposition: 'objection to' + noun/'-ing'.",
+    "ru": "возражение, несогласие, протест",
+    "review": false
+  }
+]

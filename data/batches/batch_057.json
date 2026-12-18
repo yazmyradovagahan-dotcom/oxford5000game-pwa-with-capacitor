@@ -1,0 +1,377 @@
+[
+  {
+    "id": "pathway_noun",
+    "word": "pathway",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A narrow track for walking, or a series of steps leading to a result.",
+    "examples": [
+      "A stone pathway winds through the botanical garden toward the old glass greenhouse.",
+      "This university program offers a clear pathway to a career in medical research.",
+      "Dry autumn leaves covered the narrow wooden pathway beside the quiet mountain lake."
+    ],
+    "explanation": "Used both literally for a small path and figuratively for a route to a goal or a biological process ('metabolic pathway').",
+    "ru": "тропинка, дорожка, путь",
+    "review": false
+  },
+  {
+    "id": "patience_noun",
+    "word": "patience",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The ability to stay calm and wait without getting angry or upset.",
+    "examples": [
+      "Teaching young children to tie their shoes takes a great deal of patience.",
+      "I am starting to lose my patience with this slow internet connection.",
+      "Thank you for your patience while our staff fixes the broken ticket machine."
+    ],
+    "explanation": "Uncountable noun, never used with 'a'. Common collocations include 'have patience', 'lose patience with', and 'run out of patience'.",
+    "ru": "терпение",
+    "review": false
+  },
+  {
+    "id": "patrol_noun",
+    "word": "patrol",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A group of guards, police, or soldiers who watch an area for safety.",
+    "examples": [
+      "A night security patrol checks every locked gate around the factory twice hourly.",
+      "The border patrol stopped three trucks near the bridge for a routine inspection.",
+      "Lifeguards go out on regular patrol along the crowded beach during summer afternoons."
+    ],
+    "explanation": "Often used in the phrase 'on patrol' (without 'a') or as a countable noun for a specific team or vehicle.",
+    "ru": "патруль, дозор",
+    "review": false
+  },
+  {
+    "id": "patrol_verb",
+    "word": "patrol",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To walk or drive around an area regularly to keep it safe.",
+    "examples": [
+      "Local police officers patrol the downtown shopping district on foot every Friday evening.",
+      "Park rangers must patrol the forest trails to prevent illegal campfires in summer.",
+      "Two large guard dogs patrol the warehouse yard after the workers leave."
+    ],
+    "explanation": "Can be transitive ('patrol the streets') or intransitive. Commonly used with police, security guards, soldiers, or ships.",
+    "ru": "патрулировать, обходить дозором",
+    "review": false
+  },
+  {
+    "id": "patron_noun",
+    "word": "patron",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who gives money to support an artist, charity, or event, or a regular customer.",
+    "examples": [
+      "A wealthy local patron donated enough money to restore the town's historic theater.",
+      "Every patron at the quiet library must turn off mobile phone ringtones inside.",
+      "The queen became an official patron of several national children's medical charities."
+    ],
+    "explanation": "Formal countable noun. In American English, 'patron' also commonly means a customer of a restaurant, bar, or library.",
+    "ru": "покровитель, меценат, постоянный клиент",
+    "review": false
+  },
+  {
+    "id": "pause_verb",
+    "word": "pause",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To stop doing or saying something for a short time before continuing.",
+    "examples": [
+      "Please pause the video for a moment so I can copy the recipe.",
+      "The speaker had to pause briefly while someone in the front row coughed.",
+      "Let us pause to check our map before we choose the steeper trail."
+    ],
+    "explanation": "Can be used with or without an object ('pause a movie' or 'pause for breath'). Unlike 'stop', it implies a temporary break.",
+    "ru": "делать паузу, приостанавливать",
+    "review": false
+  },
+  {
+    "id": "pause_noun",
+    "word": "pause",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A short stop or silence during an activity, speech, or piece of music.",
+    "examples": [
+      "After a long awkward pause, Maria finally answered her father's difficult question.",
+      "Hit the pause button if you need to answer the front door.",
+      "There was a brief pause in the heavy rain just before sunset."
+    ],
+    "explanation": "Countable noun, often modified by adjectives like 'brief', 'long', or 'awkward'. Used without an article on buttons ('press pause').",
+    "ru": "пауза, передышка",
+    "review": false
+  },
+  {
+    "id": "peak_noun",
+    "word": "peak",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The pointed top of a mountain, or the highest point of something.",
+    "examples": [
+      "Snow stays on that sharp rocky peak even during the hottest summer months.",
+      "Electricity demand usually reaches its daily peak around seven in the evening.",
+      "Hotel prices are much higher during the peak of the summer tourist season."
+    ],
+    "explanation": "Frequently used in expressions like 'reach a peak' and 'at the peak of'. Also common before nouns as a modifier ('peak hours').",
+    "ru": "пик, вершина, максимум",
+    "review": false
+  },
+  {
+    "id": "peer_noun",
+    "word": "peer",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who is the same age or has the same social position as you.",
+    "examples": [
+      "Teenagers often care deeply about fitting in with every peer at school.",
+      "The young violinist won praise from many an older musical peer in Vienna.",
+      "Learning to cooperate with a peer is an important skill in any workplace."
+    ],
+    "explanation": "Countable noun, most often used in the plural ('peers') and in compounds like 'peer pressure' and 'peer review'.",
+    "ru": "ровесник, сверстник, равный по положению",
+    "review": false
+  },
+  {
+    "id": "penalty_noun",
+    "word": "penalty",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A punishment for breaking a law or rule, or a disadvantage caused by an action.",
+    "examples": [
+      "Late tax payments carry a heavy financial penalty under the new government rules.",
+      "The referee awarded a penalty kick after the defender tripped our fast striker.",
+      "Missing the project deadline comes with a ten-percent grade penalty in this course."
+    ],
+    "explanation": "Countable noun used in law ('death penalty', 'pay a penalty'), finance, and sports ('penalty kick', 'penalty box').",
+    "ru": "штраф, наказание, пенальти",
+    "review": false
+  },
+  {
+    "id": "pension_noun",
+    "word": "pension",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money paid regularly by a government or company to someone who has retired.",
+    "examples": [
+      "My grandfather receives a modest monthly pension after working forty years at the post office.",
+      "Young workers should start saving early instead of relying only on a state pension.",
+      "The union went on strike to protect the company pension plan from budget cuts."
+    ],
+    "explanation": "Countable noun. Common collocations include 'state pension', 'private pension', 'draw a pension', and 'pension fund'.",
+    "ru": "пенсия",
+    "review": false
+  },
+  {
+    "id": "perceive_verb",
+    "word": "perceive",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To notice, understand, or think about something in a particular way.",
+    "examples": [
+      "Different customers may perceive the same advertisement as either funny or offensive.",
+      "Dogs can perceive high-pitched sounds that human ears are completely unable to hear.",
+      "Investors often perceive sudden leadership changes as a sign of trouble inside a company."
+    ],
+    "explanation": "Formal verb, rarely used in continuous tenses. Often follows the pattern 'perceive something as something'.",
+    "ru": "воспринимать, ощущать, осознавать",
+    "review": false
+  },
+  {
+    "id": "perception_noun",
+    "word": "perception",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The way you notice things with your senses, or an idea or belief about something.",
+    "examples": [
+      "Good lighting can completely change our perception of how big a room feels.",
+      "There is a widespread public perception that fresh organic food costs too much.",
+      "Lack of sleep quickly affects a driver's perception of speed and distance."
+    ],
+    "explanation": "Can be countable ('a common perception') or uncountable ('visual perception'). Often used in contrast with reality.",
+    "ru": "восприятие, представление, ощущение",
+    "review": false
+  },
+  {
+    "id": "permanently_adverb",
+    "word": "permanently",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a way that lasts forever or for a very long time without changing.",
+    "examples": [
+      "The old downtown cinema closed permanently after losing too many customers last winter.",
+      "After five years in Berlin, she decided to settle there permanently with her family.",
+      "Deleting those backup files will remove them permanently from your office computer."
+    ],
+    "explanation": "Placed before the main verb or after the verb/object. Opposite of 'temporarily'.",
+    "ru": "постоянно, навсегда",
+    "review": false
+  },
+  {
+    "id": "persist_verb",
+    "word": "persist",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To continue to do something despite difficulty, or to continue to exist.",
+    "examples": [
+      "If your cough and fever persist for more than three days, see a doctor.",
+      "Despite several early rejections, the young writer chose to persist with her novel.",
+      "Fog will likely persist along the northern coast until late tomorrow morning."
+    ],
+    "explanation": "Formal intransitive verb. Use 'persist in doing something' or 'persist with something' when describing determined human effort.",
+    "ru": "упорствовать, сохраняться, продолжаться",
+    "review": false
+  },
+  {
+    "id": "persistent_adjective",
+    "word": "persistent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Continuing firmly despite difficulty, or happening repeatedly over a long time.",
+    "examples": [
+      "Her persistent efforts finally persuaded the city council to repair the broken playground.",
+      "A persistent pain in his lower back forced him to skip the marathon.",
+      "The persistent rain flooded several basement apartments along the river road."
+    ],
+    "explanation": "Can describe either determined people (often positive or mildly annoyed) or unwanted things like pain, rain, or rumors.",
+    "ru": "настойчивый, упорный, постоянный",
+    "review": false
+  },
+  {
+    "id": "personnel_noun",
+    "word": "personnel",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The people who work for an organization, company, or the armed forces.",
+    "examples": [
+      "Only authorized hospital personnel may enter the locked laboratory on the third floor.",
+      "Please send your updated resume directly to the personnel department before Friday.",
+      "Medical personnel worked twelve-hour shifts throughout the winter flu outbreak."
+    ],
+    "explanation": "Formal collective noun. When meaning 'staff members', it takes a plural verb ('personnel are trained'); as a department name, it is singular.",
+    "ru": "персонал, кадры, личный состав",
+    "review": false
+  },
+  {
+    "id": "petition_noun",
+    "word": "petition",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A written document signed by many people asking an authority to change something.",
+    "examples": [
+      "Over two thousand neighbors signed a petition to save the old oak trees.",
+      "Student organizers delivered their online petition directly to the university president's office.",
+      "She started a petition asking the town to add a safer crosswalk near school."
+    ],
+    "explanation": "Countable noun. Common collocations are 'sign a petition', 'start a petition', and 'launch a petition'. Also used formally in law.",
+    "ru": "петиция, прошение",
+    "review": false
+  },
+  {
+    "id": "pharmaceutical_adjective",
+    "word": "pharmaceutical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to the making, testing, and selling of medical drugs.",
+    "examples": [
+      "A major pharmaceutical company announced promising test results for a new allergy treatment.",
+      "Strict safety rules govern how pharmaceutical products are stored inside hospital warehouses.",
+      "She moved to Basel to work in pharmaceutical research after finishing her doctorate."
+    ],
+    "explanation": "Used almost exclusively before nouns such as 'company', 'industry', 'products', and 'research'.",
+    "ru": "фармацевтический",
+    "review": false
+  },
+  {
+    "id": "pharmaceutical_noun",
+    "word": "pharmaceutical",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A chemical drug or medicine made and sold for medical treatment.",
+    "examples": [
+      "Every new pharmaceutical must pass years of clinical testing before reaching local drugstores.",
+      "Trace amounts of a common pharmaceutical were detected in samples from the river.",
+      "The factory produces a specialized pharmaceutical used to treat rare blood disorders."
+    ],
+    "explanation": "Countable noun in formal, business, or scientific contexts; usually seen in the plural ('pharmaceuticals').",
+    "ru": "фармацевтический препарат, лекарство",
+    "review": false
+  },
+  {
+    "id": "pharmacy_noun",
+    "word": "pharmacy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A shop or part of a hospital where medicines are prepared and sold.",
+    "examples": [
+      "I need to stop at the corner pharmacy to pick up my cough syrup.",
+      "Our neighborhood pharmacy stays open until midnight for urgent medical needs.",
+      "Her older brother studied pharmacy at college and now manages a busy clinic."
+    ],
+    "explanation": "Countable when meaning the store (similar to 'chemist's' in British English or 'drugstore' in American English); uncountable when meaning the profession.",
+    "ru": "аптека, фармацевтика",
+    "review": false
+  },
+  {
+    "id": "philosopher_noun",
+    "word": "philosopher",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who studies or writes about the meaning of life, knowledge, and truth.",
+    "examples": [
+      "The ancient Greek philosopher Aristotle wrote influential books on ethics, politics, and science.",
+      "A visiting philosopher gave a fascinating lecture about fairness and artificial intelligence.",
+      "Even as a teenager, my thoughtful cousin talked like a quiet armchair philosopher."
+    ],
+    "explanation": "Countable noun. Note the spelling with 'ph' twice and '-er' at the end (the subject is 'philosophy').",
+    "ru": "философ",
+    "review": false
+  },
+  {
+    "id": "physician_noun",
+    "word": "physician",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A medical doctor, especially one who treats illnesses without doing surgery.",
+    "examples": [
+      "Consult your family physician before starting any intense new exercise program.",
+      "The clinic hired an experienced physician to lead its community heart health program.",
+      "A good physician listens carefully to every patient's symptoms before ordering lab tests."
+    ],
+    "explanation": "Formal countable noun, more common in American English and official medical writing than in casual British speech (where 'doctor' or 'GP' is preferred).",
+    "ru": "врач, терапевт, медик",
+    "review": false
+  },
+  {
+    "id": "pickup_noun",
+    "word": "pickup",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small truck with an open back, or the act of collecting someone or something.",
+    "examples": [
+      "He loaded two bags of garden soil into the back of his red pickup.",
+      "Order your groceries online today and choose curbside pickup for tomorrow afternoon.",
+      "Airport pickup is included for all hotel guests arriving before ten at night."
+    ],
+    "explanation": "Also spelled 'pick-up' in British English. Can refer to a vehicle ('pickup truck'), collecting goods/passengers, or a rise in business activity.",
+    "ru": "пикап, забор (груза или заказа), встреча",
+    "review": false
+  },
+  {
+    "id": "pill_noun",
+    "word": "pill",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small solid piece of medicine that you swallow with water.",
+    "examples": [
+      "Take one blue pill with breakfast every morning for the next seven days.",
+      "My grandmother keeps a small plastic box to organize each daily vitamin pill.",
+      "The doctor suggested a mild pain pill if my headache got any worse."
+    ],
+    "explanation": "Countable noun; in everyday speech people say 'take a pill', while 'tablet' or 'capsule' is common on packaging. 'The pill' often refers to birth control.",
+    "ru": "таблетка, пилюля",
+    "review": false
+  }
+]

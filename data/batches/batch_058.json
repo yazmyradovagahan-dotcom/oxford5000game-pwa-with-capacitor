@@ -1,0 +1,377 @@
+[
+  {
+    "id": "pioneer_noun",
+    "word": "pioneer",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who is among the first to explore a new place or develop a new method.",
+    "examples": [
+      "Marie Curie was a fearless pioneer in the early scientific study of radioactivity.",
+      "Every early pioneer crossing the dry prairie faced months of hard physical travel.",
+      "As a computer animation pioneer, she helped build tools still used by studios today."
+    ],
+    "explanation": "Countable noun. Often used in the pattern 'a pioneer in/of' a field, or in history for early settlers.",
+    "ru": "первопроходец, пионер, новатор",
+    "review": false
+  },
+  {
+    "id": "pioneer_verb",
+    "word": "pioneer",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To be one of the first people to develop or use a new idea or method.",
+    "examples": [
+      "Two university engineers helped pioneer a cheaper way to purify salty ocean water.",
+      "That small local clinic hopes to pioneer new robotic techniques for knee surgery.",
+      "Early jazz musicians did much to pioneer rhythms that changed popular music forever."
+    ],
+    "explanation": "Transitive verb taking a method, technique, or style as its object (e.g., 'pioneer a new treatment').",
+    "ru": "прокладывать путь, быть первооткрывателем",
+    "review": false
+  },
+  {
+    "id": "pipeline_noun",
+    "word": "pipeline",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long line of pipes used to carry oil, gas, or water over a great distance.",
+    "examples": [
+      "Engineers inspected the underground pipeline after pressure sensors showed a small sudden drop.",
+      "A new water pipeline will bring clean drinking supplies to three mountain villages.",
+      "Several promising cancer drugs are currently in the research pipeline at our lab."
+    ],
+    "explanation": "Countable noun. Used literally for fuel/water transport and idiomatically in 'in the pipeline' (currently being prepared or planned).",
+    "ru": "трубопровод, нефтепровод, в разработке",
+    "review": false
+  },
+  {
+    "id": "pirate_noun",
+    "word": "pirate",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person on a ship who attacks and robs other ships at sea, or someone who copies media illegally.",
+    "examples": [
+      "In the old adventure story, a clever pirate hid gold coins on a tiny island.",
+      "Naval ships patrol the busy shipping lane to protect cargo vessels from any pirate.",
+      "Software companies lose millions each year when a digital pirate sells fake license keys."
+    ],
+    "explanation": "Countable noun. Also used before nouns like 'pirate ship' or 'pirate radio' (unlicensed broadcasting).",
+    "ru": "пират",
+    "review": false
+  },
+  {
+    "id": "pit_noun",
+    "word": "pit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large deep hole in the ground, or the hard stone inside fruit like a peach.",
+    "examples": [
+      "Workers dug a deep concrete pit in the backyard to build a swimming pool.",
+      "Be careful not to bite down on the hard cherry pit inside that pie.",
+      "During the race, the driver pulled into the pit for four fresh tires."
+    ],
+    "explanation": "Countable noun with several senses: a hole in the ground, a coal mine, a fruit seed (US), or a service area in motor racing ('pit stop').",
+    "ru": "яма, котлован, косточка (фрукта)",
+    "review": false
+  },
+  {
+    "id": "pity_noun",
+    "word": "pity",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A feeling of sadness and sympathy for someone's suffering, or a disappointing fact.",
+    "examples": [
+      "It is a real pity that the outdoor concert was canceled because of rain.",
+      "She felt deep pity for the shivering stray dog waiting outside the bakery.",
+      "Look at those empty seats; what a pity nobody told students about the talk."
+    ],
+    "explanation": "Uncountable when meaning sympathy ('feel pity for', 'take pity on'). Used with 'a' in the common expression 'it's a pity (that)...' or 'what a pity!'.",
+    "ru": "жалость, сожаление, досада",
+    "review": false
+  },
+  {
+    "id": "placement_noun",
+    "word": "placement",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of putting something or someone in a particular position, or a temporary job for training.",
+    "examples": [
+      "Careful placement of the desk lamp keeps harsh glare off your laptop screen.",
+      "Every nursing student must complete a six-week hospital placement before graduating.",
+      "The placement test helped the language school assign her to the right class."
+    ],
+    "explanation": "Used as uncountable ('furniture placement') or countable ('a work placement', 'a foster placement'). Very common in education and marketing ('product placement').",
+    "ru": "размещение, стажировка, распределение",
+    "review": false
+  },
+  {
+    "id": "plea_noun",
+    "word": "plea",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An urgent and emotional request, or a formal statement of guilt or innocence in court.",
+    "examples": [
+      "The animal shelter issued an urgent plea for warm blankets before the freezing weekend.",
+      "His lawyer entered a guilty plea on the minor traffic charge this morning.",
+      "Rescuers ignored the hiker's plea to leave him behind and carried him down."
+    ],
+    "explanation": "Countable noun, common in journalism ('a plea for help/mercy') and legal reporting ('enter a plea', 'plea bargain').",
+    "ru": "мольба, призыв, заявление (в суде)",
+    "review": false
+  },
+  {
+    "id": "plead_verb",
+    "word": "plead",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To ask someone earnestly for something, or to state in court whether you are guilty.",
+    "examples": [
+      "The frightened passengers began to plead with the driver to slow down immediately.",
+      "Her attorney advised her to plead not guilty when the trial opens next Monday.",
+      "Local parents came to the meeting to plead for safer bus routes to school."
+    ],
+    "explanation": "Use 'plead with somebody to do something' or 'plead for something'. In law, use 'plead guilty/not guilty'. Past tense is 'pleaded' or (in US law) 'pled'.",
+    "ru": "умолять, просить, заявлять о виновности",
+    "review": false
+  },
+  {
+    "id": "pledge_verb",
+    "word": "pledge",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a serious formal promise to do something or give money.",
+    "examples": [
+      "Several local businesses promised to pledge ten thousand dollars toward the library roof.",
+      "Newly elected leaders must pledge to serve the public honestly and follow the law.",
+      "Volunteers at the charity dinner can pledge monthly support for clean water projects."
+    ],
+    "explanation": "Formal verb used in politics, charity, and contracts. Common patterns: 'pledge to do something' and 'pledge money to'.",
+    "ru": "обещать, клясться, жертвовать",
+    "review": false
+  },
+  {
+    "id": "pledge_noun",
+    "word": "pledge",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A serious formal promise to do something or to give money.",
+    "examples": [
+      "The mayor kept her campaign pledge to plant five hundred new street trees.",
+      "Each generous pledge from listeners helped the community radio station stay on air.",
+      "Signing the safety pledge reminds every driver to avoid checking messages while driving."
+    ],
+    "explanation": "Countable noun, more formal and binding than 'promise'. Frequently collocates with 'make a pledge', 'keep a pledge', and 'fulfill a pledge'.",
+    "ru": "обещание, обязательство, залог",
+    "review": false
+  },
+  {
+    "id": "plug_verb",
+    "word": "plug",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To fill a hole so nothing passes through, or to connect a device to electricity.",
+    "examples": [
+      "Use waterproof sealant to plug the small crack around the kitchen window frame.",
+      "Do not forget to plug your phone charger into the wall outlet before sleeping.",
+      "The actor appeared on a morning talk show to plug his new comedy film."
+    ],
+    "explanation": "Often used in the phrasal verb 'plug in' (connect to power). Informally, 'plug' also means to promote a book, show, or product.",
+    "ru": "затыкать, подключать, рекламировать",
+    "review": false
+  },
+  {
+    "id": "plug_noun",
+    "word": "plug",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A plastic or metal piece with pins that connects a device to an electrical socket, or a stopper for a hole.",
+    "examples": [
+      "Remember to pack a travel adapter because this hairdryer has a British plug.",
+      "Pull the rubber plug out of the bathtub drain after the water cools down.",
+      "Check whether the spark plug needs cleaning before you start the old lawnmower."
+    ],
+    "explanation": "Countable noun. Also used in idioms like 'pull the plug on' (stop a project or turn off life support).",
+    "ru": "вилка (электрическая), пробка, затычка",
+    "review": false
+  },
+  {
+    "id": "plunge_verb",
+    "word": "plunge",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To fall, drop, or jump suddenly and quickly, or to push something firmly into liquid or ground.",
+    "examples": [
+      "Temperatures can plunge below freezing overnight once the desert sun disappears.",
+      "Swimmers love to plunge into the cool mountain lake after a long summer hike.",
+      "Tech stocks began to plunge sharply after the disappointing quarterly sales report came out."
+    ],
+    "explanation": "Dramatic verb used for sudden drops in numbers/temperatures, diving into water, or pushing an object deep ('plunge a knife into').",
+    "ru": "нырять, резко падать, погружаться",
+    "review": false
+  },
+  {
+    "id": "pole_noun",
+    "word": "pole",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long thin wooden or metal stick, or either of the two opposite ends of the Earth or a magnet.",
+    "examples": [
+      "A tall wooden pole holds up the heavy streetlamp outside our apartment building.",
+      "Scientists study thick ice samples near the South Pole to understand past climates.",
+      "When two magnets meet, a north pole always pulls strongly toward a south pole."
+    ],
+    "explanation": "Countable noun with two main meanings: a long post/rod (e.g., 'tent pole', 'flagpole') or an extreme point ('North Pole', 'opposite poles').",
+    "ru": "столб, шест, полюс",
+    "review": false
+  },
+  {
+    "id": "poll_noun",
+    "word": "poll",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A survey of people's opinions, or the process of voting in an election.",
+    "examples": [
+      "A recent opinion poll shows strong public support for cheaper train tickets.",
+      "Every local poll station opens at seven in the morning on election day.",
+      "Our neighborhood association conducted an online poll to pick a date for the picnic."
+    ],
+    "explanation": "Countable noun. In politics, 'go to the polls' (plural) means to vote in an election, while 'conduct a poll' means to run a survey.",
+    "ru": "опрос, голосование, выборы",
+    "review": false
+  },
+  {
+    "id": "pond_noun",
+    "word": "pond",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small area of still water, often in a park or garden, smaller than a lake.",
+    "examples": [
+      "Children threw dry bread crumbs to the ducks swimming across the park pond.",
+      "Green frogs sit quietly on wide lily pads in our grandfather's garden pond.",
+      "In winter, the shallow farm pond freezes solid enough for careful ice skating."
+    ],
+    "explanation": "Countable noun. Smaller than a 'lake', and can be either natural or human-made ('fish pond', 'duck pond').",
+    "ru": "пруд, водоём",
+    "review": false
+  },
+  {
+    "id": "pop_verb",
+    "word": "pop",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a short sharp bursting sound, or to go or put something somewhere quickly.",
+    "examples": [
+      "Listen carefully as the hot corn kernels start to pop inside the covered pan.",
+      "I will pop into the bakery for fresh rolls on my way home.",
+      "Can you pop those leftover bowls into the refrigerator before you sit down?"
+    ],
+    "explanation": "Informal verb. Used for bursting balloons/popcorn, and in casual British/international speech for quick visits or actions ('pop out', 'pop in').",
+    "ru": "хлопать, лопаться, заглянуть ненадолго",
+    "review": false
+  },
+  {
+    "id": "portfolio_noun",
+    "word": "portfolio",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A collection of drawings, photos, or work samples, or a group of financial investments.",
+    "examples": [
+      "Every architecture applicant must submit a digital portfolio showing ten original building designs.",
+      "Her financial advisor suggested balancing her investment portfolio with safer government bonds.",
+      "The young photographer carried a leather portfolio of street portraits to the interview."
+    ],
+    "explanation": "Countable noun (plural: 'portfolios'). Common in creative fields (art, design, writing), finance, and government (a minister's area of responsibility).",
+    "ru": "портфолио, портфель (инвестиций), папка",
+    "review": false
+  },
+  {
+    "id": "portion_noun",
+    "word": "portion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A part or share of something larger, especially an amount of food served to one person.",
+    "examples": [
+      "The restaurant serves such a generous portion of pasta that I rarely finish.",
+      "A large portion of the monthly budget goes directly toward rent and heating.",
+      "She saved a small portion of the birthday cake for her brother's lunch."
+    ],
+    "explanation": "Countable noun. Very common for food servings ('a single portion', 'portion size') and shares of time or money.",
+    "ru": "порция, часть, доля",
+    "review": false
+  },
+  {
+    "id": "portray_verb",
+    "word": "portray",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To show or describe someone or something in a book, film, painting, or news report.",
+    "examples": [
+      "The biography tries to portray the famous inventor as a kind and patient teacher.",
+      "She was chosen to portray a clever detective in the new television drama.",
+      "News stories sometimes portray quiet coastal towns as much wealthier than they truly are."
+    ],
+    "explanation": "Formal transitive verb. Often used with 'as' ('portray someone as a hero') or for acting a character on stage or screen.",
+    "ru": "изображать, описывать, играть роль",
+    "review": false
+  },
+  {
+    "id": "postpone_verb",
+    "word": "postpone",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To arrange for an event or activity to happen at a later time than planned.",
+    "examples": [
+      "Thick fog forced the airport to postpone several morning flights until early afternoon.",
+      "Let us postpone our garden picnic until Sunday when the weather forecast looks sunny.",
+      "The doctor asked him not to postpone his routine blood test any longer."
+    ],
+    "explanation": "Formal equivalent of 'put off'. Takes a noun or '-ing' form ('postpone going'), never 'to do'.",
+    "ru": "откладывать, переносить (на потом)",
+    "review": false
+  },
+  {
+    "id": "potentially_adverb",
+    "word": "potentially",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Used to say that something could possibly happen or become true in the future.",
+    "examples": [
+      "Leaving wet leaves on icy steps creates a potentially dangerous hazard for visitors.",
+      "That small software bug could potentially affect thousands of online banking customers.",
+      "Researchers discovered a potentially useful bacteria living deep beneath the ocean floor."
+    ],
+    "explanation": "Very frequently modifies adjectives like 'dangerous', 'harmful', 'useful', or 'fatal', or sits before a main verb.",
+    "ru": "потенциально, возможно",
+    "review": false
+  },
+  {
+    "id": "practitioner_noun",
+    "word": "practitioner",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who works in a skilled profession, especially medicine or law.",
+    "examples": [
+      "Her general practitioner referred her to a bone specialist after the skiing accident.",
+      "Every experienced legal practitioner knows how carefully contracts must be worded before signing.",
+      "The clinic employs both medical doctors and a licensed practitioner of acupuncture."
+    ],
+    "explanation": "Formal countable noun. In British English, 'general practitioner' (GP) is the standard term for a family doctor.",
+    "ru": "практикующий специалист, врач",
+    "review": false
+  },
+  {
+    "id": "precede_verb",
+    "word": "precede",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To happen, come, or go before someone or something else in time or order.",
+    "examples": [
+      "Dark storm clouds usually precede heavy summer rain across these flat green valleys.",
+      "Short speeches by the school principal will precede the student orchestra concert tonight.",
+      "In English dictionaries, words starting with 'a' always precede words starting with 'b'."
+    ],
+    "explanation": "Formal transitive verb, often used in the passive ('be preceded by'). Opposite of 'follow'. Note the spelling: '-cede', not '-ceed'.",
+    "ru": "предшествовать, идти впереди",
+    "review": false
+  }
+]

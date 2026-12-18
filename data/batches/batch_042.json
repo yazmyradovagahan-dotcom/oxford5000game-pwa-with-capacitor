@@ -1,0 +1,377 @@
+[
+  {
+    "id": "injection_noun",
+    "word": "injection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of putting liquid medicine into the body with a needle, or a sudden addition of money.",
+    "examples": [
+      "The clinic nurse gave him a quick flu injection in his upper arm.",
+      "Our local theater survived thanks to a generous injection of emergency grant money.",
+      "She felt nervous before her dental injection, yet it hardly hurt at all."
+    ],
+    "explanation": "Countable noun common in healthcare ('get an injection', 'give an injection') and finance ('a cash injection').",
+    "ru": "укол, инъекция, вливание",
+    "review": false
+  },
+  {
+    "id": "injustice_noun",
+    "word": "injustice",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unfair situation or act in which people are not treated honestly or equally.",
+    "examples": [
+      "Students organized a peaceful march to protest social injustice in local housing.",
+      "Sending an innocent person to prison is a terrible injustice nobody should ignore.",
+      "Great novels often explore how ordinary people fight quiet daily injustice."
+    ],
+    "explanation": "Used both uncountably for unfairness in general and countably ('an injustice', 'historical injustices') for specific unfair events.",
+    "ru": "несправедливость",
+    "review": false
+  },
+  {
+    "id": "ink_noun",
+    "word": "ink",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A colored liquid used in pens, printers, and stamps for writing or drawing.",
+    "examples": [
+      "My favorite blue pen ran out of ink halfway through the exam.",
+      "Remember to buy fresh black ink before printing the wedding invitations tomorrow.",
+      "The artist dipped a fine brush into dark ink to outline the mountains."
+    ],
+    "explanation": "Usually uncountable ('write in ink', 'printer ink'), though plural 'inks' is used when comparing different types or colors.",
+    "ru": "чернила",
+    "review": false
+  },
+  {
+    "id": "inmate_noun",
+    "word": "inmate",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who is kept inside a prison or a locked mental hospital.",
+    "examples": [
+      "Every prison inmate is allowed weekly visits from close family members.",
+      "A former inmate spoke to teenagers about avoiding crime and rebuilding trust.",
+      "Volunteers teach carpentry skills so each inmate can find steady work later."
+    ],
+    "explanation": "Countable noun most commonly used in news and legal writing for prisoners ('prison inmate', 'former inmate').",
+    "ru": "заключённый",
+    "review": false
+  },
+  {
+    "id": "innovation_noun",
+    "word": "innovation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A new idea, method, or device, or the process of creating and introducing new things.",
+    "examples": [
+      "Medical innovation has helped patients recover much faster from routine knee surgery.",
+      "The folding smartphone screen was praised as a clever design innovation.",
+      "Universities often build research labs to encourage technological innovation among young engineers."
+    ],
+    "explanation": "Uncountable when referring to the creative process in general ('encourage innovation'), and countable when referring to a specific new invention.",
+    "ru": "инновация, нововведение, новшество",
+    "review": false
+  },
+  {
+    "id": "innovative_adjective",
+    "word": "innovative",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Using original, creative new ideas or methods that improve how things are done.",
+    "examples": [
+      "The architect won a national prize for her innovative wooden school building design.",
+      "Students used innovative solar panels to power a small boat across the lake.",
+      "Our bakery stays popular because we constantly test innovative flavors with local fruit."
+    ],
+    "explanation": "Positive adjective common in business, design, and technology. Pairs naturally with nouns like 'approach', 'solution', 'idea', and 'technology'.",
+    "ru": "инновационный, новаторский, передовой",
+    "review": false
+  },
+  {
+    "id": "input_noun",
+    "word": "input",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Ideas, advice, energy, or information put into a discussion, project, or computer system.",
+    "examples": [
+      "Managers asked every team member for honest input on the new schedule.",
+      "A keyboard is the main input device for typing text on a laptop.",
+      "Without expert legal input, the small charity could miss important safety rules."
+    ],
+    "explanation": "Usually uncountable when meaning advice or contribution ('valuable input', 'need your input'). Also used as a countable or modifier noun in computing.",
+    "ru": "вклад, мнение, ввод",
+    "review": false
+  },
+  {
+    "id": "inquire_verb",
+    "word": "inquire",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To ask someone politely or formally for information about a person or matter.",
+    "examples": [
+      "I called the hotel reception desk to inquire about early check-in availability.",
+      "Several customers stopped by the bakery window to inquire about gluten-free bread.",
+      "She wrote a polite email to inquire whether the library job remained open."
+    ],
+    "explanation": "Formal equivalent of 'ask'. Often followed by 'about' ('inquire about prices') or 'whether/if'. Also spelled 'enquire' in British English.",
+    "ru": "спрашивать, узнавать, справляться",
+    "review": false
+  },
+  {
+    "id": "insert_verb",
+    "word": "insert",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To put something carefully inside another object, space, or piece of text.",
+    "examples": [
+      "Please insert your bank card into the slot before entering your personal code.",
+      "The editor asked me to insert a short example into the third paragraph.",
+      "Make sure you insert fresh batteries in the right direction inside the remote."
+    ],
+    "explanation": "Common in instructions, technology, and writing ('insert a coin', 'insert a table', 'insert into').",
+    "ru": "вставлять, вводить",
+    "review": false
+  },
+  {
+    "id": "insider_noun",
+    "word": "insider",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who belongs to a group or organization and knows secret or special details about it.",
+    "examples": [
+      "According to an industry insider, the popular studio plans to release two games.",
+      "Even as a newcomer, she quickly understood politics like a seasoned insider.",
+      "Lawmakers passed strict rules against insider trading on the national stock market."
+    ],
+    "explanation": "Often used in journalism ('a political insider', 'a company insider') or before nouns ('insider knowledge', 'insider trading').",
+    "ru": "инсайдер, посвящённый, свой человек",
+    "review": false
+  },
+  {
+    "id": "inspect_verb",
+    "word": "inspect",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To look closely at something or visit a place officially to check its condition or safety.",
+    "examples": [
+      "Mechanics will inspect the airplane wings carefully before clearing it for takeoff.",
+      "Always inspect used bicycles for hidden frame cracks before paying any cash.",
+      "Health officials arrived early to inspect the restaurant kitchen and storage rooms."
+    ],
+    "explanation": "Transitive verb emphasizing thorough checking ('inspect something for damage'). Stronger and more formal than 'look at'.",
+    "ru": "осматривать, проверять, инспектировать",
+    "review": false
+  },
+  {
+    "id": "inspection_noun",
+    "word": "inspection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official visit or careful examination of something to make sure it meets standards.",
+    "examples": [
+      "The old stone bridge passed its annual safety inspection without any major issues.",
+      "Upon closer inspection, we noticed tiny water stains behind the bathroom mirror.",
+      "Factory workers prepared all records ahead of the surprise government inspection."
+    ],
+    "explanation": "Used in official contexts ('safety inspection', 'carry out an inspection') and the set phrase 'on/upon closer inspection'.",
+    "ru": "осмотр, проверка, инспекция",
+    "review": false
+  },
+  {
+    "id": "inspector_noun",
+    "word": "inspector",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official whose job is to visit places and check that rules and standards are followed.",
+    "examples": [
+      "The building inspector checked every emergency exit before granting the new permit.",
+      "A polite ticket inspector walked down the train aisle scanning passenger passes.",
+      "Our cafe received top marks from the city food safety inspector yesterday."
+    ],
+    "explanation": "Countable noun for officials such as 'health inspector', 'school inspector', or a senior police rank in British English.",
+    "ru": "инспектор, проверяющий, ревизор",
+    "review": false
+  },
+  {
+    "id": "inspiration_noun",
+    "word": "inspiration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A feeling of enthusiasm and sudden creative ideas, or a person or thing that causes it.",
+    "examples": [
+      "Long morning walks along the windy coast gave the poet fresh inspiration.",
+      "My grandmother has always been an inspiration to everyone in our large family.",
+      "Designers drew inspiration from colorful folk textiles seen at the regional museum."
+    ],
+    "explanation": "Uncountable as a creative feeling ('find inspiration', 'draw inspiration from'), and countable for a person or thing ('be an inspiration to someone').",
+    "ru": "вдохновение, источник вдохновения",
+    "review": false
+  },
+  {
+    "id": "installation_noun",
+    "word": "installation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of placing equipment or software in position ready for use, or a modern art display.",
+    "examples": [
+      "Free installation of the new washing machine is included in the store price.",
+      "Museum visitors walked slowly through a glowing light installation inside the main hall.",
+      "Follow the simple guide to finish software installation in under five minutes."
+    ],
+    "explanation": "Uncountable for the process of setting up equipment ('installation costs'), and countable for a specific setup or art piece.",
+    "ru": "установка, монтаж, инсталляция",
+    "review": false
+  },
+  {
+    "id": "instant_adjective",
+    "word": "instant",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening immediately without any delay, or prepared quickly by adding hot water.",
+    "examples": [
+      "The cheerful comedy film became an instant hit with families across the country.",
+      "We drank instant coffee at the campsite because we forgot our kettle filter.",
+      "Sending a digital message gives you an instant reply from friends abroad."
+    ],
+    "explanation": "Always used before a noun ('instant success', 'instant coffee', 'instant messaging'). Do not use it after 'be' like 'ready'.",
+    "ru": "мгновенный, немедленный, растворимый",
+    "review": false
+  },
+  {
+    "id": "instantly_adverb",
+    "word": "instantly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Immediately, without any wait or pause at all.",
+    "examples": [
+      "As soon as the warm bread left the oven, the kitchen smelled delicious instantly.",
+      "She recognized her childhood friend instantly despite twenty years spent living apart.",
+      "Online ticket receipts are generated instantly once your payment goes through safely."
+    ],
+    "explanation": "Slightly stronger than 'immediately', emphasizing zero delay. Common with verbs of perception ('recognize instantly') or change.",
+    "ru": "мгновенно, немедленно, сразу же",
+    "review": false
+  },
+  {
+    "id": "instinct_noun",
+    "word": "instinct",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A natural way of acting or knowing something without having to think or learn it.",
+    "examples": [
+      "When a ball flies toward your face, your natural instinct is to blink.",
+      "Trust your own instinct if an unfamiliar job offer sounds too good.",
+      "Migrating birds follow an ancient seasonal instinct across thousands of ocean miles."
+    ],
+    "explanation": "Countable or uncountable ('by instinct', 'trust your instincts', 'survival instinct').",
+    "ru": "инстинкт, чутьё, интуиция",
+    "review": false
+  },
+  {
+    "id": "institutional_adjective",
+    "word": "institutional",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to a large established organization such as a government body, bank, or university.",
+    "examples": [
+      "Large institutional investors hold shares in major energy and technology companies.",
+      "The report called for deep institutional reform inside the public transport agency.",
+      "Bright fluorescent lights gave the waiting room a cold, institutional atmosphere."
+    ],
+    "explanation": "Usually placed before a noun. Common in politics and finance ('institutional support'), or negatively to describe a sterile building.",
+    "ru": "институциональный, ведомственный, официальный",
+    "review": false
+  },
+  {
+    "id": "instruct_verb",
+    "word": "instruct",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To tell someone officially what they must do, or to teach a practical skill.",
+    "examples": [
+      "Lifeguards will instruct young swimmers on safe diving techniques before class begins.",
+      "The judge had to instruct the jury to ignore that unverified rumor.",
+      "Managers instruct new cashiers to check every large banknote under the lamp."
+    ],
+    "explanation": "Formal verb. Common patterns are 'instruct someone to do something' (order) and 'instruct someone in/on something' (teach).",
+    "ru": "инструктировать, обучать, приказывать",
+    "review": false
+  },
+  {
+    "id": "instrumental_adjective",
+    "word": "instrumental",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very important in helping cause or achieve something, or performed by musical instruments without singing.",
+    "examples": [
+      "Local volunteers were instrumental in saving the historic town library from closure.",
+      "I play quiet instrumental jazz music while reading late in the evening.",
+      "Good early teachers proved instrumental in building her confidence with difficult math."
+    ],
+    "explanation": "Two key uses: 'be instrumental in (doing) something' (crucial role) and before nouns in music ('instrumental track').",
+    "ru": "решающий, содействующий, инструментальный",
+    "review": false
+  },
+  {
+    "id": "insufficient_adjective",
+    "word": "insufficient",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not enough in amount, quality, or strength for a particular purpose.",
+    "examples": [
+      "The picnic was canceled because of insufficient shelter from the heavy rain.",
+      "Police closed the case temporarily due to insufficient evidence against the suspect.",
+      "Old apartment wiring often provides insufficient power for modern kitchen appliances."
+    ],
+    "explanation": "Formal opposite of 'sufficient' (similar to 'not enough'). Often appears in official notices ('insufficient funds', 'insufficient evidence').",
+    "ru": "недостаточный",
+    "review": false
+  },
+  {
+    "id": "insult_noun",
+    "word": "insult",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A rude remark or action meant to offend or show disrespect toward someone.",
+    "examples": [
+      "Calling his hard work lazy felt like a cruel personal insult.",
+      "The experienced chef took it as an insult when guests added salt.",
+      "Refusing to greet the visiting coach was seen as a deliberate insult."
+    ],
+    "explanation": "Countable noun. Notice stress on the first syllable (IN-sult) for the noun, versus the second syllable for the verb. Idiom: 'add insult to injury'.",
+    "ru": "оскорбление, обида",
+    "review": false
+  },
+  {
+    "id": "insult_verb",
+    "word": "insult",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To say or do something rude that offends someone or hurts their pride.",
+    "examples": [
+      "I never meant to insult your cooking when I asked for pepper.",
+      "Politicians sometimes insult each other during heated television debates before elections.",
+      "Do not insult customers' intelligence by hiding extra fees in tiny print."
+    ],
+    "explanation": "Transitive verb with stress on the second syllable (in-SULT). Common collocation: 'insult someone's intelligence'.",
+    "ru": "оскорблять, обижать",
+    "review": false
+  },
+  {
+    "id": "intact_adjective",
+    "word": "intact",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Complete and not damaged, broken, or changed in any way.",
+    "examples": [
+      "Despite falling off the high shelf, the glass vase stayed completely intact.",
+      "Archaeologists uncovered an intact Roman mosaic beneath the quiet farmhouse courtyard.",
+      "Even after years of travel, their close childhood friendship remains firmly intact."
+    ],
+    "explanation": "Usually used after linking verbs like 'remain', 'stay', or 'be' ('remain intact'), rather than before a noun.",
+    "ru": "нетронутый, целый, невредимый",
+    "review": false
+  }
+]

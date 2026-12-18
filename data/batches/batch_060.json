@@ -1,0 +1,377 @@
+[
+  {
+    "id": "prevail_verb",
+    "word": "prevail",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To succeed or win against opposition, or to be the most common condition in a place.",
+    "examples": [
+      "Calm leadership helped common sense prevail during the tense neighborhood budget meeting.",
+      "Warm, humid winds usually prevail along this tropical coastline throughout July and August.",
+      "Although the home team trailed early, they managed to prevail in overtime."
+    ],
+    "explanation": "Formal intransitive verb. Often used in 'prevail over' (defeat), 'prevail upon someone to do' (persuade), or for weather and attitudes that dominate.",
+    "ru": "преобладать, одерживать верх, побеждать",
+    "review": false
+  },
+  {
+    "id": "prevalence_noun",
+    "word": "prevalence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The fact of being very common or happening often in a particular place or group.",
+    "examples": [
+      "Doctors are studying the rising prevalence of seasonal allergies among young city children.",
+      "Improved dental care has greatly reduced the prevalence of cavities in teenagers.",
+      "Surveys reveal a surprisingly high prevalence of sleep trouble among night-shift nurses."
+    ],
+    "explanation": "Formal uncountable noun, very frequent in medicine, research, and journalism. Usually followed by 'of' ('the prevalence of').",
+    "ru": "распространённость, преобладание",
+    "review": false
+  },
+  {
+    "id": "prevention_noun",
+    "word": "prevention",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of stopping something bad from happening or developing.",
+    "examples": [
+      "Regular handwashing remains a simple and effective tool for winter illness prevention.",
+      "Forest rangers focus heavily on fire prevention during dry, windy summer weeks.",
+      "Public health experts say disease prevention costs far less than emergency hospital treatment."
+    ],
+    "explanation": "Uncountable noun. Common compounds include 'crime prevention', 'fire prevention', and the proverb 'prevention is better than cure'.",
+    "ru": "предотвращение, профилактика",
+    "review": false
+  },
+  {
+    "id": "preview_noun",
+    "word": "preview",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An early look at a film, show, or product before it is released to the public.",
+    "examples": [
+      "Film critics attended a private preview of the animated movie two weeks early.",
+      "Click the print preview button first to check whether the table fits cleanly.",
+      "This short trailer gives viewers an exciting preview of next season's mystery series."
+    ],
+    "explanation": "Countable noun used for movies, theater ('preview performance'), software ('print preview'), and general sneak peeks.",
+    "ru": "предпросмотр, предпремьерный показ, анонс",
+    "review": false
+  },
+  {
+    "id": "preview_verb",
+    "word": "preview",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To see, show, or test something before it becomes officially available to everyone.",
+    "examples": [
+      "Museum members can preview the modern sculpture exhibition on Thursday evening before opening.",
+      "Always preview your slides on the classroom projector before the morning lecture starts.",
+      "Journalists were invited to preview the electric car on a closed test track."
+    ],
+    "explanation": "Transitive verb used in entertainment, publishing, and software ('preview a file/document').",
+    "ru": "предварительно просматривать, показывать заранее",
+    "review": false
+  },
+  {
+    "id": "prey_noun",
+    "word": "prey",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An animal that is hunted and eaten by another animal, or an easy victim.",
+    "examples": [
+      "Hawks circle high above open fields while searching for small mice as prey.",
+      "The patient leopard waited silently in tall grass until its prey walked closer.",
+      "Older residents should never fall prey to phone callers asking for bank passwords."
+    ],
+    "explanation": "Uncountable noun (no plural '-s'). Key phrases include 'bird of prey' and 'fall prey to' (be harmed or tricked by).",
+    "ru": "добыча, жертва",
+    "review": false
+  },
+  {
+    "id": "pride_noun",
+    "word": "pride",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A feeling of pleasure and satisfaction in your own or someone else's achievements, or excessive self-importance.",
+    "examples": [
+      "Her parents watched with quiet pride as she received her engineering diploma.",
+      "He takes great pride in keeping his grandfather's wooden sailboat clean and painted.",
+      "Sometimes stubborn pride stops close friends from saying sorry after a silly argument."
+    ],
+    "explanation": "Usually uncountable. Positive in 'take pride in' or 'with pride'; negative when meaning arrogance ('swallow your pride'). Also means a group of lions.",
+    "ru": "гордость, чувство собственного достоинства",
+    "review": false
+  },
+  {
+    "id": "primarily_adverb",
+    "word": "primarily",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Mainly, or for the most part.",
+    "examples": [
+      "That mountain resort makes its money primarily from winter skiers and snowboarders.",
+      "The training course is designed primarily for teachers working with young bilingual students.",
+      "Wild pandas survive primarily on fresh bamboo shoots growing in cool highland forests."
+    ],
+    "explanation": "Formal synonym of 'mainly'. Often placed before a prepositional phrase ('primarily for', 'primarily from') or after the main verb.",
+    "ru": "преимущественно, в основном, прежде всего",
+    "review": false
+  },
+  {
+    "id": "principal_adjective",
+    "word": "principal",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Most important or main among a group of things or people.",
+    "examples": [
+      "Tourism and olive farming are the principal sources of income on this island.",
+      "Our principal reason for moving closer to downtown was cutting the daily commute.",
+      "The principal violinist tuned her instrument carefully before the evening symphony began."
+    ],
+    "explanation": "Formal adjective used only before a noun. Do not confuse the spelling with 'principle' (a moral rule or scientific law).",
+    "ru": "главный, основной, ведущий",
+    "review": false
+  },
+  {
+    "id": "principal_noun",
+    "word": "principal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The person in charge of a school or college, or an original sum of money lent or invested.",
+    "examples": [
+      "The high school principal congratulated every graduating senior on stage during Friday's ceremony.",
+      "Students sent to the principal must explain why they left campus without permission.",
+      "Over time, extra monthly payments reduce the loan principal much faster than expected."
+    ],
+    "explanation": "In American English, 'principal' is the standard word for a school head (British: 'headteacher'). In finance, it means the base amount before interest.",
+    "ru": "директор (школы), руководитель, основная сумма",
+    "review": false
+  },
+  {
+    "id": "prior_adjective",
+    "word": "prior",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening or existing before something else in time or importance.",
+    "examples": [
+      "You do not need any prior cooking experience to join this beginner class.",
+      "Guests must give forty-eight hours of prior notice before canceling a hotel booking.",
+      "Sorry, I cannot meet Thursday evening because I have a prior family commitment."
+    ],
+    "explanation": "Used only before nouns ('prior notice', 'prior experience', 'prior arrangement'). Also forms the formal prepositional phrase 'prior to' (before).",
+    "ru": "предыдущий, предварительный, предшествующий",
+    "review": false
+  },
+  {
+    "id": "prioritize_verb",
+    "word": "prioritize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To decide which tasks or needs are most important and deal with them first.",
+    "examples": [
+      "Emergency nurses quickly prioritize patients whose injuries need immediate medical attention.",
+      "When deadlines pile up, write a short list to prioritize your hardest tasks.",
+      "The city promised to prioritize road repairs around elementary schools this spring."
+    ],
+    "explanation": "Can be transitive ('prioritize safety') or intransitive ('learn to prioritize'). Also spelled 'prioritise' in British English.",
+    "ru": "расставлять приоритеты, отдавать предпочтение",
+    "review": false
+  },
+  {
+    "id": "privilege_noun",
+    "word": "privilege",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A special right or advantage given only to certain people, or an honor you value.",
+    "examples": [
+      "Driving a car is a legal privilege that requires following every traffic rule.",
+      "It was a genuine privilege to meet the scientist whose books inspired my studies.",
+      "Senior staff members no longer get the privilege of free reserved garage parking."
+    ],
+    "explanation": "Countable for a specific right or honor ('a privilege to meet you'), or uncountable for unfair social advantage ('wealth and privilege'). Note spelling: no 'd'.",
+    "ru": "привилегия, преимущество, честь",
+    "review": false
+  },
+  {
+    "id": "probability_noun",
+    "word": "probability",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "How likely something is to happen or be true.",
+    "examples": [
+      "The morning forecast shows a high probability of afternoon thunderstorms across the valley.",
+      "In statistics class today, we learned how to calculate the probability of rolling sixes.",
+      "Wearing a bicycle helmet lowers the probability of a serious head injury."
+    ],
+    "explanation": "Can be countable ('a high probability of rain') or uncountable ('in all probability' = very likely). Common in math and science.",
+    "ru": "вероятность",
+    "review": false
+  },
+  {
+    "id": "probable_adjective",
+    "word": "probable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Likely to happen or to be true, though not completely certain.",
+    "examples": [
+      "Investigators said an electrical fault was the most probable cause of the warehouse fire.",
+      "Rain looks probable this afternoon, so pack a light umbrella in your bag.",
+      "It is probable that the train strike will continue into early next week."
+    ],
+    "explanation": "More formal than 'likely', often used in the pattern 'it is probable that...' or before nouns like 'cause' and 'outcome'.",
+    "ru": "вероятный, возможный",
+    "review": false
+  },
+  {
+    "id": "probe_noun",
+    "word": "probe",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A careful official investigation, or a long thin tool or spacecraft sent to explore.",
+    "examples": [
+      "Inspectors launched an official probe into why the factory roof collapsed last week.",
+      "A robotic space probe sent back clear photos from the surface of Mars.",
+      "The chef pushed a metal thermometer probe into the center of the roast."
+    ],
+    "explanation": "Countable noun. Very common in news headlines as a short synonym for 'investigation', and in medicine, cooking, and space science.",
+    "ru": "расследование, зонд, щуп",
+    "review": false
+  },
+  {
+    "id": "probe_verb",
+    "word": "probe",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To ask sharp questions or examine something closely to find hidden facts.",
+    "examples": [
+      "Reporters continued to probe the official about where the missing public funds went.",
+      "The dentist used a tiny mirror to probe gently around my aching tooth.",
+      "Researchers plan to probe the deep ocean trench using remote underwater cameras."
+    ],
+    "explanation": "Used in journalism ('probe into a scandal') and physically for exploring or examining with a finger or narrow tool.",
+    "ru": "зондировать, расследовать, допытываться",
+    "review": false
+  },
+  {
+    "id": "problematic_adjective",
+    "word": "problematic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Causing difficulties or hard to deal with or solve.",
+    "examples": [
+      "Delivering fresh groceries to remote mountain cabins becomes problematic during heavy snowstorms.",
+      "The report pointed out several problematic clauses hidden inside the rental contract.",
+      "Outdated software turned out to be the most problematic part of the office upgrade."
+    ],
+    "explanation": "Formal academic or workplace adjective, slightly softer than 'wrong' or 'bad' when pointing out flaws or complications.",
+    "ru": "проблематичный, спорный, трудный",
+    "review": false
+  },
+  {
+    "id": "proceed_verb",
+    "word": "proceed",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To continue doing something, or to move forward to the next step or place.",
+    "examples": [
+      "Passengers on flight forty-two should please proceed immediately to boarding gate twelve.",
+      "Once everyone signs the safety form, the science experiment can proceed as planned.",
+      "She paused to sip some water before she would proceed to explain the final chart."
+    ],
+    "explanation": "Formal verb. Use 'proceed with' for an activity, 'proceed to' for a place or next step, and 'proceed to do' for the next action.",
+    "ru": "продолжать, переходить к, направляться",
+    "review": false
+  },
+  {
+    "id": "proceeding_noun",
+    "word": "proceeding",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official legal action or formal step in a court case or meeting.",
+    "examples": [
+      "A bankruptcy proceeding can take several months before creditors receive any money back.",
+      "Every formal proceeding in this courtroom is recorded on audio by the clerk.",
+      "The lawyers filed paperwork to start a civil proceeding over the broken contract."
+    ],
+    "explanation": "Far more commonly used in the plural ('legal proceedings', 'start proceedings against'), though singular 'a legal/divorce proceeding' also occurs.",
+    "ru": "судебное разбирательство, процедура",
+    "review": false
+  },
+  {
+    "id": "proceeds_noun",
+    "word": "proceeds",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The money obtained from selling something or organizing a special event.",
+    "examples": [
+      "All proceeds from tonight's charity bake sale will buy books for the school.",
+      "The band donated half the proceeds of their concert tour to flood relief.",
+      "She used the proceeds from selling her old car to pay tuition fees."
+    ],
+    "explanation": "Plural-only noun taking a plural verb ('the proceeds go to charity'). Always refers to money earned from a sale or fundraiser.",
+    "ru": "выручка, доход, сборы",
+    "review": false
+  },
+  {
+    "id": "processing_noun",
+    "word": "processing",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The series of actions used to prepare food, materials, or information for use.",
+    "examples": [
+      "Visa processing normally takes ten business days after you submit your passport.",
+      "Heavy food processing often removes healthy natural fiber from whole wheat grain.",
+      "Modern laptops handle complex video processing much faster than older desktop computers."
+    ],
+    "explanation": "Uncountable noun used in computing ('data processing'), food manufacturing, and administration ('application processing').",
+    "ru": "обработка, переработка, оформление",
+    "review": false
+  },
+  {
+    "id": "processor_noun",
+    "word": "processor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The main chip inside a computer that handles instructions, or a machine that prepares food.",
+    "examples": [
+      "This new phone includes a faster processor that opens large photo files instantly.",
+      "Use a kitchen food processor to chop the onions and nuts in seconds.",
+      "If the processor overheats during gaming, the laptop cooling fan spins much louder."
+    ],
+    "explanation": "Countable noun, short for 'central processing unit' (CPU) in electronics, or used in 'food processor' and 'word processor'.",
+    "ru": "процессор, кухонный комбайн",
+    "review": false
+  },
+  {
+    "id": "proclaim_verb",
+    "word": "proclaim",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To announce something important publicly and officially, or to show something clearly.",
+    "examples": [
+      "The governor stepped outside to proclaim June tenth a statewide volunteer appreciation day.",
+      "Colorful banners hung across Main Street to proclaim the town's hundredth anniversary festival.",
+      "Leaders gathered in the capital square to proclaim the country's hard-won national independence."
+    ],
+    "explanation": "Formal, ceremonial verb. Common in politics, history, and official declarations ('proclaim independence', 'proclaim someone king').",
+    "ru": "провозглашать, объявлять, заявлять",
+    "review": false
+  },
+  {
+    "id": "productive_adjective",
+    "word": "productive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Achieving good results, or making a large amount of goods, crops, or useful work.",
+    "examples": [
+      "Turning off phone notifications helped me have a very productive morning at work.",
+      "Rich river soil makes this southern valley one of our most productive farming regions.",
+      "Despite different opinions, both teams held a calm and productive planning meeting."
+    ],
+    "explanation": "Positive adjective used for people, time ('a productive day'), meetings, and land. Opposite of 'unproductive'.",
+    "ru": "продуктивный, плодотворный, производительный",
+    "review": false
+  }
+]

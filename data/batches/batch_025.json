@@ -1,0 +1,377 @@
+[
+  {
+    "id": "disclosure_noun",
+    "word": "disclosure",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of making secret or private information known to the public.",
+    "examples": [
+      "The bank requires full disclosure of all hidden fees before you sign.",
+      "Her sudden disclosure about the missing funds shocked everyone on the board.",
+      "Strict rules protect whistleblowers after any official disclosure of safety violations."
+    ],
+    "explanation": "Formal noun often used in legal, financial, and news contexts. Frequently appears in phrases like 'full disclosure' or 'disclosure of information'.",
+    "ru": "раскрытие, разглашение, обнародование",
+    "review": false
+  },
+  {
+    "id": "discourage_verb",
+    "word": "discourage",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make someone feel less confident or less willing to do something.",
+    "examples": [
+      "Rainy weather should not discourage hikers from enjoying the forest trail.",
+      "High ticket prices often discourage young families from visiting the theater.",
+      "Do not let one failed exam discourage you from applying again next year."
+    ],
+    "explanation": "Commonly follows the pattern 'discourage someone from doing something'. It is the opposite of 'encourage'.",
+    "ru": "отговаривать, обескураживать, препятствовать",
+    "review": false
+  },
+  {
+    "id": "discourse_noun",
+    "word": "discourse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Serious spoken or written communication on a particular subject, especially in public life.",
+    "examples": [
+      "Respectful political discourse helps citizens compare different ideas without personal attacks.",
+      "In academic discourse, writers must support every major claim with clear evidence.",
+      "Social media has changed the tone of everyday public discourse around health."
+    ],
+    "explanation": "Formal noun mostly used in academic writing and journalism. Usually uncountable when referring to general discussion, as in 'public discourse'.",
+    "ru": "дискурс, обсуждение, речь",
+    "review": false
+  },
+  {
+    "id": "discretion_noun",
+    "word": "discretion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Careful judgment in what you say or do so that secrets stay private.",
+    "examples": [
+      "The hotel staff handled the celebrity guest's arrival with total discretion.",
+      "Parents should use their own discretion when choosing movies for young children.",
+      "Our doctor promised complete discretion regarding the results of the medical test."
+    ],
+    "explanation": "Uncountable formal noun used in phrases like 'at your discretion', 'use discretion', and 'with total discretion'.",
+    "ru": "осмотрительность, тактичность, усмотрение",
+    "review": false
+  },
+  {
+    "id": "discrimination_noun",
+    "word": "discrimination",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The unfair treatment of a person or group because of age, race, or gender.",
+    "examples": [
+      "The new law protects job applicants from unfair discrimination based on age.",
+      "Students marched downtown to protest racial discrimination in local housing.",
+      "Our company enforces a strict policy against any form of workplace discrimination."
+    ],
+    "explanation": "Uncountable noun commonly paired with prepositions 'against' or 'on the basis of'. Also used in 'racial discrimination' and 'age discrimination'.",
+    "ru": "дискриминация, ущемление прав",
+    "review": false
+  },
+  {
+    "id": "dismissal_noun",
+    "word": "dismissal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of officially forcing an employee to leave their job.",
+    "examples": [
+      "Repeatedly arriving late without notice led to his immediate dismissal from work.",
+      "The union challenged the unfair dismissal of three experienced factory technicians.",
+      "After the investigation ended, the manager received a formal letter of dismissal."
+    ],
+    "explanation": "Formal noun often used in employment and legal contexts, as in 'unfair dismissal'. It can also mean rejecting an idea or closing a court case.",
+    "ru": "увольнение, отстранение, отклонение",
+    "review": false
+  },
+  {
+    "id": "disorder_noun",
+    "word": "disorder",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A medical condition that stops the body or mind from working properly, or a state of confusion.",
+    "examples": [
+      "A sleep disorder made it hard for him to focus during morning classes.",
+      "Police arrived quickly to restore calm after public disorder broke out downtown.",
+      "The clinic specializes in helping teenagers recover from an eating disorder."
+    ],
+    "explanation": "Countable when referring to a health problem ('a genetic disorder', 'an eating disorder'), and uncountable when meaning chaos or unrest ('civil disorder').",
+    "ru": "расстройство, беспорядок, нарушение",
+    "review": false
+  },
+  {
+    "id": "displace_verb",
+    "word": "displace",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To force people or things to move away from their usual home or position.",
+    "examples": [
+      "Heavy spring floods could displace hundreds of families living near the river.",
+      "Automated machines may gradually displace some traditional roles inside large warehouses.",
+      "A large fallen tree helped displace the wooden bridge during the winter storm."
+    ],
+    "explanation": "Formal transitive verb frequently used in passive sentences about war, disasters, or economic change, such as 'be displaced by'.",
+    "ru": "вытеснять, смещать, переселять",
+    "review": false
+  },
+  {
+    "id": "disposal_noun",
+    "word": "disposal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of getting rid of something that you no longer want or need.",
+    "examples": [
+      "Safe disposal of old batteries helps keep harmful chemicals out of soil.",
+      "The hospital follows strict rules for the disposal of used medical needles.",
+      "You have a company car at your disposal during the business trip."
+    ],
+    "explanation": "Uncountable noun used in 'waste disposal' and 'disposal of'. The idiom 'at your disposal' means available for you to use whenever needed.",
+    "ru": "утилизация, избавление, распоряжение",
+    "review": false
+  },
+  {
+    "id": "dispose_verb",
+    "word": "dispose",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To throw away or get rid of something that is no longer needed.",
+    "examples": [
+      "Please dispose of empty glass bottles in the green recycling bin outside.",
+      "Factories must properly dispose of chemical waste according to environmental laws.",
+      "Volunteers helped clean the beach and safely dispose of tangled fishing nets."
+    ],
+    "explanation": "Almost always used with the preposition 'of' in the pattern 'dispose of something'. Never use it with a direct object without 'of'.",
+    "ru": "избавляться, утилизировать, выбрасывать",
+    "review": false
+  },
+  {
+    "id": "dispute_noun",
+    "word": "dispute",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A serious disagreement or argument between two people, groups, or countries.",
+    "examples": [
+      "The neighbors finally settled their long dispute over the broken garden fence.",
+      "A pay dispute between bus drivers and management delayed morning service.",
+      "Both sides agreed to meet a mediator to resolve the contract dispute."
+    ],
+    "explanation": "Formal word used in business, politics, and law. Common collocations include 'settle a dispute', 'resolve a dispute', and 'in dispute'.",
+    "ru": "спор, разногласие, конфликт",
+    "review": false
+  },
+  {
+    "id": "dispute_verb",
+    "word": "dispute",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To question whether a statement, fact, or claim is true or fair.",
+    "examples": [
+      "Few scientists dispute the link between air pollution and lung disease.",
+      "The customer called the bank to dispute an unfamiliar charge on his card.",
+      "Defense lawyers plan to dispute the accuracy of the speed camera reading."
+    ],
+    "explanation": "Formal transitive verb used with direct objects like 'a claim', 'a charge', or 'a decision', without needing a preposition.",
+    "ru": "оспаривать, подвергать сомнению, спорить",
+    "review": false
+  },
+  {
+    "id": "disrupt_verb",
+    "word": "disrupt",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stop an event, system, or activity from continuing smoothly as planned.",
+    "examples": [
+      "Thick fog may disrupt early flights at the regional airport this morning.",
+      "Please turn off your phone so it does not disrupt the live concert.",
+      "Protesters gathered outside the station to disrupt afternoon traffic through the center."
+    ],
+    "explanation": "Transitive verb commonly paired with 'traffic', 'services', 'plans', or 'a meeting'. Stronger and more formal than 'interrupt'.",
+    "ru": "срывать, нарушать, мешать",
+    "review": false
+  },
+  {
+    "id": "disruption_noun",
+    "word": "disruption",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A situation in which something cannot continue normally because of an unexpected problem.",
+    "examples": [
+      "Road repairs on the main bridge caused severe disruption for daily commuters.",
+      "The new software update ran smoothly with minimal disruption to customer orders.",
+      "Winter storms often bring major disruption to rail lines across northern towns."
+    ],
+    "explanation": "Can be uncountable or countable, often used with 'cause', 'minimal', or 'major', and followed by 'to' ('disruption to travel').",
+    "ru": "сбой, нарушение, перерыв",
+    "review": false
+  },
+  {
+    "id": "dissolve_verb",
+    "word": "dissolve",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To mix a solid into a liquid so that it becomes part of it, or to end an official group.",
+    "examples": [
+      "Stir the hot tea slowly until two spoons of sugar completely dissolve.",
+      "The prime minister decided to dissolve parliament and call an early election.",
+      "Salt will dissolve faster in warm water than in cold tap water."
+    ],
+    "explanation": "Works both with an object ('dissolve sugar in water') and without an object ('the tablet will dissolve'). Also formal for ending partnerships or parliaments.",
+    "ru": "растворяться, растворять, распускать",
+    "review": false
+  },
+  {
+    "id": "distant_adjective",
+    "word": "distant",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Far away in space or time, or not friendly and close in manner.",
+    "examples": [
+      "From the mountain peak, we could see lights in a distant village.",
+      "My childhood summer by the sea feels like a very distant memory.",
+      "She seemed cold and distant after returning from her long business trip."
+    ],
+    "explanation": "Used for physical distance ('distant stars'), time ('distant past'), family ties ('a distant cousin'), and emotional coldness.",
+    "ru": "далёкий, отдалённый, отстранённый",
+    "review": false
+  },
+  {
+    "id": "distinct_adjective",
+    "word": "distinct",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Clearly different or separate from other things of the same kind.",
+    "examples": [
+      "The museum building is divided into three distinct areas for art visitors.",
+      "Each local cheese has a distinct flavor that comes from mountain herbs.",
+      "There is a distinct possibility that our train will arrive ten minutes late."
+    ],
+    "explanation": "Often followed by 'from' when comparing two things ('distinct from each other'). In 'a distinct possibility', it means clear or strong.",
+    "ru": "отчётливый, отдельный, особый",
+    "review": false
+  },
+  {
+    "id": "distinction_noun",
+    "word": "distinction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A clear difference between two similar things, or high quality and honor.",
+    "examples": [
+      "Lawyers must draw a clear distinction between personal opinion and proven fact.",
+      "She graduated with distinction after earning top grades in every biology course.",
+      "The guidebook makes a helpful distinction between regional dialects and formal speech."
+    ],
+    "explanation": "Commonly used in 'make/draw a distinction between A and B'. In education, 'with distinction' means with top honors.",
+    "ru": "различие, отличие, знак отличия",
+    "review": false
+  },
+  {
+    "id": "distinctive_adjective",
+    "word": "distinctive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having a special quality or appearance that makes something easy to recognize.",
+    "examples": [
+      "The bakery is famous for its distinctive smell of warm cinnamon bread.",
+      "Red double-decker buses remain a distinctive feature of London street scenes.",
+      "That jazz singer has a warm, distinctive voice you recognize right away."
+    ],
+    "explanation": "Usually has a positive or neutral meaning, describing a unique trait that sets someone or something apart.",
+    "ru": "отличительный, характерный, своеобразный",
+    "review": false
+  },
+  {
+    "id": "distinguish_verb",
+    "word": "distinguish",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To recognize or show the difference between two people or things.",
+    "examples": [
+      "Young readers sometimes struggle to distinguish reliable news from paid online ads.",
+      "Thick fog made it hard to distinguish the road signs from trees.",
+      "Colorblind people may find it difficult to distinguish red from dark green."
+    ],
+    "explanation": "Common patterns are 'distinguish A from B' and 'distinguish between A and B'. Do not use it with 'different' after it.",
+    "ru": "различать, отличать, выделять",
+    "review": false
+  },
+  {
+    "id": "distract_verb",
+    "word": "distract",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To take someone's attention away from what they are doing or thinking about.",
+    "examples": [
+      "Loud music from the next room can easily distract students during exams.",
+      "Try not to distract the bus driver while the vehicle is moving.",
+      "A colorful toy helped distract the baby during the quick doctor visit."
+    ],
+    "explanation": "Often used in the pattern 'distract someone from something'. Very common in everyday speech and workplace safety rules.",
+    "ru": "отвлекать, отвлекаться",
+    "review": false
+  },
+  {
+    "id": "distress_noun",
+    "word": "distress",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A feeling of great sadness, worry, or pain, or a state of extreme danger.",
+    "examples": [
+      "Losing her childhood dog caused deep emotional distress for the whole week.",
+      "Coast guard boats quickly answered the distress signal from the fishing vessel.",
+      "The reporter spoke gently to avoid causing further distress to the family."
+    ],
+    "explanation": "Formal uncountable noun often paired with 'cause', 'emotional', or 'mental'. Also used as a modifier in 'distress signal' or 'distress call'.",
+    "ru": "страдание, бедствие, тревога",
+    "review": false
+  },
+  {
+    "id": "distress_verb",
+    "word": "distress",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make someone feel very upset, worried, or unhappy.",
+    "examples": [
+      "Graphic images on evening television can deeply distress young viewers at home.",
+      "It would distress her parents if she traveled alone without calling them.",
+      "Sudden loud fireworks often distress pets and wild birds in neighborhood parks."
+    ],
+    "explanation": "Formal verb that is often used in the passive ('be distressed by') or with adverbs like 'deeply' and 'greatly'.",
+    "ru": "огорчать, тревожить, расстраивать",
+    "review": false
+  },
+  {
+    "id": "disturb_verb",
+    "word": "disturb",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To interrupt someone who is sleeping, working, or resting, or to make someone worried.",
+    "examples": [
+      "Please knock quietly so you do not disturb people reading inside.",
+      "The hotel guest hung a polite sign reading do not disturb outside.",
+      "Construction noise before seven in the morning might disturb the elderly neighbors."
+    ],
+    "explanation": "Everyday polite verb used in phrases like 'Sorry to disturb you' or 'Do not disturb'. Stronger 'upset' meaning is also common.",
+    "ru": "беспокоить, мешать, тревожить",
+    "review": false
+  },
+  {
+    "id": "disturbing_adjective",
+    "word": "disturbing",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Making you feel shocked, worried, or upset because something seems wrong or frightening.",
+    "examples": [
+      "Doctors noticed a disturbing rise in teenagers sleeping under five hours nightly.",
+      "The documentary reveals some disturbing facts about plastic waste in our oceans.",
+      "Waiters heard a disturbing crash coming from the back kitchen near closing."
+    ],
+    "explanation": "Describes things, news, or trends that cause worry ('a disturbing trend', 'disturbing news'). Use 'disturbed' for how a person feels.",
+    "ru": "тревожный, пугающий, беспокоящий",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "basement_noun",
+    "word": "basement",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The floor or rooms of a building built partly or completely below ground level.",
+    "examples": [
+      "We store winter coats and old bicycles inside our dry basement all summer.",
+      "Heavy rain flooded the apartment basement before plumbers arrived with water pumps.",
+      "The quiet jazz club sits inside a brick basement under a busy bakery."
+    ],
+    "explanation": "Countable noun common in American English for the underground floor of a house or store ('basement apartment', 'in the basement').",
+    "ru": "подвал, цокольный этаж",
+    "review": false
+  },
+  {
+    "id": "basket_noun",
+    "word": "basket",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A container made of woven strips, wire, or plastic for carrying or holding items.",
+    "examples": [
+      "She packed fresh peaches and cheese into a woven picnic basket for Sunday.",
+      "Please drop dirty towels into the white laundry basket beside the washing machine.",
+      "The player scored a clean three-point shot into the high orange basket."
+    ],
+    "explanation": "Countable noun used for shopping/picnic baskets, online shopping carts, and the hoop in basketball.",
+    "ru": "корзина, корзинка",
+    "review": false
+  },
+  {
+    "id": "bass_noun",
+    "word": "bass",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The lowest musical tones, a deep male singing voice, or a four-string guitar.",
+    "examples": [
+      "Turn down the heavy bass on those speakers so neighbors can sleep peacefully.",
+      "Our rock band needs a steady bass player before Saturday's small club show.",
+      "His deep, rich bass voice echoed clearly across the quiet church choir hall."
+    ],
+    "explanation": "Uncountable for low audio frequencies ('heavy bass') and countable for the instrument or singer. Note pronunciation: rhymes with 'face' in music (whereas the fish 'bass' rhymes with 'glass').",
+    "ru": "бас, низкие частоты, бас-гитара",
+    "review": false
+  },
+  {
+    "id": "bat_noun",
+    "word": "bat",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A shaped wooden or metal stick used to hit a ball, or a flying night mammal.",
+    "examples": [
+      "The young hitter gripped his wooden baseball bat tightly before facing the fast pitcher.",
+      "At dusk, a tiny brown bat flew swiftly out from the old barn roof.",
+      "Remember to pack your table tennis bat and two white balls for camp."
+    ],
+    "explanation": "Countable noun with two unrelated meanings: sports equipment (baseball, cricket, table tennis) and the nocturnal flying animal.",
+    "ru": "бита, ракетка, летучая мышь",
+    "review": false
+  },
+  {
+    "id": "bat_verb",
+    "word": "bat",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hit a ball with a shaped stick in sports, or push something away quickly.",
+    "examples": [
+      "Our captain will bat third in today's big high school baseball game.",
+      "Our playful kitten likes to bat small paper balls across the wooden kitchen floor.",
+      "He stayed so calm that he did not even bat an eyelid at news."
+    ],
+    "explanation": "Used in baseball/cricket ('bat first'), playful hitting ('bat away'), and the idiom 'not bat an eyelid' (show zero surprise).",
+    "ru": "отбивать битой, отмахиваться",
+    "review": false
+  },
+  {
+    "id": "battlefield_noun",
+    "word": "battlefield",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A place where a military fight happens, or an area of intense competition.",
+    "examples": [
+      "Historians walked across the quiet grassy battlefield to map out the 1863 clash.",
+      "Mobile payments have become the latest battlefield between major global banks and tech startups.",
+      "Brave medics carried injured soldiers safely off the muddy battlefield under heavy fire."
+    ],
+    "explanation": "Countable noun used literally in history/military contexts and figuratively in business or politics ('electoral battlefield').",
+    "ru": "поле боя, арена борьбы",
+    "review": false
+  },
+  {
+    "id": "bay_noun",
+    "word": "bay",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A curved part of a coastline where the sea cuts inward into the land.",
+    "examples": [
+      "Small white sailboats drifted peacefully across the calm blue bay all afternoon.",
+      "Our hotel room had a sunny balcony overlooking the rocky harbor and sandy bay.",
+      "Please reverse the delivery van into loading bay three near the back gate."
+    ],
+    "explanation": "Countable noun mainly meaning a coastal sea inlet, and also used for numbered parking/loading spaces ('loading bay', 'parking bay').",
+    "ru": "залив, бухта, отсек",
+    "review": false
+  },
+  {
+    "id": "beam_noun",
+    "word": "beam",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long thick piece of wood or metal supporting a roof, or a narrow ray of light.",
+    "examples": [
+      "A bright beam from the lighthouse swept steadily across the dark foggy waves.",
+      "A heavy oak beam holds up the high ceiling inside our grandmother's old farmhouse.",
+      "Athletes practice difficult turns on the narrow wooden balance beam every morning."
+    ],
+    "explanation": "Countable noun used in construction ('steel beam'), optics ('laser beam', 'beam of sunlight'), and gymnastics ('balance beam').",
+    "ru": "балка, луч, брус",
+    "review": false
+  },
+  {
+    "id": "beast_noun",
+    "word": "beast",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large, wild, or frightening animal, or a cruel and unpleasant person.",
+    "examples": [
+      "Ancient sailors told wild stories about a giant sea beast lurking beneath dark waves.",
+      "That heavy mountain truck is a real beast when climbing steep snowy roads.",
+      "In the fairy tale, kind actions slowly turn the angry beast back into man."
+    ],
+    "explanation": "Literary or expressive countable noun. Can also be used playfully for a huge machine or very difficult task.",
+    "ru": "зверь, чудовище",
+    "review": false
+  },
+  {
+    "id": "behalf_noun",
+    "word": "behalf",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Used in fixed phrases to mean acting for someone else or helping their interests.",
+    "examples": [
+      "I would like to thank all volunteers on behalf of our entire neighborhood.",
+      "A skilled lawyer spoke on behalf of the injured workers during Tuesday's hearing.",
+      "My sister picked up the heavy package on my behalf while I traveled."
+    ],
+    "explanation": "Almost exclusively used in the formal phrases 'on behalf of someone' or 'on someone's behalf'. Never used alone as a normal countable noun.",
+    "ru": "от имени, в интересах, ради",
+    "review": false
+  },
+  {
+    "id": "behavioral_adjective",
+    "word": "behavioral",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Related to the way people or animals act and react in different situations.",
+    "examples": [
+      "Psychologists studied behavioral changes in teenagers who reduced late-night screen time.",
+      "The puppy trainer corrected common behavioral problems using patience and small treats.",
+      "Behavioral science helps city planners design cleaner, safer public subway stations."
+    ],
+    "explanation": "Formal and academic adjective used before nouns ('behavioral therapy', 'behavioral patterns'). British spelling is 'behavioural'.",
+    "ru": "поведенческий",
+    "review": false
+  },
+  {
+    "id": "beloved_adjective",
+    "word": "beloved",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Deeply loved and treasured by someone or by many people.",
+    "examples": [
+      "Fans gathered outside the theater to honor their beloved local stage actor.",
+      "She could not bear parting with her beloved childhood bicycle before moving away.",
+      "The bakery reopened its beloved corner shop after six months of repairs."
+    ],
+    "explanation": "Slightly formal or emotional adjective placed before nouns ('beloved friend', 'beloved book'). Can be pronounced with 2 or 3 syllables ('be-lov-ed').",
+    "ru": "любимый, возлюбленный, дорогой",
+    "review": false
+  },
+  {
+    "id": "bench_noun",
+    "word": "bench",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long wooden or metal seat for two or more people, or a heavy worktable.",
+    "examples": [
+      "Two elderly friends sat on a shaded park bench feeding bread to pigeons.",
+      "Reserve basketball players waited eagerly on the wooden bench for the coach's signal.",
+      "The jeweler placed tiny silver rings neatly across his bright leather work bench."
+    ],
+    "explanation": "Countable noun used for park seats, sports team sidelines ('on the bench'), carpenter worktables, and judges' seats in court ('the bench').",
+    "ru": "скамейка, лавка, верстак",
+    "review": false
+  },
+  {
+    "id": "benchmark_noun",
+    "word": "benchmark",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A clear standard or measurement used to judge the quality or speed of others.",
+    "examples": [
+      "This quiet electric sedan sets a new benchmark for battery range on highways.",
+      "Engineers ran a standard speed benchmark to compare the two new laptop chips.",
+      "Clear student reading scores serve as an annual benchmark for local primary schools."
+    ],
+    "explanation": "Countable noun common in business and technology. Frequent phrases: 'set a benchmark', 'benchmark test', and 'use as a benchmark'.",
+    "ru": "ориентир, эталон, контрольный показатель",
+    "review": false
+  },
+  {
+    "id": "beneath_preposition",
+    "word": "beneath",
+    "pos": "preposition",
+    "level": "C1",
+    "definition": "Directly under or in a lower position than something, or unworthy of someone.",
+    "examples": [
+      "Thick tree roots stretched deep beneath the narrow stone garden path.",
+      "We hid the spare house key safely beneath a heavy ceramic flower pot.",
+      "She never treated any honest kitchen cleaning job as beneath her dignity."
+    ],
+    "explanation": "More formal or literary than 'under'. Used for physical position ('beneath the surface') and feelings hidden inside ('beneath a calm smile').",
+    "ru": "под, ниже, недостойно",
+    "review": false
+  },
+  {
+    "id": "beneficial_adjective",
+    "word": "beneficial",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having a helpful, positive, or healthy effect on someone or something.",
+    "examples": [
+      "Morning sunlight and twenty minutes of brisk walking are very beneficial for mood.",
+      "Both nations signed a mutually beneficial trade agreement lowering taxes on grain.",
+      "Short afternoon breaks proved beneficial to students preparing for tough math exams."
+    ],
+    "explanation": "Formal adjective often followed by 'to' or 'for' ('beneficial to health'). Common collocations: 'mutually beneficial' and 'highly beneficial'.",
+    "ru": "полезный, благотворный, выгодный",
+    "review": false
+  },
+  {
+    "id": "beneficiary_noun",
+    "word": "beneficiary",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or group who receives money, property, or advantages from something.",
+    "examples": [
+      "My aunt named her local animal shelter as the main beneficiary of her will.",
+      "Rural commuters will be the biggest beneficiary of the faster electric train line.",
+      "Be sure to update every life insurance beneficiary after getting married or having kids."
+    ],
+    "explanation": "Formal countable noun (plural 'beneficiaries') common in law, insurance, and economics.",
+    "ru": "получатель, бенефициар, выгодоприобретатель",
+    "review": false
+  },
+  {
+    "id": "beside_preposition",
+    "word": "beside",
+    "pos": "preposition",
+    "level": "B2",
+    "definition": "Right next to or at the side of someone or something.",
+    "examples": [
+      "Come sit beside me on the sofa so we can look at photos.",
+      "I always keep a glass of fresh water beside my bed at night.",
+      "A small wooden boathouse stood quietly beside the calm mirror-like mountain lake."
+    ],
+    "explanation": "Preposition of place meaning 'next to'. Never confuse 'beside' (next to) with 'besides' (in addition to / apart from).",
+    "ru": "рядом с, около, возле",
+    "review": false
+  },
+  {
+    "id": "besides_preposition",
+    "word": "besides",
+    "pos": "preposition",
+    "level": "B2",
+    "definition": "In addition to, or apart from the person or thing already mentioned.",
+    "examples": [
+      "Do you play any other musical instruments besides acoustic guitar and piano?",
+      "Besides saving electricity, turning off unused lights keeps summer rooms much cooler.",
+      "Nobody else besides Maria knew the exact password to open the storage room."
+    ],
+    "explanation": "Always ends with '-s'. Can mean 'in addition to' ('besides Spanish, I speak French') or 'except' in negative sentences ('nobody besides you').",
+    "ru": "кроме, помимо, сверх того",
+    "review": false
+  },
+  {
+    "id": "besides_adverb",
+    "word": "besides",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In addition, or used to add one more strong reason to what you said.",
+    "examples": [
+      "I do not want dessert; besides, we need to catch our bus soon.",
+      "The jacket looks slightly thin, and besides, it is far too expensive today.",
+      "We already have three salads, and besides, guests prefer warm soup in winter."
+    ],
+    "explanation": "Usually placed at the start of a sentence or clause followed by a comma to give an extra, often decisive reason.",
+    "ru": "кроме того, к тому же, вдобавок",
+    "review": false
+  },
+  {
+    "id": "betray_verb",
+    "word": "betray",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To harm someone who trusts you by being disloyal, or accidentally reveal a secret.",
+    "examples": [
+      "A true friend would never betray your personal secrets for cheap office gossip.",
+      "He promised never to betray the trust of voters who supported his campaign.",
+      "Her trembling hands began to betray how nervous she felt before the speech."
+    ],
+    "explanation": "Transitive verb used for disloyalty ('betray a friend', 'betray trust') or unintentionally showing hidden feelings ('betray nervousness').",
+    "ru": "предавать, изменять, выдавать",
+    "review": false
+  },
+  {
+    "id": "beverage_noun",
+    "word": "beverage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Any type of hot or cold drink other than plain water, especially commercial ones.",
+    "examples": [
+      "Every lunch special at the cafe includes a sandwich and one cold beverage.",
+      "Airline flight attendants served a complimentary warm beverage shortly after takeoff.",
+      "The global food and beverage industry employs millions of workers across many countries."
+    ],
+    "explanation": "Formal or commercial countable noun seen on menus, airline announcements, and business reports ('food and beverage'). Everyday speech uses 'drink'.",
+    "ru": "напиток",
+    "review": false
+  },
+  {
+    "id": "bias_noun",
+    "word": "bias",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An unfair preference for or against one person, group, or idea over another.",
+    "examples": [
+      "News editors check every political article carefully to remove personal bias before printing.",
+      "Blind grading helps teachers evaluate student essays without any unconscious name bias.",
+      "Older shoppers sometimes show a strong bias toward brands they already know well."
+    ],
+    "explanation": "Countable or uncountable noun ('show bias', 'unconscious bias', 'bias against/toward'). Adjective form is 'biased'.",
+    "ru": "предвзятость, предрассудок, уклон",
+    "review": false
+  },
+  {
+    "id": "bid_noun",
+    "word": "bid",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An offer of a price for something, or an effort to win or achieve something.",
+    "examples": [
+      "Our city submitted a strong bid to host the next international swim championships.",
+      "The collector placed the highest bid of four hundred dollars on the vase.",
+      "Our neighborhood builders submitted a lower bid to repair the old elementary school roof."
+    ],
+    "explanation": "Countable noun common in auctions/contracts ('make a bid', 'winning bid') and news headlines ('in a bid to' = in an effort to).",
+    "ru": "ставка, заявка, попытка",
+    "review": false
+  },
+  {
+    "id": "bid_verb",
+    "word": "bid",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To offer to pay a certain price at an auction or for a contract.",
+    "examples": [
+      "Online buyers can bid on vintage cameras until the timer stops at midnight.",
+      "Three local catering teams plan to bid for the annual festival food contract.",
+      "Never bid more than your strict budget allows when auctions get exciting."
+    ],
+    "explanation": "Use 'bid on' for auction items and 'bid for' for contracts or events. Past tense and past participle are both 'bid' (in auctions).",
+    "ru": "предлагать цену, делать ставку, претендовать",
+    "review": false
+  }
+]

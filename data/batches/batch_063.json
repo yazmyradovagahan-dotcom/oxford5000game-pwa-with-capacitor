@@ -1,0 +1,377 @@
+[
+  {
+    "id": "radical_adjective",
+    "word": "radical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extreme and thorough, calling for huge complete changes from traditional ways.",
+    "examples": [
+      "Closing downtown streets completely to cars felt like a radical urban idea.",
+      "Doctors tried a radical new diet change when standard medicines failed to help.",
+      "Our quiet library underwent a radical modern redesign with bright glass study rooms."
+    ],
+    "explanation": "Used for huge fundamental changes ('radical reform', 'radical shift') and extreme political opinions ('radical views').",
+    "ru": "радикальный, коренной, кардинальный",
+    "review": false
+  },
+  {
+    "id": "rage_noun",
+    "word": "rage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Extreme, violent, uncontrollable anger that makes someone shout or lose calm.",
+    "examples": [
+      "Slow traffic delays never excuse dangerous road rage on crowded morning highways.",
+      "He kicked the locker door in sudden rage after losing the final match.",
+      "Count slowly to ten before speaking whenever hot rage rises inside you."
+    ],
+    "explanation": "Usually uncountable ('fly into a rage', 'road rage', 'blind rage'). Stronger and wilder than simple 'anger'. Idiom: 'all the rage' (very trendy right now).",
+    "ru": "ярость, бешенство, гнев",
+    "review": false
+  },
+  {
+    "id": "raid_noun",
+    "word": "raid",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sudden surprise attack or entry by police, soldiers, or thieves.",
+    "examples": [
+      "Police seized stolen bicycles during an early dawn raid on the locked warehouse.",
+      "Hungry raccoons staged a noisy midnight raid on our outdoor camping cooler.",
+      "Reporters waited outside after the unexpected tax office raid ended at noon."
+    ],
+    "explanation": "Countable noun ('police raid', 'air raid', and playfully 'a midnight raid on the fridge').",
+    "ru": "рейд, налёт, облава",
+    "review": false
+  },
+  {
+    "id": "raid_verb",
+    "word": "raid",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To enter a place suddenly to search, arrest, steal, or grab snacks.",
+    "examples": [
+      "Customs officers may raid suspicious storage garages suspected of hiding illegal goods.",
+      "Teenagers love to raid the kitchen fridge right after evening soccer practice.",
+      "Historical pirates used fast wooden ships to raid unprotected coastal trading towns."
+    ],
+    "explanation": "Transitive verb used seriously for police/military operations ('raid a hideout') and humorously for grabbing snacks ('raid the pantry').",
+    "ru": "совершать налёт, устраивать облаву, опустошать",
+    "review": false
+  },
+  {
+    "id": "rail_noun",
+    "word": "rail",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A metal bar for support or fences, or the train transport system.",
+    "examples": [
+      "Hold the sturdy wooden hand rail carefully when walking down icy porch steps.",
+      "High-speed electric rail connects both capital cities in under three comfortable hours.",
+      "Hang your heavy wool winter coats neatly along the brass closet rail."
+    ],
+    "explanation": "Countable for metal bars/fences ('guard rail', 'towel rail') and uncountable for train travel ('by rail', 'rail network').",
+    "ru": "перила, рельс, железная дорога",
+    "review": false
+  },
+  {
+    "id": "rally_noun",
+    "word": "rally",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large public meeting supporting a cause, a car race, or tennis exchange.",
+    "examples": [
+      "Hundreds of teachers cheered warmly at Saturday's outdoor education rally downtown.",
+      "Both tennis players traded twenty fast shots during the thrilling final rally.",
+      "Our stock market enjoyed a welcome rally after positive summer job numbers arrived."
+    ],
+    "explanation": "Countable noun (plural 'rallies') used in politics ('campaign rally'), tennis/badminton, car racing, and finance (price rebound).",
+    "ru": "митинг, ралли, розыгрыш (в теннисе), подъём",
+    "review": false
+  },
+  {
+    "id": "rally_verb",
+    "word": "rally",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To come together to support a cause, or recover strength and score after falling behind.",
+    "examples": [
+      "Kind neighbors quickly rally around any family whose home suffers storm damage.",
+      "Our soccer players managed to rally from two goals down to win.",
+      "Stock prices began to rally late afternoon once bank fears finally eased."
+    ],
+    "explanation": "Works without an object ('fans rallied', 'prices rallied') or with an object ('rally support', 'rally the team').",
+    "ru": "сплачиваться, собираться с силами, отыгрываться",
+    "review": false
+  },
+  {
+    "id": "random_adjective",
+    "word": "random",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Chosen or happening by pure chance without any plan, order, or pattern.",
+    "examples": [
+      "Our spelling game picks twenty random words from the list every new round.",
+      "Airport security officers perform random bag checks on passengers throughout the day.",
+      "Meeting a childhood friend at a random bakery in Rome felt wonderful."
+    ],
+    "explanation": "Commonly used in science/computing ('random sample', 'random number'), 'at random' (without choosing carefully), and casual slang ('strange/unexpected').",
+    "ru": "случайный, произвольный",
+    "review": false
+  },
+  {
+    "id": "ranking_noun",
+    "word": "ranking",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A position on an official list comparing sports teams, schools, or quality.",
+    "examples": [
+      "After winning four straight matches, our local club climbed in national ranking.",
+      "Never choose a college based solely on one magazine ranking table alone.",
+      "Search engine ranking improves naturally when websites load fast and stay helpful."
+    ],
+    "explanation": "Countable or uncountable noun ('world ranking', 'top ranking', 'university rankings'). Also an adjective ('high-ranking officer').",
+    "ru": "рейтинг, место в списке, ранг",
+    "review": false
+  },
+  {
+    "id": "rape_noun",
+    "word": "rape",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The violent crime of forcing someone to have sexual activity against their will.",
+    "examples": [
+      "Strict national laws treat rape as one of the most serious violent crimes.",
+      "Trained hospital nurses provide sensitive medical care and counseling after any rape.",
+      "Support hotlines offer confidential legal guidance to survivors reporting rape to police."
+    ],
+    "explanation": "Uncountable or countable legal noun. Always serious and formal in news, law, and medical contexts.",
+    "ru": "изнасилование",
+    "review": false
+  },
+  {
+    "id": "rape_verb",
+    "word": "rape",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To commit the violent crime of forcing someone into sexual activity without consent.",
+    "examples": [
+      "Criminal courts impose long prison sentences on offenders convicted who rape victims.",
+      "Ancient war poems sadly recount how invading armies would pillage and rape towns.",
+      "Modern laws prosecute any attacker who dares rape someone regardless of relationship."
+    ],
+    "explanation": "Formal legal transitive verb used strictly in law, history, and crime reporting.",
+    "ru": "изнасиловать, насиловать",
+    "review": false
+  },
+  {
+    "id": "rat_noun",
+    "word": "rat",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small long-tailed rodent larger than a mouse, or a disloyal traitor (informal).",
+    "examples": [
+      "A large gray rat ran quickly behind the wooden restaurant trash bins.",
+      "Store dry pet food inside sealed metal cans so no rat chews through.",
+      "Science students watched a clever white lab rat solve the wooden maze."
+    ],
+    "explanation": "Countable animal noun ('lab rat', 'sewer rat'). Idioms: 'smell a rat' (suspect a trick) and 'rat race' (exhausting competitive city work).",
+    "ru": "крыса, предатель",
+    "review": false
+  },
+  {
+    "id": "rating_noun",
+    "word": "rating",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A score, grade, or star level showing how good, popular, or safe something is.",
+    "examples": [
+      "That cozy neighborhood bakery holds a five-star customer rating from three hundred reviews.",
+      "Check the energy efficiency rating sticker before buying a new clothes dryer.",
+      "Television ratings dipped slightly, yet one high viewer rating saved the comedy."
+    ],
+    "explanation": "Countable noun ('credit rating', 'star rating', 'safety rating'). Plural 'ratings' often means TV/radio audience size.",
+    "ru": "рейтинг, оценка, класс",
+    "review": false
+  },
+  {
+    "id": "ratio_noun",
+    "word": "ratio",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The mathematical relationship showing how many times one amount contains another.",
+    "examples": [
+      "Mix rice and water at a simple two-to-one volume ratio for fluffy grains.",
+      "Our preschool keeps a low student-to-teacher ratio so every child gets care.",
+      "High debt-to-income ratio makes qualifying for a home mortgage much more difficult."
+    ],
+    "explanation": "Countable math and finance noun (plural 'ratios'). Usually expressed as 'a ratio of A to B'.",
+    "ru": "соотношение, пропорция, коэффициент",
+    "review": false
+  },
+  {
+    "id": "rational_adjective",
+    "word": "rational",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Based on clear logical reason and calm facts rather than sudden emotion.",
+    "examples": [
+      "Wait until anger cools so you can have a calm, rational conversation.",
+      "Comparing yearly bus costs against car insurance is a completely rational budget check.",
+      "Even when frightened by turbulence, rational thinking reminds flyers how safe planes are."
+    ],
+    "explanation": "Formal positive adjective ('rational decision', 'rational explanation'). Opposite: 'irrational'. Note spelling: single 't' ('r-a-t-i-o-n-a-l').",
+    "ru": "рациональный, разумный, рассудительный",
+    "review": false
+  },
+  {
+    "id": "ray_noun",
+    "word": "ray",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A narrow straight beam of light or heat, or a tiny bit of hope.",
+    "examples": [
+      "One warm golden ray of morning sunshine slipped cleanly through our bedroom curtains.",
+      "Hiring a new music teacher brought a welcome ray of hope to students.",
+      "Snorkelers spotted a graceful flat sting ray gliding peacefully across sandy seafloor."
+    ],
+    "explanation": "Countable noun ('sun's rays', 'X-ray', 'a ray of hope'). Also names flat ocean fish ('manta ray', 'stingray').",
+    "ru": "луч, проблеск, скат (рыба)",
+    "review": false
+  },
+  {
+    "id": "readily_adverb",
+    "word": "readily",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Willingly without hesitation, or quickly and easily available.",
+    "examples": [
+      "Fresh seasonal lemons and mint leaves are readily available at neighborhood grocery shops.",
+      "The honest builder readily admitted his team forgot to paint the back trim.",
+      "Kind volunteers readily offered extra winter coats when freezing snow arrived early."
+    ],
+    "explanation": "Formal adverb with two common pairings: 'readily available' (easy to get) and 'readily admit/agree/accept' (willingly without arguing).",
+    "ru": "охотно, с готовностью, легко",
+    "review": false
+  },
+  {
+    "id": "realization_noun",
+    "word": "realization",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The sudden clear moment of understanding something, or making a dream come true.",
+    "examples": [
+      "The sudden realization that I left keys inside the locked car felt awful.",
+      "Opening our tiny bakery marked the happy realization of a ten-year family dream.",
+      "A quiet walk brought the comforting realization that small mistakes rarely matter later."
+    ],
+    "explanation": "Uncountable or singular countable noun ('the realization that...', 'sudden realization'). British spelling: 'realisation'.",
+    "ru": "осознание, понимание, осуществление",
+    "review": false
+  },
+  {
+    "id": "realm_noun",
+    "word": "realm",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An area of knowledge, activity, or interest, or a royal kingdom in old stories.",
+    "examples": [
+      "Quantum computing sounds almost like pure magic outside the realm of everyday experience.",
+      "Her research spans the exciting realm between marine biology and modern robotics.",
+      "In the classic fantasy novel, wise queens protected every forest of the realm."
+    ],
+    "explanation": "Formal or literary countable noun ('in the realm of', 'beyond the realm of possibility').",
+    "ru": "область, сфера, царство",
+    "review": false
+  },
+  {
+    "id": "rear_adjective",
+    "word": "rear",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Located at the back part of a vehicle, building, or object.",
+    "examples": [
+      "Always adjust your car's rear view mirror safely before backing out of driveways.",
+      "Passengers sitting in rear airplane seats boarded quietly through the back stairs.",
+      "Lock the rear garden gate securely every night before turning off porch lights."
+    ],
+    "explanation": "Always used directly before nouns ('rear window', 'rear wheel', 'rear door'). Opposite: 'front'.",
+    "ru": "задний",
+    "review": false
+  },
+  {
+    "id": "rear_noun",
+    "word": "rear",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The back part or area of something, such as a building, line, or vehicle.",
+    "examples": [
+      "Extra bicycle racks sit neatly near the quiet rear of the public library.",
+      "Please exit smoothly from the rear of the crowded city bus when stopping.",
+      "Our slow puppy always jogged happily at the rear of the family walk."
+    ],
+    "explanation": "Singular noun ('at the rear of', 'from the rear', 'bring up the rear' = be last in a line). Also a verb meaning raise children/animals.",
+    "ru": "задняя часть, тыл",
+    "review": false
+  },
+  {
+    "id": "reasonably_adverb",
+    "word": "reasonably",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Fairly and sensibly, or to a moderate, acceptable degree or price.",
+    "examples": [
+      "That corner family bistro serves warm homemade pasta at reasonably priced dinner rates.",
+      "Both neighbors spoke calmly and reasonably until settling the shared tree branch issue.",
+      "My spoken French is reasonably fluent for ordering train tickets and hotel rooms."
+    ],
+    "explanation": "Very useful adverb meaning both 'sensibly' ('act reasonably') and 'fairly/moderately' ('reasonably easy', 'reasonably priced').",
+    "ru": "разумно, довольно, умеренно",
+    "review": false
+  },
+  {
+    "id": "reasoning_noun",
+    "word": "reasoning",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The logical thinking process used to reach a conclusion or explain a choice.",
+    "examples": [
+      "Please explain the mathematical reasoning behind your final answer on the chalkboard.",
+      "Judges wrote twenty pages outlining their careful legal reasoning in the water case.",
+      "Follow her clear step-by-step reasoning and you will avoid common budget traps."
+    ],
+    "explanation": "Uncountable noun (never 'a reasoning' or 'reasonings'). Common collocations: 'logical reasoning', 'sound reasoning', 'faulty reasoning'.",
+    "ru": "рассуждение, логика, аргументация",
+    "review": false
+  },
+  {
+    "id": "reassure_verb",
+    "word": "reassure",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To say something kind and calming to stop someone from feeling worried or afraid.",
+    "examples": [
+      "The flight attendant smiled warmly to reassure nervous passengers during brief bumpy clouds.",
+      "Doctors called parents promptly to reassure them that the minor surgery went smoothly.",
+      "Try to reassure young children before their very first swim lesson at camp."
+    ],
+    "explanation": "Transitive verb always taking a person as object ('reassure someone that...'). Never say 'reassure that...' without naming the person.",
+    "ru": "успокаивать, заверять, обнадёживать",
+    "review": false
+  },
+  {
+    "id": "rebel_noun",
+    "word": "rebel",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who fights against authority or refuses to follow accepted rules and norms.",
+    "examples": [
+      "As a cheerful teenage rebel, she dyed her hair bright blue despite school rules.",
+      "Every peaceful rebel in the novel risked arrest by printing banned folk poems.",
+      "History remembers how the young rebel inspired townspeople to demand fair local taxes."
+    ],
+    "explanation": "Countable noun ('rebel forces', 'a rebel at heart'). Note stress: noun stresses the first syllable ('REB-uhl'), whereas the verb 'rebel' stresses the second ('ri-BEL').",
+    "ru": "бунтарь, повстанец, мятежник",
+    "review": false
+  }
+]

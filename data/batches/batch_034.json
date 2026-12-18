@@ -1,0 +1,377 @@
+[
+  {
+    "id": "format_noun",
+    "word": "format",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The general design, structure, or arrangement of a document, show, or computer file.",
+    "examples": [
+      "Please save your resume in a standard document format before uploading it.",
+      "The radio program switched to a shorter interview format this spring.",
+      "Students preferred the new quiz format with clear diagrams and brief questions."
+    ],
+    "explanation": "Used in publishing, media, education, and computing. Common collocations include 'file format', 'digital format', and 'interview format'.",
+    "ru": "формат, структура, оформление",
+    "review": false
+  },
+  {
+    "id": "formation_noun",
+    "word": "formation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The process of creating or shaping something, or a group arranged in a pattern.",
+    "examples": [
+      "Geologists study rock layers to understand the slow formation of deep canyons.",
+      "A flock of wild geese flew across the evening sky in V-shaped formation.",
+      "Early childhood experiences play a major role in habit and character formation."
+    ],
+    "explanation": "Can be uncountable when describing the process of developing something, or countable for physical shapes like cloud or rock structures.",
+    "ru": "формирование, образование, строй",
+    "review": false
+  },
+  {
+    "id": "formerly_adverb",
+    "word": "formerly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In an earlier period of time, before changing to the present state.",
+    "examples": [
+      "The neighborhood bakery occupies a brick building formerly used as a post office.",
+      "Sri Lanka was formerly known to European traders by the name Ceylon.",
+      "She formerly worked as a pediatric nurse before opening her own clinic."
+    ],
+    "explanation": "Formal adverb meaning 'previously' or 'in the past'. Commonly appears before past participles such as 'known as' or 'called'.",
+    "ru": "ранее, прежде, в прошлом",
+    "review": false
+  },
+  {
+    "id": "formula_noun",
+    "word": "formula",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A rule written with letters or numbers, a set method, or liquid food for babies.",
+    "examples": [
+      "Students memorized the mathematical formula for calculating the area of a circle.",
+      "The comedy show relies on a simple formula of clever dialogue and quick timing.",
+      "Parents often warm infant formula in a bowl of hot water before feeding."
+    ],
+    "explanation": "In science and math, the plural can be 'formulas' or 'formulae'. Figuratively, it refers to a proven recipe for success.",
+    "ru": "формула, рецепт, детская смесь",
+    "review": false
+  },
+  {
+    "id": "formulate_verb",
+    "word": "formulate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To carefully create or express a plan, policy, or idea in clear detail.",
+    "examples": [
+      "The committee met for three days to formulate a practical emergency response plan.",
+      "Take time to formulate your main question before raising your hand in class.",
+      "Chemists work in the lab to formulate gentler skin creams for sensitive patients."
+    ],
+    "explanation": "Formal verb common in academic, legal, and business writing. Frequently pairs with objects like 'a plan', 'a strategy', 'a policy', or 'a theory'.",
+    "ru": "формулировать, разрабатывать, составлять",
+    "review": false
+  },
+  {
+    "id": "forth_adverb",
+    "word": "forth",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Forward, outward, or away from a starting point into view.",
+    "examples": [
+      "The wooden swing moved back and forth gently in the warm afternoon breeze.",
+      "Fresh green shoots sprang forth from the damp garden soil after April rain.",
+      "We walked back and forth along the platform waiting for the delayed train."
+    ],
+    "explanation": "Rarely used alone in modern everyday speech; mostly appears in fixed expressions like 'back and forth', 'go forth', and 'and so forth'.",
+    "ru": "вперёд, наружу, далее",
+    "review": false
+  },
+  {
+    "id": "forthcoming_adjective",
+    "word": "forthcoming",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening or appearing soon, or willing to share information openly.",
+    "examples": [
+      "The museum announced several exciting workshops in its forthcoming autumn exhibition schedule.",
+      "Details about ticket prices will be shared in our forthcoming weekly newsletter.",
+      "The witness was unusually forthcoming when answering questions about the midnight meeting."
+    ],
+    "explanation": "Formal adjective with two distinct uses: before a noun meaning 'upcoming', and after a linking verb meaning 'helpful and communicative'.",
+    "ru": "предстоящий, грядущий, откровенный",
+    "review": false
+  },
+  {
+    "id": "fortunate_adjective",
+    "word": "fortunate",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having good luck or enjoying favorable conditions in a situation.",
+    "examples": [
+      "We felt very fortunate to catch the last ferry before the storm began.",
+      "It was fortunate that a trained paramedic happened to be sitting nearby.",
+      "She considers herself fortunate to work alongside supportive and talented colleagues."
+    ],
+    "explanation": "Slightly more formal than 'lucky'. Common structures: 'be fortunate to do something' and 'it is fortunate that...'.",
+    "ru": "удачливый, счастливый, благоприятный",
+    "review": false
+  },
+  {
+    "id": "forum_noun",
+    "word": "forum",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An organized meeting or online space where people share ideas and discuss topics.",
+    "examples": [
+      "The town hall hosted a public forum on improving local bus routes.",
+      "I found helpful advice for repairing my bicycle on a cycling forum.",
+      "The annual conference provides an open forum for young scientists to present findings."
+    ],
+    "explanation": "Used equally for physical public discussions and internet message boards. Common collocations: 'online forum', 'public forum', 'open forum'.",
+    "ru": "форум, открытое обсуждение, площадка",
+    "review": false
+  },
+  {
+    "id": "fossil_noun",
+    "word": "fossil",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The hardened remains or print of an ancient plant or animal preserved in rock.",
+    "examples": [
+      "The child discovered a small shell fossil embedded inside a gray coastal stone.",
+      "Scientists examined a dinosaur bone fossil to estimate how fast the creature walked.",
+      "Burning fossil fuels like coal and oil releases carbon dioxide into the air."
+    ],
+    "explanation": "Also used before 'fuel' in the very common phrase 'fossil fuels' (coal, oil, and natural gas).",
+    "ru": "окаменелость, ископаемое",
+    "review": false
+  },
+  {
+    "id": "foster_verb",
+    "word": "foster",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To encourage the growth or development of something, or care for a child temporarily.",
+    "examples": [
+      "Open team discussions help foster trust and creativity across different office departments.",
+      "Some local families foster rescued puppies until permanent homes can be found.",
+      "Good teachers know how to foster curiosity without making students fear mistakes."
+    ],
+    "explanation": "Used figuratively for positive qualities like 'trust', 'innovation', or 'cooperation', and literally for temporary family care of children or animals.",
+    "ru": "способствовать, поощрять, воспитывать",
+    "review": false
+  },
+  {
+    "id": "foundation_noun",
+    "word": "foundation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The solid base supporting a building, a core idea, or a charitable organization.",
+    "examples": [
+      "Inspectors checked the concrete foundation for cracks before buying the old farmhouse.",
+      "Learning basic arithmetic builds a strong foundation for studying advanced engineering later.",
+      "A private health foundation funded free dental clinics across three rural towns."
+    ],
+    "explanation": "Has three major everyday uses: physical support under buildings, the basis of knowledge or trust, and an organization giving grants.",
+    "ru": "фундамент, основание, фонд",
+    "review": false
+  },
+  {
+    "id": "founder_noun",
+    "word": "founder",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who starts a company, school, club, or other organization.",
+    "examples": [
+      "The company founder still visits the factory floor every Monday morning to greet staff.",
+      "As a co-founder and original founder of the shelter, she remembers every early challenge.",
+      "Students gathered to honor the college founder during the hundredth anniversary ceremony."
+    ],
+    "explanation": "Refers specifically to the person who established an institution. Common collocation: 'founder and CEO'. Note: do not confuse with the verb meaning 'to fail or sink'.",
+    "ru": "основатель, учредитель",
+    "review": false
+  },
+  {
+    "id": "fraction_noun",
+    "word": "fraction",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A very small part of a whole amount, or a mathematical number like one-half.",
+    "examples": [
+      "Only a tiny fraction of applicants receive a full scholarship each autumn.",
+      "The electric train covers the distance in a fraction of the usual driving time.",
+      "Our math teacher showed us how to simplify a fraction on the board."
+    ],
+    "explanation": "In everyday conversation, 'a fraction of' emphasizes how surprisingly small a portion or cost is compared to the whole.",
+    "ru": "доля, часть, дробь",
+    "review": false
+  },
+  {
+    "id": "fragile_adjective",
+    "word": "fragile",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Easily broken, damaged, or harmed, whether physically or emotionally.",
+    "examples": [
+      "Wrap the fragile glass ornaments in soft tissue paper before sealing the moving box.",
+      "After months of argument, the peace agreement between both groups remained fragile.",
+      "Wildflower meadows support a fragile ecosystem that heavy foot traffic can quickly harm."
+    ],
+    "explanation": "Common on shipping labels for breakable items. Figuratively describes delicate health, economies, ecosystems, or relationships.",
+    "ru": "хрупкий, ломкий, уязвимый",
+    "review": false
+  },
+  {
+    "id": "fragment_noun",
+    "word": "fragment",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small piece broken off from something larger, or an incomplete part.",
+    "examples": [
+      "Archaeologists carefully brushed sand away from a painted clay pottery fragment.",
+      "I could hear only a brief fragment of their conversation over the street noise.",
+      "Sweep up every sharp glass fragment so nobody steps on it barefoot."
+    ],
+    "explanation": "Used for physical shards of stone, glass, or bone, as well as partial memories, sentences, or recordings.",
+    "ru": "фрагмент, осколок, обрывок",
+    "review": false
+  },
+  {
+    "id": "framework_noun",
+    "word": "framework",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A supporting structure of rules, ideas, or parts around which something is built.",
+    "examples": [
+      "The new law creates a clear legal framework for protecting online consumer privacy.",
+      "Steel beams form the main framework of the downtown office tower.",
+      "Our teacher shared an essay framework to help students organize their arguments."
+    ],
+    "explanation": "Very common in business, politics, software, and academia for a guiding structure. Common collocations: 'legal framework', 'conceptual framework'.",
+    "ru": "рамки, основа, каркас",
+    "review": false
+  },
+  {
+    "id": "franchise_noun",
+    "word": "franchise",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A business license allowing someone to sell a major company's products or services.",
+    "examples": [
+      "He bought a coffee shop franchise and opened a busy branch near the station.",
+      "The popular sandwich franchise follows the same menu across all fifty cities.",
+      "Movie studios often turn a successful adventure film into a multi-part franchise."
+    ],
+    "explanation": "In business, it refers to both the license and an individual branch. In entertainment and sports, it means a major brand series or team.",
+    "ru": "франшиза, право на бренд",
+    "review": false
+  },
+  {
+    "id": "frankly_adverb",
+    "word": "frankly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In an honest, direct way, especially when stating an uncomfortable truth.",
+    "examples": [
+      "To speak frankly, this software update has caused more delays than improvements.",
+      "She answered every difficult question frankly during the live radio interview.",
+      "Frankly, I would rather stay home tonight than drive through heavy rain."
+    ],
+    "explanation": "Often placed at the start of a sentence as a discourse marker to signal a blunt personal opinion, similar to 'honestly'.",
+    "ru": "откровенно, честно говоря, прямо",
+    "review": false
+  },
+  {
+    "id": "fraud_noun",
+    "word": "fraud",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The crime of deceiving people illegally in order to obtain money or property.",
+    "examples": [
+      "The bank froze my card immediately after detecting suspected credit card fraud.",
+      "Investigators uncovered tax fraud involving millions of dollars in fake business receipts.",
+      "Never share your password online if you want to avoid identity fraud."
+    ],
+    "explanation": "Usually uncountable when naming the crime ('commit fraud', 'tax fraud'). Countable when calling a dishonest person or fake scheme 'a fraud'.",
+    "ru": "мошенничество, обман, подлог",
+    "review": false
+  },
+  {
+    "id": "freely_adverb",
+    "word": "freely",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Without limits, rules, or difficulty, or given willingly without hesitation.",
+    "examples": [
+      "Good ventilation allows fresh air to move freely through every classroom.",
+      "The witness freely admitted that she had forgotten the exact time of arrival.",
+      "Passengers can move freely between train cars once the doors close."
+    ],
+    "explanation": "Commonly pairs with verbs like 'move', 'flow', 'speak', and 'admit'. Means either 'unrestrictedly' or 'willingly', not 'without paying money' (for that, use 'free').",
+    "ru": "свободно, беспрепятственно, открыто",
+    "review": false
+  },
+  {
+    "id": "frequent_adjective",
+    "word": "frequent",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening or appearing many times within a short period.",
+    "examples": [
+      "Frequent rain showers kept the hillside trails muddy throughout early April.",
+      "She is a frequent visitor to the city library near her apartment.",
+      "Take frequent short breaks when staring at a bright computer screen all afternoon."
+    ],
+    "explanation": "Usually placed before a noun ('frequent flights', 'frequent breaks'). Do not confuse with the verb 'frequent' (meaning to visit regularly), which is much rarer.",
+    "ru": "частый, регулярный, повторяющийся",
+    "review": false
+  },
+  {
+    "id": "freshman_noun",
+    "word": "freshman",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A student in their first year at a high school or university, especially in North America.",
+    "examples": [
+      "Every incoming freshman attends an orientation tour before autumn classes begin.",
+      "During his freshman year, David joined the campus rowing club and made close friends.",
+      "The experienced seniors helped the nervous freshman find the chemistry lecture hall."
+    ],
+    "explanation": "Primarily American English; in the UK, 'first-year student' or 'fresher' is more common. Can also act as a modifier ('freshman year'). Plural: 'freshmen'.",
+    "ru": "первокурсник, ученик первого года",
+    "review": false
+  },
+  {
+    "id": "frustrated_adjective",
+    "word": "frustrated",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Feeling annoyed, upset, or discouraged because you cannot achieve or change something.",
+    "examples": [
+      "Travelers grew frustrated after waiting three hours without updates on their delayed flight.",
+      "I felt deeply frustrated when the printer jammed five minutes before my meeting.",
+      "Customers become frustrated if website checkout pages keep crashing before payment completes."
+    ],
+    "explanation": "Describes how a person feels—never a situation or object (use 'frustrating' for things). Common prepositions: 'frustrated with', 'frustrated by', 'frustrated at'.",
+    "ru": "разочарованный, расстроенный, раздражённый",
+    "review": false
+  },
+  {
+    "id": "frustrating_adjective",
+    "word": "frustrating",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Causing annoyance or discouragement because something blocks progress or fails to work.",
+    "examples": [
+      "Losing unsaved work during a sudden power outage is an extremely frustrating experience.",
+      "It is frustrating to wait on hold for forty minutes just to cancel a service.",
+      "Learning pronunciation can seem frustrating at first, yet steady practice soon pays off."
+    ],
+    "explanation": "Describes the thing or situation that causes the feeling, whereas '-ed' ('frustrated') describes the person experiencing it.",
+    "ru": "досадный, раздражающий, разочаровывающий",
+    "review": false
+  }
+]

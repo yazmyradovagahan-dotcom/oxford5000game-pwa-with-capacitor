@@ -1,0 +1,377 @@
+[
+  {
+    "id": "tackle_verb",
+    "word": "tackle",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To deal firmly with a hard problem, or stop an opposing player with the ball.",
+    "examples": [
+      "Let us tackle the hardest kitchen cleaning chores early before guests arrive.",
+      "City buses and bike lanes help tackle heavy morning commuter traffic together.",
+      "Two fast defenders rushed across grass to tackle the escaping soccer striker."
+    ],
+    "explanation": "Transitive verb very common for solving tough tasks ('tackle a problem', 'tackle climate change') and in soccer/football/rugby.",
+    "ru": "браться за (решение задачи), справляться, отбирать мяч",
+    "review": false
+  },
+  {
+    "id": "tackle_noun",
+    "word": "tackle",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sports move taking the ball from an opponent, or fishing/climbing equipment.",
+    "examples": [
+      "Our defender made a clean, fearless sliding tackle right inside the penalty area.",
+      "Grandfather keeps shiny hooks, bobbers, and lines neatly inside his wooden fishing tackle.",
+      "The referee blew her whistle immediately after a reckless late tackle from behind."
+    ],
+    "explanation": "Countable for sports plays ('clean tackle') and uncountable for specialized outdoor gear ('fishing tackle').",
+    "ru": "подкат, отбор мяча, рыболовные снасти",
+    "review": false
+  },
+  {
+    "id": "tactic_noun",
+    "word": "tactic",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A specific clever method or plan used to win or achieve an immediate goal.",
+    "examples": [
+      "Pressing high up the pitch was our coach's smartest second-half soccer tactic.",
+      "Breaking long spelling words into short syllables is a reliable memory tactic.",
+      "Bargain hunters use smart seasonal shopping tactics, though patience remains the best tactic."
+    ],
+    "explanation": "Countable noun, frequently plural ('tactics'). Note: 'tactics' are short-term practical moves, whereas 'strategy' is the big overall plan.",
+    "ru": "тактика, приём, уловка",
+    "review": false
+  },
+  {
+    "id": "tactical_adjective",
+    "word": "tactical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Carefully planned for short-term advantage in sports, games, politics, or military action.",
+    "examples": [
+      "The chess champion made a sharp tactical sacrifice to trap her opponent's rook.",
+      "Calling a quick timeout proved to be a smart tactical move by coaches.",
+      "Police used calm tactical planning to clear blocked highway lanes safely."
+    ],
+    "explanation": "Used directly before nouns ('tactical advantage', 'tactical error', 'tactical retreat').",
+    "ru": "тактический",
+    "review": false
+  },
+  {
+    "id": "tag_noun",
+    "word": "tag",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small paper or plastic label on clothes or bags, or a chasing game.",
+    "examples": [
+      "Check the white price tag inside the coat collar before heading to checkout.",
+      "Write your phone number clearly on a sturdy luggage tag before boarding flights.",
+      "Laughing kids played an energetic game of tag across the grassy schoolyard."
+    ],
+    "explanation": "Countable for labels ('price tag', 'name tag', 'HTML tag') and uncountable for the children's chasing game.",
+    "ru": "бирка, ярлык, тег, салки (игра)",
+    "review": false
+  },
+  {
+    "id": "tag_verb",
+    "word": "tag",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To attach an identification label, or link someone's username in an online post.",
+    "examples": [
+      "Please tag every bright vacation photo carefully so cousins can find themselves easily.",
+      "Biologists gently tag young sea turtles with tiny safe bands before releasing them.",
+      "Workers must tag broken office chairs with red paper notes before repairs."
+    ],
+    "explanation": "Transitive verb ('tag friends in photos', 'tag luggage'). Double 'g' in 'tagged' and 'tagging'. Phrasal verb: 'tag along' (join someone casually).",
+    "ru": "прикреплять ярлык, отмечать (в соцсетях), метить",
+    "review": false
+  },
+  {
+    "id": "tap_verb",
+    "word": "tap",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To hit or touch something lightly and quickly, or draw liquid/energy from a source.",
+    "examples": [
+      "Musicians tap one foot softly to keep steady rhythm during acoustic rehearsals.",
+      "Simply tap your contactless bank card gently against the green bus reader.",
+      "Solar engineers hope to tap sunny desert roofs for clean neighborhood electricity."
+    ],
+    "explanation": "Double 'p' in 'tapped' and 'tapping'. Used for light knocks ('tap on the shoulder'), touchscreen clicks, and using resources ('tap into talent').",
+    "ru": "слегка стучать, нажимать (на экран), использовать",
+    "review": false
+  },
+  {
+    "id": "tap_noun",
+    "word": "tap",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A valve controlling water from a pipe (faucet), or a quick gentle knock.",
+    "examples": [
+      "Turn off the kitchen water tap tightly so drops do not waste overnight.",
+      "I felt a gentle tap on my shoulder while standing at the bakery counter.",
+      "We drink filtered cold tap water straight from reusable glass bottles daily."
+    ],
+    "explanation": "Countable noun ('cold tap', 'tap water', 'a light tap on the door'). In American English, 'faucet' is common for sink valves, though 'tap water' is universal.",
+    "ru": "кран, лёгкий стук, прикосновение",
+    "review": false
+  },
+  {
+    "id": "tattoo_noun",
+    "word": "tattoo",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A permanent ink picture, word, or design placed beneath the skin with needles.",
+    "examples": [
+      "He has a small blue compass tattoo near his left wrist from sailing.",
+      "Think carefully for several months before choosing any permanent ink skin tattoo.",
+      "Wash a fresh tattoo gently with mild soap while skin heals cleanly."
+    ],
+    "explanation": "Countable noun (plural 'tattoos'). Spelling watch: double 't' and double 'o' ('t-a-t-t-o-o').",
+    "ru": "татуировка",
+    "review": false
+  },
+  {
+    "id": "tattoo_verb",
+    "word": "tattoo",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To put a permanent ink image or design onto someone's skin using needles.",
+    "examples": [
+      "Licensed studio artists tattoo intricate floral designs onto clients using sterile single needles.",
+      "Many sailors used to tattoo anchors or swallows onto their arms after crossing oceans.",
+      "Clean clinics never tattoo anyone under eighteen without verified adult legal consent."
+    ],
+    "explanation": "Transitive verb ('tattoo a rose on his shoulder'). Past tense: 'tattooed'.",
+    "ru": "делать татуировку, набивать тату",
+    "review": false
+  },
+  {
+    "id": "taxpayer_noun",
+    "word": "taxpayer",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Any working person or business that pays official taxes to the government.",
+    "examples": [
+      "Every local taxpayer expects transparent accounting for how city bridge funds get spent.",
+      "Public libraries and clean parks serve every young student and adult taxpayer alike.",
+      "Early filing helps an organized taxpayer avoid stressful April post office lines."
+    ],
+    "explanation": "Countable noun, written as one solid word ('taxpayer money', 'hardworking taxpayers').",
+    "ru": "налогоплательщик",
+    "review": false
+  },
+  {
+    "id": "tease_verb",
+    "word": "tease",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To laugh at or poke fun at someone playfully, or annoy them unkindly.",
+    "examples": [
+      "Older brothers love to tease younger sisters playfully about messy bedtime hair.",
+      "Never tease shy classmates about their accent while they practice speaking English.",
+      "Do not tease the sleeping cat with string when it wants quiet rest."
+    ],
+    "explanation": "Transitive verb ('tease someone about something'). Can be affectionate play among friends or hurtful bullying in schools.",
+    "ru": "дразнить, подшучивать",
+    "review": false
+  },
+  {
+    "id": "technological_adjective",
+    "word": "technological",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with applied science, machines, electronics, and modern engineering inventions.",
+    "examples": [
+      "Rapid technological advances made hearing aids tiny, rechargeable, and comfortable to wear daily.",
+      "Solar batteries represent a major technological breakthrough for sunny off-grid mountain cabins.",
+      "Schools update computer labs regularly to keep pace with steady technological change."
+    ],
+    "explanation": "Always used before nouns ('technological progress', 'technological innovation'). Related noun: 'technology'.",
+    "ru": "технологический, технический",
+    "review": false
+  },
+  {
+    "id": "teen_noun",
+    "word": "teen",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A young person aged thirteen to nineteen; short for teenager.",
+    "examples": [
+      "Our neighborhood library opened a cozy study room designed for every high school teen.",
+      "Finding a fun weekend part-time job teaches a responsible teen smart money habits.",
+      "When she turned sixteen, that shy teen learned to play acoustic folk guitar."
+    ],
+    "explanation": "Informal countable noun ('teenager' is slightly more complete). Plural 'teens' also means the age span 13–19 ('in his late teens').",
+    "ru": "подросток",
+    "review": false
+  },
+  {
+    "id": "teen_adjective",
+    "word": "teen",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Relating to or intended for young people aged thirteen through nineteen.",
+    "examples": [
+      "Every Friday night, local bands play at our city's safe teen music center.",
+      "That cheerful teen comedy film reminded parents of their own high school days.",
+      "Community clinics offer free confidential teen health advice without long waiting times."
+    ],
+    "explanation": "Used directly before nouns ('teen drama', 'teen magazine', 'teen idols'). Slightly more casual than 'teenage'.",
+    "ru": "подростковый, юношеский",
+    "review": false
+  },
+  {
+    "id": "temple_noun",
+    "word": "temple",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sacred building used for religious worship, or the flat side of your forehead.",
+    "examples": [
+      "Visitors climbed stone steps peacefully toward the ancient hilltop wooden temple at dawn.",
+      "Soft incense drifted gently across the quiet stone courtyard outside the Buddhist temple.",
+      "She rubbed her aching left temple softly after staring at spreadsheets all day."
+    ],
+    "explanation": "Countable noun with two unrelated meanings: a sacred worship building (Greek, Hindu, Buddhist, Jewish) and the side of your head beside each eyebrow.",
+    "ru": "храм, святилище, висок",
+    "review": false
+  },
+  {
+    "id": "temporarily_adverb",
+    "word": "temporarily",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "For a limited short period only, not permanently.",
+    "examples": [
+      "Main street is temporarily closed until Tuesday while workers repave crosswalks.",
+      "We stored winter skis temporarily inside our aunt's dry garage during apartment painting.",
+      "Bright snowy glare can temporarily dazzle drivers stepping out of dark mountain tunnels."
+    ],
+    "explanation": "Opposite of 'permanently'. Common in announcements ('temporarily out of stock', 'temporarily closed').",
+    "ru": "временно, на время",
+    "review": false
+  },
+  {
+    "id": "tempt_verb",
+    "word": "tempt",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To attract someone strongly toward doing or wanting something, often unwise.",
+    "examples": [
+      "Fresh warm cinnamon pastries inside bakery windows always tempt hungry morning commuters.",
+      "Sunny spring weather may tempt students to skip heavy afternoon library reading.",
+      "Could a fresh slice of homemade cherry pie tempt you to stay longer?"
+    ],
+    "explanation": "Transitive verb ('tempt someone to do something', passive 'be tempted to'). Related noun: 'temptation'.",
+    "ru": "соблазнять, искушать, манить",
+    "review": false
+  },
+  {
+    "id": "tenant_noun",
+    "word": "tenant",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or business paying regular rent to live or work in someone's property.",
+    "examples": [
+      "Every polite apartment tenant keeps hallway doors locked securely after returning late.",
+      "A sunny corner bakery became the building's newest ground-floor shop tenant last spring.",
+      "Local housing rules protect each honest tenant from sudden unfair winter rent hikes."
+    ],
+    "explanation": "Countable legal and housing noun ('commercial tenant', 'tenant rights'). Opposite: 'landlord'.",
+    "ru": "арендатор, съёмщик, жилец",
+    "review": false
+  },
+  {
+    "id": "tendency_noun",
+    "word": "tendency",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A natural habit or likely behavior pattern happening repeatedly over time.",
+    "examples": [
+      "I have a bad tendency to misplace house keys whenever rushing out mornings.",
+      "Young puppies show a strong tendency to chew soft leather shoes when bored.",
+      "Warm coastal winters have a pleasant tendency toward mild rain rather than ice."
+    ],
+    "explanation": "Countable noun (plural 'tendencies') followed by 'to' + verb ('have a tendency to talk fast') or 'toward' + noun.",
+    "ru": "склонность, тенденция, привычка",
+    "review": false
+  },
+  {
+    "id": "tension_noun",
+    "word": "tension",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Nervous strain, worried conflict between groups, or physical tightness in cables or muscles.",
+    "examples": [
+      "Gentle shoulder stretches ease muscle tension built up after long desk hours.",
+      "Honest calm conversation quickly cleared the awkward tension between both project teams.",
+      "Tighten violin string tension slowly with wooden pegs until the note sounds pure."
+    ],
+    "explanation": "Uncountable or countable noun ('political tensions', 'ease tension', 'surface tension'). Related adjective: 'tense'.",
+    "ru": "напряжение, напряжённость, натяжение",
+    "review": false
+  },
+  {
+    "id": "tenure_noun",
+    "word": "tenure",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The period someone holds an official job, or permanent protected university status.",
+    "examples": [
+      "During her eight-year tenure as mayor, the city opened five neighborhood libraries.",
+      "Hardworking college professors earn academic tenure after years of strong teaching and research.",
+      "Short unstable job tenure makes qualifying for family housing loans harder today."
+    ],
+    "explanation": "Uncountable or singular noun used in politics/business ('during his tenure') and academia ('tenured professor').",
+    "ru": "срок пребывания в должности, постоянный контракт",
+    "review": false
+  },
+  {
+    "id": "terminal_noun",
+    "word": "terminal",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A main passenger station for flights, trains, or ferries, or a computer screen.",
+    "examples": [
+      "Check your flight boarding pass to find out which airport terminal you need.",
+      "Passengers waited warmly inside the ferry terminal watching fishing boats unload crab pots.",
+      "Checkout staff typed discount codes cleanly on the small counter payment terminal."
+    ],
+    "explanation": "Countable noun ('airport terminal', 'bus terminal', 'computer terminal').",
+    "ru": "терминал, вокзал, конечная станция",
+    "review": false
+  },
+  {
+    "id": "terminal_adjective",
+    "word": "terminal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Fatal and impossible to cure (of illness), or located at the very end.",
+    "examples": [
+      "Compassionate hospice nurses comfort patients facing a terminal illness with gentle daily care.",
+      "Always check terminal train stops so you do not ride past town.",
+      "Losing two major bridge lanes put that old toll road into terminal decline."
+    ],
+    "explanation": "Used in medicine ('terminal illness', 'terminal cancer' = cannot be cured) and figuratively ('terminal decline'). Adverb: 'terminally'.",
+    "ru": "неизлечимый, смертельный, конечный",
+    "review": false
+  },
+  {
+    "id": "terminate_verb",
+    "word": "terminate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To end a contract, job, service, or journey completely and officially.",
+    "examples": [
+      "Give thirty days' written notice if you wish to terminate your gym membership.",
+      "All evening commuter trains from north hills terminate here at central station.",
+      "Both partners agreed politely to terminate the outdated delivery agreement next month."
+    ],
+    "explanation": "Formal verb meaning 'end/cancel' ('terminate a contract', 'terminate employment') or 'end a route' (for buses/trains).",
+    "ru": "прекращать, расторгать, заканчиваться",
+    "review": false
+  }
+]

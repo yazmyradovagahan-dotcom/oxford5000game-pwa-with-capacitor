@@ -1,0 +1,377 @@
+[
+  {
+    "id": "compound_noun",
+    "word": "compound",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A substance formed from two or more elements, or a fenced group of buildings.",
+    "examples": [
+      "Table salt is a simple chemical compound made from sodium and chlorine.",
+      "Guards checked visitor passes at the main gate of the embassy compound.",
+      "In grammar class, students learned how 'sunflower' forms one closed compound word."
+    ],
+    "explanation": "Countable noun used in chemistry ('chemical compound'), grammar ('compound noun'), and security ('walled compound').",
+    "ru": "соединение, смесь, огороженная территория",
+    "review": false
+  },
+  {
+    "id": "comprehensive_adjective",
+    "word": "comprehensive",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Complete and thorough, covering all or nearly all important details.",
+    "examples": [
+      "The travel guidebook offers a comprehensive map of every subway line in town.",
+      "Before buying the used car, ask a mechanic for a comprehensive safety inspection.",
+      "Our policy provides comprehensive health coverage for emergencies anywhere abroad."
+    ],
+    "explanation": "Formal adjective common in business, education, and insurance ('comprehensive guide', 'comprehensive plan'). Do not confuse with 'comprehensible' (easy to understand).",
+    "ru": "всесторонний, исчерпывающий, комплексный",
+    "review": false
+  },
+  {
+    "id": "comprise_verb",
+    "word": "comprise",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To consist of or be made up of particular parts or members.",
+    "examples": [
+      "The jury will comprise twelve local citizens chosen randomly from voter lists.",
+      "Older residents comprise nearly forty percent of the small coastal town's population.",
+      "Our beginner photography course modules comprise lighting, framing, and basic color editing."
+    ],
+    "explanation": "Formal verb. Never write 'comprised of' in strict formal writing—use 'comprise' ('the team comprises five doctors') or 'be composed of'.",
+    "ru": "включать в себя, состоять из",
+    "review": false
+  },
+  {
+    "id": "compromise_noun",
+    "word": "compromise",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An agreement where both sides give up part of what they wanted to settle.",
+    "examples": [
+      "After hours of debate, the committee finally reached a fair compromise on parking.",
+      "Sharing a small kitchen with roommates requires patience and occasional daily compromise.",
+      "Choosing Friday afternoon for the meeting seemed like the best compromise for everyone."
+    ],
+    "explanation": "Countable or uncountable noun. Key collocations: 'reach a compromise', 'make a compromise', and 'find a compromise'.",
+    "ru": "компромисс, уступка",
+    "review": false
+  },
+  {
+    "id": "compromise_verb",
+    "word": "compromise",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To accept less than you first wanted to agree, or put safety at risk.",
+    "examples": [
+      "Good negotiators know when to compromise on minor details to save a deal.",
+      "We refuse to compromise product safety just to ship winter orders faster.",
+      "Using weak passwords can compromise your private banking details on public networks."
+    ],
+    "explanation": "Intransitive when settling disagreements ('compromise on price'), and transitive when weakening standards or security ('compromise safety').",
+    "ru": "идти на компромисс, подвергать риску, компрометировать",
+    "review": false
+  },
+  {
+    "id": "compulsory_adjective",
+    "word": "compulsory",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Required by an official law or rule so you have no choice.",
+    "examples": [
+      "Wearing a seat belt is compulsory for every driver and passenger by law.",
+      "Swimming lessons became compulsory for all third-grade students at our local school.",
+      "Company staff must attend a compulsory fire safety drill every October morning."
+    ],
+    "explanation": "Formal synonym of 'mandatory', very common in education and legal rules ('compulsory education', 'compulsory insurance'). Opposite: 'optional' or 'voluntary'.",
+    "ru": "обязательный, принудительный",
+    "review": false
+  },
+  {
+    "id": "conceal_verb",
+    "word": "conceal",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hide something or keep a fact or feeling completely secret.",
+    "examples": [
+      "Thick wooden shutters conceal the old cottage windows from passing street traffic.",
+      "She tried hard to conceal her disappointment when the rain canceled our picnic.",
+      "Companies must never conceal known product defects from their regular customers."
+    ],
+    "explanation": "Formal synonym of 'hide'. Used for physical objects ('conceal a weapon') and emotions or facts ('conceal the truth').",
+    "ru": "скрывать, прятать, утаивать",
+    "review": false
+  },
+  {
+    "id": "concede_verb",
+    "word": "concede",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To admit unwillingly that something is true or lost, or grant a point.",
+    "examples": [
+      "The candidate waited until midnight to concede defeat in the close election.",
+      "Even critics had to concede that the new subway line cut traffic jams.",
+      "Our goalkeeper played brilliantly and did not concede a single goal all night."
+    ],
+    "explanation": "Formal verb used in debates ('concede a point'), elections ('concede defeat'), and sports ('concede a goal/point').",
+    "ru": "признавать, уступать, пропускать (гол)",
+    "review": false
+  },
+  {
+    "id": "conceive_verb",
+    "word": "conceive",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To imagine or form a clear plan or idea in your mind, or become pregnant.",
+    "examples": [
+      "Engineers began to conceive a cleaner train system back in the early nineties.",
+      "I could hardly conceive how anyone could swim across the freezing strait.",
+      "Many couples seek helpful medical advice when trying to conceive their first child."
+    ],
+    "explanation": "Formal verb used with 'of' when meaning imagine ('conceive of a world without cars'), or without 'of' for inventing plans or becoming pregnant.",
+    "ru": "задумывать, представлять себе, зачинать",
+    "review": false
+  },
+  {
+    "id": "concession_noun",
+    "word": "concession",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something you agree to give up in negotiations, or a discounted ticket or stall.",
+    "examples": [
+      "Factory owners made a major wage concession to end the three-day worker strike.",
+      "Seniors and full-time students qualify for a lower concession price at the museum.",
+      "Wait in line at the cinema concession stand to buy warm popcorn."
+    ],
+    "explanation": "Countable noun ('make concessions'). In UK English, 'concession' often means reduced ticket prices for students/seniors; in US English, 'concessions' means stadium food.",
+    "ru": "уступка, льгота, концессия",
+    "review": false
+  },
+  {
+    "id": "concrete_adjective",
+    "word": "concrete",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Real, specific, and solid rather than vague or only theoretical, or made of cement.",
+    "examples": [
+      "Please share two concrete examples from your past work during tomorrow's job interview.",
+      "The city promised concrete steps to make narrow school crosswalks safer by autumn.",
+      "Workers poured wet gray material onto the wide concrete sidewalk outside our store."
+    ],
+    "explanation": "Used figuratively to mean specific and practical ('concrete evidence', 'concrete plans') and literally for the building material.",
+    "ru": "конкретный, реальный, бетонный",
+    "review": false
+  },
+  {
+    "id": "concrete_noun",
+    "word": "concrete",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A hard gray building material made by mixing cement, sand, gravel, and water.",
+    "examples": [
+      "Workers poured smooth fresh concrete to repair the cracked driveway before noon.",
+      "Thick steel bars strengthen the heavy concrete supporting modern highway bridges.",
+      "Do not step on the wet concrete until the yellow tape comes down."
+    ],
+    "explanation": "Uncountable noun (never 'a concrete' or 'concretes'). Do not confuse 'cement' (the dry powder) with 'concrete' (the mixed solid stone).",
+    "ru": "бетон",
+    "review": false
+  },
+  {
+    "id": "condemn_verb",
+    "word": "condemn",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To express very strong moral disapproval of something, or sentence someone to punishment.",
+    "examples": [
+      "World leaders united to condemn the violent attack on peaceful aid trucks.",
+      "City inspectors decided to condemn the unsafe old warehouse and close its doors.",
+      "Parents were quick to condemn cruel online comments targeting young student athletes."
+    ],
+    "explanation": "Formal, strong verb. Note the silent final 'n' ('kun-DEM'), though 'n' is pronounced in 'condemnation'.",
+    "ru": "осуждать, порицать, приговаривать",
+    "review": false
+  },
+  {
+    "id": "confess_verb",
+    "word": "confess",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To admit openly that you did something wrong, illegal, or slightly embarrassing.",
+    "examples": [
+      "The guilty teenager decided to confess after seeing his footprints in the snow.",
+      "I must confess that I completely forgot to water your balcony plants yesterday.",
+      "Wait until the lawyer arrives before asking any suspect to confess to anything."
+    ],
+    "explanation": "Can take 'to' + noun/'-ing' ('confess to taking the money') or a 'that' clause. Used both seriously in law and lightly in daily chat.",
+    "ru": "признаваться, сознаваться, исповедоваться",
+    "review": false
+  },
+  {
+    "id": "confession_noun",
+    "word": "confession",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal or personal statement admitting that you committed a crime or mistake.",
+    "examples": [
+      "Police recorded a full written confession from the thief at the station.",
+      "I have a funny confession to make: I ate the last chocolate muffin.",
+      "His honest confession helped clear up the misunderstanding between both office teams."
+    ],
+    "explanation": "Countable or uncountable noun ('make a confession', 'sign a confession'). Also refers to telling sins to a priest.",
+    "ru": "признание, чистосердечное признание, исповедь",
+    "review": false
+  },
+  {
+    "id": "configuration_noun",
+    "word": "configuration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The specific arrangement of parts or settings in a system, room, or computer.",
+    "examples": [
+      "Check the network router configuration if your laptop keeps losing signal indoors.",
+      "We changed the classroom desk configuration into a circle for group debate.",
+      "Each airline chooses its own interior seat configuration inside large passenger planes."
+    ],
+    "explanation": "Formal countable or uncountable noun common in IT, engineering, and design ('default configuration', 'system configuration').",
+    "ru": "конфигурация, настройка, расположение",
+    "review": false
+  },
+  {
+    "id": "confine_verb",
+    "word": "confine",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To keep someone or something within strict limits of space, time, or topic.",
+    "examples": [
+      "Please confine your spoken presentation to five minutes so everyone has time.",
+      "Firefighters worked quickly to confine the kitchen flames before they reached upstairs rooms.",
+      "Heavy knee pain seemed to confine the retired runner indoors all winter."
+    ],
+    "explanation": "Formal verb usually used with 'to' ('confine A to B') or in the passive ('be confined to bed/a wheelchair').",
+    "ru": "ограничивать, удерживать, заключать",
+    "review": false
+  },
+  {
+    "id": "confirmation_noun",
+    "word": "confirmation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A message, fact, or document proving that an arrangement or statement is true.",
+    "examples": [
+      "Check your email inbox for the flight booking confirmation before packing tonight.",
+      "We are still waiting for final confirmation that Friday's outdoor concert will happen.",
+      "The blood test offered clear confirmation that the patient had fully recovered."
+    ],
+    "explanation": "Uncountable or countable noun ('booking confirmation', 'confirmation number'). Common verb: 'send confirmation', 'await confirmation'.",
+    "ru": "подтверждение",
+    "review": false
+  },
+  {
+    "id": "confront_verb",
+    "word": "confront",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To face a difficult problem or person directly and bravely instead of avoiding them.",
+    "examples": [
+      "Neighbors decided to confront the noisy builder politely about early morning drilling.",
+      "We must confront rising plastic waste before local beaches become completely polluted.",
+      "Wait until you feel calm before trying to confront a friend about rumors."
+    ],
+    "explanation": "Transitive verb used for facing challenges ('confront a problem'), challenging someone ('confront someone about'), or sudden bad news ('be confronted with').",
+    "ru": "сталкиваться с, противостоять, предъявлять претензии",
+    "review": false
+  },
+  {
+    "id": "confrontation_noun",
+    "word": "confrontation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An angry face-to-face argument, fight, or tense clash between opposing sides.",
+    "examples": [
+      "Security guards stepped in quickly to prevent a physical confrontation outside the gate.",
+      "Calm polite listening often helps avoid an unnecessary confrontation with angry shoppers.",
+      "The heated confrontation between both coaches delayed the tennis match by ten minutes."
+    ],
+    "explanation": "Countable or uncountable noun ('avoid confrontation', 'direct confrontation'). Usually followed by 'between' or 'with'.",
+    "ru": "конфронтация, столкновение, стычка",
+    "review": false
+  },
+  {
+    "id": "confusion_noun",
+    "word": "confusion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A state of not understanding clearly, or mistaking one thing for another.",
+    "examples": [
+      "Last-minute gate changes caused widespread confusion among tired morning airport passengers.",
+      "Label every glass spice jar clearly to avoid confusion while cooking dinner.",
+      "A look of pure confusion crossed his face when the map turned upside down."
+    ],
+    "explanation": "Usually uncountable ('cause confusion', 'in confusion'). Often followed by 'over' or 'about' ('confusion over the new schedule').",
+    "ru": "путаница, растерянность, замешательство",
+    "review": false
+  },
+  {
+    "id": "congratulate_verb",
+    "word": "congratulate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To tell someone warmly that you are happy about their success or special event.",
+    "examples": [
+      "Everyone stood up to congratulate Maria on winning the national science scholarship.",
+      "Let me congratulate the whole kitchen crew for serving three hundred hot meals.",
+      "We called grandparents right away to congratulate them on their fiftieth wedding anniversary."
+    ],
+    "explanation": "Always use the preposition 'on' (not 'for') after the person: 'congratulate someone on their success / on winning'.",
+    "ru": "поздравлять",
+    "review": false
+  },
+  {
+    "id": "congregation_noun",
+    "word": "congregation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A group of people gathered together in a church or temple for religious worship.",
+    "examples": [
+      "The large neighborhood congregation sang joyful holiday hymns together on Sunday morning.",
+      "Our church congregation collected warm winter coats for fifty local shelter families.",
+      "The pastor welcomed every visitor and regular member of the congregation warmly."
+    ],
+    "explanation": "Countable collective noun used specifically for religious gatherings; can take a singular or plural verb.",
+    "ru": "паства, приход, собрание верующих",
+    "review": false
+  },
+  {
+    "id": "congressional_adjective",
+    "word": "congressional",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with Congress, the elected national lawmaking body in the United States.",
+    "examples": [
+      "A congressional committee questioned airline executives about repeated holiday flight delays.",
+      "Voters in every district choose representatives during congressional elections every two years.",
+      "The new congressional budget allocates extra funding toward rural bridge repairs."
+    ],
+    "explanation": "American English political adjective used directly before nouns ('congressional district', 'congressional hearing').",
+    "ru": "относящийся к конгрессу, парламентский",
+    "review": false
+  },
+  {
+    "id": "connectivity_noun",
+    "word": "connectivity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The ability of computers, phones, or places to link and exchange data smoothly.",
+    "examples": [
+      "Reliable fiber internet connectivity lets rural teachers stream live science classes easily.",
+      "Passengers complained about weak wireless connectivity inside the deep subway tunnel.",
+      "Better regional rail connectivity helps workers commute quickly between nearby towns."
+    ],
+    "explanation": "Uncountable noun common in technology ('internet connectivity') and transport planning ('road connectivity').",
+    "ru": "связность, подключение, качество связи",
+    "review": false
+  }
+]

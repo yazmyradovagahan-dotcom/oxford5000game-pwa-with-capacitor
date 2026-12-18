@@ -1,0 +1,377 @@
+[
+  {
+    "id": "miserable_adjective",
+    "word": "miserable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Very unhappy, uncomfortable, or causing deep sadness and discomfort.",
+    "examples": [
+      "Cold rain and strong winds made our afternoon hike completely miserable.",
+      "He felt miserable all week after losing his favorite silver watch.",
+      "Nobody should have to work in such miserable, freezing conditions."
+    ],
+    "explanation": "Used for both feelings ('feel miserable') and unpleasant things like weather, jobs, or pay ('miserable weather'). It is stronger than 'sad' or 'unhappy'.",
+    "ru": "несчастный, жалкий, унылый",
+    "review": false
+  },
+  {
+    "id": "misery_noun",
+    "word": "misery",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Extreme physical or emotional suffering and deep unhappiness.",
+    "examples": [
+      "Rising heating bills brought terrible winter misery to thousands of elderly residents.",
+      "A toothache can turn a peaceful holiday into days of pure misery.",
+      "Volunteers worked tirelessly to ease the misery of families displaced by floods."
+    ],
+    "explanation": "Usually uncountable ('in misery', 'put someone out of their misery'). Plural 'miseries' appears occasionally in literary writing for specific hardships.",
+    "ru": "страдание, нищета, мучение",
+    "review": false
+  },
+  {
+    "id": "misleading_adjective",
+    "word": "misleading",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Giving a wrong idea or false impression, often causing people to believe something untrue.",
+    "examples": [
+      "The consumer agency banned the advertisement because its health claims were misleading.",
+      "Using tiny print for extra fees on a ticket is very misleading.",
+      "Outdated road signs gave drivers misleading directions toward the closed ferry port."
+    ],
+    "explanation": "Commonly describes advertisements, statistics, statements, or headlines ('highly misleading', 'misleading information'). It implies deception or confusion, whether deliberate or accidental.",
+    "ru": "вводящий в заблуждение, обманчивый",
+    "review": false
+  },
+  {
+    "id": "missile_noun",
+    "word": "missile",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A weapon with its own engine that flies through the air to hit a distant target.",
+    "examples": [
+      "Radar systems detected the long-range missile seconds after it left the launch pad.",
+      "Both nations signed an agreement limiting the testing of any nuclear missile.",
+      "Defense engineers tested a new guidance chip for a fast defensive missile."
+    ],
+    "explanation": "Countable military noun ('guided missile', 'cruise missile'). In formal British English, it can also mean any heavy object thrown as a weapon during a riot.",
+    "ru": "ракета, снаряд",
+    "review": false
+  },
+  {
+    "id": "mitigate_verb",
+    "word": "mitigate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make something harmful, unpleasant, or severe less intense or serious.",
+    "examples": [
+      "Planting shade trees along city streets helps mitigate extreme summer heat.",
+      "Emergency savings can mitigate the financial shock of losing a steady job.",
+      "Coastal towns built sea walls to mitigate damage from rising winter storms."
+    ],
+    "explanation": "Formal transitive verb common in policy, environmental, and business writing ('mitigate risk', 'mitigate the effects of'). Do not confuse with 'migrate'.",
+    "ru": "смягчать, ослаблять, уменьшать",
+    "review": false
+  },
+  {
+    "id": "mob_noun",
+    "word": "mob",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large, angry, and disorderly crowd of people that may become violent.",
+    "examples": [
+      "Police formed a line to keep the angry mob away from the courthouse.",
+      "A noisy mob of reporters surrounded the famous actor outside the hotel.",
+      "Frightened shopkeepers locked their wooden shutters before the riotous mob arrived."
+    ],
+    "explanation": "Countable noun with a negative tone, suggesting chaos or danger. With 'the' and a capital M ('the Mob'), it refers informally to organized crime.",
+    "ru": "толпа, сборище, мафия",
+    "review": false
+  },
+  {
+    "id": "mobile_adjective",
+    "word": "mobile",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Able to move or be moved easily from one place or position to another.",
+    "examples": [
+      "A mobile library van visits small rural villages every second Thursday.",
+      "Physical therapy helped my grandmother stay active and mobile after knee surgery.",
+      "You can download our mobile banking app to pay monthly bills quickly."
+    ],
+    "explanation": "Used for portable services ('mobile clinic'), handheld technology ('mobile phone'), and people who move freely ('socially mobile', 'physically mobile').",
+    "ru": "мобильный, подвижный, передвижной",
+    "review": false
+  },
+  {
+    "id": "mobility_noun",
+    "word": "mobility",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The ability to move freely from place to place or between social levels.",
+    "examples": [
+      "Gentle stretching exercises each morning can improve joint mobility in older adults.",
+      "Affordable public buses increase job mobility for workers living outside the city.",
+      "Good education remains one of the strongest engines of upward social mobility."
+    ],
+    "explanation": "Uncountable noun common in medicine ('limited mobility'), urban planning ('urban mobility'), and sociology ('social mobility').",
+    "ru": "подвижность, мобильность",
+    "review": false
+  },
+  {
+    "id": "mobilize_verb",
+    "word": "mobilize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To organize people, resources, or troops quickly to take action for a specific purpose.",
+    "examples": [
+      "Neighborhood groups began to mobilize volunteers after the river flooded nearby homes.",
+      "Online campaigns can quickly mobilize young voters before a close national election.",
+      "The government ordered reserve units to mobilize along the eastern mountain border."
+    ],
+    "explanation": "Can be transitive ('mobilize supporters') or intransitive ('troops mobilize'). In British English, it is frequently spelled 'mobilise'.",
+    "ru": "мобилизовать, приводить в готовность",
+    "review": false
+  },
+  {
+    "id": "mode_noun",
+    "word": "mode",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A particular way of operating, behaving, or doing something, or a setting on a device.",
+    "examples": [
+      "Please switch your phone to silent mode before the concert begins.",
+      "High-speed rail has become a popular mode of travel between European capitals.",
+      "Once deadlines approach, the whole design team shifts into crisis mode."
+    ],
+    "explanation": "Countable noun very common in technology ('airplane mode', 'dark mode') and formal phrases like 'mode of transport' or 'mode of communication'.",
+    "ru": "режим, способ, метод",
+    "review": false
+  },
+  {
+    "id": "moderate_adjective",
+    "word": "moderate",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Average in amount, size, intensity, or political views; neither extreme nor excessive.",
+    "examples": [
+      "Doctors recommend thirty minutes of moderate daily exercise such as brisk walking.",
+      "The coastal town enjoys a moderate climate with cool summers and mild winters.",
+      "Voters elected a moderate candidate who promised practical compromises on tax policy."
+    ],
+    "explanation": "Placed before nouns or after linking verbs. Pronounced with a weak final syllable /-ət/ as an adjective, unlike the verb 'moderate' /-eɪt/.",
+    "ru": "умеренный, средний, сдержанный",
+    "review": false
+  },
+  {
+    "id": "modest_adjective",
+    "word": "modest",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Not boasting about one's own abilities or success, or relatively small and simple.",
+    "examples": [
+      "Despite winning three science awards, she remains remarkably modest about her work.",
+      "The young couple bought a modest brick cottage with a tiny sunny garden.",
+      "Analysts expect only a modest increase in grocery prices over the next quarter."
+    ],
+    "explanation": "Positive word for humble people ('modest about success') and also neutral/positive for reasonable sizes or amounts ('a modest budget', 'modest growth').",
+    "ru": "скромный, умеренный, небольшой",
+    "review": false
+  },
+  {
+    "id": "modification_noun",
+    "word": "modification",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small change made to something, usually to improve it or make it fit better.",
+    "examples": [
+      "With one minor modification to the engine, the boat uses far less fuel.",
+      "The architect submitted a slight modification to the original kitchen floor plan.",
+      "Software updates often include security fixes and useful interface modification options."
+    ],
+    "explanation": "Both countable ('make a modification') and uncountable ('subject to modification'). Slightly more formal and technical than 'change' or 'adjustment'.",
+    "ru": "изменение, модификация, доработка",
+    "review": false
+  },
+  {
+    "id": "module_noun",
+    "word": "module",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A separate unit of a course, building, machine, or computer program that combines with others.",
+    "examples": [
+      "Every engineering student must complete a practical safety module during the first term.",
+      "Astronauts connected a new research module to the orbiting space station yesterday.",
+      "If the cooling module breaks, technicians can swap it out in ten minutes."
+    ],
+    "explanation": "Countable noun common in university courses, software design, spaceflight, and modular construction. Often paired with 'training', 'online', or 'core'.",
+    "ru": "модуль, блок, учебный раздел",
+    "review": false
+  },
+  {
+    "id": "momentum_noun",
+    "word": "momentum",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The force or speed of an object in motion, or the growing energy behind an activity.",
+    "examples": [
+      "The heavy sled gained momentum quickly as it slid down the icy hill.",
+      "After two straight victories, the basketball team built unstoppable momentum before playoffs.",
+      "Local support for the new bike lane is steadily gathering momentum this spring."
+    ],
+    "explanation": "Uncountable noun in physics and everyday metaphors. Common verbs with it include 'gain', 'gather', 'build', 'lose', and 'maintain'.",
+    "ru": "импульс, инерция, темп, разгон",
+    "review": false
+  },
+  {
+    "id": "monopoly_noun",
+    "word": "monopoly",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Complete control over a market, service, or supply so others cannot compete.",
+    "examples": [
+      "For decades, one state company held a total monopoly on national train travel.",
+      "Regulators fined the software giant for using its monopoly to block smaller rivals.",
+      "No single news channel should hold a monopoly on public political debate."
+    ],
+    "explanation": "Countable noun commonly followed by 'on' or 'over' ('a monopoly on energy'). In economics, verbs like 'hold', 'have', or 'break' pair with it.",
+    "ru": "монополия",
+    "review": false
+  },
+  {
+    "id": "monster_noun",
+    "word": "monster",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large, frightening imaginary creature, or a very cruel and evil person.",
+    "examples": [
+      "In the fairy tale, a brave traveler outsmarts a three-headed sea monster.",
+      "My little brother checked under his bed to make sure no monster was hiding.",
+      "The detective called the kidnapper a heartless monster during the press briefing."
+    ],
+    "explanation": "Countable noun from stories and films, and used figuratively for cruel people. Before another noun, it can informally mean huge ('a monster truck').",
+    "ru": "чудовище, монстр",
+    "review": false
+  },
+  {
+    "id": "monthly_adjective",
+    "word": "monthly",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening, appearing, or paid once every thirty days or twelve times a year.",
+    "examples": [
+      "Our landlord expects the monthly rent payment by the fifth of every calendar month.",
+      "She writes short science articles for a popular monthly magazine in Toronto.",
+      "The neighborhood book club holds its monthly meeting at the public library."
+    ],
+    "explanation": "Used directly before nouns like 'rent', 'bill', 'salary', 'meeting', and 'magazine'. It can also function as an adverb ('paid monthly').",
+    "ru": "ежемесячный, месячный",
+    "review": false
+  },
+  {
+    "id": "monument_noun",
+    "word": "monument",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large statue, building, or historic structure built to honor a person or past event.",
+    "examples": [
+      "Tourists gathered around the tall marble monument in the center of Rome.",
+      "The ancient stone monument on the hill dates back over three thousand years.",
+      "Citizens raised funds to build a quiet monument for the town's founders."
+    ],
+    "explanation": "Countable noun followed by 'to' ('a monument to freedom'). It also describes ancient historic sites protected by law ('ancient monument').",
+    "ru": "памятник, монумент",
+    "review": false
+  },
+  {
+    "id": "moreover_adverb",
+    "word": "moreover",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Used to add another important fact or argument that supports what was just said.",
+    "examples": [
+      "Electric buses are quiet; moreover, they produce zero exhaust fumes on city streets.",
+      "The hotel sits beside the beach and, moreover, offers free breakfast daily.",
+      "This software is affordable; moreover, beginners can learn its tools in one afternoon."
+    ],
+    "explanation": "Formal linking adverb common in essays, reports, and speeches. It usually appears at the start of a sentence followed by a comma, or after a semicolon.",
+    "ru": "более того, кроме того, к тому же",
+    "review": false
+  },
+  {
+    "id": "mortgage_noun",
+    "word": "mortgage",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A legal loan from a bank used to buy a house or land, paid back over many years.",
+    "examples": [
+      "We compared three banks before signing a twenty-year mortgage for our apartment.",
+      "Higher interest rates increased their monthly mortgage payments by two hundred dollars.",
+      "After thirty years of steady work, my parents finally paid off their mortgage."
+    ],
+    "explanation": "Countable finance noun; note the silent 't' in pronunciation (/ˈmɔːrɡɪdʒ/). Common verbs are 'take out', 'apply for', and 'pay off'.",
+    "ru": "ипотека, ипотечный кредит",
+    "review": false
+  },
+  {
+    "id": "mosque_noun",
+    "word": "mosque",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A religious building where Muslims gather to pray and worship.",
+    "examples": [
+      "Every Friday afternoon, hundreds of local worshippers walk to the central mosque.",
+      "The historic mosque is famous for its blue ceramic tiles and tall minarets.",
+      "Visitors should remove their shoes before stepping inside the quiet prayer hall of a mosque."
+    ],
+    "explanation": "Countable noun. Note the spelling ending in '-que', pronounced /mɒsk/.",
+    "ru": "мечеть",
+    "review": false
+  },
+  {
+    "id": "mosquito_noun",
+    "word": "mosquito",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small flying insect that bites humans and animals to drink blood, sometimes spreading disease.",
+    "examples": [
+      "A buzzing mosquito kept me awake in the tent until midnight.",
+      "Travelers to tropical forests often sleep under fine nets to prevent mosquito bites.",
+      "Standing rainwater in old buckets creates an ideal breeding place for a mosquito."
+    ],
+    "explanation": "Countable noun. Its plural can be spelled either 'mosquitoes' (more common) or 'mosquitos'.",
+    "ru": "комар, москит",
+    "review": false
+  },
+  {
+    "id": "motion_noun",
+    "word": "motion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act or process of moving, or a formal proposal discussed at an official meeting.",
+    "examples": [
+      "The gentle rocking motion of the train soon put the baby to sleep.",
+      "Security cameras near the back door use motion sensors to turn on lights.",
+      "After an hour of debate, committee members voted to pass the safety motion."
+    ],
+    "explanation": "Uncountable when meaning physical movement ('in motion', 'slow motion'), and countable for a hand gesture or a formal meeting proposal ('pass a motion').",
+    "ru": "движение, жест, предложение",
+    "review": false
+  },
+  {
+    "id": "motivate_verb",
+    "word": "motivate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make someone feel enthusiastic, determined, and eager to do something.",
+    "examples": [
+      "A great coach knows how to motivate players even after a tough loss.",
+      "Clear goals and regular praise can motivate students to practice math every day.",
+      "What inspired or helped motivate you to start learning a third foreign language?"
+    ],
+    "explanation": "Transitive verb typically used in the pattern 'motivate someone to do something'. Its adjective forms are 'motivated' (feeling eager) and 'motivating'.",
+    "ru": "мотивировать, побуждать",
+    "review": false
+  }
+]

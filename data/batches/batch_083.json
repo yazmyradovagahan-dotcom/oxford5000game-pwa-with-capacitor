@@ -1,0 +1,377 @@
+[
+  {
+    "id": "undoubtedly_adverb",
+    "word": "undoubtedly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Certainly and without any question or hesitation.",
+    "examples": [
+      "Solar technology has undoubtedly become much cheaper over the past ten years.",
+      "This autumn concert is undoubtedly the biggest cultural event in our town.",
+      "Daily reading will undoubtedly improve your writing style and vocabulary range."
+    ],
+    "explanation": "Sentence adverb used to show strong certainty before a main verb, after 'be', or at the start of a clause. Slightly formal synonym of 'definitely'.",
+    "ru": "несомненно, безусловно",
+    "review": false
+  },
+  {
+    "id": "unfold_verb",
+    "word": "unfold",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To open out something folded, or for events to gradually happen and become clear.",
+    "examples": [
+      "Please help me unfold this large paper map across the picnic table.",
+      "Millions of viewers watched the dramatic rescue unfold live on evening television.",
+      "As the mystery chapters unfold, readers learn who really stole the painting."
+    ],
+    "explanation": "Used both literally with physical objects like maps, chairs, or wings, and figuratively for stories, events, or plans ('watch events unfold').",
+    "ru": "разворачивать, раскрываться, развиваться",
+    "review": false
+  },
+  {
+    "id": "unfortunate_adjective",
+    "word": "unfortunate",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Unlucky, regrettable, or causing disappointment and difficulty.",
+    "examples": [
+      "It was an unfortunate mistake that delayed our train departure by two hours.",
+      "Rain during the outdoor wedding ceremony was truly unfortunate for the couple.",
+      "Volunteers bring warm meals to less unfortunate neighbors and elderly residents."
+    ],
+    "explanation": "Polite, slightly formal word for 'unlucky' or 'regrettable'. Wait: notice how 'it is unfortunate that...' expresses polite sympathy or mild criticism.",
+    "ru": "неудачный, прискорбный, несчастный",
+    "review": false
+  },
+  {
+    "id": "unify_verb",
+    "word": "unify",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To join separate groups, regions, or systems together into one whole.",
+    "examples": [
+      "The new railway line aims to unify northern and southern trade routes.",
+      "Shared language and music helped unify the diverse coastal communities over time.",
+      "Our software team plans to unify three separate apps into one platform."
+    ],
+    "explanation": "Transitive verb common in politics, history, and technology. Focuses on creating one combined system or country from separate parts.",
+    "ru": "объединять, соединять, унифицировать",
+    "review": false
+  },
+  {
+    "id": "unite_verb",
+    "word": "unite",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To come together or bring people together for a shared purpose.",
+    "examples": [
+      "Local sports teams often unite whole neighborhoods behind a single joyful goal.",
+      "Opposing parties agreed to unite in order to pass the emergency flood bill.",
+      "Good music can unite listeners of every age inside the same concert hall."
+    ],
+    "explanation": "Can be intransitive ('citizens unite against a problem') or transitive ('unite people'). Often followed by 'behind', 'against', or 'in'.",
+    "ru": "объединяться, сплотиться, объединять",
+    "review": false
+  },
+  {
+    "id": "unity_noun",
+    "word": "unity",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The state of being joined together in agreement, harmony, or a single whole.",
+    "examples": [
+      "The team coach praised the strong sense of unity among all players.",
+      "Leaders called for national unity while towns recovered from the winter storm.",
+      "Consistent colors bring visual unity to every room in this modern apartment."
+    ],
+    "explanation": "Usually uncountable noun used in politics, teamwork, and design ('national unity', 'show unity'). Opposite of 'division'.",
+    "ru": "единство, сплочённость, согласие",
+    "review": false
+  },
+  {
+    "id": "universal_adjective",
+    "word": "universal",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "True for, involving, or understood by every person everywhere in the world.",
+    "examples": [
+      "Laughter and smiling are universal signals of friendliness across all human cultures.",
+      "Many citizens support universal access to free primary healthcare and clean water.",
+      "This universal phone charger works with almost every modern tablet and laptop."
+    ],
+    "explanation": "Describes things that apply everywhere without exception ('universal truth', 'universal right', 'universal remote'). Opposite of 'local' or 'limited'.",
+    "ru": "всеобщий, универсальный, повсеместный",
+    "review": false
+  },
+  {
+    "id": "unprecedented_adjective",
+    "word": "unprecedented",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Never having happened, existed, or been seen before in history.",
+    "examples": [
+      "Summer temperatures reached an unprecedented level across the southern valley this July.",
+      "The rescue mission demanded an unprecedented degree of cooperation between six nations.",
+      "Online shops experienced unprecedented demand for home office desks during spring."
+    ],
+    "explanation": "Formal adjective common in journalism and academic writing ('unprecedented scale', 'unprecedented demand'). Do not confuse with 'unexpected'.",
+    "ru": "беспрецедентный, небывалый",
+    "review": false
+  },
+  {
+    "id": "unveil_verb",
+    "word": "unveil",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To show or announce a new plan, product, or object to the public for the first time.",
+    "examples": [
+      "The technology company plans to unveil its lightest laptop at the autumn event.",
+      "City officials will unveil a bronze statue in the main square this Friday.",
+      "Next week, the minister is expected to unveil new rules for clean energy."
+    ],
+    "explanation": "Common in news and business English for official launches. Frequently pairs with 'plans', 'proposals', 'a statue', or 'a new model'.",
+    "ru": "представлять, открывать, обнародовать",
+    "review": false
+  },
+  {
+    "id": "upcoming_adjective",
+    "word": "upcoming",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening soon in the near future.",
+    "examples": [
+      "Students are revising carefully for their upcoming final exams next Monday morning.",
+      "The museum posted a colorful calendar of upcoming autumn exhibitions online.",
+      "Both candidates discussed healthcare costs ahead of the upcoming national election."
+    ],
+    "explanation": "Always used before a noun ('upcoming event', 'upcoming trip', 'upcoming season'), never after 'be'. Slightly more common in American and news English.",
+    "ru": "предстоящий, грядущий, ближайший",
+    "review": false
+  },
+  {
+    "id": "upgrade_verb",
+    "word": "upgrade",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To improve a machine, system, or service to a newer, better standard.",
+    "examples": [
+      "You should upgrade your phone software tonight to fix the security issue.",
+      "The airline offered to upgrade my economy ticket to business class for free.",
+      "City planners plan to upgrade old railway tracks along the busy coast."
+    ],
+    "explanation": "Transitive and intransitive verb common in technology, travel, and business ('upgrade to a better model'). Opposite of 'downgrade'.",
+    "ru": "обновлять, модернизировать, повышать класс",
+    "review": false
+  },
+  {
+    "id": "upgrade_noun",
+    "word": "upgrade",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An improvement that makes a computer, machine, or service newer and better.",
+    "examples": [
+      "Installing extra memory is an inexpensive upgrade that speeds up older laptops.",
+      "The hotel offered us a free room upgrade because of our anniversary.",
+      "Our local hospital needs a major electrical upgrade before buying new scanners."
+    ],
+    "explanation": "Countable noun common in tech and travel ('software upgrade', 'room upgrade', 'free upgrade').",
+    "ru": "обновление, модернизация, улучшение",
+    "review": false
+  },
+  {
+    "id": "uphold_verb",
+    "word": "uphold",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To support, defend, or confirm a law, decision, right, or moral principle.",
+    "examples": [
+      "Judges voted unanimously to uphold the lower court's ruling on clean air.",
+      "Every licensed doctor promises to uphold strict rules on patient privacy.",
+      "Referees must uphold fair play throughout the championship tournament."
+    ],
+    "explanation": "Formal transitive verb (past: 'upheld'). Very common in legal, ethical, and political contexts with 'law', 'decision', 'rights', 'standards', or 'values'.",
+    "ru": "поддерживать, отстаивать, оставлять в силе",
+    "review": false
+  },
+  {
+    "id": "urgent_adjective",
+    "word": "urgent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Needing immediate attention or quick action because it is very important.",
+    "examples": [
+      "Please call the clinic right away if you have an urgent medical question.",
+      "The broken water pipe requires urgent repair before it floods the basement.",
+      "She marked the delivery envelope urgent so the courier would prioritize it."
+    ],
+    "explanation": "Commonly pairs with 'attention', 'action', 'need', 'message', or 'matter'. Do not confuse with 'important' — urgent means it cannot wait.",
+    "ru": "срочный, неотложный, экстренный",
+    "review": false
+  },
+  {
+    "id": "usage_noun",
+    "word": "usage",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The way words are used in a language, or the amount of something consumed.",
+    "examples": [
+      "Smart meters help families track their daily electricity usage on a phone.",
+      "This grammar guide explains modern British and American English usage clearly.",
+      "Water usage rises sharply across farming regions during dry summer months."
+    ],
+    "explanation": "Usually uncountable. Use 'usage' for measurable consumption ('energy usage', 'data usage') or language patterns ('correct usage'), rather than general 'use'.",
+    "ru": "использование, потребление, словоупотребление",
+    "review": false
+  },
+  {
+    "id": "useless_adjective",
+    "word": "useless",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Not working well, having no practical value, or unable to help.",
+    "examples": [
+      "Without a working charger, this expensive tablet becomes completely useless after one day.",
+      "The old paper map was useless because the city built three new highways.",
+      "I am completely useless at fixing bikes, so I visit a repair shop."
+    ],
+    "explanation": "Used before nouns or after 'be'. In informal speech, 'be useless at something' means being very bad at a skill.",
+    "ru": "бесполезный, никчёмный, никуда не годный",
+    "review": false
+  },
+  {
+    "id": "utility_noun",
+    "word": "utility",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A public service like electricity or water, or the quality of being practical.",
+    "examples": [
+      "Monthly apartment rent does not include utility bills such as gas and electricity.",
+      "Keep a small folding knife in your backpack for its everyday utility.",
+      "The local power utility promised to restore electricity before midnight after the storm."
+    ],
+    "explanation": "Plural 'utilities' commonly refers to water, gas, and electricity services. Uncountable 'utility' is formal for practical usefulness.",
+    "ru": "коммунальная услуга, полезность, практичность",
+    "review": false
+  },
+  {
+    "id": "utilize_verb",
+    "word": "utilize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make practical and effective use of something available.",
+    "examples": [
+      "Modern greenhouses utilize rainwater collected from rooftops to water young plants.",
+      "Our library should utilize its quiet second floor for evening adult classes.",
+      "Small startups often utilize free open-source tools to build early prototypes."
+    ],
+    "explanation": "Formal synonym of 'use', often preferred in technical, business, or academic writing when emphasizing effective or clever use of resources. Also spelled 'utilise' in British English.",
+    "ru": "использовать, применять, задействовать",
+    "review": false
+  },
+  {
+    "id": "utterly_adverb",
+    "word": "utterly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Completely and totally, used for strong emphasis.",
+    "examples": [
+      "After hiking twelve hours in the rain, we felt utterly exhausted.",
+      "That complicated tax form was utterly impossible to understand without expert help.",
+      "We were utterly amazed by how quickly the young pianist learned the piece."
+    ],
+    "explanation": "Strong intensifier used before extreme adjectives or past participles ('utterly exhausted', 'utterly ridiculous', 'utterly different'). Do not use before normal gradable adjectives like 'good' or 'big'.",
+    "ru": "совершенно, абсолютно, крайне",
+    "review": false
+  },
+  {
+    "id": "vaccinate_verb",
+    "word": "vaccinate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To give a person or animal a medical injection to prevent a specific disease.",
+    "examples": [
+      "Veterinarians recommend that owners vaccinate young puppies before taking them to parks.",
+      "Mobile health clinics visited rural villages to vaccinate elderly residents before winter.",
+      "Schools encourage parents to vaccinate children against seasonal flu every October."
+    ],
+    "explanation": "Transitive verb usually followed by 'against' ('vaccinate someone against measles'). Often used in the passive ('get vaccinated').",
+    "ru": "вакцинировать, делать прививку",
+    "review": false
+  },
+  {
+    "id": "vaccination_noun",
+    "word": "vaccination",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The medical act of giving an injection or treatment that prevents a disease.",
+    "examples": [
+      "Check which travel vaccination you need at least six weeks before your flight.",
+      "Routine childhood vaccination has nearly eliminated several dangerous infectious diseases worldwide.",
+      "The pharmacy offers walk-in flu vaccination appointments every weekday morning."
+    ],
+    "explanation": "Can be countable (a single medical shot or appointment) or uncountable (the general public health practice). Common collocations: 'vaccination program', 'get a vaccination'.",
+    "ru": "вакцинация, прививка",
+    "review": false
+  },
+  {
+    "id": "vacuum_noun",
+    "word": "vacuum",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A space with no air or matter, or an electric floor-cleaning machine.",
+    "examples": [
+      "Scientists tested the satellite mirror inside a giant metal vacuum chamber.",
+      "Please run the vacuum over the living room rug before our guests arrive.",
+      "When the long-serving director retired, her departure created a sudden leadership vacuum."
+    ],
+    "explanation": "Countable noun with three common uses: an airless space in physics, a household cleaning machine (short for 'vacuum cleaner'), and a figurative gap ('power vacuum').",
+    "ru": "вакуум, пылесос, пустота",
+    "review": false
+  },
+  {
+    "id": "vague_adjective",
+    "word": "vague",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not clear, exact, or detailed in meaning, shape, or memory.",
+    "examples": [
+      "He gave only a vague answer when we asked about his weekend plans.",
+      "I have a vague memory of visiting that seaside town as a child.",
+      "The new contract contains vague wording that could cause arguments later."
+    ],
+    "explanation": "Commonly pairs with 'idea', 'memory', 'answer', 'promise', or 'shape'. Opposite of 'clear', 'specific', or 'precise'.",
+    "ru": "расплывчатый, неясный, смутный",
+    "review": false
+  },
+  {
+    "id": "valid_adjective",
+    "word": "valid",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Legally acceptable and still in date, or logical and reasonable.",
+    "examples": [
+      "Make sure your passport is valid for six months before booking international flights.",
+      "She raised a valid point about safety during yesterday's factory meeting.",
+      "This monthly train pass remains valid on all local buses until Sunday."
+    ],
+    "explanation": "Two main senses: officially recognized/not expired ('valid ticket', 'valid ID'), and sound/logical ('valid argument', 'valid reason'). Opposite: 'invalid'.",
+    "ru": "действительный, обоснованный, веский",
+    "review": false
+  },
+  {
+    "id": "vanish_verb",
+    "word": "vanish",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To disappear suddenly and completely, often in a way that seems mysterious.",
+    "examples": [
+      "The deer seemed to vanish into the thick morning fog within three seconds.",
+      "Small independent bookstores began to vanish from main street as rents climbed.",
+      "Put your wet umbrella outside so the muddy puddles vanish from the hallway."
+    ],
+    "explanation": "Intransitive verb, so it never takes an object (you cannot 'vanish something'). Stronger and more sudden than 'disappear'.",
+    "ru": "исчезать, пропадать",
+    "review": false
+  }
+]

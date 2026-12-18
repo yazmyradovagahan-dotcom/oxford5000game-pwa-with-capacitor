@@ -1,0 +1,377 @@
+[
+  {
+    "id": "shortly_adverb",
+    "word": "shortly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Very soon, in a little while, or just a brief time before or after.",
+    "examples": [
+      "Please take your seats because our afternoon train will depart very shortly.",
+      "Rain began falling heavily shortly after we pitched our green camping tent.",
+      "The family doctor will call you back shortly with your blood test results."
+    ],
+    "explanation": "Polite, slightly formal adverb for 'soon' ('be with you shortly') and timing ('shortly before/after'). Never use 'shortly' to mean physical length or height!",
+    "ru": "вскоре, скоро, в ближайшее время",
+    "review": false
+  },
+  {
+    "id": "short-term_adjective",
+    "word": "short-term",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Lasting only a brief period of days or months, or focused on immediate results.",
+    "examples": [
+      "We rented a furnished short-term apartment for two months while renovating floors.",
+      "Drinking sugary energy sodas gives a short-term boost followed by an afternoon crash.",
+      "Emergency winter shelters provide safe short-term housing during freezing cold snaps."
+    ],
+    "explanation": "Compound adjective placed before nouns ('short-term goal', 'short-term loan', 'short-term memory'). Opposite: 'long-term'.",
+    "ru": "краткосрочный, временный, ближайший",
+    "review": false
+  },
+  {
+    "id": "shrink_verb",
+    "word": "shrink",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become smaller in size, amount, or value, or pull back nervously.",
+    "examples": [
+      "Hot tumble dryers can quickly shrink pure wool sweaters into child sizes!",
+      "Melting summer heat causes alpine mountain glaciers to shrink noticeably every decade.",
+      "Never shrink back from asking polite questions when instructions feel unclear."
+    ],
+    "explanation": "Irregular verb ('shrank', 'shrunk'). Works without an object ('cotton shrinks') or with an object ('shrink costs').",
+    "ru": "сжиматься, садиться (о ткани), сокращаться",
+    "review": false
+  },
+  {
+    "id": "sibling_noun",
+    "word": "sibling",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A brother or sister sharing one or both parents.",
+    "examples": [
+      "Growing up with an older sibling teaches patience, sharing, and lively negotiation skills.",
+      "Every younger sibling in our family wears hand-me-down winter coats happily.",
+      "Friendly sibling rivalry over board games keeps family holiday evenings fun."
+    ],
+    "explanation": "Formal or neutral gender-free countable noun ('only child' vs 'have siblings'). Very handy when you mean 'brothers and sisters' together.",
+    "ru": "брат или сестра, сиблинг",
+    "review": false
+  },
+  {
+    "id": "sidewalk_noun",
+    "word": "sidewalk",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A paved path along the side of a street built safely for people walking.",
+    "examples": [
+      "Children drew colorful chalk rainbows across our sunny front sidewalk after school.",
+      "Please shovel wet snow off your front sidewalk so mail carriers walk safely.",
+      "Cafes set small round wooden tables along the wide tree-shaded sidewalk."
+    ],
+    "explanation": "Countable noun standard in American English. British English calls this the 'pavement' (or 'footpath').",
+    "ru": "тротуар",
+    "review": false
+  },
+  {
+    "id": "sigh_verb",
+    "word": "sigh",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To let out a long, deep, audible breath showing relief, tiredness, or sadness.",
+    "examples": [
+      "Students began to sigh with quiet relief when the tough physics exam ended.",
+      "She could only sigh softly after seeing three more muddy paw prints indoors.",
+      "Autumn wind seemed to sigh gently through dry pine needles outside our window."
+    ],
+    "explanation": "Intransitive verb ('sigh with relief', 'sigh deeply'). Silent 'gh' ('sy').",
+    "ru": "вздыхать, вздохнуть",
+    "review": false
+  },
+  {
+    "id": "sigh_noun",
+    "word": "sigh",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long deep breath let out audibly to express tiredness, relief, or frustration.",
+    "examples": [
+      "Everyone let out a huge sigh of relief when the lost puppy ran home.",
+      "With a tired sigh, he began washing the tall stack of dinner pans.",
+      "A soft sigh escaped her lips while reading the touching final book chapter."
+    ],
+    "explanation": "Countable noun ('a sigh of relief', 'heave a sigh').",
+    "ru": "вздох",
+    "review": false
+  },
+  {
+    "id": "signature_noun",
+    "word": "signature",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Your own name written by hand on letters or forms, or a famous distinct trait.",
+    "examples": [
+      "Put your ink signature cleanly on the bottom line of the rental lease.",
+      "Warm spicy cardamom buns are our corner bakery's signature Sunday morning pastry.",
+      "Delivery drivers ask for a quick screen signature before handing over fragile parcels."
+    ],
+    "explanation": "Countable noun for handwritten names ('forged signature') and also used before nouns for someone's trademark style ('signature dish', 'signature song').",
+    "ru": "подпись, фирменная особенность",
+    "review": false
+  },
+  {
+    "id": "significance_noun",
+    "word": "significance",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The importance, value, or deeper meaning of an event, fact, or symbol.",
+    "examples": [
+      "Historians explained the national significance of preserving the old harbor lighthouse intact.",
+      "At first, nobody noticed the quiet significance of that tiny handwritten margin note.",
+      "Regular exercise carries huge long-term significance for healthy sleep and steady mood."
+    ],
+    "explanation": "Uncountable formal noun ('great significance', 'attach significance to', 'statistical significance'). Adjective: 'significant'.",
+    "ru": "значимость, важность, смысл",
+    "review": false
+  },
+  {
+    "id": "simulation_noun",
+    "word": "simulation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A computer model or realistic practice exercise copying real-world conditions safely.",
+    "examples": [
+      "New pilots practice stormy emergency landings inside a realistic flight simulation cabin first.",
+      "Engineers ran a detailed wind simulation before finalizing the tall suspension bridge design.",
+      "Medical students learn calm teamwork through a realistic hospital emergency simulation exercise."
+    ],
+    "explanation": "Countable or uncountable noun ('computer simulation', 'flight simulation'). Related verb: 'simulate'.",
+    "ru": "моделирование, симуляция, имитация",
+    "review": false
+  },
+  {
+    "id": "simultaneously_adverb",
+    "word": "simultaneously",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Happening or done at the exact same moment in time.",
+    "examples": [
+      "Two rival newspapers published the same surprising transit investigation story simultaneously this morning.",
+      "Do not try to text friends and cross busy downtown streets simultaneously!",
+      "Three colorful fireworks burst simultaneously above the harbor bay at midnight."
+    ],
+    "explanation": "Formal adverb synonymous with 'at the same time'. Common in science, sports, and technology.",
+    "ru": "одновременно",
+    "review": false
+  },
+  {
+    "id": "sin_noun",
+    "word": "sin",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An act breaking religious or moral law, or something considered a terrible shame.",
+    "examples": [
+      "Many traditional faiths teach kindness, forgiveness, and turning away from greedy sin.",
+      "Wasting perfectly fresh summer peaches feels like a real kitchen sin!",
+      "In the classic novel, the guilty traveler confesses an old hidden sin."
+    ],
+    "explanation": "Countable or uncountable noun ('commit a sin', 'deadly sin'). Also used playfully in food/daily speech ('it's a sin to waste it').",
+    "ru": "грех, проступок",
+    "review": false
+  },
+  {
+    "id": "situated_adjective",
+    "word": "situated",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Located or built in a particular physical place or position.",
+    "examples": [
+      "Our sunny neighborhood bakery is conveniently situated right across from the train exit.",
+      "The quiet wooden cabin sits situated high above a misty pine valley.",
+      "Financially, both young teachers feel comfortably situated after paying off student loans."
+    ],
+    "explanation": "Formal synonym of 'located' ('be situated near/in/on'). Also used in 'financially situated' (someone's personal circumstances).",
+    "ru": "расположенный, находящийся",
+    "review": false
+  },
+  {
+    "id": "skeptical_adjective",
+    "word": "skeptical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Doubting that something is true, honest, or likely to work as claimed.",
+    "examples": [
+      "Doctors remain skeptical about miracle diet teas sold online without scientific trials.",
+      "I felt skeptical at first, yet that simple baking soda cleaner worked wonders.",
+      "Smart voters stay skeptical of big campaign promises lacking clear budget numbers."
+    ],
+    "explanation": "Follow with 'about' or 'of' ('skeptical about claims'). American spelling is 'skeptical'; British English spells it 'sceptical'.",
+    "ru": "скептический, недоверчивый",
+    "review": false
+  },
+  {
+    "id": "sketch_noun",
+    "word": "sketch",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A quick simple pencil drawing, a brief written outline, or short comedy scene.",
+    "examples": [
+      "The architect drew a fast pencil sketch of our sunny porch on napkins.",
+      "Students acted out a funny five-minute comedy sketch about lost luggage at school.",
+      "Write a rough outline sketch before drafting your long history term paper."
+    ],
+    "explanation": "Countable noun ('pencil sketch', 'comedy sketch', 'thumb sketch'). Also a verb ('sketch a portrait').",
+    "ru": "набросок, эскиз, скетч",
+    "review": false
+  },
+  {
+    "id": "skilled_adjective",
+    "word": "skilled",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having trained ability and experience to do specialized or delicate work very well.",
+    "examples": [
+      "Repairing antique grand pianos requires a patient, skilled craftsperson with sharp ears.",
+      "Modern solar farms create steady local demand for skilled electrical technicians.",
+      "Our cheerful soccer goalkeeper is remarkably skilled at stopping fast penalty kicks."
+    ],
+    "explanation": "Follow with 'at' or 'in' ('skilled at carpentry', 'skilled labor', 'highly skilled').",
+    "ru": "квалифицированный, умелый, искусный",
+    "review": false
+  },
+  {
+    "id": "skip_verb",
+    "word": "skip",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pass over or miss something intentionally, or hop lightly step by step.",
+    "examples": [
+      "Never skip breakfast before long morning exams if you want steady focus.",
+      "Happy schoolchildren began to skip playfully down the sunny park path together.",
+      "Feel free to skip the long introduction and turn straight to chapter two."
+    ],
+    "explanation": "Everyday verb ('skip a meal', 'skip a class', 'skip the line', 'skip rope'). Double 'p' in 'skipped' and 'skipping'.",
+    "ru": "пропускать, прыгать, скакать",
+    "review": false
+  },
+  {
+    "id": "skull_noun",
+    "word": "skull",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The hard bony frame of your head protecting the brain.",
+    "examples": [
+      "Always wear a sturdy bike helmet because the human skull needs extra protection.",
+      "Museum paleontologists carefully cleaned ancient fossil dust off a giant dinosaur skull.",
+      "Warning labels on strong garden poisons often show a small white skull symbol."
+    ],
+    "explanation": "Countable anatomy noun ('skull fracture', 'skull and crossbones'). Silent 'k' is NOT here—both 's' and 'k' are pronounced ('skul').",
+    "ru": "череп",
+    "review": false
+  },
+  {
+    "id": "slam_verb",
+    "word": "slam",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To shut a door violently with a loud bang, or criticize harshly.",
+    "examples": [
+      "Please close the wooden front door gently and never slam it at night.",
+      "Drivers had to slam on brakes suddenly when a deer crossed the fog.",
+      "Newspaper columnists were quick to slam the city's wasteful stadium budget plan."
+    ],
+    "explanation": "Works with or without an object ('the gate slammed shut' or 'slam the door'). Double 'm' in 'slammed' and 'slamming'.",
+    "ru": "хлопать (дверью), резко ударять, резко критиковать",
+    "review": false
+  },
+  {
+    "id": "slap_verb",
+    "word": "slap",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hit quickly with an open flat hand, or place something down noisily.",
+    "examples": [
+      "Stop trying to slap noisy mosquitoes in the dark and close the screen.",
+      "Happy teammates ran over to slap high fives after winning the match.",
+      "Regulators warned they could slap heavy fines on banks breaking customer privacy rules."
+    ],
+    "explanation": "Transitive verb ('slap someone on the back', 'slap a fine on'). Double 'p' in 'slapped' and 'slapping'.",
+    "ru": "шлёпать, хлопать, ударить ладонью",
+    "review": false
+  },
+  {
+    "id": "slash_verb",
+    "word": "slash",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cut with a sweeping sharp blade, or reduce prices or budgets dramatically.",
+    "examples": [
+      "Supermarkets often slash winter coat prices by fifty percent right after New Year.",
+      "Tighter budgets forced city planners to slash weekend library hours across three branches.",
+      "Hikers used sharp machetes to slash thick thorny bushes blocking the jungle trail."
+    ],
+    "explanation": "Used literally for violent cuts and very frequently in news headlines for sharp cuts to costs, taxes, or jobs ('slash prices').",
+    "ru": "резать, полосовать, резко сокращать",
+    "review": false
+  },
+  {
+    "id": "slavery_noun",
+    "word": "slavery",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The cruel system where human beings are legally owned and forced to work unpaid.",
+    "examples": [
+      "History museums teach visitors honestly about the terrible cruelty of nineteenth-century slavery.",
+      "Brave abolitionists fought for decades to end legal slavery across the entire nation.",
+      "Global labor watchdogs still work tirelessly to stop hidden modern human slavery today."
+    ],
+    "explanation": "Uncountable historical and human-rights noun ('abolish slavery'). Related noun: 'slave'.",
+    "ru": "рабство",
+    "review": false
+  },
+  {
+    "id": "slogan_noun",
+    "word": "slogan",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A short catchy phrase used repeatedly in ads or campaigns to stay memorable.",
+    "examples": [
+      "Students invented a bright recycling slogan for posters hung around school hallways.",
+      "A clever four-word advertising slogan helped the small shoe brand stand out.",
+      "Marchers chanted a hopeful green transit slogan outside town hall on Saturday."
+    ],
+    "explanation": "Countable noun ('catchy slogan', 'campaign slogan', 'advertising slogan').",
+    "ru": "лозунг, слоган, девиз",
+    "review": false
+  },
+  {
+    "id": "slot_noun",
+    "word": "slot",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long narrow opening for coins or mail, or a scheduled time period.",
+    "examples": [
+      "Drop two silver quarters neatly into the parking meter coin slot before walking.",
+      "Check the clinic website early Monday to book a morning vaccine time slot.",
+      "Slide your library card into the glowing green reader slot beside turnstiles."
+    ],
+    "explanation": "Countable noun with two main everyday meanings: narrow physical openings ('mail slot', 'SD card slot') and fixed calendar windows ('time slot').",
+    "ru": "щель, прорезь, слот, временное окно",
+    "review": false
+  },
+  {
+    "id": "smash_verb",
+    "word": "smash",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break violently into noisy pieces, crash hard, or defeat completely.",
+    "examples": [
+      "Do not drop that heavy porcelain bowl or it will smash on tile.",
+      "Fallen oak branches managed to smash two wooden garden chairs during storms.",
+      "Our fast sprinter looks ready to smash the school record this Saturday."
+    ],
+    "explanation": "Expressive verb used with or without an object ('the cup smashed', 'smash a window', 'smash a record').",
+    "ru": "разбивать вдребезги, крушить, бить рекорды",
+    "review": false
+  }
+]

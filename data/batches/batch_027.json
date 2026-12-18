@@ -1,0 +1,377 @@
+[
+  {
+    "id": "dub_verb",
+    "word": "dub",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To give someone or something a special nickname, or to replace a film's spoken audio with another language.",
+    "examples": [
+      "Local sports reporters decided to dub the speedy young runner the lightning kid.",
+      "The studio hired voice actors to dub the animated movie into Spanish.",
+      "Friends often dub him the office chef because he brings homemade lunches."
+    ],
+    "explanation": "In journalism, 'be dubbed' often means 'be nicknamed'. In cinema, it means replacing dialogue with a translated soundtrack ('dubbed into French').",
+    "ru": "называть, прозвать, дублировать",
+    "review": false
+  },
+  {
+    "id": "dull_adjective",
+    "word": "dull",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Boring and not interesting, or not bright, sharp, or clear.",
+    "examples": [
+      "Even the most loyal fans thought the second half of the match was dull.",
+      "We stayed indoors painting because the November sky looked gray and dull.",
+      "Cutting fresh tomatoes is frustrating when you only have a dull knife."
+    ],
+    "explanation": "Versatile adjective describing boring lectures, gray weather, faded colors, blunt blades, or a mild ongoing pain ('a dull ache').",
+    "ru": "скучный, тусклый, тупой",
+    "review": false
+  },
+  {
+    "id": "dump_verb",
+    "word": "dump",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To throw away unwanted things in a careless way, or to put something down heavily.",
+    "examples": [
+      "Heavy fines apply to anyone caught trying to dump old tires in forests.",
+      "Tired teenagers usually dump their heavy school backpacks right beside the front door.",
+      "Never dump used cooking oil down the sink because it blocks pipes."
+    ],
+    "explanation": "Everyday informal verb for getting rid of rubbish or dropping heavy items. Informally, 'dump someone' also means suddenly ending a romantic relationship.",
+    "ru": "выбрасывать, сваливать, бросать",
+    "review": false
+  },
+  {
+    "id": "duo_noun",
+    "word": "duo",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Two people who perform, work, or are closely connected together.",
+    "examples": [
+      "The acoustic guitar duo played soft folk songs at the street market.",
+      "Our favorite comedy duo will host the charity awards show next month.",
+      "Police praised the brave duo of lifeguards who rescued three swimmers."
+    ],
+    "explanation": "Used especially in music, comedy, sports, and journalism ('a dynamic duo', 'the British duo'). Takes either a singular or plural verb depending on focus.",
+    "ru": "дуэт, пара",
+    "review": false
+  },
+  {
+    "id": "duration_noun",
+    "word": "duration",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The total length of time that an event or activity continues.",
+    "examples": [
+      "Passengers must keep their seatbelts fastened for the duration of the flight.",
+      "The average duration of a regular morning yoga session is forty-five minutes.",
+      "Our hotel included free breakfast for the entire duration of our stay."
+    ],
+    "explanation": "Formal word very common in official instructions, especially in the phrase 'for the duration of'.",
+    "ru": "продолжительность, длительность, срок",
+    "review": false
+  },
+  {
+    "id": "dynamic_adjective",
+    "word": "dynamic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Full of energy and new ideas, or constantly changing and developing.",
+    "examples": [
+      "The school hired a dynamic young principal who quickly improved student clubs.",
+      "Software engineering is a dynamic field where tools change almost every year.",
+      "Her dynamic presentation kept the tired afternoon audience focused and asking questions."
+    ],
+    "explanation": "Usually positive when describing people ('a dynamic leader') and analytical when describing markets or systems ('a dynamic economy').",
+    "ru": "динамичный, энергичный, изменчивый",
+    "review": false
+  },
+  {
+    "id": "dynamic_noun",
+    "word": "dynamic",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A force or way that people or things interact and cause change.",
+    "examples": [
+      "Adding a new manager completely changed the friendly dynamic inside our team.",
+      "Psychologists often study the family dynamic between older and younger siblings.",
+      "Remote work introduced a fresh dynamic to how colleagues share daily feedback."
+    ],
+    "explanation": "Often singular ('group dynamic', 'family dynamic') to describe relationships, or plural ('market dynamics') to describe forces driving change.",
+    "ru": "динамика, взаимодействие, движущая сила",
+    "review": false
+  },
+  {
+    "id": "eager_adjective",
+    "word": "eager",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Very excited and wanting very much to do or have something.",
+    "examples": [
+      "Children were eager to open their birthday presents before leaving for school.",
+      "New interns are usually eager to learn practical skills from senior designers.",
+      "A crowd of eager shoppers waited outside the store before opening time."
+    ],
+    "explanation": "Most commonly followed by 'to' plus a verb ('eager to help', 'eager to learn') or 'for' plus a noun ('eager for news').",
+    "ru": "нетерпеливый, жаждущий, стремящийся",
+    "review": false
+  },
+  {
+    "id": "earnings_noun",
+    "word": "earnings",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The money that a person receives for working, or the profit that a company makes.",
+    "examples": [
+      "Hourly earnings rose slightly after the minimum wage law took effect.",
+      "The electronics firm reported strong quarterly earnings from overseas laptop sales.",
+      "She saves twenty percent of her monthly earnings for a future apartment."
+    ],
+    "explanation": "Always plural and takes a plural verb ('earnings have risen'). Used for both personal wages ('average earnings') and corporate profits ('quarterly earnings').",
+    "ru": "заработок, доходы, прибыль",
+    "review": false
+  },
+  {
+    "id": "ease_noun",
+    "word": "ease",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of having no difficulty, effort, or worry.",
+    "examples": [
+      "The experienced pianist played the fast classical piece with remarkable ease.",
+      "Warm smiles from the host put nervous dinner guests at ease immediately.",
+      "Modern mobile apps allow travelers to book train tickets with great ease."
+    ],
+    "explanation": "Uncountable noun used in fixed phrases: 'with ease' (easily) and 'at ease' / 'put someone at ease' (relaxed).",
+    "ru": "лёгкость, простота, покой",
+    "review": false
+  },
+  {
+    "id": "ease_verb",
+    "word": "ease",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make pain, worry, or a difficult situation less severe, or to move slowly and carefully.",
+    "examples": [
+      "A warm cup of herbal tea can ease a sore throat quickly.",
+      "Building a wider bicycle lane should help ease morning traffic near schools.",
+      "You should ease off the gas pedal before entering the sharp curve."
+    ],
+    "explanation": "Works with an object ('ease pain', 'ease traffic', 'ease restrictions') or without ('the rain began to ease').",
+    "ru": "облегчать, ослаблять, смягчать",
+    "review": false
+  },
+  {
+    "id": "echo_verb",
+    "word": "echo",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To bounce sound back from a hard surface, or to repeat someone else's opinion or words.",
+    "examples": [
+      "Our footsteps began to echo loudly inside the empty stone train station.",
+      "Many local teachers echo parents' concerns about crowded classrooms this year.",
+      "Laughter would often echo across the lake during summer camp evenings."
+    ],
+    "explanation": "Used literally for bouncing sound ('echo through the hall') and figuratively for agreeing with or repeating ideas ('echo someone's concerns').",
+    "ru": "отзываться эхом, повторять, вторить",
+    "review": false
+  },
+  {
+    "id": "echo_noun",
+    "word": "echo",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sound that bounces off a wall or mountain so you hear it again.",
+    "examples": [
+      "When we shouted in the narrow canyon, a clear echo answered back.",
+      "Empty apartments always produce a sharp echo until you add soft furniture.",
+      "His speech carried a subtle echo of his grandfather's famous public promises."
+    ],
+    "explanation": "Countable noun whose plural is 'echoes'. Can also mean a reminder or similarity to something from the past.",
+    "ru": "эхо, отголосок",
+    "review": false
+  },
+  {
+    "id": "ecological_adjective",
+    "word": "ecological",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with the relationship between living things and their natural environment.",
+    "examples": [
+      "The oil spill caused serious ecological damage along fifty miles of coastline.",
+      "Local volunteers studied the ecological balance of frogs in the wetland park.",
+      "Switching to reusable bags reduces your daily ecological footprint over time."
+    ],
+    "explanation": "Academic and environmental term common in phrases like 'ecological balance', 'ecological disaster', and 'ecological footprint'.",
+    "ru": "экологический",
+    "review": false
+  },
+  {
+    "id": "e-commerce_noun",
+    "word": "e-commerce",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The business of buying and selling goods or services over the internet.",
+    "examples": [
+      "Small handmade soap makers now rely on e-commerce to reach distant buyers.",
+      "Fast delivery trucks became essential as global e-commerce grew every winter.",
+      "Our marketing course covers mobile payments, customer trust, and modern e-commerce."
+    ],
+    "explanation": "Uncountable business noun, always written with a hyphen in American English ('e-commerce'). Never takes a plural '-s'.",
+    "ru": "электронная коммерция, интернет-торговля",
+    "review": false
+  },
+  {
+    "id": "economics_noun",
+    "word": "economics",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The study of how money, trade, and goods are produced, shared, and used.",
+    "examples": [
+      "She chose to study economics at university because she enjoys analyzing markets.",
+      "Basic economics explains why scarce items usually cost more in stores.",
+      "The book clearly describes the economics of running an independent neighborhood cafe."
+    ],
+    "explanation": "Ends in '-s' but takes a singular verb when referring to the academic subject ('economics is fascinating').",
+    "ru": "экономика, экономическая наука",
+    "review": false
+  },
+  {
+    "id": "economist_noun",
+    "word": "economist",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who studies or gives expert advice about money, trade, and financial systems.",
+    "examples": [
+      "A leading bank economist predicted slower housing price growth next autumn.",
+      "The government invited an independent economist to review the national tax plan.",
+      "Every chief economist watches inflation numbers closely before making rate forecasts."
+    ],
+    "explanation": "Countable noun for a specialist in economics. Often used in news with modifiers like 'senior economist' or 'chief economist'.",
+    "ru": "экономист",
+    "review": false
+  },
+  {
+    "id": "ecosystem_noun",
+    "word": "ecosystem",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "All the plants, animals, and non-living things in an area and how they depend on each other.",
+    "examples": [
+      "Coral reefs form a delicate marine ecosystem filled with colorful small fish.",
+      "Cutting down old forests can permanently harm the local forest ecosystem.",
+      "Even a small backyard pond creates a lively ecosystem for insects and frogs."
+    ],
+    "explanation": "Used in biology and environmental science, and also metaphorically in tech and business ('a startup ecosystem', 'an app ecosystem').",
+    "ru": "экосистема",
+    "review": false
+  },
+  {
+    "id": "editorial_adjective",
+    "word": "editorial",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Relating to preparing, checking, and choosing articles or content for newspapers, books, or media.",
+    "examples": [
+      "The magazine's editorial team meets every Monday to plan next month's stories.",
+      "Strict editorial independence ensures reporters can investigate advertisers without fear.",
+      "She worked in an editorial role correcting grammar for history textbooks."
+    ],
+    "explanation": "Placed before nouns in publishing and journalism ('editorial board', 'editorial policy', 'editorial decision'). Can also be a noun for an opinion article.",
+    "ru": "редакционный, издательский",
+    "review": false
+  },
+  {
+    "id": "educator_noun",
+    "word": "educator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person whose job is teaching or developing better ways for people to learn.",
+    "examples": [
+      "Every dedicated educator tries to spark curiosity in students of all backgrounds.",
+      "The museum hired a full-time educator to design hands-on workshops for school groups.",
+      "As a respected music educator, he taught hundreds of young violinists."
+    ],
+    "explanation": "Slightly formal term covering school teachers, university professors, and education specialists. Often used in American English.",
+    "ru": "педагог, преподаватель, воспитатель",
+    "review": false
+  },
+  {
+    "id": "effectiveness_noun",
+    "word": "effectiveness",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of working well and producing the result that was intended.",
+    "examples": [
+      "Doctors tested the effectiveness of the new medicine in three city hospitals.",
+      "Regular sleep greatly improves the effectiveness of your daily study sessions.",
+      "Safety inspectors questioned the effectiveness of the old fire alarm system."
+    ],
+    "explanation": "Uncountable formal noun, often followed by 'of'. Do not confuse with 'efficiency', which focuses on saving time or cost.",
+    "ru": "эффективность, действенность, результативность",
+    "review": false
+  },
+  {
+    "id": "efficiency_noun",
+    "word": "efficiency",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of doing something well without wasting time, money, or energy.",
+    "examples": [
+      "Modern refrigerators use less electricity thanks to better energy efficiency standards.",
+      "Reorganizing the warehouse shelves improved shipping efficiency during the holiday rush.",
+      "Car makers compete to raise fuel efficiency while keeping engines reliable."
+    ],
+    "explanation": "Uncountable noun common in business and engineering ('energy efficiency', 'fuel efficiency', 'work with efficiency').",
+    "ru": "эффективность, производительность, экономичность",
+    "review": false
+  },
+  {
+    "id": "efficiently_adverb",
+    "word": "efficiently",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a well-organized way that achieves results without wasting time, effort, or resources.",
+    "examples": [
+      "Clear checklists help nurses prepare operating rooms quickly and efficiently.",
+      "Our new dishwasher cleans greasy plates efficiently while using very little water.",
+      "Learning keyboard shortcuts lets office workers finish daily reports more efficiently."
+    ],
+    "explanation": "Usually placed after the verb or at the end of a clause. Common with verbs like 'work', 'run', 'operate', and 'manage'.",
+    "ru": "эффективно, рационально, продуктивно",
+    "review": false
+  },
+  {
+    "id": "ego_noun",
+    "word": "ego",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Your sense of your own importance and worth, especially when it is too strong.",
+    "examples": [
+      "Winning that national prize gave his bruised ego a welcome boost.",
+      "Good team leaders leave their personal ego outside the meeting room.",
+      "A giant ego can stop talented people from accepting helpful advice."
+    ],
+    "explanation": "Common in everyday psychology and idioms like 'big ego', 'boost someone's ego', and 'hurt someone's ego'. Plural is 'egos'.",
+    "ru": "эго, самомнение, самолюбие",
+    "review": false
+  },
+  {
+    "id": "elaborate_adjective",
+    "word": "elaborate",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very detailed, carefully planned, and often complicated.",
+    "examples": [
+      "The bakery created an elaborate five-tier wedding cake decorated with sugar flowers.",
+      "Thieves used an elaborate disguise to walk past the museum security guards.",
+      "Guests admired the elaborate wooden carvings above the old palace doorway."
+    ],
+    "explanation": "Used for detailed designs, plans, excuses, or decorations. Note pronunciation: the adjective ends with /-ət/, while the verb ends with /-eɪt/.",
+    "ru": "сложный, детально проработанный, изысканный",
+    "review": false
+  }
+]

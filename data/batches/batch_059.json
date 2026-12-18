@@ -1,0 +1,377 @@
+[
+  {
+    "id": "precedent_noun",
+    "word": "precedent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An earlier event or decision that serves as an example or rule for later similar cases.",
+    "examples": [
+      "The judge's ruling set an important legal precedent for future worker privacy cases.",
+      "Letting one student skip the exam without proof would create a bad precedent.",
+      "There is no historical precedent for a winter storm this strong in April."
+    ],
+    "explanation": "Used in law, politics, and rules. Common collocations include 'set a precedent', 'follow a precedent', and 'without precedent'.",
+    "ru": "прецедент, пример из прошлого",
+    "review": false
+  },
+  {
+    "id": "precious_adjective",
+    "word": "precious",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Worth a lot of money, or very special and important to someone.",
+    "examples": [
+      "Museum guards closely watch the glass case holding the queen's precious diamond necklace.",
+      "Do not waste precious morning hours scrolling on your phone before the exam.",
+      "Old family photo albums are among my grandmother's most precious personal possessions."
+    ],
+    "explanation": "Describes both valuable materials ('precious metals', 'precious stones') and things deeply valued emotionally or practically ('precious time', 'precious memories').",
+    "ru": "драгоценный, ценный, дорогой",
+    "review": false
+  },
+  {
+    "id": "precise_adjective",
+    "word": "precise",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Clear, exact, and accurate in every detail.",
+    "examples": [
+      "Baking delicate French macarons requires precise measurements of sugar and egg whites.",
+      "Could you give me a more precise address so our taxi does not get lost?",
+      "At that precise moment, the classroom lights flickered and went completely dark."
+    ],
+    "explanation": "Stronger and more formal than 'exact'. Note the phrase 'at that precise moment' (just then).",
+    "ru": "точный, определённый, чёткий",
+    "review": false
+  },
+  {
+    "id": "precisely_adverb",
+    "word": "precisely",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In an exact and accurate way, or used to strongly agree with someone.",
+    "examples": [
+      "The express train arrived at the central station at precisely six fifteen.",
+      "Nobody knows precisely how many migrating birds pass over this valley each autumn.",
+      "That delay is precisely why we booked an earlier bus to the airport."
+    ],
+    "explanation": "Used with numbers/times ('precisely 10 meters'), after question words ('what precisely?'), or alone as a formal reply meaning 'exactly'.",
+    "ru": "точно, именно, как раз",
+    "review": false
+  },
+  {
+    "id": "precision_noun",
+    "word": "precision",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of being very exact, careful, and free from mistakes.",
+    "examples": [
+      "Swiss watchmakers are famous for assembling tiny gears with remarkable mechanical precision.",
+      "The surgeon operated with steady precision to repair the torn ligament cleanly.",
+      "Modern weather satellites measure ocean surface temperatures with a high degree of precision."
+    ],
+    "explanation": "Uncountable noun. Often paired with 'with' ('with precision') or used before nouns ('precision instruments', 'precision engineering').",
+    "ru": "точность, чёткость, аккуратность",
+    "review": false
+  },
+  {
+    "id": "predator_noun",
+    "word": "predator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An animal that hunts, kills, and eats other animals for food.",
+    "examples": [
+      "The Arctic fox must hide its white fur from every hungry aerial predator.",
+      "Without a natural predator in the lake, the invasive fish population grew rapidly.",
+      "An owl is a silent night predator that hears tiny mice moving under snow."
+    ],
+    "explanation": "Countable noun, opposite of 'prey'. Also used figuratively for people or companies that exploit weaker targets.",
+    "ru": "хищник",
+    "review": false
+  },
+  {
+    "id": "predecessor_noun",
+    "word": "predecessor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The person who had a job or position before someone else, or an earlier machine or model.",
+    "examples": [
+      "The new coach praised her predecessor for building such a disciplined young team.",
+      "This lightweight laptop runs twice as fast as its bulky silver predecessor.",
+      "Unlike his quiet predecessor, the incoming mayor loves speaking directly to local reporters."
+    ],
+    "explanation": "Formal countable noun. Opposite of 'successor'. Used for both people in roles and earlier versions of products.",
+    "ru": "предшественник",
+    "review": false
+  },
+  {
+    "id": "predictable_adjective",
+    "word": "predictable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening in a way that you expect and are not surprised by.",
+    "examples": [
+      "The mystery film had a predictable ending that everyone guessed twenty minutes early.",
+      "Public buses here run on a predictable schedule, even during snowy winter mornings.",
+      "Rising fuel costs had a predictable effect on grocery prices across the country."
+    ],
+    "explanation": "Can be positive when describing reliability ('predictable schedule') or negative when describing boring stories or behavior ('predictable plot').",
+    "ru": "предсказуемый",
+    "review": false
+  },
+  {
+    "id": "predominantly_adverb",
+    "word": "predominantly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Mostly, or as the largest and most noticeable part of something.",
+    "examples": [
+      "The coastal village is populated predominantly by retired fishermen and summer artists.",
+      "Our high school orchestra plays predominantly classical music, with some modern film scores.",
+      "Heavy rainfall in this region occurs predominantly between late October and early March."
+    ],
+    "explanation": "Formal synonym of 'mainly' or 'mostly'. Often precedes adjectives, past participles, or prepositional phrases.",
+    "ru": "преимущественно, главным образом",
+    "review": false
+  },
+  {
+    "id": "preference_noun",
+    "word": "preference",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A greater liking for one thing or option over another.",
+    "examples": [
+      "Do you have a strong preference between green tea and black coffee this morning?",
+      "Many job applicants now express a preference for working from home twice weekly.",
+      "In food choices, personal preference often depends on spices we enjoyed during childhood."
+    ],
+    "explanation": "Countable or uncountable noun. Common collocations: 'have a preference for', 'express a preference', and 'in preference to'.",
+    "ru": "предпочтение",
+    "review": false
+  },
+  {
+    "id": "pregnancy_noun",
+    "word": "pregnancy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The period of time when a baby develops inside a woman's body.",
+    "examples": [
+      "Regular exercise and healthy food can make a first pregnancy feel much easier.",
+      "Doctors advise women to avoid certain medications throughout the entire nine months of pregnancy.",
+      "She shared the happy news of her pregnancy with close relatives at dinner."
+    ],
+    "explanation": "Can be countable ('her second pregnancy') or uncountable ('during pregnancy'). Common collocations include 'early pregnancy' and 'pregnancy test'.",
+    "ru": "беременность",
+    "review": false
+  },
+  {
+    "id": "prejudice_noun",
+    "word": "prejudice",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unfair and unreasonable dislike or opinion formed without enough knowledge or facts.",
+    "examples": [
+      "Education and honest conversation can slowly reduce social prejudice in divided communities.",
+      "She faced unfair prejudice when applying for engineering jobs in the nineteen seventies.",
+      "Hiring managers must set aside any personal prejudice and judge candidates strictly on skill."
+    ],
+    "explanation": "Usually uncountable ('racial prejudice', 'prejudice against'), though countable when referring to specific biased attitudes ('personal prejudices').",
+    "ru": "предубеждение, предрассудок",
+    "review": false
+  },
+  {
+    "id": "preliminary_adjective",
+    "word": "preliminary",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening before a more important event or action, especially to prepare for it.",
+    "examples": [
+      "Preliminary test results suggest the new solar battery holds power for twelve hours.",
+      "Both companies held preliminary talks in London before signing the official merger agreement.",
+      "Athletes must compete in two preliminary rounds before reaching Friday's swimming final."
+    ],
+    "explanation": "Formal adjective used only before a noun ('preliminary results', 'preliminary findings', 'preliminary stage').",
+    "ru": "предварительный, подготовительный",
+    "review": false
+  },
+  {
+    "id": "premise_noun",
+    "word": "premise",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A basic idea or statement on which an argument, story, or plan is based.",
+    "examples": [
+      "The whole movie rests on a funny premise about two strangers swapping apartments.",
+      "Your economic argument starts from a false premise about how families spend savings.",
+      "On the premise that prevention saves money, the clinic offers free dental checkups."
+    ],
+    "explanation": "Countable noun in logic, essays, and film reviews ('based on the premise that'). Note: plural 'premises' also means a building and its land.",
+    "ru": "предпосылка, исходное положение",
+    "review": false
+  },
+  {
+    "id": "premium_noun",
+    "word": "premium",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An amount paid regularly for insurance, or an extra sum paid for higher quality.",
+    "examples": [
+      "My car insurance premium went down slightly after five years without any accidents.",
+      "Shoppers gladly pay a small premium for fresh strawberries picked the same morning.",
+      "Quiet apartments near the central park always sell at a premium in this city."
+    ],
+    "explanation": "Countable noun. Common in finance/insurance ('monthly premium') and the phrase 'at a premium' (scarce and expensive).",
+    "ru": "страховой взнос, надбавка, премия",
+    "review": false
+  },
+  {
+    "id": "prescribe_verb",
+    "word": "prescribe",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially tell a patient which medicine or treatment to take, or to set a rule.",
+    "examples": [
+      "Only a licensed doctor can prescribe strong antibiotics for a serious ear infection.",
+      "The nurse explained that the clinic does not prescribe sleeping pills without an examination.",
+      "University guidelines prescribe strict formatting rules for submitting a doctoral thesis online."
+    ],
+    "explanation": "Common medical verb ('prescribe medicine for someone'). Do not confuse with 'proscribe' (which means to forbid).",
+    "ru": "прописывать, назначать, предписывать",
+    "review": false
+  },
+  {
+    "id": "prescription_noun",
+    "word": "prescription",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A doctor's written order allowing a patient to buy a particular medicine.",
+    "examples": [
+      "You cannot buy those strong allergy tablets here without a signed doctor's prescription.",
+      "I dropped off my prescription at the pharmacy counter and waited fifteen minutes.",
+      "He needs a new glasses prescription because small text looks blurry to him now."
+    ],
+    "explanation": "Countable noun. Common collocations: 'write a prescription', 'fill a prescription', and 'prescription drugs/glasses'.",
+    "ru": "рецепт (врача), предписание",
+    "review": false
+  },
+  {
+    "id": "presently_adverb",
+    "word": "presently",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Soon or in a short time, or at the present moment.",
+    "examples": [
+      "Please have a seat in the lobby; the manager will be with you presently.",
+      "There are presently over forty graduate students working inside the marine biology lab.",
+      "The evening train is delayed by snow, though announcements say it will arrive presently."
+    ],
+    "explanation": "Has two meanings: 'soon' (often at the end of a sentence in polite British/formal English) and 'currently/at present' (usually in American or formal writing).",
+    "ru": "вскоре, сейчас, в настоящее время",
+    "review": false
+  },
+  {
+    "id": "preservation_noun",
+    "word": "preservation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of keeping something in its original state or protecting it from damage or decay.",
+    "examples": [
+      "Local volunteers raised money for the preservation of the town's wooden covered bridge.",
+      "Salt and drying were traditional methods of food preservation long before electric refrigerators.",
+      "Environmentalists argue that forest preservation is essential for protecting endangered woodland birds."
+    ],
+    "explanation": "Uncountable noun. Frequently used in history ('historic preservation'), ecology ('wildlife preservation'), and food science.",
+    "ru": "сохранение, охрана, консервация",
+    "review": false
+  },
+  {
+    "id": "preside_verb",
+    "word": "preside",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To lead or be in official control of a meeting, ceremony, or court trial.",
+    "examples": [
+      "An experienced federal judge will preside over the high-profile fraud trial next month.",
+      "The committee chair must preside calmly even when members disagree strongly about budgets.",
+      "Mayor Lin was invited to preside at the opening ceremony of the community hospital."
+    ],
+    "explanation": "Formal intransitive verb, almost always followed by 'over' ('preside over a meeting/court') or 'at'.",
+    "ru": "председательствовать, руководить",
+    "review": false
+  },
+  {
+    "id": "presidency_noun",
+    "word": "presidency",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The office or position of president, or the period of time someone holds it.",
+    "examples": [
+      "During her eight-year presidency, the college opened three new science buildings.",
+      "Both candidates spent months debating healthcare and taxes while campaigning for the presidency.",
+      "His unexpected rise to the presidency surprised political analysts across the entire country."
+    ],
+    "explanation": "Used for countries, universities, or large organizations ('run for the presidency', 'during his presidency').",
+    "ru": "президентство, пост президента",
+    "review": false
+  },
+  {
+    "id": "presidential_adjective",
+    "word": "presidential",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Relating to a president or the office of president.",
+    "examples": [
+      "Voters waited in long lines outside schools during Tuesday's close presidential election.",
+      "The presidential palace opens its gardens to tourists on the first Sunday monthly.",
+      "Security officers surrounded the black presidential car as it entered the summit hotel."
+    ],
+    "explanation": "Usually placed before nouns ('presidential campaign', 'presidential speech'). Can also describe someone who looks or acts dignified like a president.",
+    "ru": "президентский",
+    "review": false
+  },
+  {
+    "id": "prestigious_adjective",
+    "word": "prestigious",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Widely respected and admired for high quality, achievement, or status.",
+    "examples": [
+      "Winning that prestigious journalism prize helped launch her career at a national newspaper.",
+      "He turned down a higher salary to teach at a prestigious music conservatory.",
+      "The chef previously trained at several prestigious restaurants in Paris and Tokyo."
+    ],
+    "explanation": "Commonly describes awards, universities, jobs, and institutions. Note the spelling: '-igious'.",
+    "ru": "престижный, авторитетный",
+    "review": false
+  },
+  {
+    "id": "presumably_adverb",
+    "word": "presumably",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Used to say that something seems very likely to be true based on what you know.",
+    "examples": [
+      "Her desk light is off and her coat is gone, so presumably she left.",
+      "The cafe was closed on Monday, presumably because the owners needed a holiday.",
+      "Presumably, everyone attending tomorrow's workshop already received the schedule by email."
+    ],
+    "explanation": "Sentence adverb showing a reasonable guess or assumption. Can stand at the start, middle, or end of a clause.",
+    "ru": "вероятно, по-видимому, предположительно",
+    "review": false
+  },
+  {
+    "id": "presume_verb",
+    "word": "presume",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To believe something is true because it seems likely, even without complete proof.",
+    "examples": [
+      "From the wet umbrellas by the door, I presume it is raining outside.",
+      "In a fair court, judges must presume every defendant innocent until proven guilty.",
+      "Do not presume that silent students agree with everything said during the debate."
+    ],
+    "explanation": "Slightly more formal than 'assume'. Often used in 'I presume...' or in legal language ('presumed innocent').",
+    "ru": "предполагать, полагать, считать",
+    "review": false
+  }
+]

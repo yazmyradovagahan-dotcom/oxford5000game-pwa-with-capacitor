@@ -1,0 +1,377 @@
+[
+  {
+    "id": "whatsoever_adverb",
+    "word": "whatsoever",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "At all; used to emphasize a negative statement like 'nothing' or 'none'.",
+    "examples": [
+      "Our tired rescue dog showed no interest whatsoever in chasing passing noisy bikes.",
+      "There is zero truth whatsoever in that silly rumor about closing the library.",
+      "Guests felt no rain delay disappointment whatsoever once indoor music started playing."
+    ],
+    "explanation": "Placed right after 'no + noun', 'nothing', or 'none' for strong emphasis ('no doubt whatsoever', 'nothing whatsoever'). Never use it in positive sentences.",
+    "ru": "совсем, вообще, нисколько",
+    "review": false
+  },
+  {
+    "id": "wheat_noun",
+    "word": "wheat",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A tall golden grain crop grown widely on farms and ground into flour for bread.",
+    "examples": [
+      "Whole wheat bread gives runners slow, steady breakfast energy throughout long morning races.",
+      "Golden fields of ripe wheat swayed gently under warm July prairie breezes.",
+      "Farmers harvested dry summer wheat early before heavy August thunderstorms rolled through."
+    ],
+    "explanation": "Uncountable grain noun ('whole wheat', 'wheat flour', 'wheat field'). Never say 'a wheat' or 'wheats'.",
+    "ru": "пшеница",
+    "review": false
+  },
+  {
+    "id": "whereby_adverb",
+    "word": "whereby",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "By which or through which a system, rule, or agreement operates.",
+    "examples": [
+      "Our library uses a simple system whereby borrowers renew books online with clicks.",
+      "Neighbors set up an arrangement whereby everyone shovels snow along shared sidewalks.",
+      "The new grant establishes a fair process whereby small bakeries upgrade old ovens."
+    ],
+    "explanation": "Formal relative adverb used in legal, academic, and official descriptions ('a system whereby...', 'an agreement whereby...').",
+    "ru": "посредством чего, благодаря чему, по которому",
+    "review": false
+  },
+  {
+    "id": "whip_verb",
+    "word": "whip",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To beat cream or eggs fast until fluffy, strike with a cord, or move fast.",
+    "examples": [
+      "Use a clean wire whisk to whip cold heavy cream into soft peaks.",
+      "Winter winds began to whip icy ocean spray across the narrow stone pier.",
+      "My talented aunt can whip up warm cheese omelets in just five minutes."
+    ],
+    "explanation": "Used in cooking ('whip cream', 'whip up dinner' = cook quickly), weather ('wind whipped leaves'), and horse riding/punishment. Double 'p' in 'whipped'.",
+    "ru": "взбивать, хлестать, быстро приготовить",
+    "review": false
+  },
+  {
+    "id": "whisper_verb",
+    "word": "whisper",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To speak very softly using your breath without voice so only nearby people hear.",
+    "examples": [
+      "Students remember to whisper quietly inside the library reading room during exam week.",
+      "She leaned over to whisper a funny secret directly into her sister's ear.",
+      "Evening breezes seemed to whisper softly through tall silver birch leaves outside."
+    ],
+    "explanation": "Works without an object ('stop whispering') or with an object ('whisper a secret'). Opposite: 'shout' or 'yell'.",
+    "ru": "шептать, шептаться, шелестеть",
+    "review": false
+  },
+  {
+    "id": "whisper_noun",
+    "word": "whisper",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A very quiet, breathy speaking voice, or a faint hint or rumor.",
+    "examples": [
+      "Keep your voice down to a gentle whisper inside the sleeping baby's room.",
+      "She answered in a soft whisper so nobody else in the row heard.",
+      "There was not even a whisper of wind across the glassy morning lake."
+    ],
+    "explanation": "Countable noun ('in a whisper', 'speak in whispers').",
+    "ru": "шёпот, шелест, намёк",
+    "review": false
+  },
+  {
+    "id": "whoever_pronoun",
+    "word": "whoever",
+    "pos": "pronoun",
+    "level": "B2",
+    "definition": "Any person at all who does something, or no matter which person.",
+    "examples": [
+      "Please thank whoever left those fresh garden apples inside our office kitchen!",
+      "Whoever finishes washing dinner dishes first gets first pick of strawberry ice cream.",
+      "Give the spare concert ticket to whoever arrives at the station gate earliest."
+    ],
+    "explanation": "Relative pronoun meaning 'anyone who' or 'no matter who'. Use 'whoever' for subjects ('whoever calls') and formally 'whomever' for objects.",
+    "ru": "кто бы ни, всякий кто",
+    "review": false
+  },
+  {
+    "id": "wholly_adverb",
+    "word": "wholly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Completely, totally, and entirely without any exceptions.",
+    "examples": [
+      "Our neighborhood theater is a wholly volunteer-run space welcoming families every weekend.",
+      "Those two identical errors inside the shipping invoice were wholly accidental mistakes.",
+      "No single outdoor camp can stay wholly free from rainy summer afternoons."
+    ],
+    "explanation": "Formal synonym of 'completely' or 'totally' ('wholly owned', 'wholly responsible'). Note spelling drops the 'e' from 'whole': 'w-h-o-l-l-y'.",
+    "ru": "полностью, целиком, всецело",
+    "review": false
+  },
+  {
+    "id": "widen_verb",
+    "word": "widen",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a road, gap, or knowledge broader, or become wider.",
+    "examples": [
+      "City crews will widen the narrow sidewalk outside the elementary school next month.",
+      "Reading international news helps widen your understanding of daily life across other continents.",
+      "The quiet stream begins to widen noticeably as it nears the salty bay."
+    ],
+    "explanation": "Works with an object ('widen a road', 'widen the gap') or without one ('the river widens'). Opposite: 'narrow'.",
+    "ru": "расширять, расширяться",
+    "review": false
+  },
+  {
+    "id": "widespread_adjective",
+    "word": "widespread",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening, existing, or accepted across many places or among large numbers of people.",
+    "examples": [
+      "Free public vaccination brought widespread relief during the crowded winter flu season.",
+      "Early spring hail caused widespread damage to blooming cherry orchards across three valleys.",
+      "There is widespread support among parents for adding safe crosswalks outside schools."
+    ],
+    "explanation": "Used before nouns ('widespread support', 'widespread damage') or after 'become'. Written as one solid word.",
+    "ru": "широко распространённый, повсеместный",
+    "review": false
+  },
+  {
+    "id": "widow_noun",
+    "word": "widow",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A woman whose husband has died and who has not married again.",
+    "examples": [
+      "Neighbors helped the elderly widow shovel heavy snow off her front porch steps.",
+      "As a young war widow, my grandmother worked tirelessly sewing coats for children.",
+      "Every Sunday, our kind neighbor visits the quiet widow living next door."
+    ],
+    "explanation": "Countable noun specifically for a woman whose spouse died; the male equivalent is 'widower'.",
+    "ru": "вдова",
+    "review": false
+  },
+  {
+    "id": "width_noun",
+    "word": "width",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The measured distance across something from one side to the other.",
+    "examples": [
+      "Measure the exact width of your hallway doorframe before ordering a wide sofa.",
+      "That wooden dining table matches the narrow width of our sunny apartment kitchen.",
+      "Swimmers raced cleanly across the twenty-five-meter width of the indoor pool."
+    ],
+    "explanation": "Uncountable or countable dimension noun paired with 'length' and 'height' ('in width'). Related adjective: 'wide'.",
+    "ru": "ширина",
+    "review": false
+  },
+  {
+    "id": "wildfire_noun",
+    "word": "wildfire",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large uncontrolled fire burning rapidly across dry forests, grass, or hills.",
+    "examples": [
+      "Dry August winds spread the mountain wildfire rapidly toward two small timber towns.",
+      "Dampen every campfire ash completely so no hidden spark starts a summer wildfire.",
+      "Funny rumors spread like wildfire through small offices within twenty minutes!"
+    ],
+    "explanation": "Countable or uncountable noun ('fight a wildfire', 'wildfire smoke'). Idiom: 'spread like wildfire' (spread extremely fast, like news/rumors).",
+    "ru": "лесной пожар, природный пожар",
+    "review": false
+  },
+  {
+    "id": "willingness_noun",
+    "word": "willingness",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Being happy, ready, and eager to agree or help without complaining.",
+    "examples": [
+      "Her cheerful willingness to mentor junior interns improved teamwork across the whole office.",
+      "Both sides showed real willingness to compromise fairly on weekend delivery hours.",
+      "Thank you for your generous willingness to water our plants while we travel."
+    ],
+    "explanation": "Uncountable noun followed by 'to' + verb ('willingness to help', 'willingness to learn'). Opposite: 'unwillingness'.",
+    "ru": "готовность, желание, добрая воля",
+    "review": false
+  },
+  {
+    "id": "wipe_verb",
+    "word": "wipe",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To clean or dry a surface by rubbing gently with a cloth or towel.",
+    "examples": [
+      "Use a damp microfiber cloth to wipe dusty kitchen counters after cooking dinner.",
+      "Please wipe muddy winter boots neatly on the doormat before stepping indoors.",
+      "Remember to wipe personal photos cleanly off old phones before selling them."
+    ],
+    "explanation": "Transitive verb ('wipe the table', 'wipe away tears'). Phrasal verb 'wipe out' means completely destroy or (informally) exhaust someone.",
+    "ru": "вытирать, протирать, стирать",
+    "review": false
+  },
+  {
+    "id": "wisdom_noun",
+    "word": "wisdom",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Good judgment and deep understanding gained from life experience and careful thought.",
+    "examples": [
+      "Grandparents often share quiet practical wisdom learned through decades of patient living.",
+      "Friends questioned the wisdom of hiking uphill during thick afternoon storm fog.",
+      "Traditional proverbs pass down everyday cultural wisdom across generations in short sentences."
+    ],
+    "explanation": "Uncountable noun (never 'a wisdom' or 'wisdoms'). Also in 'wisdom tooth' (back molar teeth appearing in young adulthood).",
+    "ru": "мудрость, благоразумие",
+    "review": false
+  },
+  {
+    "id": "wit_noun",
+    "word": "wit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Quick, clever humor using smart words, or sharp mental alertness.",
+    "examples": [
+      "Our favorite radio host charms morning listeners with warm kindness and quick wit.",
+      "Keeping your wits about you—or one sharp wit—helps during busy emergencies.",
+      "Her short speech sparkled with gentle wit that kept the entire room smiling."
+    ],
+    "explanation": "Uncountable for clever humor ('dry wit', 'quick wit'). Plural 'wits' means mental alertness ('keep your wits about you', 'at your wits' end').",
+    "ru": "остроумие, находчивость, ум",
+    "review": false
+  },
+  {
+    "id": "withdraw_verb",
+    "word": "withdraw",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To take money out of a bank, pull back, or leave an activity.",
+    "examples": [
+      "You can withdraw small cash bills at any neighborhood bank machine without fees.",
+      "An injured knee forced the defending champion to withdraw before Friday's quarterfinal.",
+      "Generals ordered tired troops to withdraw safely across the river before nightfall."
+    ],
+    "explanation": "Irregular verb ('withdrew', 'withdrawn'). Works with an object ('withdraw money', 'withdraw a comment') or without one ('withdraw from a race').",
+    "ru": "снимать (деньги), отзывать, отступать, выбывать",
+    "review": false
+  },
+  {
+    "id": "withdrawal_noun",
+    "word": "withdrawal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Taking money out of a bank, pulling back troops, or quitting a competition.",
+    "examples": [
+      "Check your text alerts confirming every ATM cash withdrawal over two hundred dollars.",
+      "His sudden withdrawal from the tennis tournament disappointed cheering local hometown fans.",
+      "Stopping coffee abruptly can cause mild temporary withdrawal headaches for two mornings."
+    ],
+    "explanation": "Countable or uncountable noun ('cash withdrawal', 'troop withdrawal', 'caffeine withdrawal').",
+    "ru": "снятие денег, вывод (войск), отказ, ломка",
+    "review": false
+  },
+  {
+    "id": "wolf_noun",
+    "word": "wolf",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large wild dog-like meat-eating animal that lives and hunts in forest packs.",
+    "examples": [
+      "We heard a lonely gray wolf howl far across the snowy northern valley.",
+      "In classic fairy tales, a clever big wolf often tries tricking farm animals.",
+      "Park biologists tracked one wild forest wolf wearing a gentle radio collar."
+    ],
+    "explanation": "Countable animal noun (irregular plural: 'wolves'). Idiom: 'cry wolf' (raise a false alarm so people stop believing you).",
+    "ru": "волк",
+    "review": false
+  },
+  {
+    "id": "workforce_noun",
+    "word": "workforce",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "All the people working for one company, industry, or inside an entire country.",
+    "examples": [
+      "Our hospital trains its skilled nursing workforce regularly on gentle modern patient care.",
+      "Thousands of college graduates enter the national workforce every sunny June morning.",
+      "Flexible hours help working parents stay active within the regional teaching workforce."
+    ],
+    "explanation": "Countable collective noun ('skilled workforce', 'aging workforce'); usually takes a singular verb ('our workforce is growing'). Written as one solid word.",
+    "ru": "рабочая сила, штат сотрудников, персонал",
+    "review": false
+  },
+  {
+    "id": "workout_noun",
+    "word": "workout",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A planned session of physical exercise to build strength, speed, or fitness.",
+    "examples": [
+      "Drink plenty of fresh water right after finishing a sweaty morning gym workout.",
+      "Climbing six flights of wooden stairs gave my legs a serious daily workout!",
+      "A brisk thirty-minute outdoor workout boosts afternoon focus better than extra espresso."
+    ],
+    "explanation": "Countable noun written as one word ('do a workout', 'cardio workout'). Note the phrasal verb 'work out' is always two words.",
+    "ru": "тренировка, занятие спортом",
+    "review": false
+  },
+  {
+    "id": "workplace_noun",
+    "word": "workplace",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An office, factory, store, or building where people do their paid jobs.",
+    "examples": [
+      "Clean air and ergonomic chairs create a healthier, happier everyday office workplace.",
+      "Every safe workplace keeps clear exit paths and stocked first-aid boxes handy.",
+      "Polite teamwork turns even a busy hospital clinic into a welcoming workplace."
+    ],
+    "explanation": "Countable noun written as one solid word ('workplace safety', 'in the workplace').",
+    "ru": "рабочее место, место работы",
+    "review": false
+  },
+  {
+    "id": "workshop_noun",
+    "word": "workshop",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A room for repairing or making things, or a short practical training class.",
+    "examples": [
+      "My grandfather spends every Saturday morning building wooden toys in his backyard workshop.",
+      "Twenty nurses attended a practical two-hour workshop on emergency first aid skills.",
+      "The bike mechanic keeps specialized tools neatly organized above his clean workshop bench."
+    ],
+    "explanation": "Countable noun with two common meanings: a physical workspace with tools, or an interactive group learning session ('run a workshop').",
+    "ru": "мастерская, практикум, семинар",
+    "review": false
+  },
+  {
+    "id": "worm_noun",
+    "word": "worm",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small soft-bodied creature with a long thin body and no legs living in soil.",
+    "examples": [
+      "Hungry backyard robins pulled a pink earthworm or tiny worm from damp lawn.",
+      "Healthy garden worms keep dark soil loose, though watch every worm carefully.",
+      "Always check crisp fresh apples for any hidden tiny worm hole before baking."
+    ],
+    "explanation": "Countable noun ('earthworm', 'bookworm' = someone who loves reading). Proverb: 'The early bird catches the worm.'",
+    "ru": "червь, червяк",
+    "review": false
+  }
+]

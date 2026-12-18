@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <title>Oxford 5000 Spelling</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app">
+    <!-- Loading / Error Banner -->
+    <section id="status-banner" class="card status-banner" hidden></section>
+
+    <!-- START SCREEN -->
+    <section id="screen-start" class="screen">
+      <header class="start-header">
+        <p class="eyebrow">Oxford 5000</p>
+        <h1>Spell the Word</h1>
+        <p class="subtitle">Read the definition and examples, then build the missing word.</p>
+      </header>
+
+      <div class="card">
+        <h2 class="section-label">Choose difficulty</h2>
+        <div class="difficulty-list">
+          <button type="button" class="btn btn-difficulty" data-extra="2">
+            <span class="btn-title">Easy</span>
+            <span class="btn-meta">+2 extra letters</span>
+          </button>
+          <button type="button" class="btn btn-difficulty" data-extra="5">
+            <span class="btn-title">Medium</span>
+            <span class="btn-meta">+5 extra letters</span>
+          </button>
+          <button type="button" class="btn btn-difficulty" data-extra="8">
+            <span class="btn-title">Hard</span>
+            <span class="btn-meta">+8 extra letters</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" id="btn-open-stats" class="btn btn-secondary">Stats</button>
+        <button type="button" id="btn-open-backup" class="btn btn-secondary">Backup</button>
+      </div>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="screen-game" class="screen" hidden>
+      <header class="top-bar">
+        <button type="button" id="btn-back-start" class="btn btn-ghost">← Menu</button>
+        <div class="hud">
+          <span class="hud-pill">Score: <strong id="hud-score">0 / 0</strong></span>
+          <span class="hud-pill">Streak: <strong id="hud-streak">0</strong></span>
+        </div>
+      </header>
+
+      <article class="card prompt-card">
+        <div class="word-meta">
+          <span id="word-pos" class="badge"></span>
+          <span id="word-level" class="badge badge-muted"></span>
+        </div>
+        <p id="word-definition" class="definition"></p>
+        <ul id="word-examples" class="examples-list"></ul>
+      </article>
+
+      <div class="answer-area">
+        <div id="slots-row" class="slots-row" aria-label="Answer slots"></div>
+        <div id="controls-row" class="controls-row">
+          <button type="button" id="btn-clear" class="btn btn-ghost btn-small">Clear</button>
+        </div>
+      </div>
+
+      <div id="tiles-area" class="tiles-area" aria-label="Letter tiles"></div>
+
+      <!-- REVEAL CARD (shown after all slots are filled) -->
+      <article id="reveal-card" class="card reveal-card" hidden>
+        <div id="reveal-banner" class="reveal-banner"></div>
+        <h2 id="reveal-word" class="reveal-word"></h2>
+        <p id="reveal-ru" class="reveal-ru"></p>
+        <p id="reveal-explanation" class="reveal-explanation"></p>
+        <div class="reveal-actions">
+          <button type="button" id="btn-next" class="btn btn-primary">Next Word</button>
+          <button type="button" id="btn-report" class="btn btn-ghost btn-small">Report wrong word</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- STATS SCREEN -->
+    <section id="screen-stats" class="screen" hidden>
+      <header class="top-bar">
+        <button type="button" class="btn btn-ghost btn-to-start">← Menu</button>
+        <h2 class="screen-title">Stats</h2>
+      </header>
+
+      <div class="stats-grid">
+        <div class="card stat-card">
+          <span class="stat-label">Accuracy</span>
+          <strong id="stat-accuracy" class="stat-value">—</strong>
+          <span id="stat-accuracy-sub" class="stat-sub">0 / 0 attempts</span>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-label">Words Seen</span>
+          <strong id="stat-seen" class="stat-value">0 / 0</strong>
+          <span id="stat-seen-sub" class="stat-sub">0% of list</span>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-label">Current Streak</span>
+          <strong id="stat-current-streak" class="stat-value">0</strong>
+          <span class="stat-sub">wins in a row</span>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-label">Best Streak</span>
+          <strong id="stat-best-streak" class="stat-value">0</strong>
+          <span class="stat-sub">all-time record</span>
+        </div>
+      </div>
+
+      <article class="card">
+        <div class="card-header-row">
+          <h3 class="section-label">Last 12 Weeks</h3>
+          <span id="activity-count" class="stat-sub">0 days played</span>
+        </div>
+        <div class="calendar-wrap">
+          <div class="calendar-weekdays" aria-hidden="true">
+            <span>M</span>
+            <span></span>
+            <span>W</span>
+            <span></span>
+            <span>F</span>
+            <span></span>
+            <span>S</span>
+          </div>
+          <div id="activity-grid" class="activity-grid" aria-label="12-week play calendar"></div>
+        </div>
+        <div class="calendar-legend">
+          <span class="legend-item"><span class="day-cell"></span> Missed</span>
+          <span class="legend-item"><span class="day-cell is-played"></span> Played</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3 class="section-label">Hardest Words (2+ attempts)</h3>
+        <ul id="hardest-list" class="hardest-list"></ul>
+      </article>
+    </section>
+
+    <!-- BACKUP SCREEN -->
+    <section id="screen-backup" class="screen" hidden>
+      <header class="top-bar">
+        <button type="button" class="btn btn-ghost btn-to-start">← Menu</button>
+        <h2 class="screen-title">Backup</h2>
+      </header>
+
+      <article class="card backup-card">
+        <p class="subtitle">
+          Save or restore your word weights, stats, streaks, and reported words as a single JSON file.
+        </p>
+        <div class="backup-actions">
+          <button type="button" id="btn-export" class="btn btn-primary">Export Backup (.json)</button>
+          <button type="button" id="btn-share" class="btn btn-secondary">Share Backup</button>
+          <button type="button" id="btn-import" class="btn btn-secondary">Import Backup</button>
+          <button type="button" id="btn-restore-auto" class="btn btn-secondary" hidden>Restore Auto-Backup</button>
+        </div>
+        <p id="autobackup-status" class="stat-sub">Auto-backup runs every 10 answers.</p>
+        <p id="share-hint" class="stat-sub" hidden></p>
+        <input type="file" id="input-import-file" accept=".json,application/json" hidden>
+      </article>
+
+      <article id="import-confirm-card" class="card confirm-card" hidden>
+        <h3 class="section-label">Confirm Restore</h3>
+        <p id="import-summary" class="definition"></p>
+        <p class="stat-sub">This will replace all your current local progress and stats.</p>
+        <div class="nav-actions">
+          <button type="button" id="btn-confirm-import" class="btn btn-primary">Replace Data</button>
+          <button type="button" id="btn-cancel-import" class="btn btn-secondary">Cancel</button>
+        </div>
+      </article>
+
+      <p id="backup-message" class="card status-banner" hidden></p>
+    </section>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

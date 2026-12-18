@@ -1,0 +1,377 @@
+[
+  {
+    "id": "intake_noun",
+    "word": "intake",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The amount of food, air, or liquid taken in, or new students accepted.",
+    "examples": [
+      "Doctors often advise reducing daily salt intake to support healthier adult blood pressure.",
+      "Our engineering college welcomed its largest autumn intake of first-year students yesterday.",
+      "Mechanics cleaned dust from the car engine's air intake filter before summer."
+    ],
+    "explanation": "Uncountable or singular countable noun used in health/diet ('calorie intake'), schools/jobs ('annual intake'), and engines ('air intake').",
+    "ru": "потребление, приём, набор (учащихся)",
+    "review": false
+  },
+  {
+    "id": "integral_adjective",
+    "word": "integral",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Essential and necessary as a basic part of a complete whole.",
+    "examples": [
+      "Daily pronunciation drills are an integral part of every beginner spoken English course.",
+      "Clean neighborhood parks play an integral role in children's outdoor summer health.",
+      "Teamwork and honest feedback remain integral to our small studio's steady success."
+    ],
+    "explanation": "Formal adjective usually placed before 'part' or 'role', or followed by 'to' ('integral to the design').",
+    "ru": "неотъемлемый, составной, важный",
+    "review": false
+  },
+  {
+    "id": "integrate_verb",
+    "word": "integrate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To combine two or more things smoothly, or help newcomers join a community.",
+    "examples": [
+      "Our app will integrate daily spelling games with short spoken audio clips smoothly.",
+      "Community language classes help new immigrant families integrate happily into town life.",
+      "Solar engineers worked to integrate rooftop panels into our existing home electrical box."
+    ],
+    "explanation": "Works with an object ('integrate A into/with B') or without an object ('integrate well into the team'). Opposite: 'segregate' or 'separate'.",
+    "ru": "интегрировать, объединять, вливаться",
+    "review": false
+  },
+  {
+    "id": "integrated_adjective",
+    "word": "integrated",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Combined smoothly into a single working whole, or welcoming diverse people together.",
+    "examples": [
+      "The city built an integrated transit card linking trains, buses, and harbor ferries.",
+      "Our new laptop uses an integrated webcam hidden neatly above the top screen.",
+      "Students benefit greatly from an integrated science curriculum connecting math with lab experiments."
+    ],
+    "explanation": "Used in technology ('integrated circuit', 'integrated graphics'), transit/business ('integrated system'), and education/society ('integrated schools').",
+    "ru": "интегрированный, объединённый, встроенный",
+    "review": false
+  },
+  {
+    "id": "integration_noun",
+    "word": "integration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of combining separate parts or groups into one connected whole.",
+    "examples": [
+      "Smooth calendar integration lets our team view shared meeting times across phones.",
+      "Welcoming school clubs encourage faster social integration for exchange students from abroad.",
+      "Close regional trade integration lowered shipping fees between neighboring port cities."
+    ],
+    "explanation": "Uncountable noun common in technology ('software integration'), economics ('economic integration'), and social policy ('cultural integration').",
+    "ru": "интеграция, объединение, слияние",
+    "review": false
+  },
+  {
+    "id": "integrity_noun",
+    "word": "integrity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Strong moral honesty and fairness, or the solid unbroken condition of a structure.",
+    "examples": [
+      "Journalists protect their professional integrity by verifying every quoted fact before printing.",
+      "Bridge engineers inspected steel cables to confirm the structure's full physical integrity.",
+      "She showed true integrity by admitting her own counting mistake during the meeting."
+    ],
+    "explanation": "Uncountable noun (never 'an integrity'). Used for moral character ('personal integrity') and engineering/data safety ('structural integrity', 'data integrity').",
+    "ru": "честность, принципиальность, целостность",
+    "review": false
+  },
+  {
+    "id": "intellectual_adjective",
+    "word": "intellectual",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with thinking, reasoning, study, and ideas rather than physical labor.",
+    "examples": [
+      "Chess clubs offer lively intellectual challenge for students who enjoy careful strategy.",
+      "Copyright law protects writers' and musicians' valuable intellectual property around the world.",
+      "Reading serious history books provides steady intellectual stimulation during quiet winter evenings."
+    ],
+    "explanation": "Formal adjective used before nouns ('intellectual property', 'intellectual curiosity', 'intellectual effort').",
+    "ru": "интеллектуальный, умственный",
+    "review": false
+  },
+  {
+    "id": "intellectual_noun",
+    "word": "intellectual",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A well-educated person who spends lots of time studying, thinking, and writing.",
+    "examples": [
+      "The celebrated public intellectual spoke plainly about science and ethics to high schoolers.",
+      "Cafes near the old university drew every local poet and young intellectual.",
+      "A leading French intellectual published thoughtful weekly essays on modern city life."
+    ],
+    "explanation": "Countable noun ('public intellectual'). Sometimes used positively for scholars, or slightly critically if someone seems impractical.",
+    "ru": "интеллектуал, мыслитель",
+    "review": false
+  },
+  {
+    "id": "intensify_verb",
+    "word": "intensify",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become much stronger or more extreme, or make a feeling or effort stronger.",
+    "examples": [
+      "Coastal winds began to intensify sharply as dark storm clouds crossed the bay.",
+      "Search crews decided to intensify ground patrols before night temperatures dropped below zero.",
+      "Debate over city housing prices will likely intensify ahead of autumn elections."
+    ],
+    "explanation": "Works without an object ('the pain intensified') or with an object ('intensify efforts'). Opposite: 'ease' or 'diminish'.",
+    "ru": "усиливаться, усиливать, обостряться",
+    "review": false
+  },
+  {
+    "id": "intensity_noun",
+    "word": "intensity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of being very strong, extreme, or deeply concentrated.",
+    "examples": [
+      "The summer storm grew in intensity until strong winds knocked down several trees.",
+      "Coaches closely watch training intensity so runners avoid serious muscle injuries.",
+      "Everyone in the theater felt the emotional intensity of the quiet final scene."
+    ],
+    "explanation": "Usually uncountable in general use ('increase in intensity'). Common collocations include 'high intensity', 'emotional intensity', and 'light intensity'.",
+    "ru": "интенсивность, сила, накал",
+    "review": false
+  },
+  {
+    "id": "intensive_adjective",
+    "word": "intensive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Involving huge effort, focus, or treatment packed into a short time or space.",
+    "examples": [
+      "She took an intensive four-week Spanish course before moving to Madrid for work.",
+      "Nurses in the hospital intensive care unit monitor recovering patients around the clock.",
+      "Modern vegetable farming often uses labor-intensive or water-intensive greenhouse growing methods."
+    ],
+    "explanation": "Used before nouns ('intensive course', 'intensive care') and in compounds ('labor-intensive', 'energy-intensive'). Compare with 'intense' (very strong feelings/heat).",
+    "ru": "интенсивный, усиленный, напряжённый",
+    "review": false
+  },
+  {
+    "id": "intent_noun",
+    "word": "intent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A firm purpose or plan behind someone's actions.",
+    "examples": [
+      "Lawyers had to prove criminal intent before the court could convict the suspect.",
+      "The young runners lined up with serious intent to beat their best times.",
+      "Although his sharp joke sounded harsh, there was no harmful intent behind it."
+    ],
+    "explanation": "Formal uncountable or countable noun common in law ('with intent to') and official announcements ('letter of intent'). Everyday speech prefers 'intention'.",
+    "ru": "намерение, умысел, цель",
+    "review": false
+  },
+  {
+    "id": "interact_verb",
+    "word": "interact",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To communicate, work, or react directly with other people or things.",
+    "examples": [
+      "Group games help shy students interact comfortably with classmates during English lessons.",
+      "Doctors always check how different daily medicines interact inside the human body.",
+      "Zookeepers teach young visitors how to interact gently with friendly farm goats."
+    ],
+    "explanation": "Intransitive verb usually followed by 'with' ('interact with customers'). Never use it with a direct object.",
+    "ru": "взаимодействовать, общаться",
+    "review": false
+  },
+  {
+    "id": "interaction_noun",
+    "word": "interaction",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Communication, contact, or mutual effect between two or more people or things.",
+    "examples": [
+      "Face-to-face classroom interaction helps language learners practice natural listening and timing.",
+      "Warning labels explain any dangerous chemical interaction between bleach and other cleaners.",
+      "Even one brief friendly interaction with a neighbor can brighten a rainy Monday."
+    ],
+    "explanation": "Countable or uncountable noun ('social interaction', 'human interaction', 'interaction between').",
+    "ru": "взаимодействие, общение",
+    "review": false
+  },
+  {
+    "id": "interactive_adjective",
+    "word": "interactive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Allowing users or learners to participate actively and get immediate responses.",
+    "examples": [
+      "Our science museum features an interactive weather exhibit where kids build small tornadoes.",
+      "Playing interactive spelling quizzes makes daily vocabulary practice far more enjoyable.",
+      "Teachers used an interactive digital whiteboard to drag grammar cards around together."
+    ],
+    "explanation": "Very common in education, museums, and technology ('interactive map', 'interactive game', 'interactive session').",
+    "ru": "интерактивный, диалоговый",
+    "review": false
+  },
+  {
+    "id": "interface_noun",
+    "word": "interface",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The screen layout connecting a user to software, or a meeting point between systems.",
+    "examples": [
+      "Clean buttons make this mobile music app's user interface simple for grandparents.",
+      "Designers spent two weeks testing the touch screen interface on smaller phones.",
+      "Coastal marshes sit right at the delicate ecological interface between land and ocean."
+    ],
+    "explanation": "Countable noun very common in software design ('user interface', abbreviated UI) and formal science ('interface between A and B').",
+    "ru": "интерфейс, граница взаимодействия",
+    "review": false
+  },
+  {
+    "id": "interfere_verb",
+    "word": "interfere",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To get involved where you are not wanted, or disturb how something works.",
+    "examples": [
+      "Wise grandparents try not to interfere in how parents raise young children.",
+      "Heavy radio static can interfere with clear airport tower signals during thunderstorms.",
+      "Never let late-night social media interfere with getting eight hours of restful sleep."
+    ],
+    "explanation": "Intransitive verb. Use 'interfere in' for meddling in someone's personal affairs, and 'interfere with' for blocking or disturbing a process.",
+    "ru": "вмешиваться, мешать, создавать помехи",
+    "review": false
+  },
+  {
+    "id": "interference_noun",
+    "word": "interference",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Unwanted involvement in someone else's business, or unwanted radio/signal static.",
+    "examples": [
+      "Scientists moved the radio telescope far from towns to avoid wireless signal interference.",
+      "Local coaches completed fair play training free from any outside political interference.",
+      "Parents appreciated the tutor's patience without unnecessary interference during math quizzes."
+    ],
+    "explanation": "Uncountable noun ('signal interference', 'outside interference', 'interference in'). Usually carries a negative tone.",
+    "ru": "вмешательство, помехи",
+    "review": false
+  },
+  {
+    "id": "interim_adjective",
+    "word": "interim",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Temporary and intended to fill a gap until a permanent arrangement begins.",
+    "examples": [
+      "Our senior biology teacher served as interim principal while the school searched.",
+      "The committee published an interim safety report before finishing its full summer study.",
+      "Volunteers set up an interim library tent while contractors fixed the leaky roof."
+    ],
+    "explanation": "Formal adjective always placed directly before a noun ('interim leader', 'interim report', 'interim measure'). Useful phrase: 'in the interim' (meanwhile).",
+    "ru": "временный, промежуточный, исполняющий обязанности",
+    "review": false
+  },
+  {
+    "id": "interior_adjective",
+    "word": "interior",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Situated inside a building, vehicle, or country, away from outside walls or coasts.",
+    "examples": [
+      "We hired a creative interior designer to brighten our narrow dark hallway.",
+      "Use washable flat white paint on every interior bedroom wall before moving furniture.",
+      "Heavy summer thunderstorms frequently cool hot interior plains far from ocean breezes."
+    ],
+    "explanation": "Used before nouns ('interior design', 'interior doors'). Direct opposite of 'exterior'.",
+    "ru": "внутренний, интерьерный",
+    "review": false
+  },
+  {
+    "id": "interior_noun",
+    "word": "interior",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The inside part of a building, vehicle, or region away from the coast.",
+    "examples": [
+      "The restored car features a clean tan leather interior and wooden dashboard.",
+      "Sunlight poured through tall skylights to warm the brick museum's quiet interior.",
+      "Dry mountain ranges cover much of the vast northern interior of the continent."
+    ],
+    "explanation": "Countable or singular noun ('car interior', 'Minister of the Interior' = government department for domestic affairs).",
+    "ru": "интерьер, внутренняя часть",
+    "review": false
+  },
+  {
+    "id": "interpretation_noun",
+    "word": "interpretation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A particular way of understanding or explaining a text, law, or artistic performance.",
+    "examples": [
+      "Two judges offered a slightly different interpretation of the local parking ordinance.",
+      "The young pianist gave a fresh, emotional interpretation of Chopin's winter nocturne.",
+      "Clear graphs leave very little room for false interpretation in scientific reports."
+    ],
+    "explanation": "Countable or uncountable noun ('open to interpretation', 'literal interpretation'). Also means oral translation between spoken languages.",
+    "ru": "толкование, интерпретация, устный перевод",
+    "review": false
+  },
+  {
+    "id": "intersection_noun",
+    "word": "intersection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A place where two or more roads, lines, or topics cross each other.",
+    "examples": [
+      "Wait for the green walk signal before crossing that busy four-way street intersection.",
+      "City engineers painted bright crosswalk stripes at every school intersection this summer.",
+      "Her research explores the exciting intersection of renewable energy and rural farming."
+    ],
+    "explanation": "Countable noun. Very common in American English for road crossings ('at the intersection of Main and Elm'); British English prefers 'junction' or 'crossroads'.",
+    "ru": "перекрёсток, пересечение",
+    "review": false
+  },
+  {
+    "id": "interval_noun",
+    "word": "interval",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A pause or gap in time between two events, or a break during a concert.",
+    "examples": [
+      "Buses arrive at regular fifteen-minute interval stops along the airport express route.",
+      "Audience members stretched their legs and bought tea during the twenty-minute theater interval.",
+      "Sprinters alternate short fast runs with walking rest in high-intensity interval training."
+    ],
+    "explanation": "Countable noun ('at regular intervals', 'interval training'). In British English, 'interval' is the break in a play/concert (US uses 'intermission').",
+    "ru": "интервал, промежуток, антракт",
+    "review": false
+  },
+  {
+    "id": "intervene_verb",
+    "word": "intervene",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To step into a situation deliberately to prevent harm, resolve a fight, or change results.",
+    "examples": [
+      "The calm teacher had to intervene quickly before the playground argument grew louder.",
+      "Central banks sometimes intervene in currency markets when sudden price swings threaten trade.",
+      "Parents let siblings solve small disputes themselves unless someone starts to intervene unfairly."
+    ],
+    "explanation": "Formal intransitive verb ('intervene in a dispute', 'intervene to stop'). Never takes a direct object.",
+    "ru": "вмешиваться, вступаться",
+    "review": false
+  }
+]

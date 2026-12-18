@@ -1,0 +1,377 @@
+[
+  {
+    "id": "firework_noun",
+    "word": "firework",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small tube filled with powder that explodes in the sky to produce bright lights and loud sounds.",
+    "examples": [
+      "A single firework shot into the dark sky and burst into golden stars.",
+      "The town festival ended when the final firework lit up the entire harbor.",
+      "Never hold a lit firework in your hand because it can burn you."
+    ],
+    "explanation": "Usually used in the plural form in everyday speech for celebrations like New Year's Eve. Singular appears when referring to one device.",
+    "ru": "фейерверк, петарда",
+    "review": false
+  },
+  {
+    "id": "firm_adjective",
+    "word": "firm",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Hard when pressed, steady in position, or clear and unlikely to change.",
+    "examples": [
+      "Choose a firm mattress if you often wake up with back pain.",
+      "The coach gave a firm answer and refused to change the practice schedule.",
+      "We need a firm handshake and steady eye contact during a job interview."
+    ],
+    "explanation": "Used both literally for solid surfaces and figuratively for decisions, beliefs, or control. Common collocations: 'firm grip', 'firm decision', 'firm belief'.",
+    "ru": "твёрдый, прочный, решительный",
+    "review": false
+  },
+  {
+    "id": "firmly_adverb",
+    "word": "firmly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a strong, steady, or determined way that cannot easily be moved or changed.",
+    "examples": [
+      "Hold the railing firmly when you walk down the wet stone steps.",
+      "She firmly believes that regular reading helps children build a wider vocabulary.",
+      "Close the freezer door firmly so that cold air does not escape."
+    ],
+    "explanation": "Commonly modifies verbs of holding, closing, or believing. Often pairs with 'believe', 'hold', 'refuse', and 'stand'.",
+    "ru": "твёрдо, крепко, решительно",
+    "review": false
+  },
+  {
+    "id": "fiscal_adjective",
+    "word": "fiscal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to government money, public spending, taxes, and annual budgets.",
+    "examples": [
+      "The company reported strong profits during the third quarter of the fiscal year.",
+      "Lawmakers debated new fiscal policies designed to reduce the national debt gradually.",
+      "Strict fiscal discipline helped the city avoid major cuts to local public services."
+    ],
+    "explanation": "Formal adjective used mainly in economics, business, and politics. Common collocations include 'fiscal year', 'fiscal policy', and 'fiscal crisis'.",
+    "ru": "фискальный, налоговый, бюджетный",
+    "review": false
+  },
+  {
+    "id": "fit_noun",
+    "word": "fit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The way something matches the right size, shape, or particular purpose.",
+    "examples": [
+      "These running shoes are a comfortable fit around my heels and toes.",
+      "Her calm communication style makes her an ideal fit for the leadership role.",
+      "The wooden drawer was a tight fit after the damp summer weather."
+    ],
+    "explanation": "Often used with adjectives like 'good', 'tight', or 'perfect' when talking about clothes or job suitability. Another common meaning is a sudden attack of coughing or anger.",
+    "ru": "соответствие, посадка, подходящий вариант",
+    "review": false
+  },
+  {
+    "id": "flavor_noun",
+    "word": "flavor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The particular taste that a food or drink has in your mouth.",
+    "examples": [
+      "Adding fresh basil gives this simple tomato soup a rich garden flavor.",
+      "Vanilla remains my favorite ice cream flavor on hot summer afternoons.",
+      "The roasted garlic adds a warm, savory flavor without making the dish spicy."
+    ],
+    "explanation": "American English spelling; British English uses 'flavour'. Can be countable for varieties or uncountable for taste quality.",
+    "ru": "вкус, привкус, аромат",
+    "review": false
+  },
+  {
+    "id": "flaw_noun",
+    "word": "flaw",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A mistake, weakness, or mark that keeps something from being completely good or accurate.",
+    "examples": [
+      "The engineer spotted a small flaw in the bridge design before construction began.",
+      "Every argument has at least one flaw if you examine the evidence closely.",
+      "The store sold the ceramic bowl at half price because of a surface flaw."
+    ],
+    "explanation": "Used for physical defects in objects as well as logical errors in plans or character weaknesses. Common collocations: 'fatal flaw', 'major flaw', 'design flaw'.",
+    "ru": "изъян, недостаток, дефект",
+    "review": false
+  },
+  {
+    "id": "flawed_adjective",
+    "word": "flawed",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Containing mistakes or weaknesses, so that something is not accurate, fair, or effective.",
+    "examples": [
+      "The researchers abandoned the study because the initial survey method was deeply flawed.",
+      "Even a flawed plan can improve when team members share honest feedback.",
+      "Critics argued that the movie relied on flawed logic in its final scene."
+    ],
+    "explanation": "Often modified by adverbs such as 'deeply', 'fundamentally', or 'fatally'. Frequently describes systems, arguments, studies, and characters.",
+    "ru": "ошибочный, несовершенный, с изъяном",
+    "review": false
+  },
+  {
+    "id": "flee_verb",
+    "word": "flee",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To leave a place quickly in order to escape from danger, trouble, or an enemy.",
+    "examples": [
+      "Thousands of residents had to flee the coastal town before the hurricane arrived.",
+      "The frightened deer will flee into the thick woods at any sudden noise.",
+      "Many families chose to flee the conflict and seek safety in nearby countries."
+    ],
+    "explanation": "More formal and dramatic than 'run away'. Can be used with or without 'from' (e.g., 'flee the country' or 'flee from danger'). Irregular past tense: 'fled'.",
+    "ru": "бежать, спасаться бегством, покидать",
+    "review": false
+  },
+  {
+    "id": "fleet_noun",
+    "word": "fleet",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A group of ships, aircraft, or vehicles owned or operated together by one organization.",
+    "examples": [
+      "The delivery company upgraded its entire fleet of vans to electric models.",
+      "A small fishing fleet left the quiet harbor shortly before sunrise.",
+      "The airline plans to add ten new passenger jets to its fleet next year."
+    ],
+    "explanation": "A collective noun taking a singular verb in American English when viewed as one unit. Common phrases: 'a fleet of ships', 'a fleet of trucks'.",
+    "ru": "флот, флотилия, автопарк",
+    "review": false
+  },
+  {
+    "id": "flesh_noun",
+    "word": "flesh",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The soft tissue between the skin and bones of a person or animal, or soft fruit inside.",
+    "examples": [
+      "Cut away the dark peel to reach the sweet yellow flesh of the mango.",
+      "The sharp thorn scratched the gardener's flesh through his thin cotton glove.",
+      "I had never met the famous author in the flesh until last night."
+    ],
+    "explanation": "Uncountable noun. The idiom 'in the flesh' means meeting someone in person rather than seeing them online or on television.",
+    "ru": "плоть, тело, мякоть",
+    "review": false
+  },
+  {
+    "id": "flexibility_noun",
+    "word": "flexibility",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The ability to change easily according to new situations, or to bend without breaking.",
+    "examples": [
+      "Working remotely gives parents greater flexibility when arranging school pickups and doctor visits.",
+      "Daily stretching exercises slowly improve muscle flexibility and reduce stiffness after running.",
+      "The contract offers enough flexibility to adjust delivery dates during busy seasons."
+    ],
+    "explanation": "Uncountable noun used in both physical and workplace contexts. Common verbs before it include 'offer', 'allow', 'need', and 'improve'.",
+    "ru": "гибкость, адаптивность",
+    "review": false
+  },
+  {
+    "id": "flourish_verb",
+    "word": "flourish",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To grow, develop, or succeed very well in a healthy and active way.",
+    "examples": [
+      "Small independent bookstores can still flourish when communities support local events.",
+      "Tomato plants flourish in warm sunlight and rich, well-drained garden soil.",
+      "Young musicians often flourish under a patient teacher who encourages daily practice."
+    ],
+    "explanation": "Sounds more positive and vivid than 'succeed' or 'grow'. Used for plants, businesses, cultures, and people.",
+    "ru": "процветать, бурно расти, преуспевать",
+    "review": false
+  },
+  {
+    "id": "fluid_noun",
+    "word": "fluid",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Any substance that flows smoothly and has no fixed shape, such as liquid or gas.",
+    "examples": [
+      "Doctors advise sick patients to drink plenty of clear fluid throughout the day.",
+      "The mechanic checked the dark brake fluid before our long mountain trip.",
+      "Cleaning fluid must stay on a high shelf far away from young children."
+    ],
+    "explanation": "Used in medical, automotive, and scientific contexts. Often appears in plural as 'fluids' when talking about hydration.",
+    "ru": "жидкость, текучая среда",
+    "review": false
+  },
+  {
+    "id": "follower_noun",
+    "word": "follower",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who supports a leader or belief, or subscribes to someone's online account.",
+    "examples": [
+      "The chef thanked every new follower who tried her homemade pasta recipe.",
+      "Even one loyal follower can encourage an artist to keep sharing new sketches.",
+      "As a dedicated follower of the local team, Leo never misses a home match."
+    ],
+    "explanation": "Very common today in social media contexts as well as politics, religion, and sports. Often followed by 'of'.",
+    "ru": "подписчик, последователь, сторонник",
+    "review": false
+  },
+  {
+    "id": "follow-up_adjective",
+    "word": "follow-up",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Done or sent after an earlier action in order to continue it or check progress.",
+    "examples": [
+      "The clinic scheduled a follow-up appointment two weeks after my knee surgery.",
+      "Send a polite follow-up email if you hear nothing after five business days.",
+      "Reporters asked several follow-up questions to clarify the mayor's budget numbers."
+    ],
+    "explanation": "Always placed before a noun and written with a hyphen. Very common in business, medicine, and journalism.",
+    "ru": "последующий, повторный, контрольный",
+    "review": false
+  },
+  {
+    "id": "follow-up_noun",
+    "word": "follow-up",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A later action, message, or meeting that continues something started earlier.",
+    "examples": [
+      "The manager promised a quick follow-up once the repair team inspected the roof.",
+      "Her second novel served as a strong follow-up to her bestselling debut.",
+      "Good customer service requires timely follow-up after every complaint is filed."
+    ],
+    "explanation": "Written with a hyphen as a noun, unlike the two-word phrasal verb 'follow up'. Often used with 'to' or 'on'.",
+    "ru": "продолжение, последующее действие, повторное обращение",
+    "review": false
+  },
+  {
+    "id": "fond_adjective",
+    "word": "fond",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having a warm feeling of liking or affection for someone or something.",
+    "examples": [
+      "My grandfather has many fond memories of summers spent by the northern lake.",
+      "Our neighbors have grown quite fond of the stray cat they feed every evening.",
+      "She gave her childhood teddy bear a fond look before packing the box."
+    ],
+    "explanation": "Almost always used in the pattern 'be fond of' or before nouns like 'memories', 'farewell', and 'look'.",
+    "ru": "любящий, нежный, привязанный",
+    "review": false
+  },
+  {
+    "id": "fool_noun",
+    "word": "fool",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Someone who behaves in a silly way or shows poor judgment.",
+    "examples": [
+      "I felt like a complete fool when I locked my keys inside the car.",
+      "Only a fool would walk across thin river ice after three warm days.",
+      "He refused to let anyone make a fool of him during the debate."
+    ],
+    "explanation": "Can sound strong or insulting when directed at someone else, though people often use it humorously about themselves. Common idiom: 'make a fool of someone'.",
+    "ru": "дурак, глупец",
+    "review": false
+  },
+  {
+    "id": "footage_noun",
+    "word": "footage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Recorded video or film showing a specific event, place, or person.",
+    "examples": [
+      "Security cameras captured clear footage of the delivery van arriving at noon.",
+      "The documentary includes rare footage of wolves hunting across the snowy valley.",
+      "We watched smartphone footage from the concert while riding the morning train home."
+    ],
+    "explanation": "Uncountable noun—never say 'a footage' or 'footages'. Use 'some footage' or 'a piece of footage' instead.",
+    "ru": "видеозапись, кадры, киносъёмка",
+    "review": false
+  },
+  {
+    "id": "footprint_noun",
+    "word": "footprint",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A mark made by a foot on soft ground, or the environmental effect of an activity.",
+    "examples": [
+      "We spotted a large bear footprint in the mud near the forest trail.",
+      "Riding a bicycle to work helps lower your personal carbon footprint every week.",
+      "The wet dog left a muddy footprint right across the clean kitchen floor."
+    ],
+    "explanation": "Used literally for tracks in sand, snow, or mud, and figuratively in phrases like 'carbon footprint' or 'digital footprint'.",
+    "ru": "след, отпечаток ноги, экологический след",
+    "review": false
+  },
+  {
+    "id": "forbid_verb",
+    "word": "forbid",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To officially tell someone not to do something or state that it is not allowed.",
+    "examples": [
+      "Museum rules forbid visitors from taking flash photographs near the old oil paintings.",
+      "My doctor had to forbid heavy lifting while my broken shoulder healed.",
+      "Strict safety laws forbid drivers from using handheld phones on busy highways."
+    ],
+    "explanation": "Stronger and more formal than 'not allow'. Common patterns: 'forbid someone to do something' or 'forbid someone from doing something'. Past: 'forbade', 'forbidden'.",
+    "ru": "запрещать, не позволять",
+    "review": false
+  },
+  {
+    "id": "forecast_noun",
+    "word": "forecast",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A statement saying what is likely to happen next, especially regarding weather or money.",
+    "examples": [
+      "Check the morning weather forecast before deciding whether to pack an umbrella.",
+      "The bank released an optimistic economic forecast for the coming spring quarter.",
+      "According to the marine forecast, strong winds will reach the coast by midnight."
+    ],
+    "explanation": "Common collocations include 'weather forecast', 'economic forecast', and 'long-range forecast'.",
+    "ru": "прогноз, предсказание",
+    "review": false
+  },
+  {
+    "id": "forecast_verb",
+    "word": "forecast",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To predict what is likely to happen in the future using available data and trends.",
+    "examples": [
+      "Economists forecast slower housing growth if borrowing rates stay high this summer.",
+      "Local meteorologists can forecast heavy snowstorms several days before they arrive.",
+      "It is hard to forecast exact travel demand during an unpredictable holiday season."
+    ],
+    "explanation": "Used especially in meteorology, finance, and business planning. Both 'forecast' and 'forecasted' exist for past tense, though 'forecast' is more common.",
+    "ru": "прогнозировать, предсказывать",
+    "review": false
+  },
+  {
+    "id": "forge_verb",
+    "word": "forge",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To build a strong bond or plan with effort, or make an illegal copy.",
+    "examples": [
+      "Working together on community projects helped neighbors forge lasting friendships across generations.",
+      "The two universities plan to forge a new research partnership next autumn.",
+      "Criminals tried to forge official signatures on the stolen bank checks."
+    ],
+    "explanation": "Has two main senses: creating something strong like a partnership or metal tool, and illegally faking documents or money. Context makes the meaning clear.",
+    "ru": "создавать, ковать, подделывать",
+    "review": false
+  }
+]

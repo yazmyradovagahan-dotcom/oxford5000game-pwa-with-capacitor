@@ -1,0 +1,377 @@
+[
+  {
+    "id": "coordination_noun",
+    "word": "coordination",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The smooth organization of different people or body movements working together effectively.",
+    "examples": [
+      "Playing table tennis regularly improves hand-eye coordination and quick reaction speed.",
+      "Better coordination between bus and train timetables reduced morning waiting times downtown.",
+      "Rescue teams praised the close coordination among hospitals during the winter snowstorm."
+    ],
+    "explanation": "Uncountable noun used both for physical movement ('hand-eye coordination') and teamwork ('in coordination with').",
+    "ru": "координация, согласованность",
+    "review": false
+  },
+  {
+    "id": "coordinator_noun",
+    "word": "coordinator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person whose job is to organize different people or parts of an activity.",
+    "examples": [
+      "The volunteer coordinator sent out shift schedules for Saturday's charity park cleanup.",
+      "She works as a travel coordinator arranging flights and hotels for company engineers.",
+      "Ask the event coordinator where the extra folding chairs should be placed."
+    ],
+    "explanation": "Countable job title, commonly paired with nouns like 'event coordinator', 'project coordinator', or 'volunteer coordinator'.",
+    "ru": "координатор, организатор",
+    "review": false
+  },
+  {
+    "id": "cop_noun",
+    "word": "cop",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An informal word for a police officer.",
+    "examples": [
+      "A friendly neighborhood cop helped the lost tourist find the main train station.",
+      "The speeding driver spotted a traffic cop behind the bridge and slowed down.",
+      "Every weekend, a local cop visits the school bike safety workshop."
+    ],
+    "explanation": "Informal countable noun common in everyday speech, crime stories, and movies. Avoid using it in formal reports.",
+    "ru": "полицейский, коп",
+    "review": false
+  },
+  {
+    "id": "cope_verb",
+    "word": "cope",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To deal successfully with a difficult situation, stress, or heavy workload.",
+    "examples": [
+      "Many new parents struggle to cope with very little sleep during the first month.",
+      "Small local shops could not cope when online stores lowered their delivery prices.",
+      "Deep breathing exercises help some athletes cope with pressure before a final match."
+    ],
+    "explanation": "Always used with 'with' when naming the problem ('cope with stress'), never 'cope stress'. Used alone when the difficulty is already clear.",
+    "ru": "справляться, преодолевать",
+    "review": false
+  },
+  {
+    "id": "copper_noun",
+    "word": "copper",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A soft reddish-brown metal often used for electrical wires, pipes, and coins.",
+    "examples": [
+      "Electricians prefer copper wires because they carry electrical currents safely and efficiently.",
+      "Old copper cooking pots hang neatly on brass hooks above the kitchen stove.",
+      "A thin layer of copper gives these shiny new coins their warm reddish color."
+    ],
+    "explanation": "Uncountable when referring to the metal itself ('made of copper'). Can also refer to its reddish-brown color.",
+    "ru": "медь",
+    "review": false
+  },
+  {
+    "id": "copyright_noun",
+    "word": "copyright",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The legal right that protects original creative work from being copied without permission.",
+    "examples": [
+      "Photographers hold automatic copyright over every original image they take and publish.",
+      "You must ask the author before printing pages still protected by copyright law.",
+      "This classic 1920s novel is now out of copyright and free to share."
+    ],
+    "explanation": "Usually uncountable in legal contexts ('under copyright', 'copyright infringement'), though countable when referring to individual rights.",
+    "ru": "авторское право",
+    "review": false
+  },
+  {
+    "id": "corporation_noun",
+    "word": "corporation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large business company or organization recognized by law as a single unit.",
+    "examples": [
+      "She joined a major international corporation right after finishing her business degree.",
+      "The software corporation opened two new research offices in Canada last spring.",
+      "Every large corporation must publish clear annual financial reports for its public shareholders."
+    ],
+    "explanation": "Countable noun common in business and news ('multinational corporation'). Often abbreviated as 'Corp.' in company names.",
+    "ru": "корпорация, крупная компания",
+    "review": false
+  },
+  {
+    "id": "correction_noun",
+    "word": "correction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A change made to fix a mistake, or the act of fixing an error.",
+    "examples": [
+      "The newspaper printed a brief correction on page two after misspelling the mayor's name.",
+      "Please make that small spelling correction before sending the brochure to the printer.",
+      "Her essay was neat and clear, needing only one minor punctuation correction."
+    ],
+    "explanation": "Countable for specific fixes ('make a correction') and uncountable for the general process ('open to correction').",
+    "ru": "исправление, поправка, корректировка",
+    "review": false
+  },
+  {
+    "id": "correlate_verb",
+    "word": "correlate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To have a close mutual connection in which two things change together.",
+    "examples": [
+      "Higher daily reading habits often correlate strongly with stronger writing skills in school.",
+      "Researchers found that longer sleep hours correlate with better morning mood and focus.",
+      "Sales of cold drinks naturally correlate with rising afternoon temperatures in summer."
+    ],
+    "explanation": "Formal academic and scientific verb. Used intransitively with 'with' ('A correlates with B') or transitively ('correlate A and B').",
+    "ru": "соотноситься, коррелировать",
+    "review": false
+  },
+  {
+    "id": "correlation_noun",
+    "word": "correlation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A connection or link between two things, especially when one changes as the other changes.",
+    "examples": [
+      "The survey showed a clear correlation between daily exercise and lower stress levels.",
+      "Scientists reminded reporters that a statistical correlation does not automatically prove direct cause.",
+      "Doctors noticed a strong correlation between clean indoor air and fewer winter colds."
+    ],
+    "explanation": "Countable or uncountable, common in research and statistics. Typical collocations: 'a strong correlation between', 'a direct correlation'.",
+    "ru": "корреляция, взаимосвязь, соотношение",
+    "review": false
+  },
+  {
+    "id": "correspond_verb",
+    "word": "correspond",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To match or be similar to something, or to write letters or emails regularly to someone.",
+    "examples": [
+      "The colored numbers on the map correspond directly to the museum's main galleries.",
+      "Two old college friends continue to correspond by email every few weeks.",
+      "Make sure the figures in your summary correspond with the final spreadsheet totals."
+    ],
+    "explanation": "Used with 'to' or 'with' for matching ('correspond to the key'), and with 'with' for exchanging messages.",
+    "ru": "соответствовать, переписываться",
+    "review": false
+  },
+  {
+    "id": "correspondent_noun",
+    "word": "correspondent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A journalist who reports news from a particular place or on a specialized topic.",
+    "examples": [
+      "Our television network's foreign correspondent reported live from the rainy harbor tonight.",
+      "The economics correspondent explained why household grocery prices changed this winter.",
+      "She worked for ten years as a radio correspondent covering European cultural festivals."
+    ],
+    "explanation": "Countable noun common in journalism ('foreign correspondent', 'science correspondent'). Also means someone you regularly exchange letters with.",
+    "ru": "корреспондент, обозреватель",
+    "review": false
+  },
+  {
+    "id": "corresponding_adjective",
+    "word": "corresponding",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Matching, connected to, or happening at the same time as something else mentioned.",
+    "examples": [
+      "Match each French verb on the left with its corresponding English meaning.",
+      "Winter fuel bills rose sharply, while corresponding household savings fell during January.",
+      "Press the green button and wait for the corresponding light on the screen."
+    ],
+    "explanation": "Placed before a noun ('corresponding figure', 'corresponding period'). Always refers back to something already stated.",
+    "ru": "соответствующий, аналогичный",
+    "review": false
+  },
+  {
+    "id": "corridor_noun",
+    "word": "corridor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A long narrow passage inside a building with doors leading into rooms on either side.",
+    "examples": [
+      "Students walked quietly down the long school corridor toward the science lab.",
+      "Our hotel room was at the end of a bright, carpeted corridor.",
+      "Please keep heavy suitcases out of the narrow corridor for fire safety."
+    ],
+    "explanation": "Countable noun used for hallways in schools, hotels, hospitals, and trains. Also used figuratively ('an air corridor').",
+    "ru": "коридор, проход",
+    "review": false
+  },
+  {
+    "id": "corrupt_adjective",
+    "word": "corrupt",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Dishonest and willing to accept bribes or break rules for personal gain, or damaged in computer files.",
+    "examples": [
+      "Voters removed the corrupt official after journalists exposed his secret bank accounts.",
+      "A sudden power cut left the saved video file corrupt and completely unreadable.",
+      "Honest inspectors are essential to keep local building departments from becoming corrupt."
+    ],
+    "explanation": "Used for dishonest people in power ('corrupt politicians') and also in computing for damaged files ('a corrupt file').",
+    "ru": "коррумпированный, продажный, повреждённый",
+    "review": false
+  },
+  {
+    "id": "corruption_noun",
+    "word": "corruption",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Dishonest or illegal behavior by people in positions of power, especially taking bribes.",
+    "examples": [
+      "The new transparency law aims to stop financial corruption in city contracts.",
+      "Investigative reporters spent two years uncovering widespread corruption at the port.",
+      "Strict independent audits are one of the best ways to fight corruption."
+    ],
+    "explanation": "Uncountable noun common in politics, business, and news ('fight corruption', 'anti-corruption laws').",
+    "ru": "коррупция, взяточничество, искажение",
+    "review": false
+  },
+  {
+    "id": "costly_adjective",
+    "word": "costly",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very expensive, or causing serious loss, damage, or trouble.",
+    "examples": [
+      "Skipping regular roof checks can lead to costly water damage later on.",
+      "The striker's late mistake proved costly when the visitors scored a winning goal.",
+      "Shipping heavy furniture across the ocean is far too costly for most movers."
+    ],
+    "explanation": "An adjective ending in '-ly' (not an adverb!). Used for both high money prices and bad consequences ('a costly mistake').",
+    "ru": "дорогостоящий, накладный, дорого обходящийся",
+    "review": false
+  },
+  {
+    "id": "councilor_noun",
+    "word": "councilor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An elected member of a local town, city, or county governing body.",
+    "examples": [
+      "Our neighborhood councilor promised to request safer crosswalk lights near the elementary school.",
+      "Each city councilor spoke for five minutes during the public park budget vote.",
+      "Residents emailed their local councilor about broken streetlights along Oak Avenue."
+    ],
+    "explanation": "Countable noun in local politics. American English spells it 'councilor' with one 'l', while British English uses 'councillor'.",
+    "ru": "член городского совета, советник",
+    "review": false
+  },
+  {
+    "id": "counseling_noun",
+    "word": "counseling",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Professional advice and emotional support given to help someone deal with personal or career problems.",
+    "examples": [
+      "The university offers free career counseling to students choosing their final majors.",
+      "After losing his job, he found weekly grief counseling very helpful and reassuring.",
+      "Many companies provide confidential mental health counseling as part of employee benefits."
+    ],
+    "explanation": "Uncountable noun. Spelled 'counseling' in American English and 'counselling' in British English.",
+    "ru": "консультирование, психологическая помощь",
+    "review": false
+  },
+  {
+    "id": "counselor_noun",
+    "word": "counselor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A trained professional who listens to people and gives advice on personal, school, or legal matters.",
+    "examples": [
+      "A high school guidance counselor helped Maria apply for engineering scholarships abroad.",
+      "The summer camp counselor organized evening campfires and canoe races for the kids.",
+      "Talking openly with a family counselor helped the couple improve their communication."
+    ],
+    "explanation": "Countable noun. Spelled 'counselor' in American English and 'counsellor' in British English. Also means a lawyer in US courts.",
+    "ru": "консультант, психолог, вожатый",
+    "review": false
+  },
+  {
+    "id": "counter_noun",
+    "word": "counter",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A long flat surface in a kitchen, shop, or bank where food is prepared or customers are served.",
+    "examples": [
+      "Please leave your library books on the front counter before exiting the building.",
+      "She chopped fresh tomatoes on the clean marble kitchen counter before dinner.",
+      "A friendly clerk stood behind the bakery counter packing warm croissants into boxes."
+    ],
+    "explanation": "Countable noun. Common phrases: 'behind the counter', 'over the counter' (medicine bought without a prescription), 'kitchen counter'.",
+    "ru": "прилавок, стойка, столешница",
+    "review": false
+  },
+  {
+    "id": "counter_verb",
+    "word": "counter",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To reply to an argument or attack with an opposing point or action.",
+    "examples": [
+      "The speaker used clear economic charts to counter claims that prices were rising.",
+      "We need strong security measures to counter the recent rise in online scams.",
+      "She was ready to counter every criticism during the lively panel discussion."
+    ],
+    "explanation": "Formal transitive verb common in debates, journalism, and strategy ('counter an argument', 'counter a threat').",
+    "ru": "возражать, противодействовать, парировать",
+    "review": false
+  },
+  {
+    "id": "counterpart_noun",
+    "word": "counterpart",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or thing that has the same job, role, or purpose as another in a different place.",
+    "examples": [
+      "The French health minister met her German counterpart in Paris for joint talks.",
+      "Today's compact laptop is far faster than its heavy desktop counterpart from twenty years ago.",
+      "Each regional manager exchanges weekly sales reports with a counterpart in London."
+    ],
+    "explanation": "Countable noun almost always used with a possessive ('his counterpart') or adjective ('European counterparts').",
+    "ru": "коллега, аналог, двойник",
+    "review": false
+  },
+  {
+    "id": "countless_adjective",
+    "word": "countless",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "So many that it is impossible or very hard to count them all.",
+    "examples": [
+      "Countless tourists visit the historic stone bridge every summer to take sunset photos.",
+      "She spent countless hours practicing the piano piece before her school recital.",
+      "Scientists have discovered countless tiny sea creatures living near deep ocean vents."
+    ],
+    "explanation": "Always used before a plural countable noun ('countless times', 'countless people'). Never used with 'very' or uncountable nouns.",
+    "ru": "бесчисленный, несчётный",
+    "review": false
+  },
+  {
+    "id": "coup_noun",
+    "word": "coup",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sudden, often violent takeover of a government, or a clever unexpected success.",
+    "examples": [
+      "Military officers attempted a sudden coup to seize control of the capital radio station.",
+      "Signing the world-famous violinist was a major coup for the small town festival.",
+      "The country slowly rebuilt its parliament two years after the failed political coup."
+    ],
+    "explanation": "Countable noun; the final 'p' is silent (pronounced like 'koo'). Short for 'coup d'état', or used informally for a big achievement ('a real coup').",
+    "ru": "переворот, государственный переворот, большой успех",
+    "review": false
+  }
+]

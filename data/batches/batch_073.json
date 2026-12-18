@@ -1,0 +1,377 @@
+[
+  {
+    "id": "specimen_noun",
+    "word": "specimen",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A single example of something, such as an animal, plant, or mineral, collected for study.",
+    "examples": [
+      "The museum displays a rare rock specimen brought back from Antarctica.",
+      "The doctor asked me to provide a blood specimen for the laboratory test.",
+      "This ancient oak tree is a magnificent specimen that has survived for centuries."
+    ],
+    "explanation": "Countable noun common in biology, medicine, and museum contexts ('collect a specimen', 'examine a specimen').",
+    "ru": "образец, экземпляр",
+    "review": false
+  },
+  {
+    "id": "spectacle_noun",
+    "word": "spectacle",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An impressive, dramatic, or unusual public event or sight that people watch.",
+    "examples": [
+      "The opening ceremony of the Olympic Games was an unforgettable spectacle of light.",
+      "Crowds gathered along the harbor to watch the colorful tall ships spectacle.",
+      "He made a foolish spectacle of himself by shouting at the waiter."
+    ],
+    "explanation": "Usually singular; 'make a spectacle of yourself' is a common idiom meaning to behave in an embarrassing way in public.",
+    "ru": "зрелище, представление",
+    "review": false
+  },
+  {
+    "id": "spectacular_adjective",
+    "word": "spectacular",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Very exciting, impressive, or beautiful to look at.",
+    "examples": [
+      "From the top of the mountain, we enjoyed a spectacular view of the valley.",
+      "The fireworks show ended with a spectacular burst of gold and blue lights.",
+      "Our team made a spectacular comeback during the final ten minutes of play."
+    ],
+    "explanation": "Used before a noun or after linking verbs ('look spectacular'). Common collocations include 'spectacular scenery' and 'spectacular success'.",
+    "ru": "впечатляющий, захватывающий, эффектный",
+    "review": false
+  },
+  {
+    "id": "spectator_noun",
+    "word": "spectator",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who watches an event, especially a live sports match or outdoor show.",
+    "examples": [
+      "Every spectator in the stadium stood up to cheer the winning goal.",
+      "Security staff checked bags before letting any spectator enter the tennis court.",
+      "Even as a casual spectator, you can enjoy the speed of Formula One racing."
+    ],
+    "explanation": "Countable noun mainly for live sports and public events, unlike 'viewer' (television) or 'audience' (theater/cinema).",
+    "ru": "зритель, очевидец",
+    "review": false
+  },
+  {
+    "id": "spectrum_noun",
+    "word": "spectrum",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A complete range of different colors, ideas, opinions, or qualities.",
+    "examples": [
+      "A glass prism splits white sunlight into a bright spectrum of colors.",
+      "The new policy gained support from politicians across the entire political spectrum.",
+      "Our courses cover a wide spectrum of skills from coding to graphic design."
+    ],
+    "explanation": "Often used in the phrases 'across the spectrum' and 'a broad/wide spectrum of'. Plural can be 'spectra' or 'spectrums'.",
+    "ru": "спектр, диапазон",
+    "review": false
+  },
+  {
+    "id": "speculate_verb",
+    "word": "speculate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To form opinions or guesses about something without having all the facts.",
+    "examples": [
+      "Reporters began to speculate about who would become the next club manager.",
+      "I do not want to speculate on why she resigned without any warning.",
+      "It is pointless to speculate whether the flight will leave before the storm clears."
+    ],
+    "explanation": "Usually intransitive and followed by 'about', 'on', or a 'wh-'/'that' clause. Also used in finance for risky investing.",
+    "ru": "предполагать, строить догадки, спекулировать",
+    "review": false
+  },
+  {
+    "id": "speculation_noun",
+    "word": "speculation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Guesses or opinions about something without having firm facts or proof.",
+    "examples": [
+      "There is growing speculation that the famous singer will retire after this tour.",
+      "The police refused to comment on media speculation about how the fire started.",
+      "Buying property only for quick profit is risky financial speculation for beginners."
+    ],
+    "explanation": "Usually uncountable when talking about guessing ('wild speculation', 'spark speculation'). Commonly followed by 'about' or a 'that' clause.",
+    "ru": "домыслы, предположение, спекуляция",
+    "review": false
+  },
+  {
+    "id": "spell_noun",
+    "word": "spell",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A short period of a particular kind of weather, illness, or activity.",
+    "examples": [
+      "A sudden cold spell in April damaged many young fruit trees this year.",
+      "After a brief spell of dizziness, she sat down and drank some water.",
+      "In the fairy tale, the witch cast a powerful spell on the castle."
+    ],
+    "explanation": "Countable noun used both for short periods ('a dry spell', 'a spell in hospital') and for magic words ('cast a spell').",
+    "ru": "период, приступ, заклинание",
+    "review": false
+  },
+  {
+    "id": "sphere_noun",
+    "word": "sphere",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A round three-dimensional shape like a ball, or a particular area of activity.",
+    "examples": [
+      "The glass sculpture had a heavy metal sphere balanced carefully on top.",
+      "She is widely respected within the sphere of international environmental law.",
+      "Every point on the surface of a sphere sits at the same distance."
+    ],
+    "explanation": "Countable noun used literally in geometry and astronomy, and figuratively for fields of work or influence ('sphere of influence').",
+    "ru": "сфера, шар, область",
+    "review": false
+  },
+  {
+    "id": "spice_noun",
+    "word": "spice",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A powder or seed from a plant used to give strong flavor to food.",
+    "examples": [
+      "Add a pinch of warm spice like cinnamon to make the apples taste richer.",
+      "The market stall was filled with jars of colorful spice from India.",
+      "Too much hot spice in the soup made my eyes water immediately."
+    ],
+    "explanation": "Can be countable when referring to types ('herbs and spices') or uncountable as a substance ('add some spice').",
+    "ru": "специя, пряность, приправа",
+    "review": false
+  },
+  {
+    "id": "spill_verb",
+    "word": "spill",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To accidentally flow over the edge of a container, or make liquid do this.",
+    "examples": [
+      "Be careful not to spill hot coffee onto your laptop keyboard while typing.",
+      "If you fill the glass too high, the milk will spill over the rim.",
+      "Try not to spill any paint on the wooden floor while reaching up."
+    ],
+    "explanation": "Used both transitively ('spill water') and intransitively ('water spilled'). Past tense and past participle can be 'spilled' or 'spilt'.",
+    "ru": "проливать, рассыпать, пролиться",
+    "review": false
+  },
+  {
+    "id": "spin_verb",
+    "word": "spin",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To turn round and round quickly, or to make something turn quickly.",
+    "examples": [
+      "The ice skater began to spin faster with her arms pulled close.",
+      "Wash the wool sweater gently and do not spin it at high speed.",
+      "Standing up too fast made the whole room seem to spin around me."
+    ],
+    "explanation": "Irregular verb: 'spin – spun – spun'. Also used figuratively for presenting news in a favorable way.",
+    "ru": "крутиться, вращать, прясть",
+    "review": false
+  },
+  {
+    "id": "spin_noun",
+    "word": "spin",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A fast turning movement, or a particular way of presenting information to influence opinion.",
+    "examples": [
+      "The tennis player hit the ball with heavy spin so it bounced awkwardly.",
+      "The press secretary tried to put a positive spin on the poor sales figures.",
+      "We went for a quick spin around the block on our new bicycles."
+    ],
+    "explanation": "Common in sports ('put spin on the ball'), politics ('political spin'), and the informal phrase 'go for a spin' (a short drive or ride).",
+    "ru": "вращение, кручение, подача информации",
+    "review": false
+  },
+  {
+    "id": "spine_noun",
+    "word": "spine",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The row of connected bones running down the middle of the back.",
+    "examples": [
+      "Good office chairs support the lower curve of your spine during long workdays.",
+      "The creepy sound sent a sudden chill straight down my spine at midnight.",
+      "Check the title printed along the narrow spine of the hardcover book."
+    ],
+    "explanation": "Countable noun also used for the back edge of a book and sharp needles on plants or animals like hedgehogs.",
+    "ru": "позвоночник, корешок книги, шип",
+    "review": false
+  },
+  {
+    "id": "spite_noun",
+    "word": "spite",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A mean desire to hurt, upset, or annoy someone deliberately.",
+    "examples": [
+      "We decided to walk to the beach in spite of the cold wind.",
+      "She broke her brother's favorite toy out of pure spite after their argument.",
+      "He attended the ceremony in spite of feeling exhausted from the long flight."
+    ],
+    "explanation": "Most commonly used in the preposition 'in spite of' (meaning 'despite'), or the phrase 'out of spite'. Never write 'in spite' without 'of' when linking to a noun.",
+    "ru": "злоба, назло, несмотря на",
+    "review": false
+  },
+  {
+    "id": "spoil_verb",
+    "word": "spoil",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To ruin something enjoyable, or to let food go bad and become unsafe.",
+    "examples": [
+      "Please do not spoil the ending of the film for those still watching.",
+      "Put the fresh milk back in the fridge before it starts to spoil.",
+      "Grandparents often love to spoil their grandchildren with sweets and extra toys."
+    ],
+    "explanation": "Regular 'spoiled' or irregular 'spoilt'. Also means giving a child too many things so they behave badly.",
+    "ru": "портить, баловать, портиться",
+    "review": false
+  },
+  {
+    "id": "spokesman_noun",
+    "word": "spokesman",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A man chosen to speak officially on behalf of a group, company, or government.",
+    "examples": [
+      "A company spokesman confirmed that the new factory will open next spring.",
+      "The police spokesman answered questions from journalists outside the main station.",
+      "As the union spokesman, he presented the workers' demands during the morning meeting."
+    ],
+    "explanation": "Countable noun (plural 'spokesmen'). In modern formal writing, gender-neutral 'spokesperson' is often preferred unless referring specifically to a man.",
+    "ru": "представитель, пресс-секретарь",
+    "review": false
+  },
+  {
+    "id": "spokesperson_noun",
+    "word": "spokesperson",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person chosen to speak officially on behalf of an organization or group.",
+    "examples": [
+      "A hospital spokesperson stated that all three patients were recovering well.",
+      "The charity is looking for an articulate spokesperson to lead its winter campaign.",
+      "Our department spokesperson will release an official statement later this afternoon."
+    ],
+    "explanation": "Gender-neutral countable noun widely used in journalism and official announcements. Plural is 'spokespeople' or 'spokespersons'.",
+    "ru": "официальный представитель, пресс-секретарь",
+    "review": false
+  },
+  {
+    "id": "spokeswoman_noun",
+    "word": "spokeswoman",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A woman chosen to speak officially on behalf of an organization or group.",
+    "examples": [
+      "The airline spokeswoman apologized for the delays caused by the snowstorm.",
+      "A government spokeswoman explained the new travel rules at the morning briefing.",
+      "She served as the chief spokeswoman for the environmental group for six years."
+    ],
+    "explanation": "Countable noun (plural 'spokeswomen') used specifically for a female representative speaking to the media or public.",
+    "ru": "официальная представительница, пресс-секретарь",
+    "review": false
+  },
+  {
+    "id": "sponsorship_noun",
+    "word": "sponsorship",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Financial support given by a company or person to an event, team, or charity.",
+    "examples": [
+      "The local festival depends on corporate sponsorship to pay for stage lighting.",
+      "She won a major sponsorship deal with a famous sportswear brand this year.",
+      "Without enough sponsorship, the youth orchestra cannot afford to travel abroad."
+    ],
+    "explanation": "Usually uncountable ('seek sponsorship', 'attract sponsorship'), though countable when referring to individual deals or agreements.",
+    "ru": "спонсорство, спонсорская поддержка",
+    "review": false
+  },
+  {
+    "id": "spotlight_noun",
+    "word": "spotlight",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong light focused on one spot, or intense public and media attention.",
+    "examples": [
+      "A bright spotlight followed the lead singer across the dark concert stage.",
+      "The unexpected scandal put the mayor under an uncomfortable media spotlight.",
+      "She prefers working quietly behind the scenes rather than standing in the spotlight."
+    ],
+    "explanation": "Often used figuratively with 'in the spotlight' or 'turn the spotlight on' to mean receiving public attention.",
+    "ru": "прожектор, центр внимания",
+    "review": false
+  },
+  {
+    "id": "spouse_noun",
+    "word": "spouse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person's husband or wife.",
+    "examples": [
+      "Employees may bring their spouse to the company dinner next Friday night.",
+      "The visa application form asks for the full name of your spouse.",
+      "Sharing household chores equally helps each spouse feel respected at home."
+    ],
+    "explanation": "Formal, gender-neutral countable noun mainly used on official forms, in legal texts, and in business policies.",
+    "ru": "супруг, супруга",
+    "review": false
+  },
+  {
+    "id": "spray_noun",
+    "word": "spray",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Tiny drops of liquid blown through the air, or a liquid kept in a bottle to push out.",
+    "examples": [
+      "Cold sea spray splashed against our faces as the ferry crossed the bay.",
+      "Keep a bottle of insect spray in your backpack when camping near lakes.",
+      "Use a gentle window spray and a soft cloth to remove fingerprints."
+    ],
+    "explanation": "Uncountable for mist or fine drops ('ocean spray'), and countable or uncountable for products in aerosol or pump bottles ('hair spray').",
+    "ru": "брызги, спрей, аэрозоль",
+    "review": false
+  },
+  {
+    "id": "spray_verb",
+    "word": "spray",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To send tiny drops of liquid out through the air onto a surface or area.",
+    "examples": [
+      "Farmers spray their apple trees early in spring to protect them from pests.",
+      "Passing trucks began to spray muddy rainwater onto the sidewalk near us.",
+      "Lightly spray the baking pan with oil so the bread slides out easily."
+    ],
+    "explanation": "Commonly follows the patterns 'spray liquid onto something' or 'spray something with liquid'.",
+    "ru": "распылять, брызгать, опрыскивать",
+    "review": false
+  },
+  {
+    "id": "spy_noun",
+    "word": "spy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person employed to secretly collect information about another country or company.",
+    "examples": [
+      "The novel follows a retired spy who is forced back into one last mission.",
+      "Border guards arrested a suspected spy carrying hidden camera equipment.",
+      "In the popular film, an undercover spy steals secret plans from a rival agency."
+    ],
+    "explanation": "Countable noun (plural 'spies'). Often used as a modifier in compounds like 'spy novel' or 'spy satellite'.",
+    "ru": "шпион, разведчик",
+    "review": false
+  }
+]

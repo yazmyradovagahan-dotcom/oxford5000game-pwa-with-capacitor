@@ -1,0 +1,377 @@
+[
+  {
+    "id": "merchant_noun",
+    "word": "merchant",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or company that buys and sells large quantities of goods, especially internationally.",
+    "examples": [
+      "A wealthy spice merchant built that stone house near the harbor in 1790.",
+      "The local wine merchant recommended a dry white bottle to serve with fish.",
+      "Many small online stores pay a fee to use a secure merchant account."
+    ],
+    "explanation": "Countable noun common in historical contexts and trade ('tea merchant', 'merchant ship'). It also works before nouns in business terms like 'merchant bank'.",
+    "ru": "торговец, купец, коммерсант",
+    "review": false
+  },
+  {
+    "id": "mercy_noun",
+    "word": "mercy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Kindness or forgiveness shown to someone whom you have the power to punish or harm.",
+    "examples": [
+      "The prisoner begged the judge for mercy because it was his first offense.",
+      "The fierce winter storm showed no mercy to travelers stuck on the highway.",
+      "Small coastal villages are often at the mercy of rising ocean tides."
+    ],
+    "explanation": "Uncountable noun used in phrases like 'show mercy', 'beg for mercy', and 'at the mercy of' (completely controlled by). 'Mercies' only appears in set expressions like 'small mercies'.",
+    "ru": "милосердие, пощада, милость",
+    "review": false
+  },
+  {
+    "id": "mere_adjective",
+    "word": "mere",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Used to emphasize how small, unimportant, or basic something is.",
+    "examples": [
+      "The runner lost the gold medal by a mere fraction of a second.",
+      "Even the mere thought of speaking on stage makes his hands shake nervously.",
+      "When the company started, it employed a mere handful of engineers in Berlin."
+    ],
+    "explanation": "Used only directly before a noun, never after a verb like 'is'. It is often paired with small quantities ('a mere child', 'a mere five minutes').",
+    "ru": "простой, сущий, всего лишь",
+    "review": false
+  },
+  {
+    "id": "merely_adverb",
+    "word": "merely",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Used to mean only, simply, and nothing more than what is stated.",
+    "examples": [
+      "I did not mean to criticize you; I was merely offering friendly advice.",
+      "The pill does not cure the infection, it merely reduces the high fever.",
+      "She smiled politely and merely nodded without answering the reporter's intrusive question."
+    ],
+    "explanation": "Formal equivalent of 'just' or 'only'. It usually goes directly before the main verb or the phrase it limits.",
+    "ru": "просто, всего лишь, только",
+    "review": false
+  },
+  {
+    "id": "merge_verb",
+    "word": "merge",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To combine two or more separate things, companies, or traffic lanes into one.",
+    "examples": [
+      "The two regional airlines plan to merge later this year to cut costs.",
+      "Slow down and check your mirrors before you merge onto the busy highway.",
+      "The graphic designer decided to merge both colorful sketches into one clean logo."
+    ],
+    "explanation": "Can be used with an object ('merge two files') or without one ('lanes merge ahead'). Common prepositions are 'with' and 'into'.",
+    "ru": "сливаться, объединяться, соединять",
+    "review": false
+  },
+  {
+    "id": "merger_noun",
+    "word": "merger",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The joining together of two or more separate companies or organizations into a single one.",
+    "examples": [
+      "Government regulators blocked the proposed merger between the two largest mobile phone networks.",
+      "After the bank merger, customers received new debit cards with a different logo.",
+      "Workers worried that the hospital merger might lead to fewer jobs in administration."
+    ],
+    "explanation": "Countable business and legal noun. It often follows adjectives like 'proposed', 'planned', or 'corporate', and pairs with 'between'.",
+    "ru": "слияние, объединение",
+    "review": false
+  },
+  {
+    "id": "merit_noun",
+    "word": "merit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of being good, useful, or deserving praise, reward, or serious attention.",
+    "examples": [
+      "Job applicants should be chosen strictly on merit rather than personal family connections.",
+      "The committee agreed that the bold recycling plan has great merit.",
+      "Each essay will be judged on its own artistic merit by three independent writers."
+    ],
+    "explanation": "Can be uncountable ('on merit', 'have merit') or countable when listing good points ('the merits of both plans'). Also used in education for a good grade.",
+    "ru": "заслуга, достоинство, ценность",
+    "review": false
+  },
+  {
+    "id": "metaphor_noun",
+    "word": "metaphor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An imaginative way of describing something by calling it something else with similar qualities.",
+    "examples": [
+      "In poetry, a rough winter sea is often a metaphor for deep grief.",
+      "The speaker used a sports metaphor to explain how teamwork improves office results.",
+      "Calling time a thief is a classic metaphor for how quickly life passes."
+    ],
+    "explanation": "Countable noun in literature and speech, usually followed by 'for' ('a metaphor for life'). Unlike a simile, it does not use 'like' or 'as'.",
+    "ru": "метафора",
+    "review": false
+  },
+  {
+    "id": "methodology_noun",
+    "word": "methodology",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A set of systematic methods and principles used to carry out research or a task.",
+    "examples": [
+      "The research paper explains its survey methodology in clear detail on page four.",
+      "Critics questioned the scientific methodology behind the poll of only fifty local voters.",
+      "Our software team adopted an agile methodology to release updates every two weeks."
+    ],
+    "explanation": "Formal noun common in academic writing, science, and business. Unlike 'method' (one technique), 'methodology' refers to the whole system of methods.",
+    "ru": "методология, методика",
+    "review": false
+  },
+  {
+    "id": "midst_noun",
+    "word": "midst",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The middle position of a crowd, place, time period, or busy situation.",
+    "examples": [
+      "She stayed remarkably calm in the midst of the noisy airport terminal.",
+      "The city launched a new park project in the midst of an economic crisis.",
+      "A tall street performer stood right in the midst of the cheering crowd."
+    ],
+    "explanation": "Literary or formal noun almost always found in the phrases 'in the midst of' or 'from our midst'. Never use it without a preposition and determiner.",
+    "ru": "середина, гуща, среда",
+    "review": false
+  },
+  {
+    "id": "migrant_noun",
+    "word": "migrant",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who moves from one place or country to another, especially to find work.",
+    "examples": [
+      "Every autumn, seasonal farm workers arrive in the valley as a temporary migrant.",
+      "The community center offers free language classes to help every new migrant settle.",
+      "Many a young migrant sends monthly savings back home to support elderly parents."
+    ],
+    "explanation": "Countable noun used for people moving for work or better living conditions, and in biology for birds or animals that travel seasonally.",
+    "ru": "мигрант, переселенец",
+    "review": false
+  },
+  {
+    "id": "migrant_adjective",
+    "word": "migrant",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Moving regularly from one region or country to another for work or seasonal reasons.",
+    "examples": [
+      "Migrant workers harvested apples across the sunny orchards throughout September and October.",
+      "Thousands of migrant birds stop to rest at these coastal wetlands every spring.",
+      "Local charities provide warm blankets and hot meals to migrant families traveling north."
+    ],
+    "explanation": "Used directly before nouns like 'workers', 'labor', 'communities', or 'birds'. Compare with 'migratory', which is more common for animals.",
+    "ru": "мигрирующий, приезжий, сезонный",
+    "review": false
+  },
+  {
+    "id": "migration_noun",
+    "word": "migration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The movement of large numbers of people or animals from one place to another.",
+    "examples": [
+      "Scientists track the annual winter migration of monarch butterflies toward warmer southern forests.",
+      "Rural migration to big cities has created crowded housing markets in many countries.",
+      "Our IT department scheduled the database migration for Sunday night to avoid disruption."
+    ],
+    "explanation": "Usually uncountable ('human migration', 'bird migration'), though countable when referring to specific seasonal movements or moving computer data between systems.",
+    "ru": "миграция, переселение, перелёт",
+    "review": false
+  },
+  {
+    "id": "militant_noun",
+    "word": "militant",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who uses extreme, aggressive, or violent methods to support a political cause.",
+    "examples": [
+      "Security forces arrested an armed militant hiding near the remote mountain border.",
+      "A masked militant appeared on the video demanding the release of political prisoners.",
+      "Peace talks collapsed after a radical militant refused to sign the ceasefire agreement."
+    ],
+    "explanation": "Countable noun frequently appearing in news reports about politics, protests, and armed conflict. Often paired with adjectives like 'armed', 'political', or 'radical'.",
+    "ru": "боевик, активист",
+    "review": false
+  },
+  {
+    "id": "militant_adjective",
+    "word": "militant",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Using aggressive, forceful, or violent action in support of a political or social belief.",
+    "examples": [
+      "Police monitored a small militant group marching outside the city courthouse.",
+      "The union adopted a more militant stance after wage negotiations failed twice.",
+      "Several militant factions rejected the new peace treaty announced by regional leaders."
+    ],
+    "explanation": "Placed before nouns such as 'group', 'wing', 'faction', or 'protesters'. It implies active confrontation rather than quiet disagreement.",
+    "ru": "воинствующий, боевой, радикальный",
+    "review": false
+  },
+  {
+    "id": "militia_noun",
+    "word": "militia",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An armed group of ordinary citizens trained as soldiers, separate from a regular national army.",
+    "examples": [
+      "Local townspeople formed a volunteer militia to guard bridges during the eighteenth-century war.",
+      "United Nations peacekeepers worked to disarm the rival militia along the northern border.",
+      "The new government ordered every private regional militia to join the official army."
+    ],
+    "explanation": "Countable noun used in historical and modern conflict reporting. It can take either a singular or plural verb depending on whether you mean the group as a unit or its members.",
+    "ru": "ополчение, милиция, вооружённый отряд",
+    "review": false
+  },
+  {
+    "id": "mill_noun",
+    "word": "mill",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A building with machinery for grinding grain into flour or manufacturing paper, steel, or cloth.",
+    "examples": [
+      "The old stone water mill by the river still grinds organic wheat flour.",
+      "Hundreds of local residents worked at the brick cotton mill during the 1920s.",
+      "Waiter, could you please bring the wooden pepper mill over to our table?"
+    ],
+    "explanation": "Countable noun for both large factories ('steel mill', 'paper mill') and small kitchen grinders ('pepper mill', 'coffee mill').",
+    "ru": "мельница, фабрика, завод",
+    "review": false
+  },
+  {
+    "id": "mindset_noun",
+    "word": "mindset",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person's usual way of thinking, attitudes, and beliefs about life or work.",
+    "examples": [
+      "Developing a positive growth mindset helps students learn faster from difficult mistakes.",
+      "Remote work required older managers to change their traditional office mindset completely.",
+      "With the right mindset, you can treat unexpected setbacks as useful lessons."
+    ],
+    "explanation": "Usually singular ('a positive mindset', 'the right mindset'). Very common in psychology, education, and business coaching.",
+    "ru": "образ мышления, склад ума, настрой",
+    "review": false
+  },
+  {
+    "id": "miner_noun",
+    "word": "miner",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A worker whose job is to dig coal, gold, or other valuable substances underground.",
+    "examples": [
+      "Each underground miner wears a bright headlamp and carries an emergency oxygen pack.",
+      "My grandfather worked as a coal miner in northern England for thirty years.",
+      "Rescue crews cheered when the last trapped miner walked safely out of the tunnel."
+    ],
+    "explanation": "Countable noun. Be careful not to confuse its spelling with 'minor' (less important, or someone under legal adult age), which sounds identical.",
+    "ru": "шахтёр, горняк",
+    "review": false
+  },
+  {
+    "id": "minimal_adjective",
+    "word": "minimal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very small in amount, level, or degree; the least possible.",
+    "examples": [
+      "Fortunately, the coastal storm caused only minimal damage to the wooden pier.",
+      "You can assemble this bookshelf in ten minutes with minimal tools required.",
+      "Modern LED bulbs produce bright light while using minimal electrical energy."
+    ],
+    "explanation": "Commonly pairs with nouns like 'damage', 'effort', 'cost', 'impact', and 'risk'. In design, it also describes a very simple, clean style.",
+    "ru": "минимальный, незначительный",
+    "review": false
+  },
+  {
+    "id": "minimize_verb",
+    "word": "minimize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To reduce something bad, unwanted, or unnecessary to the smallest possible amount.",
+    "examples": [
+      "Wearing a helmet will help minimize the risk of serious head injury.",
+      "Factories installed better filters to minimize toxic smoke entering the valley air.",
+      "Packing only light clothes can minimize airline luggage fees on long trips."
+    ],
+    "explanation": "Transitive verb often paired with 'risk', 'damage', 'cost', 'waste', or 'impact'. In British English, it is frequently spelled 'minimise'.",
+    "ru": "минимизировать, сводить к минимуму",
+    "review": false
+  },
+  {
+    "id": "mining_noun",
+    "word": "mining",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The industry or process of digging coal, metals, or minerals out of the earth.",
+    "examples": [
+      "Deep copper mining provides thousands of jobs across this rugged mountain region.",
+      "Environmental groups oppose open-pit mining near the protected national forest river.",
+      "Strict safety rules have made modern underground mining much safer than before."
+    ],
+    "explanation": "Uncountable noun referring to the extractive industry ('coal mining', 'gold mining'). In computing, 'data mining' means searching large databases for useful patterns.",
+    "ru": "горнодобывающая промышленность, добыча",
+    "review": false
+  },
+  {
+    "id": "ministry_noun",
+    "word": "ministry",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A government department led by a senior politician responsible for a specific area like health or education.",
+    "examples": [
+      "The health ministry issued new guidelines on childhood vaccinations earlier this week.",
+      "She works as a policy advisor inside the ministry of foreign affairs.",
+      "Budget cuts forced the transport ministry to delay two rural railway upgrades."
+    ],
+    "explanation": "Countable noun common in countries with parliamentary governments ('the Ministry of Education'). It can also refer to the religious work of a priest or pastor.",
+    "ru": "министерство, ведомство",
+    "review": false
+  },
+  {
+    "id": "minute_adjective",
+    "word": "minute",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely small in size, amount, or importance.",
+    "examples": [
+      "Powerful microscopes allow doctors to spot minute changes inside human blood cells.",
+      "Only a minute trace of salt remained at the bottom of the flask.",
+      "The detective examined every minute detail of the handwritten letter for clues."
+    ],
+    "explanation": "Pronounced /maɪˈnjuːt/ (my-NYOOT), completely different from the time noun 'minute'. Often used before nouns like 'detail', 'particle', 'trace', or 'fraction'.",
+    "ru": "крошечный, мельчайший, ничтожный",
+    "review": false
+  },
+  {
+    "id": "miracle_noun",
+    "word": "miracle",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An amazing, fortunate event that seems impossible to explain by natural laws.",
+    "examples": [
+      "Doctors called the hiker's survival in freezing snow for three days a miracle.",
+      "It will take a miracle for our injured team to win the championship.",
+      "Many fans still talk about the famous 1980 ice hockey miracle on ice."
+    ],
+    "explanation": "Countable noun used both in religious contexts and everyday speech for huge strokes of luck ('a minor miracle', 'work miracles').",
+    "ru": "чудо",
+    "review": false
+  }
+]

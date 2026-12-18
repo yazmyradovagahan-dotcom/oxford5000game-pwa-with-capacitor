@@ -1,0 +1,377 @@
+[
+  {
+    "id": "organic_adjective",
+    "word": "organic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Grown naturally without artificial chemical sprays, or relating to living organisms.",
+    "examples": [
+      "Local farmers sell crisp organic apples and sweet carrots every Saturday morning.",
+      "Adding dead leaves and kitchen scraps creates rich organic compost for rose beds.",
+      "Growth in our neighborhood reading club happened in a slow, organic way."
+    ],
+    "explanation": "Used in food/farming ('organic vegetables'), chemistry ('organic compound'), and figuratively for natural, unplanned development.",
+    "ru": "органический, натуральный, естественный",
+    "review": false
+  },
+  {
+    "id": "organizational_adjective",
+    "word": "organizational",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with planning, structuring, and running an organization or event smoothly.",
+    "examples": [
+      "Strong organizational skills help office managers keep busy schedules running without stress.",
+      "The hospital announced minor organizational changes to shorten emergency waiting room delays.",
+      "Volunteers showed impressive organizational teamwork while sorting three thousand donated coats."
+    ],
+    "explanation": "Formal adjective used before nouns ('organizational structure', 'organizational skills'). British spelling can use 's': 'organisational'.",
+    "ru": "организационный",
+    "review": false
+  },
+  {
+    "id": "orientation_noun",
+    "word": "orientation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An introductory welcome session for newcomers, or the direction something faces.",
+    "examples": [
+      "Freshman college orientation introduces new students to libraries, dorms, and campus clubs.",
+      "Check the sunny south orientation of bedroom windows before buying apartment plants.",
+      "Every new volunteer attends a two-hour safety orientation before weekend hospital shifts."
+    ],
+    "explanation": "Uncountable or countable noun used for introductory onboarding ('orientation week'), compass direction, and personal identity/attitudes ('sexual orientation', 'goal orientation').",
+    "ru": "ориентация, вводный инструктаж, направление",
+    "review": false
+  },
+  {
+    "id": "originate_verb",
+    "word": "originate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To begin, come from, or be created first in a particular place or time.",
+    "examples": [
+      "Many familiar English cooking words originate from old French and medieval Latin.",
+      "That cheerful autumn harvest song is believed to originate from northern coastal villages.",
+      "Engineers plan to originate all express morning buses directly from the central square."
+    ],
+    "explanation": "Usually intransitive followed by 'in' or 'from' ('originate in China', 'originate from a folk tale').",
+    "ru": "происходить, зарождаться, брать начало",
+    "review": false
+  },
+  {
+    "id": "outbreak_noun",
+    "word": "outbreak",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sudden unwelcome start of a contagious illness, fire, or violent conflict.",
+    "examples": [
+      "School nurses responded quickly to prevent a seasonal flu outbreak from spreading wider.",
+      "Early rainstorms helped stop an outbreak of summer grass fires near campgrounds.",
+      "Tourists canceled beach ferry trips following a minor stomach bug outbreak."
+    ],
+    "explanation": "Countable noun almost always used for bad sudden events ('outbreak of disease', 'outbreak of war', 'outbreak of fire').",
+    "ru": "вспышка (болезни), начало (войны, пожара)",
+    "review": false
+  },
+  {
+    "id": "outfit_noun",
+    "word": "outfit",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A complete set of matching clothes worn together for an occasion.",
+    "examples": [
+      "She picked out a comfortable warm wool outfit for her autumn train trip.",
+      "Every young dancer wore a bright yellow outfit during Friday's spring festival.",
+      "Pack one neat formal outfit inside your suitcase just in case dinners happen."
+    ],
+    "explanation": "Countable everyday noun ('wedding outfit', 'new outfit'). Informally can also mean a small business or team ('a small repair outfit').",
+    "ru": "наряд, комплект одежды, снаряжение",
+    "review": false
+  },
+  {
+    "id": "outing_noun",
+    "word": "outing",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A short pleasant trip or outdoor excursion taken for fun with family or friends.",
+    "examples": [
+      "Our second-grade class enjoyed a sunny spring outing to the city botanical garden.",
+      "Saturday's family outing to pick ripe strawberries ended with homemade jam jars.",
+      "Seniors from the neighborhood center booked a museum boat outing next Wednesday."
+    ],
+    "explanation": "Countable noun for brief day trips ('family outing', 'school outing', 'company outing'). Shorter than a vacation.",
+    "ru": "загородная прогулка, экскурсия, вылазка",
+    "review": false
+  },
+  {
+    "id": "outlet_noun",
+    "word": "outlet",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A wall power socket, a discount store, or a healthy way to express feelings.",
+    "examples": [
+      "Check the hotel wall outlet before plugging in your hair dryer abroad.",
+      "Running outdoors every evening gives stressed students a healthy emotional energy outlet.",
+      "We bought sturdy winter hiking jackets cheaply at an outdoor factory outlet."
+    ],
+    "explanation": "Countable noun with four common uses: US electrical wall socket ('power outlet'), retail/factory shop ('retail outlet'), news channel ('media outlet'), and emotional release.",
+    "ru": "розетка, торговая точка, выход (эмоций)",
+    "review": false
+  },
+  {
+    "id": "outlook_noun",
+    "word": "outlook",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Your general attitude toward life, or a forecast of likely future conditions.",
+    "examples": [
+      "Maintaining a cheerful, practical outlook helps travelers enjoy unexpected rainy vacation days.",
+      "Economists published a cautious winter outlook predicting steady grocery prices through March.",
+      "The weekend weather outlook promises crisp sunny skies ideal for mountain hiking."
+    ],
+    "explanation": "Countable singular noun ('positive outlook on life', 'economic outlook', 'weather outlook').",
+    "ru": "взгляд на жизнь, прогноз, перспектива",
+    "review": false
+  },
+  {
+    "id": "output_noun",
+    "word": "output",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The total amount of goods, energy, or work produced by a person, factory, or device.",
+    "examples": [
+      "Upgrading old solar inverters raised daily electricity output by fifteen percent this summer.",
+      "The quiet writer kept steady daily output by typing five hundred words mornings.",
+      "Regional farm output grew strongly after helpful spring rainfall watered dry fields."
+    ],
+    "explanation": "Usually uncountable ('industrial output', 'solar output'). In computing, contrasts with 'input' (data sent out by a program).",
+    "ru": "выпуск, продукция, выработка, вывод",
+    "review": false
+  },
+  {
+    "id": "outrage_noun",
+    "word": "outrage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A very strong feeling of shock and anger caused by something unfair or cruel.",
+    "examples": [
+      "Closing the beloved neighborhood playground sparked immediate public outrage among local parents.",
+      "Voters expressed genuine outrage over hidden trash dumping near clean drinking reservoirs.",
+      "Leaving elderly residents without winter heating is an absolute moral outrage!"
+    ],
+    "explanation": "Uncountable for intense public anger ('spark outrage', 'public outrage') and countable for a shocking event ('an outrage').",
+    "ru": "возмущение, гнев, произвол",
+    "review": false
+  },
+  {
+    "id": "outrage_verb",
+    "word": "outrage",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make someone feel shocked, disgusted, and deeply angry.",
+    "examples": [
+      "Unfair hidden baggage fees never fail to outrage weary holiday airline travelers.",
+      "Cutting ancient shade trees without notice would outrage every resident along this street.",
+      "Careless illegal dumping seemed sure to outrage local river conservation volunteers."
+    ],
+    "explanation": "Strong transitive verb, very often used in the passive ('be outraged by/at' = feel shocked and furious).",
+    "ru": "возмущать, приводить в негодование",
+    "review": false
+  },
+  {
+    "id": "outsider_noun",
+    "word": "outsider",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Someone who does not belong to a tight group, town, or expected winner circle.",
+    "examples": [
+      "Friendly neighbors soon helped the newcomer stop feeling like a quiet outsider.",
+      "An independent outsider brought fresh budgeting ideas to the old family factory.",
+      "Though ranked as an outsider before finals, the young runner won silver."
+    ],
+    "explanation": "Countable noun used socially ('feel like an outsider'), in politics/business (someone from outside the system), and in sports/races (long-shot competitor).",
+    "ru": "посторонний, чужак, аутсайдер",
+    "review": false
+  },
+  {
+    "id": "outstanding_adjective",
+    "word": "outstanding",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Exceptionally good and impressive, or still unpaid and waiting to be finished.",
+    "examples": [
+      "Our high school choir gave an outstanding winter performance that earned standing applause.",
+      "Please pay any outstanding library late fines before graduating in late May.",
+      "Her outstanding kindness toward frightened rescue puppies inspired everyone at the shelter."
+    ],
+    "explanation": "Two distinct meanings: 'brilliant/excellent' ('outstanding work') and 'remaining unpaid or unresolved' ('outstanding balance', 'outstanding issues').",
+    "ru": "выдающийся, превосходный, невыполненный (долг)",
+    "review": false
+  },
+  {
+    "id": "overcome_verb",
+    "word": "overcome",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To successfully deal with and defeat a difficult fear, illness, or obstacle.",
+    "examples": [
+      "Regular small speaking clubs helped her slowly overcome shyness around large crowds.",
+      "Brave volunteers worked together to overcome freezing winds and clear snowy roads.",
+      "With steady physical therapy, the cyclist managed to overcome his knee injury completely."
+    ],
+    "explanation": "Irregular verb ('overcame', 'overcome'). Common objects: 'fear', 'obstacles', 'challenges', 'difficulties'. Passive 'be overcome by emotion' means deeply moved.",
+    "ru": "преодолевать, побеждать, побороть",
+    "review": false
+  },
+  {
+    "id": "overlook_verb",
+    "word": "overlook",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To fail to notice a mistake, forgive a minor fault, or look down on.",
+    "examples": [
+      "In your hurry to mail forms, do not overlook signing the back page.",
+      "Our sunny kitchen balcony windows overlook a quiet courtyard filled with roses.",
+      "Kind teammates are willing to overlook one small passing mistake during practice."
+    ],
+    "explanation": "Three common meanings: miss accidentally ('overlook a detail'), forgive ('overlook a fault'), and have a high view over ('overlook the sea'). Note: 'oversee' means supervise!",
+    "ru": "упускать из виду, прощать, выходить (об окнах)",
+    "review": false
+  },
+  {
+    "id": "overly_adverb",
+    "word": "overly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Too much or excessively, in a way that goes beyond what is helpful.",
+    "examples": [
+      "Do not sound overly formal when writing a friendly birthday card to cousins.",
+      "Being overly strict about tiny rules can discourage creative ideas during brainstorming.",
+      "Avoid adding overly salty soy sauce before tasting warm vegetable soup first."
+    ],
+    "explanation": "Used before adjectives and adverbs ('overly cautious', 'overly complicated', 'not overly concerned'). Never use it directly before a noun.",
+    "ru": "чрезмерно, чересчур, слишком",
+    "review": false
+  },
+  {
+    "id": "overnight_adverb",
+    "word": "overnight",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Through the night until morning, or suddenly and very quickly.",
+    "examples": [
+      "Soak dried white beans in cold water overnight before simmering breakfast soup.",
+      "Heavy frost turned green backyard grass crisp silver white almost completely overnight.",
+      "We stayed overnight at a cozy roadside inn halfway along the coast."
+    ],
+    "explanation": "Used for staying through the night ('stay overnight') and rapid unexpected change ('become famous overnight'). Written as one word.",
+    "ru": "на ночь, за ночь, внезапно",
+    "review": false
+  },
+  {
+    "id": "oversee_verb",
+    "word": "oversee",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To watch over and manage workers, a project, or operations to keep standards high.",
+    "examples": [
+      "A senior civil engineer will oversee the new harbor bridge repair project.",
+      "Experienced camp counselors oversee afternoon canoe trips so young swimmers stay safe.",
+      "She was promoted to oversee daily quality checks across three regional bakeries."
+    ],
+    "explanation": "Formal transitive verb ('oversee staff', 'oversee construction'). Irregular past: 'oversaw', 'overseen'. Do not confuse with 'overlook' (miss/view).",
+    "ru": "контролировать, руководить, надзирать",
+    "review": false
+  },
+  {
+    "id": "overtime_noun",
+    "word": "overtime",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Extra paid hours worked beyond normal shifts, or extra tie-breaking sports play.",
+    "examples": [
+      "Factory technicians earned double overtime pay while fixing winter storm power lines.",
+      "Our basketball team won an exciting championship game after two extra overtime periods.",
+      "Working constant weekly overtime leaves tired parents very little evening family rest."
+    ],
+    "explanation": "Uncountable noun ('work overtime', 'overtime pay', 'go into overtime' in sports). Also used as an adverb ('work overtime').",
+    "ru": "сверхурочная работа, овертайм",
+    "review": false
+  },
+  {
+    "id": "overturn_verb",
+    "word": "overturn",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially cancel a legal ruling or decision, or flip upside down.",
+    "examples": [
+      "Higher appeals judges voted unanimously to overturn the unfair earlier parking conviction.",
+      "Strong gusty waves can easily overturn a narrow wooden canoe near rocks.",
+      "Fresh evidence convinced city leaders to overturn last year's late library closing."
+    ],
+    "explanation": "Used in courts/law ('overturn a verdict/decision') and physically for boats, cars, or furniture tipping upside down.",
+    "ru": "отменять (решение), опрокидывать, переворачиваться",
+    "review": false
+  },
+  {
+    "id": "overwhelm_verb",
+    "word": "overwhelm",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To affect someone with intense emotion, or give someone far too much work.",
+    "examples": [
+      "Do not let three big school deadlines overwhelm your calm daily study plan.",
+      "Heavy spring rainstorms threatened to overwhelm old city storm drains near downtown.",
+      "Kind neighbors brought enough toys and coats to overwhelm the small shelter happily."
+    ],
+    "explanation": "Transitive verb, most often used in the passive ('feel overwhelmed by tasks', 'overwhelmed with gratitude').",
+    "ru": "переполнять, захлёстывать, подавлять",
+    "review": false
+  },
+  {
+    "id": "overwhelming_adjective",
+    "word": "overwhelming",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "So huge, powerful, or intense that it is hard to resist or handle.",
+    "examples": [
+      "An overwhelming majority of town residents voted yes on building safer bike paths.",
+      "Moving into a brand-new city alone can feel slightly overwhelming during week one.",
+      "We felt an overwhelming sense of relief when the lost hiker called home."
+    ],
+    "explanation": "Very common collocations: 'overwhelming majority', 'overwhelming support', 'overwhelming evidence', 'overwhelming feeling'.",
+    "ru": "подавляющий, ошеломляющий, непреодолимый",
+    "review": false
+  },
+  {
+    "id": "ownership_noun",
+    "word": "ownership",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The legal state of owning property, or taking proud responsibility for a task.",
+    "examples": [
+      "Keep car title documents safely filed to prove legal vehicle ownership anytime.",
+      "Saving carefully for years helps young couples reach first-time home ownership goals.",
+      "Good teammates take proud personal ownership of fixing bugs rather than blaming others."
+    ],
+    "explanation": "Uncountable noun ('home ownership', 'public ownership', 'take ownership of a problem').",
+    "ru": "владение, право собственности, ответственность",
+    "review": false
+  },
+  {
+    "id": "oxygen_noun",
+    "word": "oxygen",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A colorless gas in air and water that humans and animals must breathe to live.",
+    "examples": [
+      "Green forest trees quietly produce fresh oxygen that keeps living creatures healthy.",
+      "High mountain climbers carry lightweight oxygen tanks above eight thousand snowy meters.",
+      "Deep steady breathing brings plenty of fresh oxygen to tired leg muscles."
+    ],
+    "explanation": "Uncountable science and health noun (chemical symbol O2). Never say 'an oxygen'.",
+    "ru": "кислород",
+    "review": false
+  }
+]

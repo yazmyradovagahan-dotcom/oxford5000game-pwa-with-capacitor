@@ -1,0 +1,377 @@
+[
+  {
+    "id": "conquer_verb",
+    "word": "conquer",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To take control of a country or people by force, or to overcome a strong fear or difficulty.",
+    "examples": [
+      "The young climber worked hard to conquer her fear of steep rock faces.",
+      "Ancient armies marched across the desert hoping to conquer the neighboring kingdom.",
+      "With patience and daily practice, anyone can conquer basic public speaking nerves."
+    ],
+    "explanation": "Used in both historical contexts (defeating a territory) and personal ones ('conquer fear', 'conquer a habit'). Transitive verb taking a direct object.",
+    "ru": "завоёвывать, покорять, преодолевать",
+    "review": false
+  },
+  {
+    "id": "conscience_noun",
+    "word": "conscience",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The inner feeling that tells you whether your actions are morally right or wrong.",
+    "examples": [
+      "My conscience would not let me keep the extra cash the cashier gave me.",
+      "After returning the lost wallet, the boy walked home with a clear conscience.",
+      "He admitted breaking the vase because a guilty conscience kept him awake all night."
+    ],
+    "explanation": "Do not confuse spelling or meaning with 'conscious' (awake/aware). Common phrases are 'a clear conscience' and 'a guilty conscience'.",
+    "ru": "совесть",
+    "review": false
+  },
+  {
+    "id": "consciousness_noun",
+    "word": "consciousness",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of being awake and aware of your surroundings, thoughts, or feelings.",
+    "examples": [
+      "The injured cyclist slowly regained consciousness inside the ambulance after the fall.",
+      "Doctors checked the patient's level of consciousness every hour after the operation.",
+      "Public consciousness about plastic waste in the oceans has grown over recent years."
+    ],
+    "explanation": "Usually uncountable. Common medical collocations are 'lose consciousness' and 'regain consciousness'; also used for social awareness ('environmental consciousness').",
+    "ru": "сознание, осознание",
+    "review": false
+  },
+  {
+    "id": "consecutive_adjective",
+    "word": "consecutive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Following one after another in order without any gap or interruption.",
+    "examples": [
+      "Our local football team won five consecutive matches at the start of the season.",
+      "Heavy rain fell for three consecutive days and flooded several roads downtown.",
+      "She has earned the top sales award for four consecutive years at work."
+    ],
+    "explanation": "Almost always placed before a plural noun of time or events ('consecutive days', 'consecutive wins'). Do not confuse with 'consequent' (resulting).",
+    "ru": "последовательный, подряд идущий",
+    "review": false
+  },
+  {
+    "id": "consensus_noun",
+    "word": "consensus",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A general agreement among all or most members of a group.",
+    "examples": [
+      "After two hours of debate, the committee finally reached a clear consensus.",
+      "There is broad scientific consensus that clean energy reduces long-term air pollution.",
+      "The neighbors could not build a consensus on where to place the new gate."
+    ],
+    "explanation": "Commonly used in singular or uncountable form with verbs like 'reach' or 'build', and prepositions 'on' or 'among'.",
+    "ru": "консенсус, общее согласие",
+    "review": false
+  },
+  {
+    "id": "consent_noun",
+    "word": "consent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Official permission or agreement for something to happen or be done.",
+    "examples": [
+      "Students under eighteen need written parental consent before joining the overnight museum trip.",
+      "The website asks for your clear consent before saving personal preference cookies.",
+      "No photos of the children may be shared without their parents' prior consent."
+    ],
+    "explanation": "Uncountable formal noun often seen in legal, medical, and workplace contexts. Common collocations: 'written consent', 'without consent', 'give consent'.",
+    "ru": "согласие, разрешение",
+    "review": false
+  },
+  {
+    "id": "consent_verb",
+    "word": "consent",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To agree to do something or give permission for something to happen.",
+    "examples": [
+      "The homeowner refused to consent to the noisy construction work on Sunday morning.",
+      "After reviewing the safety plan, the director decided to consent to the filming.",
+      "Participants must consent in writing before the medical researchers collect any blood samples."
+    ],
+    "explanation": "Formal verb usually followed by 'to' + noun/gerund ('consent to a search') or a 'to'-infinitive ('consent to participate').",
+    "ru": "соглашаться, давать согласие",
+    "review": false
+  },
+  {
+    "id": "consequently_adverb",
+    "word": "consequently",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "As a result of something that was just mentioned.",
+    "examples": [
+      "The main highway was closed for repairs, and consequently traffic moved very slowly.",
+      "She missed the morning train and consequently arrived late for her job interview.",
+      "Sales dropped sharply this winter; consequently, the store reduced its evening opening hours."
+    ],
+    "explanation": "Formal linking adverb used to introduce a result, similar to 'therefore'. Often placed at the start of a clause followed by a comma.",
+    "ru": "следовательно, в результате, поэтому",
+    "review": false
+  },
+  {
+    "id": "conservation_noun",
+    "word": "conservation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The protection of natural environments, wildlife, or historic buildings from damage or loss.",
+    "examples": [
+      "Volunteers spent the weekend planting native trees for a local wildlife conservation project.",
+      "Water conservation becomes especially important in dry regions during the hottest summer months.",
+      "The museum received extra funding for the careful conservation of its ancient paintings."
+    ],
+    "explanation": "Uncountable noun frequently paired with 'wildlife', 'energy', 'water', or 'nature'. Do not confuse with 'conversation' (a talk).",
+    "ru": "сохранение, охрана природы",
+    "review": false
+  },
+  {
+    "id": "conserve_verb",
+    "word": "conserve",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To use something carefully so that it is not wasted or completely used up.",
+    "examples": [
+      "Turning off unused lights helps households conserve electricity and lower monthly utility bills.",
+      "Hikers were advised to conserve their drinking water during the long uphill climb.",
+      "The city installed low-flow taps in public parks to conserve fresh water supplies."
+    ],
+    "explanation": "Formal or neutral verb commonly used with resources like 'energy', 'water', 'fuel', or 'strength'.",
+    "ru": "беречь, экономить, сохранять",
+    "review": false
+  },
+  {
+    "id": "considerable_adjective",
+    "word": "considerable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Fairly large in size, amount, or importance.",
+    "examples": [
+      "Renovating the old library roof required a considerable amount of time and money.",
+      "The young violinist showed considerable skill during her very first solo concert performance.",
+      "There has been considerable interest in the new evening cooking classes this term."
+    ],
+    "explanation": "Used in neutral and formal speech, often with abstract or uncountable nouns like 'amount', 'effort', 'cost', or 'interest'.",
+    "ru": "значительный, немалый",
+    "review": false
+  },
+  {
+    "id": "considerably_adverb",
+    "word": "considerably",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "By a large or noticeable amount.",
+    "examples": [
+      "Rent prices near the new subway station have risen considerably over the past year.",
+      "The updated software runs considerably faster than the previous version on older laptops.",
+      "Her Spanish improved considerably after spending three months working in a Madrid bookshop."
+    ],
+    "explanation": "Often modifies comparative adjectives ('considerably cheaper', 'considerably better') or verbs showing change ('increase', 'improve').",
+    "ru": "значительно, заметно, существенно",
+    "review": false
+  },
+  {
+    "id": "consistency_noun",
+    "word": "consistency",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of always behaving, performing, or happening in the same steady way.",
+    "examples": [
+      "Coaches value consistency because a steady player helps the whole team stay confident.",
+      "Bake the sauce slowly until it reaches a smooth, thick consistency without lumps.",
+      "The editor checked the handbook for style consistency across every single chapter."
+    ],
+    "explanation": "Uncountable noun with two common uses: steady reliability in performance/rules, and how thick or smooth a liquid or mixture is.",
+    "ru": "последовательность, стабильность, консистенция",
+    "review": false
+  },
+  {
+    "id": "consistently_adverb",
+    "word": "consistently",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a regular, steady way that does not change over time.",
+    "examples": [
+      "This neighborhood bakery consistently produces fresh sourdough bread every single morning.",
+      "Students who read consistently for twenty minutes daily build stronger vocabularies over time.",
+      "Customer reviews consistently praised the hotel staff for their warm and helpful service."
+    ],
+    "explanation": "Usually placed before the main verb or after an auxiliary verb ('has consistently shown').",
+    "ru": "последовательно, стабильно, постоянно",
+    "review": false
+  },
+  {
+    "id": "console_noun",
+    "word": "console",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A flat panel with controls for operating a machine, or a device for playing video games.",
+    "examples": [
+      "The brothers saved their allowance all summer to buy a new gaming console.",
+      "Small warning lights flashed across the pilot's main control console during testing.",
+      "Remember to place your phone inside the car's center console while driving."
+    ],
+    "explanation": "Countable noun common in technology, cars ('center console'), and gaming ('video game console'). Pronounced with stress on the first syllable.",
+    "ru": "консоль, приставка, пульт управления",
+    "review": false
+  },
+  {
+    "id": "consolidate_verb",
+    "word": "consolidate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To combine separate things into one stronger unit, or to make a position more secure.",
+    "examples": [
+      "The company plans to consolidate three small regional offices into one central building.",
+      "Extra review quizzes help learners consolidate new grammar rules before the final exam.",
+      "After winning the election, the party worked quickly to consolidate its public support."
+    ],
+    "explanation": "Formal verb common in business, finance ('consolidate debt'), and education ('consolidate knowledge').",
+    "ru": "объединять, укреплять, консолидировать",
+    "review": false
+  },
+  {
+    "id": "conspiracy_noun",
+    "word": "conspiracy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A secret plan made by two or more people to do something illegal or harmful.",
+    "examples": [
+      "Detectives uncovered a secret conspiracy to steal rare paintings from the city gallery.",
+      "Wild conspiracy theories spread rapidly online whenever major news events surprise the public.",
+      "The former manager was charged with conspiracy to alter the company's financial records."
+    ],
+    "explanation": "Can be countable or uncountable. Frequently appears in the compound noun 'conspiracy theory' or legal phrases like 'conspiracy to commit fraud'.",
+    "ru": "заговор, сговор",
+    "review": false
+  },
+  {
+    "id": "constitute_verb",
+    "word": "constitute",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To form or make up a whole, or to be considered as something.",
+    "examples": [
+      "International students constitute nearly twenty percent of the university's total graduate population.",
+      "Sending rude messages during work hours may constitute a breach of company policy.",
+      "Twelve elected members from different districts constitute the town's planning board."
+    ],
+    "explanation": "Formal verb not used in progressive '-ing' forms for this meaning. Common in legal, statistical, and academic writing.",
+    "ru": "составлять, образовывать, являться",
+    "review": false
+  },
+  {
+    "id": "constitution_noun",
+    "word": "constitution",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The system of basic laws and principles that governs a country or organization.",
+    "examples": [
+      "Every citizen's right to free speech is protected under the national constitution.",
+      "The chess club wrote a simple constitution explaining how leaders are chosen annually.",
+      "Lawmakers debated whether the proposed tax rule violated the country's written constitution."
+    ],
+    "explanation": "Usually singular and often capitalized when referring to a specific country's document. Can also mean a person's general physical health.",
+    "ru": "конституция, устав",
+    "review": false
+  },
+  {
+    "id": "constitutional_adjective",
+    "word": "constitutional",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to or allowed by a country's fundamental system of laws and government.",
+    "examples": [
+      "The supreme court ruled that the new privacy law protects basic constitutional rights.",
+      "Legal scholars discussed possible constitutional reforms during the live television panel.",
+      "Voting in national elections is a key constitutional duty in many modern democracies."
+    ],
+    "explanation": "Formal adjective used mainly before nouns such as 'rights', 'law', 'court', or 'reform'.",
+    "ru": "конституционный",
+    "review": false
+  },
+  {
+    "id": "constraint_noun",
+    "word": "constraint",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A limit or rule that controls what you are allowed or able to do.",
+    "examples": [
+      "Every small startup must learn to work within a tight budget constraint.",
+      "Time is our biggest constraint when preparing meals for fifty wedding guests.",
+      "The new safety law places a strict constraint on late-night factory noise."
+    ],
+    "explanation": "Formal word common in business and academic writing, often used in the plural ('time constraints', 'financial constraints'). Usually followed by 'on'.",
+    "ru": "ограничение, сдерживающий фактор",
+    "review": false
+  },
+  {
+    "id": "consult_verb",
+    "word": "consult",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To ask an expert for advice, or to check a book or source for information.",
+    "examples": [
+      "You should consult a qualified doctor before starting any intense new fitness program.",
+      "Students may consult a paper dictionary while translating the short historical text.",
+      "The city council promised to consult local residents before changing the bus routes."
+    ],
+    "explanation": "Can take a direct object ('consult a lawyer') or be used with 'with' ('consult with colleagues') when discussing something together.",
+    "ru": "консультироваться, советоваться, справляться",
+    "review": false
+  },
+  {
+    "id": "consultant_noun",
+    "word": "consultant",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person with expert knowledge who gives professional advice to people or companies.",
+    "examples": [
+      "The hospital hired an independent IT consultant to improve its patient booking system.",
+      "As a fashion consultant, she helps clients choose outfits for major work events.",
+      "Our small restaurant paid a marketing consultant to redesign the weekly lunch menu."
+    ],
+    "explanation": "Countable noun common in business and healthcare (in British English, a senior hospital doctor is also called a consultant).",
+    "ru": "консультант, советник",
+    "review": false
+  },
+  {
+    "id": "consultation_noun",
+    "word": "consultation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal meeting with an expert or group to discuss a problem and get advice.",
+    "examples": [
+      "The dental clinic offers a free initial consultation for all new adult patients.",
+      "After public consultation, the town decided to keep the park open until midnight.",
+      "The architect scheduled a brief consultation to review kitchen plans with the homeowners."
+    ],
+    "explanation": "Countable for a specific appointment ('book a consultation') and uncountable for a general process ('in consultation with').",
+    "ru": "консультация, обсуждение, совещание",
+    "review": false
+  },
+  {
+    "id": "consumption_noun",
+    "word": "consumption",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of eating, drinking, or using up energy, goods, or resources.",
+    "examples": [
+      "Modern refrigerators use far less electricity, reducing overall household energy consumption significantly.",
+      "Health experts advise cutting daily sugar consumption to protect teeth and heart health.",
+      "The fruit is washed and packed carefully so it is safe for human consumption."
+    ],
+    "explanation": "Uncountable formal noun. Common collocations include 'energy consumption', 'fuel consumption', 'daily consumption', and 'fit for consumption'.",
+    "ru": "потребление, расход",
+    "review": false
+  }
+]

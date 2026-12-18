@@ -1,0 +1,377 @@
+[
+  {
+    "id": "cultivate_verb",
+    "word": "cultivate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To prepare land and grow crops, or carefully develop a skill or friendship.",
+    "examples": [
+      "Mountain farmers cultivate rice on narrow green terraces cut into steep hillsides.",
+      "Reading widely helps students cultivate a richer vocabulary and stronger writing style.",
+      "Smart small businesses work hard to cultivate warm, lasting trust with local customers."
+    ],
+    "explanation": "Formal verb used in agriculture ('cultivate soil/crops') and personal/professional growth ('cultivate friendships', 'cultivate talent').",
+    "ru": "выращивать, возделывать, развивать",
+    "review": false
+  },
+  {
+    "id": "curiosity_noun",
+    "word": "curiosity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong desire to learn, ask questions, and know about how things work.",
+    "examples": [
+      "Out of pure curiosity, we opened the dusty wooden box in the attic.",
+      "Good science teachers protect young students' natural curiosity by encouraging bold questions.",
+      "The strange glowing mushroom sparked immediate curiosity among everyone on the forest walk."
+    ],
+    "explanation": "Usually uncountable ('out of curiosity', 'arouse curiosity'). Countable ('a curiosity') means a rare or unusual object.",
+    "ru": "любопытство, любознательность, диковинка",
+    "review": false
+  },
+  {
+    "id": "curious_adjective",
+    "word": "curious",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Eager to know or learn something, or strange and slightly unusual.",
+    "examples": [
+      "Our curious kitten poked its nose inside every empty grocery bag on floor.",
+      "I was curious to hear how her job interview in Madrid went yesterday.",
+      "Collectors spotted a curious brass clock with thirteen numbers at the antique fair."
+    ],
+    "explanation": "Follow with 'about' ('curious about history') or 'to do' ('curious to see'). Before a noun like 'fact' or 'case', it often means 'strange'.",
+    "ru": "любопытный, любознательный, странный",
+    "review": false
+  },
+  {
+    "id": "curriculum_noun",
+    "word": "curriculum",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The complete set of subjects and lessons taught at a school or college.",
+    "examples": [
+      "High schools added basic coding and financial literacy to the national math curriculum.",
+      "Parents reviewed the new science curriculum before autumn classes opened in September.",
+      "Art and music remain vital parts of a well-rounded primary school curriculum."
+    ],
+    "explanation": "Countable noun in education (plural 'curricula' or 'curriculums'). Common phrases: 'school curriculum', 'national curriculum', 'on the curriculum'.",
+    "ru": "учебная программа, учебный план",
+    "review": false
+  },
+  {
+    "id": "custody_noun",
+    "word": "custody",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The legal right to care for a child, or being held by police.",
+    "examples": [
+      "The court granted both parents shared custody after their friendly separation agreement.",
+      "Police held the burglary suspect in custody overnight before Tuesday morning's hearing.",
+      "Museum guards take special custody of priceless royal jewels during traveling exhibitions."
+    ],
+    "explanation": "Uncountable legal noun. Key collocations: 'in custody', 'take into custody' (arrest), 'joint custody', and 'child custody'.",
+    "ru": "опека, попечительство, содержание под стражей",
+    "review": false
+  },
+  {
+    "id": "cute_adjective",
+    "word": "cute",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Sweet, charming, and attractive in an endearing way, especially babies, animals, or small things.",
+    "examples": [
+      "Everyone smiled at the cute golden puppy wearing a tiny red rain jacket.",
+      "We rented a cute stone cottage with blue shutters near the quiet harbor.",
+      "My nephew drew a cute picture of our family on his birthday card."
+    ],
+    "explanation": "Informal everyday adjective. In American English, 'cute' is also often used for an attractive person ('he's really cute').",
+    "ru": "милый, симпатичный, очаровательный",
+    "review": false
+  },
+  {
+    "id": "dairy_noun",
+    "word": "dairy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Milk and foods made from milk such as butter and cheese, or a milk farm.",
+    "examples": [
+      "My doctor advised cutting back on heavy dairy for two weeks to test digestion.",
+      "We buy fresh yogurt and butter straight from a family dairy outside town.",
+      "Check the food label carefully because many baked cookies still contain hidden dairy."
+    ],
+    "explanation": "Uncountable when talking about milk products in diet ('avoid dairy'), and countable for a milk farm or shop ('a local dairy').",
+    "ru": "молочные продукты, молочная ферма",
+    "review": false
+  },
+  {
+    "id": "dairy_adjective",
+    "word": "dairy",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Made from milk, or connected with producing and selling milk and cheese.",
+    "examples": [
+      "Calcium-rich dairy products like plain yogurt and cheese support strong growing bones.",
+      "Our sunny northern valley is famous for green pastures and modern dairy farms.",
+      "Grocery stores now stock oat and almond drinks beside traditional dairy milk."
+    ],
+    "explanation": "Always used directly before a noun ('dairy cow', 'dairy farm', 'dairy products', 'dairy allergy'). Never placed after 'be'.",
+    "ru": "молочный",
+    "review": false
+  },
+  {
+    "id": "dam_noun",
+    "word": "dam",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strong wall built across a river to hold back water and create electricity.",
+    "examples": [
+      "Engineers inspected the giant concrete dam after heavy spring snowmelt filled the valley.",
+      "Clever beavers built a sturdy mud and stick dam across our forest stream.",
+      "The hydroelectric dam supplies clean electricity to over two hundred thousand local homes."
+    ],
+    "explanation": "Countable noun. Note the silent final 'n' is NOT present here (unlike 'damn')—it is simply 'dam'.",
+    "ru": "плотина, дамба",
+    "review": false
+  },
+  {
+    "id": "damaging_adjective",
+    "word": "damaging",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Causing harm, injury, or a serious bad effect on health, property, or trust.",
+    "examples": [
+      "Spreading false workplace rumors can be deeply damaging to an honest person's career.",
+      "Prolonged summer drought had a damaging effect on small family apple orchards.",
+      "Critics warned that high noise levels are damaging to young children's hearing."
+    ],
+    "explanation": "Often followed by 'to' ('damaging to the environment') or paired with 'effect'/'impact'. Note: do not confuse with 'damaged' (already broken).",
+    "ru": "разрушительный, вредный, наносящий ущерб",
+    "review": false
+  },
+  {
+    "id": "dare_verb",
+    "word": "dare",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To be brave enough to do something risky, or challenge someone to try.",
+    "examples": [
+      "Nobody in the room would dare speak out against the strict coach's decision.",
+      "Do not dare touch that hot glass baking dish without thick kitchen gloves!",
+      "My older brother used to dare me to jump into the icy lake first."
+    ],
+    "explanation": "Can work as a normal verb ('dare to ask', 'dare someone to do something') or like a modal in negatives/questions ('How dare you!').",
+    "ru": "осмеливаться, рисковать, бросать вызов",
+    "review": false
+  },
+  {
+    "id": "darkness_noun",
+    "word": "darkness",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The complete or partial absence of light, especially at night or in closed spaces.",
+    "examples": [
+      "Pitchers hurried to finish the ninth inning before evening darkness settled over the field.",
+      "Hikers switched on bright headlamps as sudden darkness filled the narrow canyon trail.",
+      "Many young children feel nervous falling asleep in total darkness without a nightlight."
+    ],
+    "explanation": "Uncountable noun (never 'a darkness'). Common phrases: 'in total darkness', 'under cover of darkness', 'after darkness falls'.",
+    "ru": "темнота, тьма, мрак",
+    "review": false
+  },
+  {
+    "id": "database_noun",
+    "word": "database",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An organized collection of digital information stored on a computer for fast searching.",
+    "examples": [
+      "Librarians updated the searchable online database with three thousand newly digitized history books.",
+      "Every hospital maintains a secure patient database protected by strong staff passwords.",
+      "Sales teams use a shared customer database to track recent deliveries and invoices."
+    ],
+    "explanation": "Countable noun in IT and business ('build a database', 'search a database'). Written as one solid word.",
+    "ru": "база данных",
+    "review": false
+  },
+  {
+    "id": "dawn_noun",
+    "word": "dawn",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The early morning moment when daylight first appears, or the very beginning of something.",
+    "examples": [
+      "Fishermen untied their wooden boats at dawn while soft pink clouds crossed the bay.",
+      "Farmers work outdoors from dawn until dusk throughout the busy autumn harvest weeks.",
+      "Art historians date those simple cave paintings back to the dawn of human culture."
+    ],
+    "explanation": "Usually uncountable ('at dawn', 'before dawn', 'from dawn to dusk'), and also used figuratively ('the dawn of the internet age').",
+    "ru": "рассвет, заря, начало",
+    "review": false
+  },
+  {
+    "id": "deadline_noun",
+    "word": "deadline",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The final fixed date or time by which a piece of work must be finished.",
+    "examples": [
+      "Please submit your scholarship essay before Friday's strict five o'clock application deadline.",
+      "Our design team worked late Thursday night so we would not miss the deadline.",
+      "The professor extended the final paper deadline by three days because of illness."
+    ],
+    "explanation": "Countable noun. Essential verbs: 'meet a deadline' (finish on time), 'miss a deadline', 'set a deadline', 'extend a deadline'.",
+    "ru": "крайний срок, дедлайн",
+    "review": false
+  },
+  {
+    "id": "deadly_adjective",
+    "word": "deadly",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Likely or able to cause death, or extremely dangerous, boring, or accurate.",
+    "examples": [
+      "Clean drinking water prevents outbreaks of deadly stomach diseases after severe floods.",
+      "Never touch brightly colored wild frogs in rainforests because some carry deadly poison.",
+      "A deadly silence fell over the courtroom right before the verdict was read."
+    ],
+    "explanation": "Adjective ending in '-ly' (NOT an adverb!). Common collocations: 'deadly virus', 'deadly weapon', 'deadly serious', 'deadly silence'.",
+    "ru": "смертельный, смертоносный, жуткий",
+    "review": false
+  },
+  {
+    "id": "dealer_noun",
+    "word": "dealer",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person or business that buys and sells specific goods, or deals cards.",
+    "examples": [
+      "A reputable antique dealer confirmed the silver teapot was made around 1890.",
+      "We bought our reliable hybrid car from an authorized local dealer downtown.",
+      "At the card table, the dealer shuffled the deck smoothly before handing cards."
+    ],
+    "explanation": "Countable noun ('car dealer', 'art dealer', 'drug dealer'). Often preceded by the product sold.",
+    "ru": "торговец, дилер, сдающий (в картах)",
+    "review": false
+  },
+  {
+    "id": "debris_noun",
+    "word": "debris",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Broken pieces of brick, wood, trash, or wreckage scattered after destruction.",
+    "examples": [
+      "Road crews cleared fallen branches and broken roof debris after the strong storm.",
+      "Orbiting space debris from old satellites poses growing danger to active weather stations.",
+      "Volunteers wore thick leather gloves while sweeping glass debris off the street."
+    ],
+    "explanation": "Uncountable noun (never 'a debris' or 'debrises'). Pronounced 'duh-BREE' in American English (silent final 's').",
+    "ru": "обломки, мусор, осколки",
+    "review": false
+  },
+  {
+    "id": "debut_noun",
+    "word": "debut",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The first public appearance of a performer, athlete, or new product.",
+    "examples": [
+      "The nineteen-year-old violinist made a stunning symphony debut in Boston last night.",
+      "Her debut novel spent six weeks on national bestseller lists this spring.",
+      "Electric taxis will make their official city debut during next month's green expo."
+    ],
+    "explanation": "Countable noun ('make your debut') and often used before nouns ('debut album', 'debut film'). Silent final 't' ('day-BYOO').",
+    "ru": "дебют, первое выступление",
+    "review": false
+  },
+  {
+    "id": "decision-making_noun",
+    "word": "decision-making",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of thinking through choices and picking the best course of action.",
+    "examples": [
+      "Clear financial data helps small business owners improve everyday strategic decision-making.",
+      "Residents want a stronger voice in local decision-making about neighborhood park upgrades.",
+      "Extreme fatigue slows down reaction speed and weakens safe decision-making on highways."
+    ],
+    "explanation": "Uncountable compound noun used in business, politics, and psychology ('decision-making process'). Often hyphenated even as a noun.",
+    "ru": "принятие решений",
+    "review": false
+  },
+  {
+    "id": "decisive_adjective",
+    "word": "decisive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Able to make choices quickly and firmly, or settling an outcome clearly.",
+    "examples": [
+      "Emergency doctors must remain calm and decisive during chaotic late-night hospital shifts.",
+      "Our goalkeeper's late save proved to be the decisive moment of the championship.",
+      "Voters delivered a decisive victory for cleaner public buses in Tuesday's election."
+    ],
+    "explanation": "Used for confident people ('a decisive leader') and turning-point events ('decisive factor', 'decisive win'). Opposite: 'indecisive'.",
+    "ru": "решительный, решающий",
+    "review": false
+  },
+  {
+    "id": "deck_noun",
+    "word": "deck",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The flat wooden or metal floor of a ship, a backyard platform, or card pack.",
+    "examples": [
+      "Passengers stood on the ferry's upper deck watching dolphins swim beside the boat.",
+      "We ate grilled vegetables on our sunny backyard wooden deck every evening.",
+      "Someone dropped a fresh deck of playing cards across the living room carpet."
+    ],
+    "explanation": "Countable noun used on ships ('on deck'), houses ('patio deck'), double-decker buses, and card games ('deck of cards').",
+    "ru": "палуба, терраса, колода карт",
+    "review": false
+  },
+  {
+    "id": "declaration_noun",
+    "word": "declaration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official, formal announcement or written statement of facts, rights, or plans.",
+    "examples": [
+      "Every international traveler must sign a customs declaration before entering the airport hall.",
+      "Students studied the famous 1776 declaration explaining why colonies sought full independence.",
+      "The mayor issued a formal emergency declaration so repair trucks could reach bridges."
+    ],
+    "explanation": "Countable noun used in government, law, and customs ('tax declaration', 'declaration of war', 'customs declaration').",
+    "ru": "декларация, заявление, объявление",
+    "review": false
+  },
+  {
+    "id": "dedicated_adjective",
+    "word": "dedicated",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Working very hard at something you care deeply about, or built for one purpose.",
+    "examples": [
+      "A dedicated nurse stayed past her shift to comfort a frightened elderly patient.",
+      "The city opened a dedicated bike lane separated safely from fast car traffic.",
+      "That quiet corner room has a dedicated printer for student research projects."
+    ],
+    "explanation": "Follow with 'to' when describing people ('dedicated to teaching'). Before nouns, it can also mean reserved for one specific job ('dedicated server').",
+    "ru": "преданный делу, целеустремлённый, выделенный",
+    "review": false
+  },
+  {
+    "id": "dedication_noun",
+    "word": "dedication",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Willingness to give lots of hard work and time to something important, or a note.",
+    "examples": [
+      "Winning an Olympic medal takes years of quiet daily dedication and patience.",
+      "Parents applauded the choir teacher's extraordinary dedication to every school concert.",
+      "At the front of the novel, the author printed a touching dedication."
+    ],
+    "explanation": "Uncountable when meaning commitment ('show dedication to'), and countable for a short tribute printed at the front of a book or speech.",
+    "ru": "преданность делу, самоотверженность, посвящение",
+    "review": false
+  }
+]

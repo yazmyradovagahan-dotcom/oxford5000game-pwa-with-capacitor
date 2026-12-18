@@ -1,0 +1,377 @@
+[
+  {
+    "id": "regime_noun",
+    "word": "regime",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A system or method of government, especially an authoritarian one, or a strict daily routine.",
+    "examples": [
+      "The military regime controlled all major newspapers and television stations across the country.",
+      "Citizens hoped for free elections after the collapse of the oppressive regime.",
+      "Her strict morning exercise regime helps her stay energetic throughout busy workdays."
+    ],
+    "explanation": "Countable noun. In politics it often carries a negative tone; in health or fitness it refers to a structured routine of diet or exercise.",
+    "ru": "режим, строй, распорядок",
+    "review": false
+  },
+  {
+    "id": "registration_noun",
+    "word": "registration",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of officially recording your name, vehicle, or details on an official list.",
+    "examples": [
+      "Online registration for the autumn language courses closes on Friday afternoon.",
+      "Please keep your car registration document inside the glove compartment while driving.",
+      "Early conference registration includes a printed guidebook and access to all workshops."
+    ],
+    "explanation": "Mostly uncountable when referring to the process, though countable for individual records. Common collocations include 'registration form', 'registration fee', and 'voter registration'.",
+    "ru": "регистрация, запись, учёт",
+    "review": false
+  },
+  {
+    "id": "regulate_verb",
+    "word": "regulate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To control an activity, process, or industry by using official rules or laws.",
+    "examples": [
+      "Strict national laws regulate how much waste factories can release into local rivers.",
+      "A small digital thermostat helps regulate the indoor temperature throughout the cold winter.",
+      "New financial rules aim to regulate online lending platforms and protect ordinary borrowers."
+    ],
+    "explanation": "Transitive verb used both for government control ('regulate prices', 'regulate banks') and physical mechanisms ('regulate heat', 'regulate blood sugar').",
+    "ru": "регулировать, упорядочивать, контролировать",
+    "review": false
+  },
+  {
+    "id": "regulator_noun",
+    "word": "regulator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official person or organization that checks that an industry obeys rules and laws.",
+    "examples": [
+      "The banking regulator fined two large lenders for hiding extra fees from customers.",
+      "An independent safety regulator inspected the new bridge before cars could cross it.",
+      "Every national aviation regulator ordered immediate checks on the aircraft after the engine fault."
+    ],
+    "explanation": "Countable noun frequently appearing in business and government news ('financial regulator', 'energy regulator'). Can also mean a mechanical valve that controls pressure or flow.",
+    "ru": "регулятор, контролирующий орган",
+    "review": false
+  },
+  {
+    "id": "regulatory_adjective",
+    "word": "regulatory",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with official rules and laws that control how an activity or business operates.",
+    "examples": [
+      "The new medical device still needs final regulatory approval before hospitals can buy it.",
+      "Small startups often struggle with complex regulatory requirements when entering foreign markets.",
+      "A government regulatory agency monitors air quality near major industrial zones every day."
+    ],
+    "explanation": "Formal adjective used almost exclusively before a noun ('regulatory body', 'regulatory framework', 'regulatory standards').",
+    "ru": "регулирующий, нормативный, надзорный",
+    "review": false
+  },
+  {
+    "id": "rehabilitation_noun",
+    "word": "rehabilitation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of helping someone recover health, normal life, or skills after illness or prison.",
+    "examples": [
+      "After knee surgery, the athlete spent four months in physical rehabilitation.",
+      "Community programs support the social rehabilitation of young people leaving detention centers.",
+      "The river rehabilitation project planted thousands of native trees along the eroded banks."
+    ],
+    "explanation": "Uncountable formal noun used in medicine, criminal justice, and environmental restoration. Often shortened to 'rehab' in informal speech.",
+    "ru": "реабилитация, восстановление",
+    "review": false
+  },
+  {
+    "id": "reign_noun",
+    "word": "reign",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The period of time during which a king, queen, or emperor rules a country.",
+    "examples": [
+      "Trade and architecture flourished across the island during the queen's long peaceful reign.",
+      "The champion's unbeaten reign in the heavyweight division lasted nearly nine years.",
+      "Historians divided the ancient dynasty into three chapters based on each emperor's reign."
+    ],
+    "explanation": "Countable noun used primarily for monarchs ('during the reign of...'), and figuratively in sports or business for a period of dominance.",
+    "ru": "правление, царствование",
+    "review": false
+  },
+  {
+    "id": "reign_verb",
+    "word": "reign",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To rule a country as a king or queen, or be the main feeling or condition.",
+    "examples": [
+      "The young king began to reign over a vast kingdom after his father died.",
+      "Calm and silence seemed to reign throughout the snow-covered mountain village at dawn.",
+      "Confusion will reign at the airport unless staff update the departure boards soon."
+    ],
+    "explanation": "Usually intransitive ('reign over a country', 'silence reigned'). In journalism and literature, abstract nouns like 'chaos' or 'peace' often serve as the subject.",
+    "ru": "править, царствовать, царить",
+    "review": false
+  },
+  {
+    "id": "reinforce_verb",
+    "word": "reinforce",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make a feeling, idea, or structure stronger by adding support or evidence.",
+    "examples": [
+      "Steel bars inside the concrete walls reinforce the building against strong earthquakes.",
+      "Daily speaking practice helps reinforce new grammar rules you learn in class.",
+      "Those encouraging test results reinforce our belief that the training plan works well."
+    ],
+    "explanation": "Transitive verb used both literally for physical structures ('reinforce a bridge') and abstractly for opinions, habits, or arguments ('reinforce a stereotype').",
+    "ru": "укреплять, усиливать, подкреплять",
+    "review": false
+  },
+  {
+    "id": "rejection_noun",
+    "word": "rejection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of refusing to accept an offer, request, application, or person.",
+    "examples": [
+      "Receiving a polite rejection letter from the university made him work even harder.",
+      "The union's immediate rejection of the pay offer surprised the company directors.",
+      "Doctors monitor patients closely for any signs of organ rejection after transplant surgery."
+    ],
+    "explanation": "Can be countable ('a rejection', 'many rejections') or uncountable ('fear of rejection'). Often followed by 'of' ('rejection of a proposal').",
+    "ru": "отказ, отклонение, неприятие",
+    "review": false
+  },
+  {
+    "id": "relevance_noun",
+    "word": "relevance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of being closely connected with the subject or situation being discussed.",
+    "examples": [
+      "Several students questioned the relevance of memorizing outdated dates for modern history exams.",
+      "That old legal case still holds direct relevance to privacy debates today.",
+      "Please delete any extra slides that have little relevance to our main budget goals."
+    ],
+    "explanation": "Uncountable noun common in academic and professional contexts. Typically followed by 'to' ('relevance to the topic') or 'for'.",
+    "ru": "актуальность, значимость, уместность",
+    "review": false
+  },
+  {
+    "id": "reliability_noun",
+    "word": "reliability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of working well consistently or being someone that people can trust.",
+    "examples": [
+      "Japanese compact cars earned a strong reputation for mechanical reliability over many decades.",
+      "Before citing that website, check the reliability of its original data sources.",
+      "Passengers value train reliability more than fancy seats during busy weekday commutes."
+    ],
+    "explanation": "Uncountable noun used for machines, data, systems, and people. Its opposite is 'unreliability'.",
+    "ru": "надёжность, достоверность",
+    "review": false
+  },
+  {
+    "id": "relieve_verb",
+    "word": "relieve",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make pain, worry, or an unpleasant situation less severe or easier to bear.",
+    "examples": [
+      "A warm cup of herbal tea can relieve a sore throat before bedtime.",
+      "Extra nurses arrived at midnight to relieve the exhausted emergency room staff.",
+      "New bus lanes should relieve heavy traffic congestion along the central avenue."
+    ],
+    "explanation": "Transitive verb with common collocations like 'relieve pain', 'relieve stress', and 'relieve boredom'. Also means taking over someone's work shift.",
+    "ru": "облегчать, снимать, сменять",
+    "review": false
+  },
+  {
+    "id": "relieved_adjective",
+    "word": "relieved",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Feeling happy and relaxed because something bad or worrying did not happen or ended.",
+    "examples": [
+      "Parents felt deeply relieved when the missing hiker walked safely back into camp.",
+      "I was relieved to hear that the dental procedure would take only ten minutes.",
+      "She let out a relieved laugh after finding her lost passport inside her coat."
+    ],
+    "explanation": "Describes how a person feels, never a situation. Commonly followed by 'to + verb' ('relieved to hear') or 'that' ('relieved that it was over').",
+    "ru": "испытывающий облегчение, успокоенный",
+    "review": false
+  },
+  {
+    "id": "reluctant_adjective",
+    "word": "reluctant",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Unwilling to do something and therefore slow or hesitant to agree to it.",
+    "examples": [
+      "Many small shopkeepers were reluctant to raise prices even when supply costs grew.",
+      "At first, the shy puppy seemed reluctant to step onto the wet grass.",
+      "Witnesses are often reluctant to speak with reporters when a police inquiry is ongoing."
+    ],
+    "explanation": "Almost always followed by 'to + infinitive' ('reluctant to admit', 'reluctant to leave'). Its adverb form is 'reluctantly'.",
+    "ru": "неохотный, несклонный",
+    "review": false
+  },
+  {
+    "id": "remainder_noun",
+    "word": "remainder",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The part of something that is left after the other parts are gone or finished.",
+    "examples": [
+      "We spent the morning hiking and saved the remainder of the afternoon for swimming.",
+      "Divide seventeen by five, and you get three with a remainder of two.",
+      "Put the remainder of the tomato soup in a glass jar for tomorrow's lunch."
+    ],
+    "explanation": "Formal synonym for 'the rest' ('the remainder of the day/week'). In mathematics, it is the number left over after division.",
+    "ru": "остаток, оставшаяся часть",
+    "review": false
+  },
+  {
+    "id": "remains_noun",
+    "word": "remains",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The parts of something that are left after destruction or use, or a dead body.",
+    "examples": [
+      "Archaeologists carefully brushed sand away from the ancient remains of a stone temple.",
+      "Foxes often visit backyard gardens at night looking for the remains of dinner.",
+      "The family arranged to bring their grandfather's remains back to his hometown."
+    ],
+    "explanation": "Plural-only noun taking a plural verb ('the remains were found'). Used for ruins, leftover food, and respectfully for a dead human body.",
+    "ru": "останки, остатки, руины",
+    "review": false
+  },
+  {
+    "id": "remarkable_adjective",
+    "word": "remarkable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Unusual, surprising, and impressive in a way that makes people notice and admire it.",
+    "examples": [
+      "The blind pianist gave a remarkable performance that brought the audience to its feet.",
+      "With remarkable patience, the teacher explained the geometry problem five different ways.",
+      "It is remarkable how quickly young children pick up new words through songs."
+    ],
+    "explanation": "Positive adjective stronger than 'good' or 'interesting'. Commonly used in phrases like 'a remarkable achievement' or 'It is remarkable that...'.",
+    "ru": "замечательный, выдающийся, поразительный",
+    "review": false
+  },
+  {
+    "id": "remedy_noun",
+    "word": "remedy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A medicine or treatment for a mild illness, or a way to fix a problem.",
+    "examples": [
+      "Honey and lemon in hot water is a classic home remedy for a cough.",
+      "Hiring more math tutors was a practical remedy for low exam scores.",
+      "The court offered no quick legal remedy for the disputed property boundary."
+    ],
+    "explanation": "Countable noun taking 'for' ('a remedy for a cold', 'a remedy for inflation'). Used both in health care and in problem-solving or law.",
+    "ru": "лекарство, средство, мера исправления",
+    "review": false
+  },
+  {
+    "id": "reminder_noun",
+    "word": "reminder",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A message, note, or event that helps you remember something important.",
+    "examples": [
+      "The dental clinic sent an automated text reminder two days before my appointment.",
+      "That framed ticket stub serves as a happy reminder of our first summer trip.",
+      "Please set a calendar reminder so you do not miss Friday's tax deadline."
+    ],
+    "explanation": "Countable noun often paired with verbs like 'send', 'set', or 'serve as'. Usually followed by 'of' or 'about' ('a reminder about the meeting').",
+    "ru": "напоминание",
+    "review": false
+  },
+  {
+    "id": "removal_noun",
+    "word": "removal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of taking something away from a place or taking someone out of a job.",
+    "examples": [
+      "Heavy snowfall delayed garbage removal across several northern neighborhoods this morning.",
+      "The city council approved the safe removal of three dead oak trees beside the road.",
+      "Voters demanded the immediate removal of the corrupt official from public office."
+    ],
+    "explanation": "Uncountable or countable noun formed from 'remove'. Common phrases include 'stain removal', 'snow removal', and 'removal from office'.",
+    "ru": "удаление, снятие, вывоз",
+    "review": false
+  },
+  {
+    "id": "render_verb",
+    "word": "render",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cause someone or something to be in a particular condition, or give formal help.",
+    "examples": [
+      "A single power outage can render the entire ticket machine system completely useless.",
+      "Passing drivers stopped to render first aid until the ambulance reached the highway.",
+      "The software took six hours to render the short animated film in high resolution."
+    ],
+    "explanation": "Formal verb often following the pattern 'render + object + adjective' ('render someone speechless', 'render something impossible'). Also a technical term in 3D graphics.",
+    "ru": "делать, приводить в состояние, оказывать",
+    "review": false
+  },
+  {
+    "id": "renew_verb",
+    "word": "renew",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To extend an official document or agreement, or begin something again with fresh energy.",
+    "examples": [
+      "Remember to renew your library books online before Friday to avoid late fees.",
+      "After living apart for years, the old classmates met to renew their friendship.",
+      "I need to renew my passport next month before booking international flights."
+    ],
+    "explanation": "Transitive verb commonly used with official items ('renew a visa/contract/subscription') and abstract ideas ('renew efforts', 'renew interest').",
+    "ru": "продлевать, обновлять, возобновлять",
+    "review": false
+  },
+  {
+    "id": "renowned_adjective",
+    "word": "renowned",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Famous and widely respected for a special skill, quality, or achievement.",
+    "examples": [
+      "The coastal town is renowned for its fresh seafood markets and historic stone harbor.",
+      "A renowned heart surgeon traveled from Zurich to lead the complex hospital operation.",
+      "She studied violin under a renowned professor who had performed on major world stages."
+    ],
+    "explanation": "Formal synonym for 'famous' with a positive, admiring tone. Commonly used with 'for' ('renowned for quality') or 'world-renowned'.",
+    "ru": "знаменитый, прославленный, известный",
+    "review": false
+  },
+  {
+    "id": "rental_noun",
+    "word": "rental",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An arrangement to pay to use a house, car, or equipment, or the item itself.",
+    "examples": [
+      "We booked a compact car rental at the airport for our weeklong mountain trip.",
+      "Finding an affordable apartment rental near the downtown subway station takes patience.",
+      "The shop offers daily ski rental along with helmets and warm gloves."
+    ],
+    "explanation": "Used both as a countable noun for the rented item ('a vacation rental') and uncountably for the business or payment ('car rental').",
+    "ru": "аренда, прокат, арендная плата",
+    "review": false
+  }
+]

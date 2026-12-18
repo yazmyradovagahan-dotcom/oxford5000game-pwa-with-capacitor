@@ -1,0 +1,377 @@
+[
+  {
+    "id": "hatred_noun",
+    "word": "hatred",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An extremely strong feeling of dislike, anger, or hostility toward someone or something.",
+    "examples": [
+      "Community leaders spoke out firmly against online hatred targeting new immigrant families.",
+      "Holding onto bitter hatred only hurts your own daily peace over time.",
+      "Friendly shared neighborhood projects slowly replaced old mistrust and lingering hatred."
+    ],
+    "explanation": "Uncountable noun, much stronger than 'dislike'. Usually followed by 'of' or 'toward' ('hatred of cruelty').",
+    "ru": "ненависть, злоба",
+    "review": false
+  },
+  {
+    "id": "haunt_verb",
+    "word": "haunt",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To trouble someone's mind repeatedly with bad memories, or visit as a ghost.",
+    "examples": [
+      "Regret over that careless missed penalty continued to haunt the goalkeeper for months.",
+      "Local legends claim friendly sea ghosts still haunt the abandoned stone lighthouse.",
+      "Images of burned pine forests will haunt firefighters long after summer ends."
+    ],
+    "explanation": "Used in ghost stories ('a haunted house') and frequently figuratively for painful memories or regrets ('haunt someone's memory').",
+    "ru": "преследовать (о мыслях), обитать (о призраках), мучить",
+    "review": false
+  },
+  {
+    "id": "hazard_noun",
+    "word": "hazard",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A dangerous thing or situation that could easily cause an accident, injury, or harm.",
+    "examples": [
+      "Loose electrical cables across hallway carpets create a serious tripping hazard for visitors.",
+      "Dry piled newspapers near an old stove become an immediate fire hazard.",
+      "Drivers turned on blinking hazard lights while changing a flat tire roadside."
+    ],
+    "explanation": "Countable noun common in safety rules ('health hazard', 'fire hazard', 'choking hazard', 'hazard lights').",
+    "ru": "опасность, угроза, риск",
+    "review": false
+  },
+  {
+    "id": "headquarters_noun",
+    "word": "headquarters",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The main central office or command building where an organization is directed.",
+    "examples": [
+      "Our software company moved its global headquarters into a bright renovated brick factory.",
+      "Emergency coordinators gathered at regional fire headquarters before sunrise to track storms.",
+      "Do you know which European city hosts the main European Union headquarters?"
+    ],
+    "explanation": "Always spelled with '-s' even when referring to one building ('a headquarters'). Can take a singular or plural verb. Common abbreviation: 'HQ'.",
+    "ru": "штаб-квартира, главный офис, штаб",
+    "review": false
+  },
+  {
+    "id": "heal_verb",
+    "word": "heal",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To become healthy and whole again after injury or sadness, or cure someone.",
+    "examples": [
+      "A simple broken collarbone usually takes about six weeks to heal completely.",
+      "Keep small paper cuts clean and covered so skin can heal without infection.",
+      "Honest apologies and quiet time often help heal old family disagreements slowly."
+    ],
+    "explanation": "Works without an object ('the wound healed fast') or with an object ('heal the patient', 'heal old wounds'). Note: 'heel' is the back of your foot!",
+    "ru": "заживать, исцелять, заживлять",
+    "review": false
+  },
+  {
+    "id": "healthcare_noun",
+    "word": "healthcare",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The organized medical services, clinics, and doctors that care for people's health.",
+    "examples": [
+      "Affordable preventive healthcare helps families catch minor illnesses before emergencies develop.",
+      "Rural clinics use mobile buses to bring basic dental healthcare to remote farms.",
+      "Nurses and technicians work tirelessly across our busy local healthcare system daily."
+    ],
+    "explanation": "Uncountable noun (also written as two words 'health care'). Often used before nouns like 'worker', 'system', and 'costs'.",
+    "ru": "здравоохранение, медицинское обслуживание",
+    "review": false
+  },
+  {
+    "id": "heighten_verb",
+    "word": "heighten",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a feeling, tension, awareness, or effect stronger and more intense.",
+    "examples": [
+      "Slow cello music helped heighten the tense silence during the film's final scene.",
+      "Dry desert winds heighten the risk of fast-spreading grass fires every September.",
+      "Security guards stepped up patrols to heighten safety awareness before the holiday parade."
+    ],
+    "explanation": "Formal transitive or intransitive verb used with abstract feelings or risks ('heighten tension', 'heighten awareness', 'heighten fears'), NOT physical height (use 'raise').",
+    "ru": "усиливать, обострять, повышать",
+    "review": false
+  },
+  {
+    "id": "helmet_noun",
+    "word": "helmet",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A hard protective hat worn to keep your head safe during sports or work.",
+    "examples": [
+      "Always buckle your bicycle helmet securely under your chin before riding on streets.",
+      "Construction visitors must wear a bright yellow safety helmet inside the building site.",
+      "Modern hockey players never skate onto the ice without a sturdy padded helmet."
+    ],
+    "explanation": "Countable noun ('bike helmet', 'motorcycle helmet', 'hard hat' on US construction sites).",
+    "ru": "шлем, каска",
+    "review": false
+  },
+  {
+    "id": "hence_adverb",
+    "word": "hence",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "As a result of what was just mentioned; therefore.",
+    "examples": [
+      "The bakery uses pure mountain butter, hence the rich golden flavor of croissants.",
+      "Our bus arrived twenty minutes late; hence we missed the museum's morning tour.",
+      "Heavy clay soil holds rainwater longer, hence making backyard drainage pipes very helpful."
+    ],
+    "explanation": "Formal linking adverb used in essays and reports. Often precedes a noun phrase directly ('hence the delay') without needing a full verb.",
+    "ru": "следовательно, поэтому, отсюда",
+    "review": false
+  },
+  {
+    "id": "herb_noun",
+    "word": "herb",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A soft-stemmed plant whose leaves add fresh flavor to cooking or help medicine.",
+    "examples": [
+      "Basil is an easy sunny windowsill herb to grow for homemade pasta sauce.",
+      "Sprinkle chopped fresh herb leaves over warm roasted potatoes right before dinner.",
+      "My grandmother brews calming herbal tea from dried chamomile, a gentle garden herb."
+    ],
+    "explanation": "Countable noun ('culinary herbs', 'medicinal herbs'). Pronunciation tip: in American English the 'h' is silent ('erb'); in British English 'h' is pronounced ('herb').",
+    "ru": "пряная трава, зелень, лекарственное растение",
+    "review": false
+  },
+  {
+    "id": "heritage_noun",
+    "word": "heritage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The traditions, historic buildings, language, and art passed down from earlier generations.",
+    "examples": [
+      "Stone bridges and folk songs form a proud cultural heritage across this valley.",
+      "Annual food festivals help young families celebrate their rich shared immigrant heritage.",
+      "UNESCO protects historic heritage sites so future generations can visit and learn."
+    ],
+    "explanation": "Usually uncountable ('cultural heritage', 'national heritage', 'world heritage site'). Common in history, tourism, and culture.",
+    "ru": "наследие, достояние, традиции",
+    "review": false
+  },
+  {
+    "id": "hidden_adjective",
+    "word": "hidden",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Kept out of sight, secret, or not immediately obvious at first.",
+    "examples": [
+      "Always read hotel booking fine print carefully to spot any hidden cleaning fees.",
+      "Hikers discovered a quiet hidden waterfall tucked behind mossy pine trees.",
+      "Regular exercise improves heart health and lowers hidden stress after busy workdays."
+    ],
+    "explanation": "Past participle of 'hide' used as an adjective before nouns ('hidden talent', 'hidden cost', 'hidden meaning').",
+    "ru": "скрытый, тайный, потайной",
+    "review": false
+  },
+  {
+    "id": "hierarchy_noun",
+    "word": "hierarchy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A system organizing people or things into ranked levels of power or importance.",
+    "examples": [
+      "Small startups often avoid a strict corporate hierarchy so junior engineers speak freely.",
+      "Every military service follows a clear command hierarchy from recruits up to generals.",
+      "Researchers observed a natural feeding hierarchy among wolves sharing winter territory."
+    ],
+    "explanation": "Countable or uncountable noun (plural 'hierarchies'). Spelling watch: 'h-i-e-r-a-r-c-h-y'.",
+    "ru": "иерархия, соподчинение",
+    "review": false
+  },
+  {
+    "id": "high-profile_adjective",
+    "word": "high-profile",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Attracting huge media coverage and widespread public attention.",
+    "examples": [
+      "The museum hired extra guards before hosting a high-profile royal art exhibition.",
+      "Two famous chefs joined a high-profile charity campaign fighting neighborhood hunger.",
+      "Reporters crowded the courthouse steps during the city's most high-profile fraud trial."
+    ],
+    "explanation": "Always hyphenated before a noun ('high-profile case', 'high-profile event'). Opposite is 'low-profile' ('keep a low profile').",
+    "ru": "громкий, широко известный, резонансный",
+    "review": false
+  },
+  {
+    "id": "hilarious_adjective",
+    "word": "hilarious",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely funny in a way that makes people laugh out loud uncontrollably.",
+    "examples": [
+      "Everyone at the dinner table laughed at my uncle's hilarious camping mishap story.",
+      "That short animated movie about polite squirrels is hilarious for kids and parents.",
+      "Her facial expressions during the silent guessing game were absolutely hilarious."
+    ],
+    "explanation": "Extreme adjective, so never say 'very hilarious'—use 'absolutely hilarious' or 'utterly hilarious'.",
+    "ru": "уморительный, невероятно смешной",
+    "review": false
+  },
+  {
+    "id": "hint_noun",
+    "word": "hint",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An indirect clue or helpful suggestion, or a tiny trace of flavor or color.",
+    "examples": [
+      "Click the yellow light bulb button for one helpful spelling hint anytime.",
+      "Fresh lemon zest adds a bright hint of citrus to baked chicken.",
+      "He missed every obvious hint that we were planning a surprise party."
+    ],
+    "explanation": "Countable noun ('give a hint', 'drop a hint', 'take a hint') and also 'a hint of' for small traces of taste, smell, or emotion.",
+    "ru": "намёк, подсказка, лёгкий оттенок",
+    "review": false
+  },
+  {
+    "id": "hint_verb",
+    "word": "hint",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To suggest or mention something indirectly without saying it openly.",
+    "examples": [
+      "Company leaks seemed to hint at a lighter tablet launching before November.",
+      "Did your supervisor hint whether bonus payments might arrive before New Year?",
+      "Gray afternoon clouds began to hint that evening storms were rolling closer."
+    ],
+    "explanation": "Usually followed by 'at' ('hint at a plan') or a 'that' clause ('hinted that he might resign').",
+    "ru": "намекать, давать понять",
+    "review": false
+  },
+  {
+    "id": "hip_noun",
+    "word": "hip",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The side area of your body below the waist where each leg joins the pelvis.",
+    "examples": [
+      "He rested the toddler comfortably on his left hip while unlocking the door.",
+      "Gentle daily stretching eases stiffness around your lower back and right hip.",
+      "Older adults should avoid icy sidewalks to prevent a painful hip fracture."
+    ],
+    "explanation": "Countable body-part noun ('hip joint', 'hands on hips'). As an informal adjective, 'hip' means trendy or fashionable.",
+    "ru": "бедро, тазобедренный сустав",
+    "review": false
+  },
+  {
+    "id": "historian_noun",
+    "word": "historian",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A scholar or writer who studies and explains past events and societies.",
+    "examples": [
+      "A local historian spent five years reading handwritten letters in the town archive.",
+      "Every careful art historian compares brush strokes and dates before confirming authenticity.",
+      "We invited a maritime historian to speak about wooden sailing ships at library."
+    ],
+    "explanation": "Countable noun ('art historian', 'military historian'). Use 'a historian' (or occasionally 'an historian' in formal UK style).",
+    "ru": "историк",
+    "review": false
+  },
+  {
+    "id": "homeland_noun",
+    "word": "homeland",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The country where a person was born or feels deep family roots.",
+    "examples": [
+      "After twenty years abroad, she returned to visit her peaceful mountain homeland.",
+      "Traditional folk dances keep immigrants connected warmly to their distant family homeland.",
+      "Travelers smiled seeing familiar harbor lights upon returning safely to their homeland."
+    ],
+    "explanation": "Countable noun, often singular with a possessive ('her homeland', 'ancestral homeland'). Also used in US government ('Department of Homeland Security').",
+    "ru": "родина, отчизна",
+    "review": false
+  },
+  {
+    "id": "homeless_adjective",
+    "word": "homeless",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having no permanent home or safe indoor place to live.",
+    "examples": [
+      "Winter volunteers cook warm soup every Tuesday evening at the local homeless shelter.",
+      "A sudden apartment fire left three neighborhood families temporarily homeless last week.",
+      "The city opened affordable studio housing to help homeless veterans rebuild stability."
+    ],
+    "explanation": "Used before nouns ('homeless shelter', 'homeless people') or after 'become/be'. Using 'people experiencing homelessness' is also common in formal policy.",
+    "ru": "бездомный",
+    "review": false
+  },
+  {
+    "id": "homicide_noun",
+    "word": "homicide",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The crime or act of one human killing another person.",
+    "examples": [
+      "City homicide detectives examined security cameras along two blocks near the train station.",
+      "Police opened an official homicide investigation after finding clues beside the river.",
+      "Better street lighting and youth programs helped lower the annual homicide rate."
+    ],
+    "explanation": "Formal legal countable or uncountable noun used mostly in North American police and court reporting (rather than everyday 'murder').",
+    "ru": "убийство",
+    "review": false
+  },
+  {
+    "id": "honesty_noun",
+    "word": "honesty",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The quality of telling the truth and refusing to lie, cheat, or steal.",
+    "examples": [
+      "In all honesty, I preferred the simple blue cover over the bright red design.",
+      "Returning the lost wallet with every dollar inside showed admirable personal honesty.",
+      "Lasting friendships grow strongest when built on mutual trust and quiet honesty."
+    ],
+    "explanation": "Uncountable noun (never 'an honesty'). Note silent 'h' in pronunciation ('ON-uh-stee'). Useful phrase: 'in all honesty'.",
+    "ru": "честность, искренность, порядочность",
+    "review": false
+  },
+  {
+    "id": "honey_noun",
+    "word": "honey",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A thick sweet golden liquid produced by bees from flower nectar.",
+    "examples": [
+      "Stir a spoonful of warm wildflower honey into herbal tea for sore throats.",
+      "Local beekeepers sell fresh jars of clover honey at Saturday morning farmers markets.",
+      "Drizzle golden honey gently over plain Greek yogurt and crunchy toasted walnuts."
+    ],
+    "explanation": "Uncountable food noun ('a jar of honey'). Also widely used in North America as an affectionate nickname ('Honey, could you pass the salt?').",
+    "ru": "мёд",
+    "review": false
+  },
+  {
+    "id": "hook_noun",
+    "word": "hook",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A curved piece of metal or plastic used for hanging things or catching fish.",
+    "examples": [
+      "Hang your wet winter coat neatly on the brass hook behind the door.",
+      "The angler carefully baited a tiny steel hook before casting into the stream.",
+      "Pop songs often succeed because of a catchy musical hook in the chorus."
+    ],
+    "explanation": "Countable noun used in homes ('coat hook'), fishing, boxing ('left hook'), and songwriting/writing (an opening line that grabs attention).",
+    "ru": "крючок, крюк, цепляющий мотив",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "authorize_verb",
+    "word": "authorize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To give official permission or legal authority for something to happen.",
+    "examples": [
+      "Only the finance director can authorize large payments above five thousand dollars.",
+      "City officials refused to authorize the late-night street concert without extra security.",
+      "Please sign this short form to authorize your doctor to share test results."
+    ],
+    "explanation": "Formal verb common in business, law, and technology ('authorize a payment', 'authorize someone to do something').",
+    "ru": "разрешать, уполномочивать, санкционировать",
+    "review": false
+  },
+  {
+    "id": "auto_noun",
+    "word": "auto",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A car or other road motor vehicle, or the industry that builds them.",
+    "examples": [
+      "Electric battery factories are transforming the global auto industry faster than expected.",
+      "My uncle worked thirty years as a skilled auto mechanic in Detroit.",
+      "Always compare yearly auto insurance quotes before renewing your family vehicle policy."
+    ],
+    "explanation": "American English countable noun (short for 'automobile'), most commonly used before another noun ('auto industry', 'auto parts', 'auto repair').",
+    "ru": "автомобиль, авто",
+    "review": false
+  },
+  {
+    "id": "autonomy_noun",
+    "word": "autonomy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The freedom for a country, group, or person to govern itself and make decisions.",
+    "examples": [
+      "Teachers perform better when principals give them greater autonomy over daily classroom lessons.",
+      "The island region gained local political autonomy while remaining part of the nation.",
+      "Remote workers often value the personal autonomy of choosing their own morning schedule."
+    ],
+    "explanation": "Formal uncountable noun used in politics and workplace culture ('personal autonomy', 'grant autonomy'). Related adjective: 'autonomous'.",
+    "ru": "автономия, самостоятельность, независимость",
+    "review": false
+  },
+  {
+    "id": "autumn_noun",
+    "word": "autumn",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The season of the year between summer and winter, when leaves fall from trees.",
+    "examples": [
+      "Crisp air and bright orange maple leaves make autumn my favorite hiking season.",
+      "Local farmers harvest sweet pumpkins and apples throughout late September and autumn.",
+      "University classes begin again every autumn after the long summer break ends."
+    ],
+    "explanation": "Countable or uncountable noun. Very common in British English; in American English 'fall' is more everyday while 'autumn' sounds slightly literary.",
+    "ru": "осень",
+    "review": false
+  },
+  {
+    "id": "availability_noun",
+    "word": "availability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of being ready to buy, use, or meet with someone.",
+    "examples": [
+      "Please check hotel room availability online before booking your nonrefundable train tickets.",
+      "Send me your availability for next Tuesday so we can schedule an interview.",
+      "Fresh fruit availability depends heavily on local rainfall during the spring months."
+    ],
+    "explanation": "Uncountable noun used for products ('check availability') and personal schedules ('your availability next week').",
+    "ru": "наличие, доступность, свободное время",
+    "review": false
+  },
+  {
+    "id": "await_verb",
+    "word": "await",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To wait for something to happen or arrive, often with excitement or worry.",
+    "examples": [
+      "Hundreds of anxious students await their final medical school entrance scores tomorrow.",
+      "Warm tea and fresh bread await tired hikers at the mountain cabin.",
+      "We still await an official reply from the insurance company regarding our claim."
+    ],
+    "explanation": "Formal transitive verb; never use 'for' after it ('await a reply', NOT 'await for a reply'). In everyday speech, use 'wait for'.",
+    "ru": "ждать, ожидать",
+    "review": false
+  },
+  {
+    "id": "awareness_noun",
+    "word": "awareness",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Knowledge and understanding that something exists or is important right now.",
+    "examples": [
+      "The community campaign aims to raise public awareness about safe bike helmet use.",
+      "There is growing awareness among shoppers that plastic bags harm ocean wildlife.",
+      "Drivers need constant awareness of cyclists turning near busy downtown intersections."
+    ],
+    "explanation": "Uncountable noun. Very common collocations: 'raise awareness', 'grow/growing awareness', 'public awareness', and 'awareness of'.",
+    "ru": "осведомлённость, осознание, понимание",
+    "review": false
+  },
+  {
+    "id": "awkward_adjective",
+    "word": "awkward",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Embarrassing and uncomfortable socially, or difficult to handle, move, or use.",
+    "examples": [
+      "An awkward silence filled the elevator after he forgot his neighbor's name.",
+      "Carrying an awkward heavy armchair up narrow stairs took three tired friends.",
+      "Teenagers often feel awkward standing on stage in front of a large crowd."
+    ],
+    "explanation": "Used for embarrassing moments ('awkward silence'), clumsy movement, or inconvenient shapes/times ('an awkward corner', 'an awkward time').",
+    "ru": "неловкий, неудобный, неуклюжий",
+    "review": false
+  },
+  {
+    "id": "backdrop_noun",
+    "word": "backdrop",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The scenery or background behind an event, stage, or situation.",
+    "examples": [
+      "Snowy alpine peaks formed a dramatic backdrop for the couple's wedding photographs.",
+      "The trade talks took place against a backdrop of rising global fuel prices.",
+      "Art students painted a colorful forest backdrop for Friday's school theater show."
+    ],
+    "explanation": "Countable noun used both literally in theater/photography and figuratively in news ('against a backdrop of crisis/change').",
+    "ru": "фон, задний план, декорация",
+    "review": false
+  },
+  {
+    "id": "backing_noun",
+    "word": "backing",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Financial or political support that helps a person, plan, or project succeed.",
+    "examples": [
+      "With financial backing from local investors, the café opened a second bakery downtown.",
+      "The clean transit plan won strong backing from both parents and teachers.",
+      "Smooth cello music provided gentle backing while the poet read aloud."
+    ],
+    "explanation": "Uncountable noun meaning support ('financial backing', 'gain backing') or background music ('backing track').",
+    "ru": "поддержка, финансирование, аккомпанемент",
+    "review": false
+  },
+  {
+    "id": "backup_noun",
+    "word": "backup",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An extra copy of computer files, or an extra person or plan ready if needed.",
+    "examples": [
+      "Always save a backup of your thesis on an external drive before traveling.",
+      "We packed a small battery lantern as a backup during our camping trip.",
+      "When the lead singer caught a cold, a backup vocalist stepped in smoothly."
+    ],
+    "explanation": "Countable or uncountable noun ('make a backup', 'need backup'). Also used before nouns ('backup plan', 'backup copy'). Note the verb is two words: 'back up'.",
+    "ru": "резервная копия, запасной вариант, подкрепление",
+    "review": false
+  },
+  {
+    "id": "badge_noun",
+    "word": "badge",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small piece of plastic or metal pinned or worn to show identity, rank, or membership.",
+    "examples": [
+      "Every visitor must wear a bright plastic name badge inside the research building.",
+      "The police officer showed his shiny silver badge before asking for witness statements.",
+      "Young scouts earn a new cloth badge after learning how to pitch tents."
+    ],
+    "explanation": "Countable noun ('ID badge', 'name badge', 'police badge'). Figuratively, 'a badge of honor' means something you wear proudly.",
+    "ru": "значок, бейдж, жетон",
+    "review": false
+  },
+  {
+    "id": "bail_noun",
+    "word": "bail",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money paid to a court so an accused person can stay free until their trial.",
+    "examples": [
+      "The judge set bail at ten thousand dollars after the morning court hearing.",
+      "His family borrowed money from relatives to post bail before the weekend.",
+      "The accused man was released on bail under strict rules to stay home."
+    ],
+    "explanation": "Uncountable legal noun. Common phrases: 'on bail', 'set bail', 'post bail', and 'deny bail'.",
+    "ru": "залог (в суде)",
+    "review": false
+  },
+  {
+    "id": "balanced_adjective",
+    "word": "balanced",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Giving fair attention to different sides, or containing healthy amounts of different parts.",
+    "examples": [
+      "Growing teenagers need a balanced diet with fresh vegetables, protein, and whole grains.",
+      "Good journalists write a balanced report that includes voices from every side.",
+      "Our weekly team schedule keeps a balanced mix of meetings and quiet focus."
+    ],
+    "explanation": "Positive adjective used for meals ('balanced diet'), opinions ('balanced view'), and budgets ('balanced budget'). Opposite: 'unbalanced'.",
+    "ru": "сбалансированный, взвешенный, уравновешенный",
+    "review": false
+  },
+  {
+    "id": "ballet_noun",
+    "word": "ballet",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A formal style of artistic stage dancing that uses graceful movements to tell stories.",
+    "examples": [
+      "My niece has practiced classical ballet every Tuesday afternoon since she turned six.",
+      "Tickets for the winter Nutcracker ballet sold out three weeks before opening night.",
+      "Professional ballet dancers spend hours each day strengthening their ankles and posture."
+    ],
+    "explanation": "Uncountable for the dance art ('study ballet') and countable for a single show or company ('a famous ballet'). Note the silent final 't'.",
+    "ru": "балет",
+    "review": false
+  },
+  {
+    "id": "balloon_noun",
+    "word": "balloon",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small colored rubber bag filled with air or light gas for parties or flying.",
+    "examples": [
+      "Children tied a bright red balloon to every wooden chair at the party.",
+      "A giant hot-air balloon floated slowly over the green valley at sunrise.",
+      "Careful not to pop that blue balloon near the sharp rose bushes."
+    ],
+    "explanation": "Countable noun for party balloons, weather balloons, and hot-air balloons. As a verb (informal), it means to grow rapidly ('debt ballooned').",
+    "ru": "воздушный шар, шарик",
+    "review": false
+  },
+  {
+    "id": "ballot_noun",
+    "word": "ballot",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A piece of paper or electronic form used to vote secretly in an election.",
+    "examples": [
+      "Each voter dropped a folded paper ballot into the locked wooden box.",
+      "Five local candidates appeared on the city council ballot this November.",
+      "Union members decided to hold a secret ballot before calling a bus strike."
+    ],
+    "explanation": "Countable noun used in elections ('cast a ballot', 'secret ballot', 'ballot box') and uncountable in 'vote by ballot'.",
+    "ru": "избирательный бюллетень, голосование",
+    "review": false
+  },
+  {
+    "id": "bang_verb",
+    "word": "bang",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hit something hard so it makes a sudden loud noise, or slam shut.",
+    "examples": [
+      "Do not bang the front door shut so loudly when baby is sleeping.",
+      "Someone started to bang on the kitchen window during the heavy midnight storm.",
+      "I always manage to bang my knee against the low coffee table edge."
+    ],
+    "explanation": "Works with or without an object ('the shutter banged in the wind' or 'bang your fist on the table'). Expressive everyday word.",
+    "ru": "стучать, хлопать, ударяться",
+    "review": false
+  },
+  {
+    "id": "bang_noun",
+    "word": "bang",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sudden very loud noise, or a sharp blow against a hard surface.",
+    "examples": [
+      "We heard a loud bang when the old bicycle tire burst in the garage.",
+      "The garden gate swung shut with a sudden bang as strong wind blew.",
+      "He got a painful bang on the elbow while sliding into second base."
+    ],
+    "explanation": "Countable noun ('a loud bang', 'with a bang'). In American English, plural 'bangs' means front hair cut across the forehead.",
+    "ru": "громкий звук, хлопок, удар",
+    "review": false
+  },
+  {
+    "id": "bankruptcy_noun",
+    "word": "bankruptcy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The legal state of a person or business that cannot pay back its debts.",
+    "examples": [
+      "Rising rent and falling sales forced the historic bookstore to declare bankruptcy.",
+      "Emergency government loans helped save three regional airlines from sudden bankruptcy.",
+      "Smart budgeting and lower debt kept the small factory far away from bankruptcy."
+    ],
+    "explanation": "Uncountable or countable noun used in law and finance. Common verbs: 'declare bankruptcy', 'file for bankruptcy', and 'avoid bankruptcy'.",
+    "ru": "банкротство, несостоятельность",
+    "review": false
+  },
+  {
+    "id": "banner_noun",
+    "word": "banner",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long piece of cloth or paper with words or a design, hung for display.",
+    "examples": [
+      "Volunteers hung a bright welcome banner across main street before the marathon.",
+      "Marchers carried a painted banner calling for cleaner air around local elementary schools.",
+      "Click the blue banner at the top of the webpage to download instructions."
+    ],
+    "explanation": "Countable noun used for street/protest signs, sports flags, and website advertising strips ('banner ad').",
+    "ru": "баннер, транспарант, растяжка",
+    "review": false
+  },
+  {
+    "id": "bare_adjective",
+    "word": "bare",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not covered by clothing, furniture, plants, or decoration; or only the basic minimum.",
+    "examples": [
+      "Walking with bare feet across warm summer sand feels wonderful after work.",
+      "Winter frost left every tall oak tree in the quiet park completely bare.",
+      "Bring only the bare essentials for a three-day backpacking trip in the hills."
+    ],
+    "explanation": "Used for uncovered skin/ground ('bare hands', 'bare floor') and minimal amounts ('bare minimum'). Do not confuse spelling with 'bear'.",
+    "ru": "голый, босой, пустой, минимальный",
+    "review": false
+  },
+  {
+    "id": "barely_adverb",
+    "word": "barely",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Only just, almost not, or with great difficulty because the amount is very small.",
+    "examples": [
+      "We ran up the station stairs and barely caught the last evening train.",
+      "The injured hiker could barely whisper after walking six hours through cold wind.",
+      "I barely recognized my childhood friend after ten years living in another country."
+    ],
+    "explanation": "Already has a negative meaning, so never use 'not' with it (say 'I can barely see', NOT 'I can't barely see').",
+    "ru": "едва, еле-еле, почти не",
+    "review": false
+  },
+  {
+    "id": "bargain_noun",
+    "word": "bargain",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Something bought for a much lower price than usual, or an agreement between people.",
+    "examples": [
+      "Buying this warm wool coat for thirty dollars was a real winter bargain.",
+      "Early shoppers at the weekend flea market always find every best bargain first.",
+      "Both sides kept their part of the bargain and finished the fence early."
+    ],
+    "explanation": "Countable noun. Key phrases: 'a great bargain', 'bargain hunter', and 'strike a bargain' (make an agreement).",
+    "ru": "выгодная покупка, сделка",
+    "review": false
+  },
+  {
+    "id": "barrel_noun",
+    "word": "barrel",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large round wooden or metal container with flat ends, or a gun's tube.",
+    "examples": [
+      "Winemakers age red grape juice inside each dark oak barrel for twelve long months.",
+      "Rainwater collected in a blue plastic barrel behind the greenhouse waters our tomatoes.",
+      "Global oil prices dropped below sixty dollars per barrel earlier this morning."
+    ],
+    "explanation": "Countable noun used for storage containers, an official oil volume unit (about 159 liters), and the metal tube of a firearm.",
+    "ru": "бочка, баррель, ствол",
+    "review": false
+  }
+]

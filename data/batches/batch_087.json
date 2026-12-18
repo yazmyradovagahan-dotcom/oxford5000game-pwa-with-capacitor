@@ -1,0 +1,122 @@
+[
+  {
+    "id": "worship_noun",
+    "word": "worship",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Religious prayer and ceremony honoring God, or intense admiration for someone.",
+    "examples": [
+      "Quiet Sunday morning worship brings neighbors together inside the stone village church.",
+      "Ancient temples served as peaceful places of public worship for centuries.",
+      "Young fans' loud hero worship embarrassed the shy teenage Olympic swimmer slightly."
+    ],
+    "explanation": "Uncountable noun ('place of worship', 'freedom of worship', 'hero worship').",
+    "ru": "богослужение, поклонение, почитание",
+    "review": false
+  },
+  {
+    "id": "worship_verb",
+    "word": "worship",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pray and honor God with religious ceremony, or admire someone deeply.",
+    "examples": [
+      "Local families gather peacefully every week to worship together in neighborhood churches.",
+      "Ancient farmers used to worship sun and rain deities hoping for good harvests.",
+      "Our joyful puppy seems to worship anyone holding warm peanut butter dog biscuits!"
+    ],
+    "explanation": "Works with or without an object. Note spelling: American English uses 'worshiped' or 'worshipped' (British prefers double 'p': 'worshipped').",
+    "ru": "поклоняться, молиться, боготворить",
+    "review": false
+  },
+  {
+    "id": "worthwhile_adjective",
+    "word": "worthwhile",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Important, useful, or enjoyable enough to justify the time, effort, or money spent.",
+    "examples": [
+      "Volunteering at the community animal shelter is a deeply worthwhile weekend activity.",
+      "Practicing difficult spelling words for ten minutes daily is definitely worthwhile.",
+      "Visiting the quiet hillside orchard proved a worthwhile detour on our drive."
+    ],
+    "explanation": "Positive adjective ('make it worthwhile', 'a worthwhile cause'). Also written as two words ('worth while') after 'be', though one word is standard.",
+    "ru": "стоящий, достойный, полезный",
+    "review": false
+  },
+  {
+    "id": "worthy_adjective",
+    "word": "worthy",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Deserving respect, praise, or support because of good qualities or effort.",
+    "examples": [
+      "Donating warm winter coats to neighborhood shelters is a truly worthy charity cause.",
+      "Her patient research on clean water deserves praise as a worthy achievement.",
+      "Every honest teammate is worthy of full trust during stressful championship matches."
+    ],
+    "explanation": "Follow with 'of' ('worthy of respect', 'worthy of attention'). Also used before nouns ('a worthy winner', 'worthy cause'). Opposite: 'unworthy'.",
+    "ru": "достойный, заслуживающий",
+    "review": false
+  },
+  {
+    "id": "wrist_noun",
+    "word": "wrist",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The flexible joint connecting your hand to the lower part of your arm.",
+    "examples": [
+      "She wears a classic silver watch neatly strapped around her left wrist.",
+      "Ice packs quickly reduce swelling after falling and spraining your wrist skating.",
+      "Take short typing breaks so every wrist joint stays relaxed and pain-free."
+    ],
+    "explanation": "Countable body noun. Silent 'w' at the start ('rist'). Idiom: 'a slap on the wrist' means a very mild warning or light punishment.",
+    "ru": "запястье",
+    "review": false
+  },
+  {
+    "id": "yell_verb",
+    "word": "yell",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To shout very loudly in anger, pain, excitement, or to be heard far away.",
+    "examples": [
+      "Lifeguards had to yell loudly over crashing waves to warn distant swimmers.",
+      "Please speak calmly indoors instead of trying to yell across three bedrooms.",
+      "Excited fans began to yell joyfully when our underdog team scored last second."
+    ],
+    "explanation": "Common everyday verb ('yell at someone' = shout angrily at them; 'yell out' = shout suddenly). Synonym: 'shout' or 'scream'.",
+    "ru": "кричать, вопить, орать",
+    "review": false
+  },
+  {
+    "id": "yield_noun",
+    "word": "yield",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The total amount of crops, profit, or energy produced from land, work, or money.",
+    "examples": [
+      "Warm spring showers produced an unusually high apple yield across family orchards.",
+      "Investors compare steady bond yield carefully against safer bank savings account interest.",
+      "Organic compost raised our backyard tomato yield without adding synthetic chemical sprays."
+    ],
+    "explanation": "Countable or uncountable noun used in agriculture ('crop yield') and finance ('high yield').",
+    "ru": "урожай, урожайность, доходность, выход",
+    "review": false
+  },
+  {
+    "id": "yield_verb",
+    "word": "yield",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To produce crops, results, or profits, or give way to traffic or pressure.",
+    "examples": [
+      "Patient language practice will always yield steady confidence over a few months.",
+      "Drivers turning left must yield safely to oncoming traffic and crossing pedestrians.",
+      "Two healthy pear trees yield plenty of sweet fruit every September afternoon."
+    ],
+    "explanation": "Three key senses: produce ('yield results'), surrender/give way ('yield to pressure'), and US traffic signs ('Yield' = UK 'Give Way').",
+    "ru": "приносить (плоды, результат), уступать",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "dive_verb",
+    "word": "dive",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To jump headfirst into water, or to move quickly downward through water or air.",
+    "examples": [
+      "The lifeguard warned children not to dive into the shallow pool end.",
+      "Hungry seabirds often dive straight into cold ocean waves to catch fish.",
+      "Stock prices began to dive sharply right after the disappointing sales report."
+    ],
+    "explanation": "Used literally for swimming and jumping into water, and figuratively for sudden drops in numbers or prices. Irregular past forms can be 'dived' or 'dove' (US).",
+    "ru": "нырять, погружаться, пикировать",
+    "review": false
+  },
+  {
+    "id": "dive_noun",
+    "word": "dive",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A jump into water with your arms and head first, or a sudden drop downward.",
+    "examples": [
+      "Her graceful dive from the high board earned top marks from judges.",
+      "The swimmer took a quick dive beneath the surface to retrieve keys.",
+      "Local temperatures took a sudden dive when the cold northern wind arrived."
+    ],
+    "explanation": "Commonly follows 'take a dive' or 'make a dive'. Can also mean a cheap, messy bar in informal American English.",
+    "ru": "нырок, прыжок в воду, резкое падение",
+    "review": false
+  },
+  {
+    "id": "diverse_adjective",
+    "word": "diverse",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Including many different types of people, ideas, cultures, or things.",
+    "examples": [
+      "This neighborhood is known for its diverse range of family-owned street restaurants.",
+      "The festival attracts a diverse crowd of musicians from over thirty countries.",
+      "Healthy forests support diverse wildlife, from tiny beetles to large brown bears."
+    ],
+    "explanation": "Almost always positive or neutral, used with nouns like 'range', 'group', 'background', and 'culture'. Often paired with 'culturally' or 'widely'.",
+    "ru": "разнообразный, разный, многообразный",
+    "review": false
+  },
+  {
+    "id": "diversity_noun",
+    "word": "diversity",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The state of having many different kinds of people, cultures, or natural forms together.",
+    "examples": [
+      "National parks protect the rich diversity of plants and birds in mountains.",
+      "Universities welcome cultural diversity because students learn from different life experiences.",
+      "There is great diversity in how regions celebrate the traditional harvest holiday."
+    ],
+    "explanation": "Usually uncountable, frequently appearing in 'cultural diversity', 'biological diversity', and 'diversity of'.",
+    "ru": "разнообразие, многообразие",
+    "review": false
+  },
+  {
+    "id": "divert_verb",
+    "word": "divert",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make someone or something change direction, or to turn attention away from something.",
+    "examples": [
+      "Police had to divert morning traffic onto smaller streets after the accident.",
+      "Bright toys can quickly divert a tired toddler's attention during long flights.",
+      "The city decided to divert extra funds toward repairing old school roofs."
+    ],
+    "explanation": "Often followed by prepositions like 'to', 'toward', 'into', or 'away from'. Common with 'traffic', 'attention', 'rivers', and 'money'.",
+    "ru": "отводить, перенаправлять, отвлекать",
+    "review": false
+  },
+  {
+    "id": "dividend_noun",
+    "word": "dividend",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A part of a company's profits paid regularly to the people who own shares in it.",
+    "examples": [
+      "The energy firm announced a higher annual dividend for loyal shareholders today.",
+      "Many retired investors rely on quarterly dividend payments for steady extra income.",
+      "Buying healthy food and exercising daily will pay a big health dividend."
+    ],
+    "explanation": "Primarily a finance term paired with 'pay a dividend'. Figuratively, 'pay dividends' means an effort brings good results later.",
+    "ru": "дивиденд, доля прибыли",
+    "review": false
+  },
+  {
+    "id": "divorce_noun",
+    "word": "divorce",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The legal ending of a marriage between two people.",
+    "examples": [
+      "Their friendly divorce allowed both parents to share care of the children.",
+      "A lawyer explained the paperwork needed to file for an uncontested divorce.",
+      "The couple finalized their divorce last spring after living apart two years."
+    ],
+    "explanation": "Can be countable or uncountable. Common collocations include 'get a divorce', 'file for divorce', and 'divorce rate'.",
+    "ru": "развод, расторжение брака",
+    "review": false
+  },
+  {
+    "id": "divorce_verb",
+    "word": "divorce",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To legally end your marriage with your husband or wife.",
+    "examples": [
+      "She decided to divorce her husband after years of living separate lives.",
+      "Many couples try counseling first before they choose to divorce each other.",
+      "It is difficult to divorce personal feelings from big decisions at work."
+    ],
+    "explanation": "Used directly with a person ('divorce someone') without 'from'. In the figurative sense ('divorce A from B'), it means to separate two ideas.",
+    "ru": "разводиться, расторгать брак, отделять",
+    "review": false
+  },
+  {
+    "id": "doctrine_noun",
+    "word": "doctrine",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A set of official beliefs or principles taught by a religion, political group, or government.",
+    "examples": [
+      "Historians studied how the new foreign policy doctrine shaped trade across Europe.",
+      "Every priest learns the core religious doctrine during years of seminary study.",
+      "The legal doctrine of fair use allows short quotes in book reviews."
+    ],
+    "explanation": "Formal noun used in politics, religion, and law. Can be countable ('a legal doctrine') or uncountable when speaking generally.",
+    "ru": "доктрина, учение, принцип",
+    "review": false
+  },
+  {
+    "id": "documentation_noun",
+    "word": "documentation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Official papers or written instructions that prove something or explain how something works.",
+    "examples": [
+      "Applicants must bring valid identity documentation to the visa interview office.",
+      "Good software documentation helps new programmers understand how every tool works.",
+      "The border guard asked to see all shipping documentation for the truck."
+    ],
+    "explanation": "Uncountable formal noun (never say 'documentations'). Use 'a document' for a single paper or file.",
+    "ru": "документация, документы",
+    "review": false
+  },
+  {
+    "id": "domain_noun",
+    "word": "domain",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A particular area of knowledge, work, or responsibility, or a registered internet address.",
+    "examples": [
+      "Medical research is no longer the private domain of large universities alone.",
+      "Our bakery registered a short website domain so customers find us easily.",
+      "Managing the household budget became his main domain after he retired early."
+    ],
+    "explanation": "Formal for a field of activity ('the public domain', 'in the domain of'), and everyday in tech for a web address ('domain name').",
+    "ru": "область, сфера, домен",
+    "review": false
+  },
+  {
+    "id": "dominance_noun",
+    "word": "dominance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The power or control that one person, group, or thing has over others.",
+    "examples": [
+      "Smaller coffee shops struggled against the market dominance of giant global chains.",
+      "That basketball team kept total dominance over the league for five seasons.",
+      "Critics worried about the growing dominance of one search engine online."
+    ],
+    "explanation": "Uncountable noun commonly paired with 'market', 'global', or 'political', and followed by 'over' or 'in'.",
+    "ru": "господство, доминирование, преобладание",
+    "review": false
+  },
+  {
+    "id": "dominant_adjective",
+    "word": "dominant",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "More powerful, important, or noticeable than others of the same kind.",
+    "examples": [
+      "Most right-handed writers use their dominant hand when throwing a heavy ball.",
+      "English remains the dominant language at international aviation and shipping conferences.",
+      "A tall oak was the dominant tree in the center of the park."
+    ],
+    "explanation": "Used in biology ('dominant gene', 'dominant hand'), business ('dominant position'), and general description. Neutral or analytical in tone.",
+    "ru": "доминирующий, преобладающий, главный",
+    "review": false
+  },
+  {
+    "id": "donation_noun",
+    "word": "donation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Money, food, blood, or goods that you give to help a person or charity.",
+    "examples": [
+      "Every small donation helps the animal shelter buy warm blankets for winter.",
+      "She made a generous donation of used books to the village library.",
+      "Blood donation takes less than an hour and can save several lives."
+    ],
+    "explanation": "Countable when referring to a gift ('make a donation to'), and uncountable in phrases like 'blood donation' or 'organ donation'.",
+    "ru": "пожертвование, дар, взнос",
+    "review": false
+  },
+  {
+    "id": "donor_noun",
+    "word": "donor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or organization that gives money, blood, or organs to help others.",
+    "examples": [
+      "An anonymous donor paid for twenty new laptops at the local school.",
+      "The hospital thanked every blood donor who visited during the summer drive.",
+      "International donor countries pledged emergency food aid after the coastal storm."
+    ],
+    "explanation": "Common in charity ('major donor'), medicine ('blood donor', 'organ donor'), and politics ('donor country').",
+    "ru": "донор, жертвователь, спонсор",
+    "review": false
+  },
+  {
+    "id": "dose_noun",
+    "word": "dose",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A measured amount of medicine taken at one time, or a small amount of something.",
+    "examples": [
+      "Always take the exact dose written on the bottle by your pharmacist.",
+      "Nurses gave the young patient a second dose of the flu vaccine.",
+      "A healthy dose of humor helps coworkers stay calm during busy weeks."
+    ],
+    "explanation": "Used literally in medicine ('a high/low dose of') and figuratively for qualities like humor or realism ('a healthy dose of reality').",
+    "ru": "доза, порция",
+    "review": false
+  },
+  {
+    "id": "dot_noun",
+    "word": "dot",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A very small round mark or spot.",
+    "examples": [
+      "From the airplane window, the distant ship looked like a tiny dot.",
+      "Please sign on the line right next to the red ink dot.",
+      "Her summer dress had a pattern of white dot shapes on blue."
+    ],
+    "explanation": "Everyday countable noun. Also used in reading web addresses aloud ('dot com') and the idiom 'on the dot' (exactly on time).",
+    "ru": "точка, крапинка, пятнышко",
+    "review": false
+  },
+  {
+    "id": "drain_verb",
+    "word": "drain",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To remove liquid from something, or to gradually use up energy, money, or resources.",
+    "examples": [
+      "Remember to drain the boiled pasta in a strainer before adding sauce.",
+      "Running several video apps at once will quickly drain your phone battery.",
+      "Water began to drain slowly through the clogged kitchen sink pipe."
+    ],
+    "explanation": "Works both with an object ('drain the water') and without ('the sink won't drain'). Often used figuratively for energy or savings.",
+    "ru": "сливать, осушать, истощать",
+    "review": false
+  },
+  {
+    "id": "dramatically_adverb",
+    "word": "dramatically",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a sudden, very noticeable, and often surprising way.",
+    "examples": [
+      "Solar panel prices fell dramatically over the past ten years worldwide.",
+      "Her speaking skills improved dramatically after she joined the weekly debate club.",
+      "Air quality in the valley changed dramatically once the heavy rain stopped."
+    ],
+    "explanation": "Very common in news, business reports, and essays with change verbs like 'increase', 'drop', 'improve', or 'change'.",
+    "ru": "резко, значительно, кардинально",
+    "review": false
+  },
+  {
+    "id": "drift_verb",
+    "word": "drift",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move slowly and smoothly on water or air without control, or to move gradually.",
+    "examples": [
+      "Without paddles, our small wooden boat started to drift toward the reeds.",
+      "Thick white clouds continued to drift across the blue afternoon sky.",
+      "Tired commuters often let their minds drift while riding the evening train."
+    ],
+    "explanation": "Intransitive verb often paired with 'away', 'apart', 'off', or 'across'. 'Drift apart' means two friends slowly become less close.",
+    "ru": "дрейфовать, плыть по течению, уноситься",
+    "review": false
+  },
+  {
+    "id": "driving_adjective",
+    "word": "driving",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having great force, energy, or strong influence that pushes something forward.",
+    "examples": [
+      "Tourists hurried inside shops to escape the cold driving rain outside.",
+      "Curiosity about space was the driving force behind her long science career.",
+      "A strong driving rhythm in the drums kept everyone dancing until midnight."
+    ],
+    "explanation": "Always placed before a noun. Most common collocations are 'driving force', 'driving rain', 'driving snow', and 'driving ambition'.",
+    "ru": "движущий, проливной, мощный",
+    "review": false
+  },
+  {
+    "id": "drone_noun",
+    "word": "drone",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An aircraft without a pilot inside that is controlled from the ground, or a low continuous sound.",
+    "examples": [
+      "The filmmaker used a small camera drone to film the mountain waterfall.",
+      "Engineers sent an inspection drone under the bridge to check for cracks.",
+      "We heard the steady low drone of highway traffic through the window."
+    ],
+    "explanation": "Most commonly refers to an unmanned flying device today, though it also means a continuous humming sound or a male bee.",
+    "ru": "дрон, беспилотник, гул",
+    "review": false
+  },
+  {
+    "id": "drought_noun",
+    "word": "drought",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A long period of dry weather with very little or no rain.",
+    "examples": [
+      "Months of severe drought dried up the village wells and damaged wheat.",
+      "Farmers prayed for heavy autumn rain to end the long summer drought.",
+      "Cities introduced water limits during the worst drought in forty years."
+    ],
+    "explanation": "Can be countable or uncountable ('suffer from drought', 'a severe drought'). Pronounced to rhyme with 'out', not 'bought'.",
+    "ru": "засуха",
+    "review": false
+  },
+  {
+    "id": "drown_verb",
+    "word": "drown",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To die because you are under water and cannot breathe, or to cover with liquid or sound.",
+    "examples": [
+      "Always wear a life jacket so you do not drown in deep water.",
+      "Heavy street traffic threatened to drown out the quiet street musician's violin.",
+      "Please do not drown the fresh green salad in too much salty dressing."
+    ],
+    "explanation": "Used without an object when someone dies in water, and with an object when drowning a sound ('drown out') or pouring too much liquid.",
+    "ru": "тонуть, утопить, заглушать",
+    "review": false
+  },
+  {
+    "id": "dual_adjective",
+    "word": "dual",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having two parts, roles, or uses at the same time.",
+    "examples": [
+      "Because her parents come from two countries, she holds dual citizenship today.",
+      "The folding sofa serves a dual purpose as seating and a guest bed.",
+      "Learner cars have dual pedals so the instructor can brake safely anytime."
+    ],
+    "explanation": "Always used before a noun, not after 'is'. Common collocations include 'dual citizenship', 'dual purpose', 'dual role', and 'dual income'.",
+    "ru": "двойной, сдвоенный",
+    "review": false
+  }
+]

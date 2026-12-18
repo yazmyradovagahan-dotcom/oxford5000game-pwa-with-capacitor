@@ -1,0 +1,377 @@
+[
+  {
+    "id": "fabulous_adjective",
+    "word": "fabulous",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely good, wonderful, exciting, or impressively stylish.",
+    "examples": [
+      "We had a fabulous weekend camping beside the clear mountain lake in June.",
+      "Thank you for baking such a fabulous lemon cake for my birthday!",
+      "Our tour guide knew fabulous quiet trails far away from crowded tourist buses."
+    ],
+    "explanation": "Warm, enthusiastic everyday adjective (do not use 'very' before it—use 'absolutely fabulous'). Slightly informal and expressive.",
+    "ru": "потрясающий, сказочный, великолепный",
+    "review": false
+  },
+  {
+    "id": "facilitate_verb",
+    "word": "facilitate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make an action, learning process, or meeting easier and smoother to accomplish.",
+    "examples": [
+      "Clear color diagrams help facilitate faster learning when studying complex grammar rules.",
+      "A trained mediator helped facilitate calm neighborhood talks about parking permits.",
+      "Direct rail links between towns facilitate easy daily commuting without personal cars."
+    ],
+    "explanation": "Formal verb common in business, education, and academia ('facilitate communication', 'facilitate growth'). Related noun: 'facilitator'.",
+    "ru": "облегчать, способствовать, содействовать",
+    "review": false
+  },
+  {
+    "id": "faction_noun",
+    "word": "faction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A smaller subgroup inside a larger political party or organization with different goals.",
+    "examples": [
+      "A younger reform faction inside the party pushed for stronger green energy laws.",
+      "Disagreements between each rival faction delayed the club's annual budget vote.",
+      "Our neighborhood association split briefly when one vocal faction opposed new lights."
+    ],
+    "explanation": "Countable noun common in politics and history ('warring factions', 'moderate faction'). Often implies rivalry or division.",
+    "ru": "фракция, группировка",
+    "review": false
+  },
+  {
+    "id": "faculty_noun",
+    "word": "faculty",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The teaching staff of a school or university, or a natural mental/physical ability.",
+    "examples": [
+      "Experienced science faculty members offer weekly office hours to help first-year students.",
+      "My ninety-year-old grandfather keeps every sharp mental faculty by reading daily newspapers.",
+      "The university opened a new medical faculty building near the teaching hospital."
+    ],
+    "explanation": "In US English, 'the faculty' means all teachers at a school/college. In UK English, it often means a university department ('Faculty of Arts'). Also means a bodily sense.",
+    "ru": "профессорско-преподавательский состав, факультет, способность",
+    "review": false
+  },
+  {
+    "id": "fade_verb",
+    "word": "fade",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To slowly lose brightness, color, loudness, or strength until disappearing.",
+    "examples": [
+      "Bright sunlight through south windows can fade painted book covers over several summers.",
+      "Hopes of a dry outdoor picnic began to fade as gray clouds gathered.",
+      "Distant train whistles fade gently into night silence across the quiet farm."
+    ],
+    "explanation": "Works without an object ('colors fade', 'memories fade') or with an object ('sun fades fabric'). Common phrasal verbs: 'fade away', 'fade out'.",
+    "ru": "выцветать, угасать, затихать",
+    "review": false
+  },
+  {
+    "id": "fairness_noun",
+    "word": "fairness",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of treating everyone equally and honestly without bias.",
+    "examples": [
+      "Players praised the young referee for her calm fairness throughout the tense match.",
+      "In all fairness, nobody warned our guests about the steep gravel driveway.",
+      "Clear grading rubrics ensure greater fairness when teachers score student essays."
+    ],
+    "explanation": "Uncountable noun. Very common spoken phrase: 'in fairness' or 'to be fair' (used when admitting another side of an argument).",
+    "ru": "справедливость, честность, беспристрастность",
+    "review": false
+  },
+  {
+    "id": "fake_adjective",
+    "word": "fake",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Not real or genuine, made to look real in order to trick people.",
+    "examples": [
+      "Security staff spotted a fake museum ticket because the paper felt too thin.",
+      "Never buy cheap electronics from websites filled with obvious fake five-star reviews.",
+      "The warm winter coat uses soft fake fur around the hood."
+    ],
+    "explanation": "Everyday adjective for forged objects ('fake passport', 'fake news') or imitation materials ('fake leather'). Also used as a noun and verb.",
+    "ru": "поддельный, фальшивый, искусственный",
+    "review": false
+  },
+  {
+    "id": "fame_noun",
+    "word": "fame",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The state of being known and talked about by huge numbers of people.",
+    "examples": [
+      "Sudden online fame surprised the quiet baker whose bread videos went viral.",
+      "Many talented character actors prefer steady theater work over noisy Hollywood fame.",
+      "Her hometown museum created a small hall of fame honoring Olympic swimmers."
+    ],
+    "explanation": "Uncountable noun (never 'a fame'). Common collocations: 'rise to fame', 'fame and fortune', 'hall of fame'. Adjective: 'famous'.",
+    "ru": "слава, известность",
+    "review": false
+  },
+  {
+    "id": "fantasy_noun",
+    "word": "fantasy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An imagined pleasant situation unlikely to happen, or magic-filled fiction stories.",
+    "examples": [
+      "Teenagers love reading epic fantasy novels filled with dragons and secret maps.",
+      "Buying a quiet seaside lighthouse is my favorite daydream fantasy after busy weeks.",
+      "Good budget planning helps separate realistic travel goals from pure financial fantasy."
+    ],
+    "explanation": "Countable or uncountable noun (plural 'fantasies'). Used for daydreams ('live in a fantasy world') and the literary/film genre ('fantasy movie').",
+    "ru": "фантазия, фэнтези, мечта",
+    "review": false
+  },
+  {
+    "id": "fare_noun",
+    "word": "fare",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The amount of money you pay to travel on a bus, train, taxi, or plane.",
+    "examples": [
+      "The city lowered student bus fare to one dollar for every morning ride.",
+      "Always ask the taxi driver about approximate airport fare before loading heavy bags.",
+      "Booking early helps families find a much cheaper return train fare online."
+    ],
+    "explanation": "Countable noun specifically for passenger transport prices ('bus fare', 'airfare'). Never use 'fare' for hotel rooms or museum tickets—use 'rate' or 'fee'.",
+    "ru": "плата за проезд, тариф, стоимость билета",
+    "review": false
+  },
+  {
+    "id": "fatal_adjective",
+    "word": "fatal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Causing death, or leading to complete ruin and failure.",
+    "examples": [
+      "Wearing seat belts prevents thousands of fatal highway injuries every single year.",
+      "Skipping safety checks proved to be a fatal flaw in the rocket launch.",
+      "Doctors quickly treated the snakebite before the venom could become fatal."
+    ],
+    "explanation": "Used in accidents/medicine ('fatal accident', 'fatal disease') and figuratively ('fatal error', 'fatal mistake' = ruinous mistake).",
+    "ru": "смертельный, летальный, роковой",
+    "review": false
+  },
+  {
+    "id": "fate_noun",
+    "word": "fate",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A power believed to control future events, or what finally happens to someone.",
+    "examples": [
+      "City council members will vote tomorrow to decide the historic library's fate.",
+      "By a strange twist of fate, the two cousins applied for identical jobs.",
+      "Ancient Greek plays often show heroes struggling bravely against cruel fate."
+    ],
+    "explanation": "Uncountable for destiny ('believe in fate') and countable for someone's final outcome ('meet a terrible fate', 'seal someone's fate').",
+    "ru": "судьба, участь, рок",
+    "review": false
+  },
+  {
+    "id": "favorable_adjective",
+    "word": "favorable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Positive and approving, or giving good helpful conditions for success.",
+    "examples": [
+      "Mild spring rain and warm sunshine created favorable conditions for early strawberries.",
+      "Our local bakery earned very favorable reviews from food writers across town.",
+      "Sailors waited patiently for favorable winds before leaving the sheltered harbor."
+    ],
+    "explanation": "Formal positive adjective ('favorable weather', 'favorable impression', 'favorable terms'). British spelling is 'favourable'. Opposite: 'unfavorable'.",
+    "ru": "благоприятный, положительный, выгодный",
+    "review": false
+  },
+  {
+    "id": "felony_noun",
+    "word": "felony",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A very serious crime, such as arson or robbery, punished by long prison terms.",
+    "examples": [
+      "In many states, stealing a motor vehicle is classified as a serious felony.",
+      "The defendant faced a felony charge after breaking into the jewelry vault.",
+      "A felony conviction can make finding certain licensed government jobs much harder."
+    ],
+    "explanation": "American English legal countable noun (plural 'felonies'). More serious than a 'misdemeanor' (minor crime).",
+    "ru": "тяжкое преступление, фелония",
+    "review": false
+  },
+  {
+    "id": "feminist_adjective",
+    "word": "feminist",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Supporting equal legal, social, and economic rights and opportunities for women.",
+    "examples": [
+      "College students read classic feminist essays on equal education and workplace fairness.",
+      "The small bookstore features a lively feminist history shelf beside politics.",
+      "Her grandmother participated in early feminist rallies for equal pay in 1972."
+    ],
+    "explanation": "Used before nouns ('feminist movement', 'feminist writer', 'feminist ideas').",
+    "ru": "феминистский",
+    "review": false
+  },
+  {
+    "id": "feminist_noun",
+    "word": "feminist",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who believes in and works for equal rights and opportunities for women.",
+    "examples": [
+      "As a lifelong feminist, my aunt mentored dozens of young female engineers.",
+      "Every thoughtful feminist in the club supported paid family leave for both parents.",
+      "Historians honored the brave nineteenth-century feminist who campaigned for women's voting rights."
+    ],
+    "explanation": "Countable noun applicable to people of any gender who support women's equality.",
+    "ru": "феминистка, феминист",
+    "review": false
+  },
+  {
+    "id": "fiber_noun",
+    "word": "fiber",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A thin thread in plants, cloth, or cables, or plant roughage in food.",
+    "examples": [
+      "Oatmeal, apples, and beans provide healthy dietary fiber that helps daily digestion.",
+      "New underground fiber optic cables bring fast internet speeds to rural villages.",
+      "Wool is a warm natural fiber ideal for thick winter hiking socks."
+    ],
+    "explanation": "Uncountable in nutrition ('high in fiber') and countable for individual threads ('cotton fibers'). British spelling is 'fibre'.",
+    "ru": "волокно, клетчатка, нить",
+    "review": false
+  },
+  {
+    "id": "fierce_adjective",
+    "word": "fierce",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Angry, aggressive, and frightening, or extremely strong and intense.",
+    "examples": [
+      "Fierce winter winds knocked down power lines across three coastal towns last night.",
+      "Two neighborhood coffee shops face fierce competition since the new train station opened.",
+      "A fierce protective watchdog barked loudly whenever strangers approached the farm gate."
+    ],
+    "explanation": "Strong adjective used for weather ('fierce storm'), rivalry ('fierce debate', 'fierce competition'), and wild animals.",
+    "ru": "свирепый, яростный, ожесточённый, сильный",
+    "review": false
+  },
+  {
+    "id": "filmmaker_noun",
+    "word": "filmmaker",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who directs or produces movies, especially independent or documentary films.",
+    "examples": [
+      "A young local filmmaker won best documentary at Saturday's city movie festival.",
+      "Every independent filmmaker learns how to tell strong stories on a modest budget.",
+      "The celebrated filmmaker answered student questions after screening her quiet winter drama."
+    ],
+    "explanation": "Countable compound noun written as one solid word. Covers directors, producers, or writers making movies.",
+    "ru": "кинематографист, режиссёр",
+    "review": false
+  },
+  {
+    "id": "filter_noun",
+    "word": "filter",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A device that removes dirt from air or water, or software adjusting photos or lists.",
+    "examples": [
+      "Change your paper coffee filter every morning before brewing a fresh pot.",
+      "Clean the air conditioner filter monthly so cool air flows without extra energy.",
+      "She added a warm vintage color filter to her sunset beach photograph."
+    ],
+    "explanation": "Countable noun used in kitchens ('water filter'), engines ('oil filter'), photography, and software/email ('spam filter').",
+    "ru": "фильтр",
+    "review": false
+  },
+  {
+    "id": "filter_verb",
+    "word": "filter",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pass liquid, air, or information through something to remove unwanted parts.",
+    "examples": [
+      "Mountain campers always filter stream water carefully before pouring it into bottles.",
+      "Use the price slider to filter hotel search results below one hundred dollars.",
+      "Soft morning sunlight began to filter gently through green kitchen window leaves."
+    ],
+    "explanation": "Transitive for cleaning liquids or sorting data ('filter emails'), and intransitive when light or news slowly passes through ('filter through').",
+    "ru": "фильтровать, очищать, просачиваться",
+    "review": false
+  },
+  {
+    "id": "fine_noun",
+    "word": "fine",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An amount of money you must pay as official punishment for breaking a rule.",
+    "examples": [
+      "Returning overdue library books late costs a small daily fine of ten cents.",
+      "He received a heavy parking fine after leaving his van near a hydrant.",
+      "The factory paid a huge environmental fine for polluting the local creek."
+    ],
+    "explanation": "Countable noun ('pay a fine', 'face a fine', 'parking fine'). Unrelated to the adjective 'fine' (good/thin).",
+    "ru": "штраф",
+    "review": false
+  },
+  {
+    "id": "fine_verb",
+    "word": "fine",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To punish someone officially by ordering them to pay a sum of money.",
+    "examples": [
+      "Park rangers can fine careless campers for leaving plastic trash near trails.",
+      "Traffic judges often fine drivers who speed through active school construction zones.",
+      "City inspectors decided to fine the restaurant after finding blocked fire exits."
+    ],
+    "explanation": "Transitive legal verb, commonly used in 'fine someone for doing something' or passive 'be fined $100'.",
+    "ru": "штрафовать, налагать штраф",
+    "review": false
+  },
+  {
+    "id": "firearm_noun",
+    "word": "firearm",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A gun that a person can carry and shoot, such as a rifle or pistol.",
+    "examples": [
+      "Strict airport laws forbid carrying any firearm inside passenger carry-on luggage.",
+      "Hunters must lock every unloaded firearm inside a steel cabinet at home.",
+      "Police confirmed that no firearm was recovered during the downtown arrest."
+    ],
+    "explanation": "Formal countable noun used in law, news, and safety rules rather than casual speech ('gun'). Often plural ('firearms').",
+    "ru": "огнестрельное оружие",
+    "review": false
+  },
+  {
+    "id": "firefighter_noun",
+    "word": "firefighter",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A trained person whose job is to put out dangerous fires and rescue people.",
+    "examples": [
+      "A brave firefighter carried the frightened orange cat down the wooden ladder.",
+      "Every autumn, our local firefighter visits schools to check smoke alarm batteries.",
+      "My cousin trained six months to become a volunteer rural firefighter."
+    ],
+    "explanation": "Countable gender-neutral noun preferred today over 'fireman'. Written as one solid word.",
+    "ru": "пожарный",
+    "review": false
+  }
+]

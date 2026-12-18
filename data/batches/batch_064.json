@@ -1,0 +1,377 @@
+[
+  {
+    "id": "rebellion_noun",
+    "word": "rebellion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An organized armed fight against rulers, or open refusal to obey authority.",
+    "examples": [
+      "High grain taxes sparked a sudden peasant rebellion across northern farming villages in 1790.",
+      "Teenage rebellion often shows up through loud music, odd haircuts, and messy bedrooms.",
+      "Troops arrived quickly to calm the brief rebellion before harvest season began."
+    ],
+    "explanation": "Countable or uncountable noun ('spark a rebellion', 'in open rebellion'). Related verb: 'rebel'.",
+    "ru": "восстание, бунт, неповиновение",
+    "review": false
+  },
+  {
+    "id": "rebuild_verb",
+    "word": "rebuild",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To build something damaged or broken again, or restore trust or strength.",
+    "examples": [
+      "Volunteers came together every weekend to rebuild the burned wooden village schoolhouse.",
+      "It takes steady honesty over months to rebuild broken trust between close friends.",
+      "Coastal towns used stronger stone blocks to rebuild seawalls after last winter's storm."
+    ],
+    "explanation": "Irregular transitive verb ('rebuilt', 'rebuilt'). Used for physical structures ('rebuild a bridge') and abstract recovery ('rebuild your life/confidence').",
+    "ru": "отстраивать заново, восстанавливать",
+    "review": false
+  },
+  {
+    "id": "receiver_noun",
+    "word": "receiver",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The part of a phone or radio catching signals, or a person receiving something.",
+    "examples": [
+      "Pick up the old telephone receiver carefully if the desk line rings downstairs.",
+      "Our stereo receiver connects four living room speakers cleanly to the television.",
+      "The fast football receiver caught a thirty-yard pass right beside the sideline."
+    ],
+    "explanation": "Countable noun used in electronics ('radio receiver'), classic phones, American football ('wide receiver'), and finance/law (an official managing a bankrupt firm).",
+    "ru": "приёмник, телефонная трубка, получатель",
+    "review": false
+  },
+  {
+    "id": "recession_noun",
+    "word": "recession",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A difficult period when a country's economy shrinks, trade slows, and unemployment rises.",
+    "examples": [
+      "Small restaurants struggled to keep tables full during the mild economic recession.",
+      "Central banks often cut interest rates to help businesses recover after a recession.",
+      "Careful emergency savings help families stay secure whenever an unexpected recession hits."
+    ],
+    "explanation": "Countable or uncountable economics noun ('in recession', 'deep recession', 'weather a recession'). Milder than an economic 'depression'.",
+    "ru": "рецессия, экономический спад",
+    "review": false
+  },
+  {
+    "id": "recipient_noun",
+    "word": "recipient",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or organization that formally receives money, an award, mail, or help.",
+    "examples": [
+      "Double-check the recipient name and street postal code before mailing birthday gifts.",
+      "Every scholarship recipient received a printed letter inviting them to Friday's ceremony.",
+      "Our neighborhood food pantry became a grateful recipient of fresh farm donations."
+    ],
+    "explanation": "Formal countable noun ('award recipient', 'organ recipient', 'email recipient'). Everyday speech uses 'receiver' or 'person getting it'.",
+    "ru": "получатель, адресат, лауреат",
+    "review": false
+  },
+  {
+    "id": "reckon_verb",
+    "word": "reckon",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To think, suppose, or estimate something informally, or calculate a total.",
+    "examples": [
+      "I reckon we can reach the mountain cabin before sunset if traffic stays light.",
+      "How much paint do you reckon we need for two small bedroom walls?",
+      "Engineers reckon the bridge repairs will finish smoothly before winter snows start."
+    ],
+    "explanation": "Very common in British and informal American speech meaning 'think/suppose' ('I reckon so'). Phrasal verb: 'reckon with' (deal with something powerful).",
+    "ru": "полагать, считать, прикидывать",
+    "review": false
+  },
+  {
+    "id": "recognition_noun",
+    "word": "recognition",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Public praise and thanks for good work, or knowing someone/something seen before.",
+    "examples": [
+      "Quiet volunteer nurses finally received public recognition for years of tireless evening care.",
+      "Modern phone cameras use fast face recognition to unlock screens within a second.",
+      "Ten years away had changed the old neighborhood almost beyond recognition."
+    ],
+    "explanation": "Uncountable noun ('in recognition of', 'beyond recognition', 'voice recognition'). Related verb: 'recognize'.",
+    "ru": "признание, узнавание, распознавание",
+    "review": false
+  },
+  {
+    "id": "reconstruction_noun",
+    "word": "reconstruction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Rebuilding something destroyed, or recreating a past event or model from clues.",
+    "examples": [
+      "Postwar reconstruction gave priority to repairing damaged rail bridges and neighborhood schools.",
+      "Police filmed a careful traffic reconstruction to understand how the midnight crash happened.",
+      "Museum artists built a colorful wooden reconstruction of an ancient Greek trading ship."
+    ],
+    "explanation": "Uncountable for rebuilding ruined places and countable for historical/forensic models or reenactments.",
+    "ru": "восстановление, реконструкция",
+    "review": false
+  },
+  {
+    "id": "recount_verb",
+    "word": "recount",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To tell someone about a past event or experience in clear detail.",
+    "examples": [
+      "Grandfather loved to recount funny train stories from his youth over Sunday tea.",
+      "Witnesses were asked to recount every detail they saw outside the bank.",
+      "Travelers gathered around the campfire to recount close calls on steep mountain trails."
+    ],
+    "explanation": "Formal transitive verb ('recount a story', 'recount an experience'). Note: when stressed on the first syllable ('REE-count'), it means counting votes again.",
+    "ru": "рассказывать, пересказывать, излагать",
+    "review": false
+  },
+  {
+    "id": "recovery_noun",
+    "word": "recovery",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Returning to good health, normal economic strength, or getting lost things back.",
+    "examples": [
+      "Everyone sent warm flowers wishing our soccer coach a speedy full recovery.",
+      "Steady spring tourism helped speed up local economic recovery along the coast.",
+      "Divers celebrated the safe recovery of the dropped wedding ring from harbor mud."
+    ],
+    "explanation": "Uncountable or singular countable noun ('make a full recovery', 'on the road to recovery', 'data recovery'). Related verb: 'recover'.",
+    "ru": "выздоровление, восстановление",
+    "review": false
+  },
+  {
+    "id": "recruit_verb",
+    "word": "recruit",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To find and persuade new workers, volunteers, students, or soldiers to join.",
+    "examples": [
+      "Community shelters hope to recruit twenty extra weekend volunteers before freezing weather starts.",
+      "Hospital managers traveled to nursing colleges to recruit skilled graduates this spring.",
+      "Our neighborhood choir needs to recruit two strong bass singers before winter concerts."
+    ],
+    "explanation": "Transitive verb common in hiring ('recruit staff'), volunteering, sports, and armed forces.",
+    "ru": "набирать, нанимать, вербовать",
+    "review": false
+  },
+  {
+    "id": "recruit_noun",
+    "word": "recruit",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who has very recently joined an organization, company, team, or army.",
+    "examples": [
+      "Every new company recruit spends their first Monday learning safety rules with mentors.",
+      "Our tall basketball recruit scored twelve quick points during her very first game.",
+      "Every young army recruit practiced marching in neat straight lines across the courtyard."
+    ],
+    "explanation": "Countable noun ('new recruit', 'raw recruit'). Used in workplaces, sports, police, and military.",
+    "ru": "новобранец, новичок, новый сотрудник",
+    "review": false
+  },
+  {
+    "id": "recruitment_noun",
+    "word": "recruitment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The organized process of searching for, interviewing, and hiring new staff or members.",
+    "examples": [
+      "Clear job descriptions make seasonal summer camp recruitment much faster for directors.",
+      "Our small clinic paused staff recruitment briefly while updating office payroll software.",
+      "Fair, unbiased recruitment practices help companies discover talented applicants from every background."
+    ],
+    "explanation": "Uncountable noun common in HR and business ('recruitment agency', 'recruitment process', 'recruitment freeze').",
+    "ru": "набор персонала, рекрутинг, призыв",
+    "review": false
+  },
+  {
+    "id": "referee_noun",
+    "word": "referee",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official controlling rules during a sports game, or someone giving character references.",
+    "examples": [
+      "The calm soccer referee blew her whistle immediately after the sharp foul.",
+      "Respect every referee decision on the court even during tense championship minutes.",
+      "List one former teacher as a character referee on your scholarship application."
+    ],
+    "explanation": "Countable noun ('ref' for short in sports). Used for soccer/basketball/boxing officials (baseball/tennis use 'umpire') and job/academic references in UK English.",
+    "ru": "судья (спортивный), рефери, поручитель",
+    "review": false
+  },
+  {
+    "id": "referendum_noun",
+    "word": "referendum",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A direct public vote where all citizens answer yes or no on one major issue.",
+    "examples": [
+      "Town residents voted yes in a local referendum to fund a new swimming pool.",
+      "Switzerland holds several national referendum votes every year on taxes and transit.",
+      "Organizers collected fifty thousand signatures calling for a binding public referendum."
+    ],
+    "explanation": "Countable political noun (plural 'referendums' or 'referenda'). Voters decide an issue directly rather than leaving it to parliament.",
+    "ru": "референдум, всенародное голосование",
+    "review": false
+  },
+  {
+    "id": "reflection_noun",
+    "word": "reflection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An image seen in glass or water, careful deep thought, or light bouncing back.",
+    "examples": [
+      "Mountain peaks cast a crystal-clear reflection across the still morning lake water.",
+      "After quiet reflection over the weekend, she decided to accept the teaching job.",
+      "On reflection, leaving thirty minutes earlier for the airport was definitely smarter."
+    ],
+    "explanation": "Countable for mirror/water images ('see your reflection') and uncountable for quiet thinking ('on reflection' = after thinking carefully; 'food for reflection').",
+    "ru": "отражение, размышление, отблеск",
+    "review": false
+  },
+  {
+    "id": "reform_noun",
+    "word": "reform",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An organized change made to a law, school, or system to improve fairness or results.",
+    "examples": [
+      "Voters demanded urgent tax reform to help working families afford city housing.",
+      "Practical classroom reform gave students extra hands-on science lab hours every week.",
+      "Every major legal reform requires patient debate and honest public feedback."
+    ],
+    "explanation": "Countable or uncountable noun ('economic reform', 'healthcare reform', 'in need of reform').",
+    "ru": "реформа, преобразование",
+    "review": false
+  },
+  {
+    "id": "reform_verb",
+    "word": "reform",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To improve a law, institution, or bad behavior by making meaningful changes.",
+    "examples": [
+      "Lawmakers promised to reform outdated banking rules before next autumn's budget session.",
+      "Community mentorship programs help young offenders reform and learn useful carpentry trades.",
+      "New principals often reform confusing school schedules during their first calm semester."
+    ],
+    "explanation": "Works with an object ('reform the tax system') or without one when someone improves their own behavior ('he finally reformed').",
+    "ru": "реформировать, преобразовывать, исправляться",
+    "review": false
+  },
+  {
+    "id": "refuge_noun",
+    "word": "refuge",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Shelter and safety from danger or bad weather, or a protected wildlife park.",
+    "examples": [
+      "Caught in sudden hail, cyclists took brief refuge under a dry wooden bridge.",
+      "We spotted dozens of migrating swans resting inside the coastal wildlife refuge.",
+      "The warm neighborhood library offered quiet refuge from noisy summer street construction."
+    ],
+    "explanation": "Uncountable for shelter ('take refuge from', 'seek refuge in') and countable for safe shelters or nature reserves ('wildlife refuge').",
+    "ru": "убежище, приют, заповедник",
+    "review": false
+  },
+  {
+    "id": "refugee_noun",
+    "word": "refugee",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person forced to flee their home country because of war, violence, or persecution.",
+    "examples": [
+      "Kind local volunteers welcomed every newly arrived refugee family with warm winter coats.",
+      "International aid tents provided clean drinking water at the crowded border refugee camp.",
+      "Language classes help an adult refugee find steady work and rebuild life abroad."
+    ],
+    "explanation": "Countable noun ('refugee camp', 'climate refugee'). Note stress on the last syllable ('ref-yoo-JEE').",
+    "ru": "беженец, беженка",
+    "review": false
+  },
+  {
+    "id": "refund_noun",
+    "word": "refund",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Money paid back to you because you returned goods or a service was canceled.",
+    "examples": [
+      "Keep your paper store receipt if you ever need a quick cash refund.",
+      "Passengers received a full ticket refund after winter snow canceled the morning ferry.",
+      "Filing taxes early brought us a pleasant April tax refund this spring."
+    ],
+    "explanation": "Countable noun ('get a refund', 'full refund', 'ask for a refund'). Noun stress is on the first syllable ('REE-fund').",
+    "ru": "возврат денег, возмещение",
+    "review": false
+  },
+  {
+    "id": "refund_verb",
+    "word": "refund",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To give someone their money back after a cancellation, mistake, or returned item.",
+    "examples": [
+      "The polite bookstore clerk agreed to refund the damaged calendar immediately without questions.",
+      "Airlines must refund passengers promptly whenever flights are canceled for mechanical faults.",
+      "Our hotel promised to refund the unused Friday night room deposit right away."
+    ],
+    "explanation": "Transitive verb ('refund the money', 'refund someone $50'). Verb stress is usually on the second syllable ('ri-FUND').",
+    "ru": "возвращать деньги, возмещать",
+    "review": false
+  },
+  {
+    "id": "refusal_noun",
+    "word": "refusal",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A firm statement or act showing you will not do, accept, or allow something.",
+    "examples": [
+      "Her polite refusal to work unpaid Sundays earned respect from newer teammates.",
+      "A stubborn refusal to check road maps left the drivers lost for hours.",
+      "Never take one early job application refusal personally when switching careers."
+    ],
+    "explanation": "Countable or uncountable noun followed by 'to' + verb ('refusal to cooperate'). Related verb: 'refuse'.",
+    "ru": "отказ",
+    "review": false
+  },
+  {
+    "id": "regain_verb",
+    "word": "regain",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To get back strength, control, confidence, or a lead after losing it.",
+    "examples": [
+      "Gentle daily physical therapy helped my grandfather regain strength in his left knee.",
+      "Our basketball team fought hard to regain the lead before halftime ended.",
+      "Closing your eyes briefly helps you regain calm focus during noisy meetings."
+    ],
+    "explanation": "Transitive verb pairing naturally with abstract nouns ('regain consciousness', 'regain control', 'regain confidence', 'regain balance').",
+    "ru": "возвращать себе, восстанавливать",
+    "review": false
+  },
+  {
+    "id": "regardless_adverb",
+    "word": "regardless",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Without being stopped or changed by difficulties, costs, or differing facts.",
+    "examples": [
+      "Rain clouds gathered early, yet our cheerful hikers set out on foot regardless.",
+      "Public libraries welcome every curious visitor freely regardless of age or income.",
+      "She stayed polite and patient regardless of how busy the checkout line grew."
+    ],
+    "explanation": "Used alone at the end of a sentence ('we went regardless') or with 'of' ('regardless of weather'). Never say 'regardless of the fact that' when 'although' is simpler.",
+    "ru": "несмотря ни на что, независимо от",
+    "review": false
+  }
+]

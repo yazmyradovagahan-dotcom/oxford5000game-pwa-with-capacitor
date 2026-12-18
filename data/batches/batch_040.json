@@ -1,0 +1,377 @@
+[
+  {
+    "id": "illusion_noun",
+    "word": "illusion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A false belief or trick of the eyes making something appear real when it isn't.",
+    "examples": [
+      "Tall wall mirrors create the pleasant illusion of much larger space inside small rooms.",
+      "Hot desert air often produces a shimmering water illusion across distant flat roads.",
+      "She had no illusion about how hard training for a marathon would be."
+    ],
+    "explanation": "Countable or uncountable noun ('optical illusion', 'under no illusion', 'create the illusion of').",
+    "ru": "иллюзия, обман зрения, заблуждение",
+    "review": false
+  },
+  {
+    "id": "imagery_noun",
+    "word": "imagery",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Descriptive language creating vivid mental pictures, or visual pictures as a group.",
+    "examples": [
+      "The poet uses rich winter imagery of frozen rivers and silent pine forests.",
+      "High-resolution satellite imagery helps firefighters spot tiny forest fires miles away.",
+      "Students analyzed how nature imagery reflects changing moods across the classic novel."
+    ],
+    "explanation": "Uncountable noun (never 'imageries') used in literature ('poetic imagery') and remote sensing/media ('satellite imagery', 'medical imagery').",
+    "ru": "образность, образы, изображения",
+    "review": false
+  },
+  {
+    "id": "immense_adjective",
+    "word": "immense",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely large, vast, or great in size, scale, or importance.",
+    "examples": [
+      "Standing beside the immense canyon rim made hikers feel wonderfully small and quiet.",
+      "Volunteers showed immense patience while sorting thousands of donated winter books.",
+      "Solar power holds immense potential for sunny rural towns far from power lines."
+    ],
+    "explanation": "Strong extreme adjective ('immense pressure', 'immense relief', 'immense size'). Never say 'very immense'—use 'truly' or simply 'immense'.",
+    "ru": "огромный, колоссальный, безмерный",
+    "review": false
+  },
+  {
+    "id": "immigration_noun",
+    "word": "immigration",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The process of coming to live permanently in a foreign country.",
+    "examples": [
+      "Friendly airport officers stamped our passports smoothly at the international immigration desk.",
+      "Cities shaped by decades of immigration often enjoy wonderful food and music diversity.",
+      "Every family moving abroad must complete careful legal immigration paperwork beforehand."
+    ],
+    "explanation": "Uncountable noun ('immigration policy', 'immigration officer'). Compare 'immigration' (moving IN to a country) with 'emigration' (moving OUT).",
+    "ru": "иммиграция",
+    "review": false
+  },
+  {
+    "id": "imminent_adjective",
+    "word": "imminent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Likely to happen very soon, almost immediately, especially something unpleasant or major.",
+    "examples": [
+      "Dark purple clouds and distant thunder warned campers that heavy rain was imminent.",
+      "Engineers closed the cracked wooden bridge immediately because collapse seemed dangerously imminent.",
+      "Local fans waited excitedly outside the stadium for the team's imminent arrival."
+    ],
+    "explanation": "Formal adjective used for near-future events ('imminent danger', 'imminent storm'). Do not confuse spelling with 'eminent' (famous and respected).",
+    "ru": "неминуемый, надвигающийся, скорый",
+    "review": false
+  },
+  {
+    "id": "immune_adjective",
+    "word": "immune",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Protected against catching a disease, or unaffected by criticism, pressure, or rules.",
+    "examples": [
+      "Regular sleep and balanced meals help keep your body's natural immune system strong.",
+      "After recovering from chickenpox once, most children stay completely immune for life.",
+      "Even experienced airline pilots are not immune to feeling tired after long flights."
+    ],
+    "explanation": "Follow with 'to' ('immune to measles', 'immune to criticism'), and use 'immune system' for the body's defense.",
+    "ru": "иммунный, невосприимчивый, защищённый",
+    "review": false
+  },
+  {
+    "id": "immunity_noun",
+    "word": "immunity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Natural or vaccine protection against disease, or legal protection from prosecution.",
+    "examples": [
+      "Childhood vaccinations build lasting immunity against dangerous illnesses before school begins.",
+      "In court, key witnesses sometimes receive legal immunity in exchange for honest testimony.",
+      "Outdoor play and fresh fruits help support healthy seasonal flu immunity naturally."
+    ],
+    "explanation": "Uncountable noun used in medicine ('herd immunity', 'immunity to') and law ('diplomatic immunity', 'grant immunity').",
+    "ru": "иммунитет, неприкосновенность",
+    "review": false
+  },
+  {
+    "id": "implement_verb",
+    "word": "implement",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To put a plan, system, or official rule into action so it starts working.",
+    "examples": [
+      "The school board voted to implement a later start time for high school students.",
+      "Our engineering team will implement the new security update across all servers tonight.",
+      "It takes careful training to implement a major policy change in a large hospital."
+    ],
+    "explanation": "Formal verb widely used in business, government, and technology. Common objects include 'a plan', 'a policy', 'changes', and 'measures'.",
+    "ru": "внедрять, реализовывать, осуществлять",
+    "review": false
+  },
+  {
+    "id": "implementation_noun",
+    "word": "implementation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The practical process of putting a plan, rule, or software system into action.",
+    "examples": [
+      "Smooth implementation of the new bus map took three weeks of driver training.",
+      "Good ideas need careful budget tracking and steady implementation to succeed in practice.",
+      "Teachers met weekly to review the early implementation of reading tablets in class."
+    ],
+    "explanation": "Uncountable formal noun common in business, policy, and IT ('policy implementation', 'successful implementation').",
+    "ru": "внедрение, реализация, выполнение",
+    "review": false
+  },
+  {
+    "id": "implication_noun",
+    "word": "implication",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A likely future effect or hidden meaning that is suggested rather than stated.",
+    "examples": [
+      "City planners studied every financial implication before approving the new subway tunnel.",
+      "Raising bus fares has a serious implication for low-income commuters traveling daily.",
+      "Her calm silence carried the clear implication that she disagreed with our plan."
+    ],
+    "explanation": "Countable noun, frequently plural ('serious implications', 'implications for') for future consequences, and singular ('by implication') for indirect hints.",
+    "ru": "последствие, подтекст, намёк",
+    "review": false
+  },
+  {
+    "id": "inability_noun",
+    "word": "inability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The lack of power, skill, or opportunity needed to do something.",
+    "examples": [
+      "His inability to swim kept him sitting safely on the sunny wooden dock.",
+      "Customers grew frustrated by the bank's inability to explain the sudden card outage.",
+      "Fatigue and poor light caused my inability to read the tiny map print."
+    ],
+    "explanation": "Usually singular uncountable noun followed by 'to' + verb ('inability to sleep', 'inability to pay'). Formal way to say 'not being able to'.",
+    "ru": "неспособность, невозможность, неумение",
+    "review": false
+  },
+  {
+    "id": "inadequate_adjective",
+    "word": "inadequate",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not good enough, too small, or lacking the quality needed for a task.",
+    "examples": [
+      "Thin summer blankets proved completely inadequate when freezing mountain winds arrived overnight.",
+      "Inspectors warned that inadequate kitchen lighting made slicing vegetables unsafe for cooks.",
+      "Many nurses felt their short break time was inadequate during busy winter shifts."
+    ],
+    "explanation": "Formal opposite of 'adequate' ('inadequate funding', 'inadequate sleep'). Used for both insufficient amounts and poor quality.",
+    "ru": "недостаточный, неадекватный, неподходящий",
+    "review": false
+  },
+  {
+    "id": "inappropriate_adjective",
+    "word": "inappropriate",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not suitable, polite, or right for a particular place, age, or situation.",
+    "examples": [
+      "Wearing noisy beach flip-flops to a formal job interview is clearly inappropriate.",
+      "Parents asked the cinema to remove inappropriate loud trailers before children's morning cartoons.",
+      "Teachers spoke privately with the student about his inappropriate joke during assembly."
+    ],
+    "explanation": "Polite, formal way to say 'wrong for the situation' ('inappropriate behavior', 'inappropriate comment'). Opposite: 'appropriate'.",
+    "ru": "неуместный, неподходящий, неприличный",
+    "review": false
+  },
+  {
+    "id": "incarcerate_verb",
+    "word": "incarcerate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To put or keep someone locked in prison as official legal punishment.",
+    "examples": [
+      "Judges should not incarcerate nonviolent young offenders when community service works better.",
+      "Ancient stone towers were built to incarcerate political prisoners far from capital streets.",
+      "Courts only incarcerate dangerous suspects after reviewing verified police evidence carefully."
+    ],
+    "explanation": "Very formal legal verb (synonym of 'imprison'), most often used in policy debates and passive sentences ('be incarcerated').",
+    "ru": "заключать в тюрьму, лишать свободы",
+    "review": false
+  },
+  {
+    "id": "incarceration_noun",
+    "word": "incarceration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of being kept locked inside a prison or jail.",
+    "examples": [
+      "Job training programs help reduce repeat offenses after long periods of incarceration.",
+      "Legal scholars debated whether short incarceration deters minor shoplifting better than fines.",
+      "Reading library books gave him daily hope throughout five years of incarceration."
+    ],
+    "explanation": "Formal uncountable noun common in criminal justice and law ('rates of incarceration', 'mass incarceration').",
+    "ru": "лишение свободы, тюремное заключение",
+    "review": false
+  },
+  {
+    "id": "incentive_noun",
+    "word": "incentive",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Something, such as money or a reward, that encourages someone to act or work hard.",
+    "examples": [
+      "Lower city taxes offer a strong financial incentive for drivers to buy electric cars.",
+      "Extra free books give young readers a fun incentive to finish summer lists.",
+      "Without fair overtime pay, workers have little incentive to stay late on Fridays."
+    ],
+    "explanation": "Countable or uncountable noun ('financial incentive', 'tax incentive', 'incentive to work').",
+    "ru": "стимул, побуждение, поощрение",
+    "review": false
+  },
+  {
+    "id": "incidence_noun",
+    "word": "incidence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The rate or frequency at which something bad, such as illness or crime, happens.",
+    "examples": [
+      "Clean tap water sharply lowered the incidence of stomach illness across rural villages.",
+      "Flu vaccinations help reduce the winter incidence of severe fever among elderly residents.",
+      "Safety helmets noticeably lowered the incidence of serious cycling injuries last summer."
+    ],
+    "explanation": "Formal singular noun used in medicine, statistics, and sociology ('high incidence of'). Do not confuse with 'incident' (one specific event).",
+    "ru": "распространённость, частота случаев, заболеваемость",
+    "review": false
+  },
+  {
+    "id": "inclined_adjective",
+    "word": "inclined",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Likely or willing to do or believe something, or sloping upward or downward.",
+    "examples": [
+      "After tasting that warm apple pie, I am strongly inclined to order another slice.",
+      "Young children are naturally inclined to ask curious questions about bugs and stars.",
+      "Drivers used low gears when climbing the steeply inclined gravel mountain road."
+    ],
+    "explanation": "Most common in 'be inclined to do something' (tend or lean toward doing it) and 'musically/artistically inclined' (having natural talent).",
+    "ru": "склонный, расположенный, наклонный",
+    "review": false
+  },
+  {
+    "id": "inclusion_noun",
+    "word": "inclusion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of making someone or something part of a group, list, or community.",
+    "examples": [
+      "Welcoming classrooms practice daily inclusion so every student feels valued and safe.",
+      "Everyone cheered the unexpected inclusion of our young violinist on the festival program.",
+      "Wheelchair ramps and large-print signs promote social inclusion across public museums."
+    ],
+    "explanation": "Uncountable noun used in social policy ('diversity and inclusion') and lists ('inclusion of extra notes'). Opposite: 'exclusion'.",
+    "ru": "включение, вовлечение, инклюзивность",
+    "review": false
+  },
+  {
+    "id": "inclusive_adjective",
+    "word": "inclusive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Welcoming all people fairly without leaving anyone out, or including taxes and fees.",
+    "examples": [
+      "Our neighborhood sports club works hard to stay open and inclusive for all ages.",
+      "The resort offers an all-inclusive weekly price covering meals, kayaks, and airport rides.",
+      "Read pages ten to twenty inclusive before Tuesday's morning history discussion."
+    ],
+    "explanation": "Has two main uses: socially welcoming ('inclusive community') and math/prices meaning 'including the stated endpoints or costs' ('Monday to Friday inclusive').",
+    "ru": "инклюзивный, открытый для всех, включительный",
+    "review": false
+  },
+  {
+    "id": "incorporate_verb",
+    "word": "incorporate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To include something as a natural part inside a larger plan, product, or group.",
+    "examples": [
+      "Our English teacher plans to incorporate short spelling quizzes into every morning warmup.",
+      "Modern running shoes incorporate lightweight foam soles to cushion runners' knees better.",
+      "The new city park design will incorporate shady oak trees and wooden benches."
+    ],
+    "explanation": "Formal transitive verb ('incorporate A into B'). Also used in business law to mean registering a company officially.",
+    "ru": "включать, объединять, встраивать",
+    "review": false
+  },
+  {
+    "id": "incorrect_adjective",
+    "word": "incorrect",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Wrong, inaccurate, or not matching true facts or accepted rules.",
+    "examples": [
+      "Double-check your email address because one incorrect letter stops ticket delivery.",
+      "The early weather forecast turned out completely incorrect when bright sunshine appeared.",
+      "Polite teachers gently explain why an answer is incorrect without embarrassing students."
+    ],
+    "explanation": "Slightly more formal and softer than 'wrong'. Opposite: 'correct'.",
+    "ru": "неправильный, неверный, ошибочный",
+    "review": false
+  },
+  {
+    "id": "incur_verb",
+    "word": "incur",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To bring unpleasant costs, debts, fines, or anger upon yourself through actions.",
+    "examples": [
+      "Returning rental cars two hours late may incur a steep extra daily fee.",
+      "Small startups try not to incur heavy bank debt during their first year.",
+      "Cutting quiet riverside trees would quickly incur angry protests from local birdwatchers."
+    ],
+    "explanation": "Formal transitive verb used almost always with negative nouns ('incur costs', 'incur losses', 'incur wrath'). Double 'r' in 'incurred'.",
+    "ru": "нести (расходы), навлекать на себя, подвергаться",
+    "review": false
+  },
+  {
+    "id": "independence_noun",
+    "word": "independence",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Freedom from control or support by another country, person, or organization.",
+    "examples": [
+      "Citizens celebrate their country's peaceful independence every July with fireworks and parades.",
+      "Learning to cook simple meals gives college freshmen real personal independence.",
+      "Strong journalism depends on complete editorial independence from wealthy advertisers."
+    ],
+    "explanation": "Uncountable noun ('gain independence', 'financial independence'). Opposite: 'dependence'.",
+    "ru": "независимость, самостоятельность",
+    "review": false
+  },
+  {
+    "id": "index_noun",
+    "word": "index",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An alphabetical topic list at a book's end, or a number measuring economic change.",
+    "examples": [
+      "Check the alphabetical index at the back of the cookbook for soup recipes.",
+      "Investors watch the main stock market index closely every morning for economic trends.",
+      "She pointed gently with her right index finger toward the bright northern star."
+    ],
+    "explanation": "Countable noun. Plural is 'indexes' for books/databases and 'indices' in math, finance, and science ('price indices'). Also names the finger beside your thumb.",
+    "ru": "указатель, индекс, показатель",
+    "review": false
+  }
+]

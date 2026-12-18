@@ -1,0 +1,377 @@
+[
+  {
+    "id": "oblige_verb",
+    "word": "oblige",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To force someone legally or morally to act, or kindly help someone out.",
+    "examples": [
+      "Seat belt laws oblige every passenger to buckle up before cars start moving.",
+      "I asked the baker for warm bread, and he was happy to oblige.",
+      "Sudden icy rain did not oblige us to cancel our indoor museum visit."
+    ],
+    "explanation": "Formal verb often passive ('be obliged to do something' = have to) or polite ('I would be much obliged' = very grateful).",
+    "ru": "обязывать, заставлять, оказывать услугу",
+    "review": false
+  },
+  {
+    "id": "observer_noun",
+    "word": "observer",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who watches an event carefully, especially an official neutral monitor.",
+    "examples": [
+      "An independent election observer watched ballot boxes being sealed before counting began.",
+      "Even a casual observer could notice how tired the marathon runners looked.",
+      "Every careful economic observer expects housing construction to pick up smoothly next spring."
+    ],
+    "explanation": "Countable noun ('close observer', 'international observers'). Also used in science/astronomy for someone recording measurements.",
+    "ru": "наблюдатель, обозреватель",
+    "review": false
+  },
+  {
+    "id": "obsess_verb",
+    "word": "obsess",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To think about something continuously and anxiously so nothing else fits in your mind.",
+    "examples": [
+      "Try not to obsess over one minor spelling slip after finishing a long test.",
+      "Young athletes sometimes obsess about daily race times instead of enjoying team practice.",
+      "Small repair details can obsess perfectionist builders long after homeowners feel happy."
+    ],
+    "explanation": "Usually intransitive with 'over' or 'about' ('obsess over grades'), or passive ('be obsessed with chess').",
+    "ru": "быть одержимым, зацикливаться",
+    "review": false
+  },
+  {
+    "id": "obsession_noun",
+    "word": "obsession",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unhealthy or extreme preoccupation where one idea or hobby fills your thoughts.",
+    "examples": [
+      "His weekend hobby of restoring old radios slowly grew into a joyful obsession.",
+      "Checking work email at midnight turned into a stressful daily obsession for managers.",
+      "Constant obsession with social media likes can steal peaceful afternoon reading time."
+    ],
+    "explanation": "Countable or uncountable noun ('have an obsession with', 'become an obsession'). Can be serious (psychological) or playful ('chocolate obsession').",
+    "ru": "одержимость, навязчивая идея, страсть",
+    "review": false
+  },
+  {
+    "id": "obstacle_noun",
+    "word": "obstacle",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Something blocking your path physically, or a difficulty slowing down your progress.",
+    "examples": [
+      "Runners leaped cleanly over every wooden obstacle along the muddy park race course.",
+      "Lack of affordable child care remains a major obstacle for many working parents.",
+      "High language anxiety need not become a permanent obstacle to speaking English."
+    ],
+    "explanation": "Countable noun ('overcome an obstacle', 'obstacle to progress', 'obstacle course').",
+    "ru": "препятствие, преграда, помеха",
+    "review": false
+  },
+  {
+    "id": "occasional_adjective",
+    "word": "occasional",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening sometimes from time to time, yet not regularly or often.",
+    "examples": [
+      "We eat mostly simple home vegetables, with an occasional warm pizza on Fridays.",
+      "Expect sunny skies today alongside an occasional brief afternoon shower near the hills.",
+      "Even careful typists make an occasional mistake when writing fast late at night."
+    ],
+    "explanation": "Always placed directly before a noun ('occasional visit', 'occasional rain'). Adverb: 'occasionally'.",
+    "ru": "случайный, редкий, эпизодический",
+    "review": false
+  },
+  {
+    "id": "occupation_noun",
+    "word": "occupation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person's regular job or profession, or military control of another territory.",
+    "examples": [
+      "Write your current occupation clearly inside box four on the library card form.",
+      "Teaching deaf children sign language has been her rewarding occupation for twenty years.",
+      "History museums document daily life during the brief wartime occupation of the island."
+    ],
+    "explanation": "Countable for jobs on official forms (everyday speech uses 'job' or 'work') and uncountable/countable in military history.",
+    "ru": "профессия, род занятий, оккупация",
+    "review": false
+  },
+  {
+    "id": "occupy_verb",
+    "word": "occupy",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To fill space or time, live or work inside a building, or keep busy.",
+    "examples": [
+      "Law offices and dental clinics occupy the entire third floor of this building.",
+      "Quiet jigsaw puzzles help occupy restless children during long rainy winter afternoons.",
+      "Please check whether other guests already occupy those sunny garden tables outside."
+    ],
+    "explanation": "Formal transitive verb used for spaces ('occupy a seat', 'occupied' on restroom doors), time ('occupy your mind'), and armies ('occupy a city').",
+    "ru": "занимать (место, время), оккупировать",
+    "review": false
+  },
+  {
+    "id": "occurrence_noun",
+    "word": "occurrence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An event or incident that happens, especially how often it takes place.",
+    "examples": [
+      "Seeing deer cross quiet suburban streets at dusk has become a daily occurrence.",
+      "Heavy July hailstorms are a rare occurrence in this mild coastal valley.",
+      "Engineers logged every minor power drop to prevent another unexpected system occurrence."
+    ],
+    "explanation": "Formal countable noun ('common occurrence', 'everyday occurrence'). Spelling watch: double 'c' and double 'r' ('o-c-c-u-r-r-e-n-c-e').",
+    "ru": "случай, явление, происшествие",
+    "review": false
+  },
+  {
+    "id": "odds_noun",
+    "word": "odds",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The mathematical probability that something will happen, or unfair disadvantages.",
+    "examples": [
+      "Wearing seat belts greatly improves your odds of walking away safely from collisions.",
+      "Against all odds, the tiny village soccer team reached the national cup semifinal.",
+      "Two stubborn siblings were constantly at odds over who washed dinner dishes."
+    ],
+    "explanation": "Always plural! Key idioms: 'against all odds' (succeeding despite huge difficulty) and 'be at odds with' (disagree strongly).",
+    "ru": "шансы, вероятность, разногласия",
+    "review": false
+  },
+  {
+    "id": "offender_noun",
+    "word": "offender",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who commits a crime or breaks an official rule.",
+    "examples": [
+      "Judges often give community service to a young first-time minor offender.",
+      "Repeat speeding cameras help traffic police catch every dangerous highway offender quickly.",
+      "Job training programs inside prisons help reduce repeat crimes by any released offender."
+    ],
+    "explanation": "Formal legal countable noun ('first-time offender', 'repeat offender'). Also used humorously for annoyances ('noise offenders').",
+    "ru": "правонарушитель, преступник",
+    "review": false
+  },
+  {
+    "id": "offering_noun",
+    "word": "offering",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something given as a gift, religious sacrifice, or new product put up for sale.",
+    "examples": [
+      "This lightweight electric bicycle is the company's newest autumn offering for city commuters.",
+      "Visitors left a small floral offering beside the quiet stone village memorial.",
+      "Fresh fruit pastries remain the bakery's most popular morning offering every Sunday."
+    ],
+    "explanation": "Countable noun used in business/retail ('product offering'), religion/gifts ('peace offering'), and arts ('latest film offering').",
+    "ru": "предложение, дар, пожертвование",
+    "review": false
+  },
+  {
+    "id": "offset_verb",
+    "word": "offset",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To balance out the cost or bad effect of something by adding an opposite gain.",
+    "examples": [
+      "Solar rooftop panels help offset high summer air-conditioning bills for homeowners.",
+      "Buying local seasonal vegetables can offset rising shipping costs on weekly grocery receipts.",
+      "Planting coastal mangroves helps offset carbon emissions from regional ferry routes."
+    ],
+    "explanation": "Transitive verb ('offset costs', 'offset losses', 'offset emissions'). Irregular past forms: 'offset', 'offset' (never 'offsetted').",
+    "ru": "компенсировать, уравновешивать, возмещать",
+    "review": false
+  },
+  {
+    "id": "offshore_adjective",
+    "word": "offshore",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Located in the sea away from the coast, or based abroad for lower taxes.",
+    "examples": [
+      "Tall white offshore wind turbines spin steadily five miles out across the bay.",
+      "Marine biologists took boats to inspect an offshore coral reef after summer storms.",
+      "Tax inspectors investigated secret offshore bank accounts hidden on tiny sunny islands."
+    ],
+    "explanation": "Used before nouns in energy ('offshore wind', 'offshore oil'), geography ('offshore island'), and finance ('offshore account'). Also an adverb ('sail offshore').",
+    "ru": "морской, прибрежный, офшорный",
+    "review": false
+  },
+  {
+    "id": "ongoing_adjective",
+    "word": "ongoing",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Continuing to happen or develop right now without stopping yet.",
+    "examples": [
+      "Please excuse noisy hallway hammering during ongoing library roof repairs this week.",
+      "Medical researchers shared promising updates from their ongoing three-year allergy trial.",
+      "Good friendships require ongoing patience and honest listening from both people."
+    ],
+    "explanation": "Always used before nouns ('ongoing support', 'ongoing investigation', 'ongoing problem'). Written as one solid word.",
+    "ru": "продолжающийся, текущий, постоянный",
+    "review": false
+  },
+  {
+    "id": "openly_adverb",
+    "word": "openly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Honestly and publicly without hiding feelings, facts, or opinions.",
+    "examples": [
+      "Good teammates speak openly about small mistakes so problems get fixed early.",
+      "Audience members laughed openly at the comedian's clever jokes about airline food.",
+      "She admitted openly that learning parallel parking took her four nervous weeks."
+    ],
+    "explanation": "Used with verbs of speaking or emotion ('talk openly', 'cry openly', 'disagree openly'). Opposite: 'secretly' or 'privately'.",
+    "ru": "открыто, откровенно, публично",
+    "review": false
+  },
+  {
+    "id": "opera_noun",
+    "word": "opera",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A dramatic stage performance where singers act out a story accompanied by an orchestra.",
+    "examples": [
+      "We dressed warmly to attend an Italian opera at the historic city theater.",
+      "Powerful opera singers fill huge halls without using any stage microphones at all.",
+      "My grandmother listens to classic radio opera broadcasts every Saturday afternoon."
+    ],
+    "explanation": "Countable for a specific work/theater ('Carmen is a famous opera', 'opera house') and uncountable for the musical art form ('love opera').",
+    "ru": "опера",
+    "review": false
+  },
+  {
+    "id": "operational_adjective",
+    "word": "operational",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Ready and working properly, or connected with daily running of a business.",
+    "examples": [
+      "The new underground subway extension will be fully operational before Monday morning rush.",
+      "Cutting wasted lighting helped lower monthly operational costs at our printing shop.",
+      "Airline mechanics completed final checks before declaring the repaired engine operational."
+    ],
+    "explanation": "Formal adjective used in engineering/transport ('become operational') and management ('operational costs', 'operational plan').",
+    "ru": "действующий, рабочий, операционный",
+    "review": false
+  },
+  {
+    "id": "operator_noun",
+    "word": "operator",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Someone who runs a machine or switchboard, or a company running transport/services.",
+    "examples": [
+      "A skilled crane operator lifted steel beams smoothly onto the third-story roof.",
+      "Dial zero on hotel room phones to speak directly with the desk operator.",
+      "The regional rail operator added two extra express trains for summer beach weekends."
+    ],
+    "explanation": "Countable noun ('machine operator', 'tour operator', 'phone operator').",
+    "ru": "оператор, машинист, диспетчер",
+    "review": false
+  },
+  {
+    "id": "opt_verb",
+    "word": "opt",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To choose one particular thing or course of action instead of another.",
+    "examples": [
+      "Many city commuters now opt for quiet electric trains instead of morning traffic.",
+      "Guests may opt out of receiving promotional emails with one quick click.",
+      "Because rain looked likely, we decided to opt for the indoor aquarium tour."
+    ],
+    "explanation": "Always needs a preposition or infinitive: 'opt for' + noun, 'opt to do', 'opt in' (choose to join), or 'opt out' (choose to leave).",
+    "ru": "выбирать, предпочитать, решаться на",
+    "review": false
+  },
+  {
+    "id": "optical_adjective",
+    "word": "optical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with human sight, light, lenses, or visual illusions.",
+    "examples": [
+      "That famous drawing creates a clever optical illusion showing either a duck or rabbit.",
+      "Glass optical fiber cables carry huge amounts of internet data as light pulses.",
+      "Visit the local optical shop tomorrow to tighten those loose eyeglass screws."
+    ],
+    "explanation": "Used only directly before nouns ('optical illusion', 'optical zoom', 'optical fiber'). Person making glasses: 'optician'.",
+    "ru": "оптический, зрительный",
+    "review": false
+  },
+  {
+    "id": "optimism_noun",
+    "word": "optimism",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A cheerful belief that good things will happen and efforts will turn out well.",
+    "examples": [
+      "Spring sunshine and steady rain brought fresh optimism to local fruit farmers.",
+      "Her quiet optimism kept the whole team smiling during tough renovation delays.",
+      "Economists expressed cautious optimism about lower food inflation later this autumn."
+    ],
+    "explanation": "Uncountable noun ('cautious optimism', 'a wave of optimism'). Opposite: 'pessimism'.",
+    "ru": "оптимизм",
+    "review": false
+  },
+  {
+    "id": "optimistic_adjective",
+    "word": "optimistic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Expecting good things to happen or feeling hopeful about future results.",
+    "examples": [
+      "Our soccer coach feels very optimistic about winning Saturday's home playoff match.",
+      "Doctors stayed optimistic after the patient walked smoothly down the hallway today.",
+      "Finishing a three-day project in two hours sounds slightly too optimistic."
+    ],
+    "explanation": "Follow with 'about' ('optimistic about the future') or 'that'. Opposite: 'pessimistic'.",
+    "ru": "оптимистичный, обнадёживающий",
+    "review": false
+  },
+  {
+    "id": "oral_adjective",
+    "word": "oral",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Spoken rather than written, or relating to the mouth and teeth.",
+    "examples": [
+      "Every language student takes a short ten-minute oral speaking exam in June.",
+      "Brushing twice daily and flossing protect good oral health throughout your life.",
+      "Grandparents kept family folk songs alive through lively oral storytelling tradition."
+    ],
+    "explanation": "Used directly before nouns ('oral exam', 'oral history', 'oral hygiene'). Synonym in speaking contexts: 'spoken'.",
+    "ru": "устный, ротовой",
+    "review": false
+  },
+  {
+    "id": "orchestra_noun",
+    "word": "orchestra",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large organized group of musicians playing strings, winds, and drums together.",
+    "examples": [
+      "Eighty musicians in the symphony orchestra tuned their instruments before curtains rose.",
+      "Our high school orchestra performs free winter concerts inside the town hall.",
+      "She began playing cello in a youth orchestra when she turned eleven."
+    ],
+    "explanation": "Countable noun ('symphony orchestra', 'in an orchestra'). Pronounced 'OR-kih-struh' (with a 'k' sound for 'ch').",
+    "ru": "оркестр",
+    "review": false
+  }
+]

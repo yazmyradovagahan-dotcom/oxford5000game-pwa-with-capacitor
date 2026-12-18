@@ -1,0 +1,752 @@
+[
+  {
+    "id": "creep_verb",
+    "word": "creep",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move very slowly and quietly, often so that nobody notices you.",
+    "examples": [
+      "The cat began to creep toward the small bird in the tall grass.",
+      "We had to creep past the sleeping dog to reach the front door.",
+      "Mist started to creep across the quiet valley just before the sun rose."
+    ],
+    "explanation": "Often followed by prepositions of direction like 'toward', 'into', or 'up'. Do not confuse it with 'crawl', which means moving on hands and knees.",
+    "ru": "красться, подкрадываться, ползти",
+    "review": false
+  },
+  {
+    "id": "nonsense_noun",
+    "word": "nonsense",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Ideas, statements, or behavior that are silly, untrue, or have no real meaning.",
+    "examples": [
+      "The witness told the court that the rumor was complete nonsense from start to finish.",
+      "Do not listen to that nonsense about bad luck from breaking a mirror.",
+      "The manager refused to put up with any nonsense during the important meeting."
+    ],
+    "explanation": "Uncountable noun, so never say 'a nonsense' or 'nonsenses'. Common collocations include 'complete nonsense', 'talk nonsense', and 'make nonsense of'.",
+    "ru": "ерунда, чушь, бессмыслица",
+    "review": false
+  },
+  {
+    "id": "unveil_verb",
+    "word": "unveil",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To show or announce a new plan, product, or object to the public for the first time.",
+    "examples": [
+      "The technology company plans to unveil its lightest laptop at the autumn event.",
+      "City officials will unveil a bronze statue in the main square this Friday.",
+      "Next week, the minister is expected to unveil new rules for clean energy."
+    ],
+    "explanation": "Common in news and business English for official launches. Frequently pairs with 'plans', 'proposals', 'a statue', or 'a new model'.",
+    "ru": "представлять, открывать, обнародовать",
+    "review": false
+  },
+  {
+    "id": "viewpoint_noun",
+    "word": "viewpoint",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A particular way of thinking about or judging a situation or topic.",
+    "examples": [
+      "Reading international newspapers helps students understand a complex conflict from another viewpoint.",
+      "From a financial viewpoint, renting an apartment makes more sense than buying right now.",
+      "Everyone in the workshop shared a different viewpoint on the new design."
+    ],
+    "explanation": "Neutral and slightly formal synonym of 'point of view'. Commonly used with 'from a ... viewpoint' or 'from someone's viewpoint'.",
+    "ru": "точка зрения, позиция, взгляд",
+    "review": false
+  },
+  {
+    "id": "constraint_noun",
+    "word": "constraint",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A limit or rule that controls what you are allowed or able to do.",
+    "examples": [
+      "Every small startup must learn to work within a tight budget constraint.",
+      "Time is our biggest constraint when preparing meals for fifty wedding guests.",
+      "The new safety law places a strict constraint on late-night factory noise."
+    ],
+    "explanation": "Formal word common in business and academic writing, often used in the plural ('time constraints', 'financial constraints'). Usually followed by 'on'.",
+    "ru": "ограничение, сдерживающий фактор",
+    "review": false
+  },
+  {
+    "id": "hammer_verb",
+    "word": "hammer",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hit something hard and repeatedly, especially with a heavy tool or your fist.",
+    "examples": [
+      "The carpenter had to hammer the bent nail straight into the wooden frame.",
+      "Heavy rain began to hammer against the bedroom windows throughout the stormy night.",
+      "Angry customers started to hammer on the locked shop door after closing time."
+    ],
+    "explanation": "Can also be used figuratively to mean criticizing or defeating someone strongly. Often pairs with prepositions like 'on', 'into', or 'against'.",
+    "ru": "вбивать, стучать, колотить",
+    "review": false
+  },
+  {
+    "id": "seemingly_adverb",
+    "word": "seemingly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In a way that appears to be true at first, though it may not be.",
+    "examples": [
+      "A seemingly simple math puzzle kept the entire classroom busy for an hour.",
+      "She stayed calm during the interview despite a seemingly endless list of hard questions.",
+      "The two strangers became close friends after a seemingly random meeting on a train."
+    ],
+    "explanation": "Usually placed right before an adjective (such as 'seemingly impossible' or 'seemingly effortless'). Common in journalism and formal writing.",
+    "ru": "на первый взгляд, по-видимому, как кажется",
+    "review": false
+  },
+  {
+    "id": "transcript_noun",
+    "word": "transcript",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An exact written copy of spoken words, or an official record of school grades.",
+    "examples": [
+      "The journalist read the full transcript of the mayor's speech before writing her article.",
+      "You must send an official college transcript along with your scholarship application form.",
+      "Every podcast episode includes a free transcript so deaf listeners can follow along."
+    ],
+    "explanation": "Countable noun used in legal, media, and academic contexts. In American English, an academic transcript lists all courses and grades.",
+    "ru": "стенограмма, расшифровка, выписка оценок",
+    "review": false
+  },
+  {
+    "id": "speculation_noun",
+    "word": "speculation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Guesses or opinions about something without having firm facts or proof.",
+    "examples": [
+      "There is growing speculation that the famous singer will retire after this tour.",
+      "The police refused to comment on media speculation about how the fire started.",
+      "Buying property only for quick profit is risky financial speculation for beginners."
+    ],
+    "explanation": "Usually uncountable when talking about guessing ('wild speculation', 'spark speculation'). Commonly followed by 'about' or a 'that' clause.",
+    "ru": "домыслы, предположение, спекуляция",
+    "review": false
+  },
+  {
+    "id": "implement_verb",
+    "word": "implement",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To put a plan, system, or official rule into action so it starts working.",
+    "examples": [
+      "The school board voted to implement a later start time for high school students.",
+      "Our engineering team will implement the new security update across all servers tonight.",
+      "It takes careful training to implement a major policy change in a large hospital."
+    ],
+    "explanation": "Formal verb widely used in business, government, and technology. Common objects include 'a plan', 'a policy', 'changes', and 'measures'.",
+    "ru": "внедрять, реализовывать, осуществлять",
+    "review": false
+  },
+  {
+    "id": "accelerate_verb",
+    "word": "accelerate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To start moving faster, or to make a process happen more quickly.",
+    "examples": [
+      "The driver pressed the pedal to accelerate smoothly onto the busy morning highway.",
+      "Warm ocean water can accelerate the melting of coastal ice during summer months.",
+      "New artificial intelligence tools continue to accelerate medical research around the world."
+    ],
+    "explanation": "Can be used with or without an object ('the car accelerated' or 'accelerate the process'). Opposite of 'decelerate' or 'slow down'.",
+    "ru": "ускоряться, ускорять",
+    "review": false
+  },
+  {
+    "id": "cognitive_adjective",
+    "word": "cognitive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with mental processes such as thinking, learning, remembering, and understanding.",
+    "examples": [
+      "Regular sleep plays a vital role in healthy cognitive development for young children.",
+      "Solving daily crossword puzzles may help older adults maintain strong cognitive skills.",
+      "The psychologist studied how stress affects cognitive performance during difficult exams."
+    ],
+    "explanation": "Formal and academic adjective almost always placed before a noun. Common collocations are 'cognitive skills', 'cognitive ability', and 'cognitive decline'.",
+    "ru": "когнитивный, познавательный, умственный",
+    "review": false
+  },
+  {
+    "id": "cope_verb",
+    "word": "cope",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To deal successfully with a difficult situation, stress, or heavy workload.",
+    "examples": [
+      "Many new parents struggle to cope with very little sleep during the first month.",
+      "Small local shops could not cope when online stores lowered their delivery prices.",
+      "Deep breathing exercises help some athletes cope with pressure before a final match."
+    ],
+    "explanation": "Always used with 'with' when naming the problem ('cope with stress'), never 'cope stress'. Used alone when the difficulty is already clear.",
+    "ru": "справляться, преодолевать",
+    "review": false
+  },
+  {
+    "id": "magical_adjective",
+    "word": "magical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Wonderful and exciting in a special way, or involving supernatural powers.",
+    "examples": [
+      "Watching the northern lights dance above the snowy mountains felt truly magical.",
+      "The novel tells a story about a young baker who finds a magical oven.",
+      "Soft string music created a magical atmosphere at the outdoor summer wedding."
+    ],
+    "explanation": "Used literally in fairy tales and fantasy, and figuratively to describe unforgettable moments. Note that 'magic' is more common before nouns like 'trick' or 'wand'.",
+    "ru": "волшебный, магический, чарующий",
+    "review": false
+  },
+  {
+    "id": "conscience_noun",
+    "word": "conscience",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The inner feeling that tells you whether your actions are morally right or wrong.",
+    "examples": [
+      "My conscience would not let me keep the extra cash the cashier gave me.",
+      "After returning the lost wallet, the boy walked home with a clear conscience.",
+      "He admitted breaking the vase because a guilty conscience kept him awake all night."
+    ],
+    "explanation": "Do not confuse spelling or meaning with 'conscious' (awake/aware). Common phrases are 'a clear conscience' and 'a guilty conscience'.",
+    "ru": "совесть",
+    "review": false
+  },
+  {
+    "id": "stem_noun",
+    "word": "stem",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The long, thin central part of a plant that supports leaves and flowers.",
+    "examples": [
+      "Cut each rose stem at an angle before placing the flowers in fresh water.",
+      "Tiny green insects were climbing slowly up the thick stem of the tomato plant.",
+      "Hold the wine glass by its thin stem so your hand stays cool."
+    ],
+    "explanation": "Countable noun also used for the narrow support of a wine glass or the base form of a word in grammar.",
+    "ru": "стебель, черенок, ножка",
+    "review": false
+  },
+  {
+    "id": "administrative_adjective",
+    "word": "administrative",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Related to organizing and managing the daily business or official paperwork of an organization.",
+    "examples": [
+      "Our clinic hired an administrative assistant to schedule appointments and answer phone calls.",
+      "Teachers often complain that heavy administrative duties leave less time for planning lessons.",
+      "A minor administrative error delayed the shipment of passports by three full days."
+    ],
+    "explanation": "Formal adjective used before nouns, not after linking verbs. Common collocations include 'administrative assistant', 'administrative work', and 'administrative costs'.",
+    "ru": "административный, управленческий, организационный",
+    "review": false
+  },
+  {
+    "id": "trans_adjective",
+    "word": "trans",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Describing a person whose gender identity differs from the sex recorded at their birth.",
+    "examples": [
+      "The community center offers free legal advice and health support for trans youth.",
+      "Several trans athletes spoke openly about fairness and inclusion in college sports.",
+      "Our company updated its workplace handbook to protect trans employees from unfair treatment."
+    ],
+    "explanation": "Common, respectful short form of 'transgender' used before nouns or after 'be'. Always use it as an adjective, not as a noun.",
+    "ru": "трансгендерный",
+    "review": false
+  },
+  {
+    "id": "nearby_adjective",
+    "word": "nearby",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Located only a short distance away from a particular place.",
+    "examples": [
+      "We grabbed quick sandwiches at a nearby cafe before catching our afternoon train.",
+      "Smoke from the forest fire forced families in several nearby towns to leave.",
+      "There is a small park nearby where children play soccer after school."
+    ],
+    "explanation": "Most often used directly before a noun ('a nearby hotel'), though it also works as an adverb after a verb ('live nearby').",
+    "ru": "близлежащий, соседний, ближайший",
+    "review": false
+  },
+  {
+    "id": "gathering_noun",
+    "word": "gathering",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A meeting or social event where a group of people come together.",
+    "examples": [
+      "Every Sunday, our extended family hosts a warm dinner gathering at grandmother's house.",
+      "The mayor spoke to a peaceful gathering of neighbors outside the city library.",
+      "Local rules restrict any outdoor gathering of more than two hundred people."
+    ],
+    "explanation": "Neutral countable noun that sounds softer and less formal than 'assembly' or 'conference'. Common collocations: 'family gathering', 'social gathering'.",
+    "ru": "собрание, встреча, сборище",
+    "review": false
+  },
+  {
+    "id": "reporting_noun",
+    "word": "reporting",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The activity of collecting news or financial facts and presenting them to others.",
+    "examples": [
+      "Her careful investigative reporting uncovered serious safety problems inside the old mine.",
+      "Modern companies follow strict rules for quarterly financial reporting to their shareholders.",
+      "Accurate weather reporting helped coastal residents prepare well ahead of the strong storm."
+    ],
+    "explanation": "Uncountable noun used mainly in journalism ('news reporting') and business ('financial reporting'). Note that a single written piece is a 'report', not 'a reporting'.",
+    "ru": "репортаж, освещение событий, отчётность",
+    "review": false
+  },
+  {
+    "id": "innovative_adjective",
+    "word": "innovative",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Using original, creative new ideas or methods that improve how things are done.",
+    "examples": [
+      "The architect won a national prize for her innovative wooden school building design.",
+      "Students used innovative solar panels to power a small boat across the lake.",
+      "Our bakery stays popular because we constantly test innovative flavors with local fruit."
+    ],
+    "explanation": "Positive adjective common in business, design, and technology. Pairs naturally with nouns like 'approach', 'solution', 'idea', and 'technology'.",
+    "ru": "инновационный, новаторский, передовой",
+    "review": false
+  },
+  {
+    "id": "pill_noun",
+    "word": "pill",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small solid piece of medicine that you swallow with water.",
+    "examples": [
+      "Take one blue pill with breakfast every morning for the next seven days.",
+      "My grandmother keeps a small plastic box to organize each daily vitamin pill.",
+      "The doctor suggested a mild pain pill if my headache got any worse."
+    ],
+    "explanation": "Countable noun; in everyday speech people say 'take a pill', while 'tablet' or 'capsule' is common on packaging. 'The pill' often refers to birth control.",
+    "ru": "таблетка, пилюля",
+    "review": false
+  },
+  {
+    "id": "pregnancy_noun",
+    "word": "pregnancy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The period of time when a baby develops inside a woman's body.",
+    "examples": [
+      "Regular exercise and healthy food can make a first pregnancy feel much easier.",
+      "Doctors advise women to avoid certain medications throughout the entire nine months of pregnancy.",
+      "She shared the happy news of her pregnancy with close relatives at dinner."
+    ],
+    "explanation": "Can be countable ('her second pregnancy') or uncountable ('during pregnancy'). Common collocations include 'early pregnancy' and 'pregnancy test'.",
+    "ru": "беременность",
+    "review": false
+  },
+  {
+    "id": "quest_noun",
+    "word": "quest",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long and difficult search for something important or hard to achieve.",
+    "examples": [
+      "The brave knights set off on a dangerous quest to find the lost crown.",
+      "Scientists continue their quest for a safe vaccine against the rare tropical virus.",
+      "His lifelong quest for better coffee took him to small farms across Colombia."
+    ],
+    "explanation": "Literary or journalistic countable noun, stronger and more dramatic than 'search'. Usually followed by 'for' ('a quest for truth').",
+    "ru": "поиск, стремление, квест",
+    "review": false
+  },
+  {
+    "id": "visible_adjective",
+    "word": "visible",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Able to be seen with your eyes or clearly noticed.",
+    "examples": [
+      "On a clear winter morning, the snowy mountain peak is visible from town.",
+      "The old wooden table had several visible scratches across its polished dark surface.",
+      "Heavy fog made the road signs barely visible to drivers on the bridge."
+    ],
+    "explanation": "Often used after 'be' or before nouns ('visible damage', 'barely visible'). Commonly followed by 'to' or 'from'; its opposite is 'invisible'.",
+    "ru": "видимый, заметный",
+    "review": false
+  },
+  {
+    "id": "civilian_noun",
+    "word": "civilian",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who is not a member of the armed forces or the police.",
+    "examples": [
+      "International law requires every army to protect each innocent civilian during a conflict.",
+      "After twenty years in the navy, my uncle enjoys life as a civilian.",
+      "Volunteers helped guide the injured civilian safely away from the damaged apartment building."
+    ],
+    "explanation": "Countable noun frequently used in the plural ('protect civilians') in news and military contexts. Can also function as an adjective ('civilian clothes').",
+    "ru": "гражданское лицо, мирный житель",
+    "review": false
+  },
+  {
+    "id": "passionate_adjective",
+    "word": "passionate",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having very strong feelings, enthusiasm, or love for something or someone.",
+    "examples": [
+      "Our music teacher is deeply passionate about helping shy teenagers sing on stage.",
+      "The chef gave a passionate speech about protecting traditional family farms in Italy.",
+      "She has always been passionate about marine biology and protecting ocean reefs."
+    ],
+    "explanation": "Used with 'about' when naming an interest or cause ('passionate about art'). Common adverbs before it include 'deeply' and 'genuinely'.",
+    "ru": "страстный, увлечённый, пылкий",
+    "review": false
+  },
+  {
+    "id": "completion_noun",
+    "word": "completion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act or state of finishing a piece of work, project, or course.",
+    "examples": [
+      "The bridge is scheduled for completion before the heavy winter snow arrives.",
+      "Each student receives a printed certificate upon successful completion of the language course.",
+      "Bad weather delayed the completion of our new kitchen by nearly three weeks."
+    ],
+    "explanation": "Formal uncountable noun common in business and construction. Frequent phrases include 'upon completion of', 'near completion', and 'completion date'.",
+    "ru": "завершение, окончание",
+    "review": false
+  },
+  {
+    "id": "margin_noun",
+    "word": "margin",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The empty space along the edge of a printed or written page.",
+    "examples": [
+      "Write helpful vocabulary notes in the wide left margin of your notebook page.",
+      "Please leave at least one inch on every margin before printing your essay.",
+      "The teacher marked a small red question mark in the margin beside line ten."
+    ],
+    "explanation": "Countable noun; also widely used in business and sports for a small difference ('profit margin', 'win by a narrow margin').",
+    "ru": "поле, край страницы",
+    "review": false
+  },
+  {
+    "id": "magnificent_adjective",
+    "word": "magnificent",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely impressive, grand, and beautiful to look at or experience.",
+    "examples": [
+      "From the top floor balcony, guests enjoyed a magnificent view of the harbor.",
+      "The orchestra gave a magnificent performance of Beethoven's symphony on opening night.",
+      "We walked inside the magnificent stone cathedral and admired its tall painted windows."
+    ],
+    "explanation": "Stronger than 'nice' or 'beautiful', so do not use 'very' before it; use 'truly' or 'absolutely' instead.",
+    "ru": "великолепный, величественный, потрясающий",
+    "review": false
+  },
+  {
+    "id": "substitute_verb",
+    "word": "substitute",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To use one person or thing instead of another.",
+    "examples": [
+      "In this cake recipe, you can substitute honey for white sugar without trouble.",
+      "The coach decided to substitute an injured defender just before halftime ended.",
+      "Local restaurants sometimes substitute cheaper fish when fresh salmon becomes too expensive."
+    ],
+    "explanation": "Watch the prepositions carefully: 'substitute A for B' means you use A instead of B, whereas 'replace B with A' has the reverse order.",
+    "ru": "заменять, подменять",
+    "review": false
+  },
+  {
+    "id": "diabetes_noun",
+    "word": "diabetes",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A serious medical condition in which the body cannot properly control blood sugar levels.",
+    "examples": [
+      "Doctors recommend daily walking and balanced meals to help manage type two diabetes.",
+      "A simple blood test can quickly check whether a patient has early diabetes.",
+      "My uncle uses a small digital sensor every day to monitor his diabetes."
+    ],
+    "explanation": "Uncountable medical noun that always ends in '-s' and takes a singular verb ('diabetes is manageable'). Common collocations: 'develop diabetes', 'treat diabetes'.",
+    "ru": "диабет, сахарный диабет",
+    "review": false
+  },
+  {
+    "id": "monopoly_noun",
+    "word": "monopoly",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Complete control over a market, service, or supply so others cannot compete.",
+    "examples": [
+      "For decades, one state company held a total monopoly on national train travel.",
+      "Regulators fined the software giant for using its monopoly to block smaller rivals.",
+      "No single news channel should hold a monopoly on public political debate."
+    ],
+    "explanation": "Countable noun commonly followed by 'on' or 'over' ('a monopoly on energy'). In economics, verbs like 'hold', 'have', or 'break' pair with it.",
+    "ru": "монополия",
+    "review": false
+  },
+  {
+    "id": "animation_noun",
+    "word": "animation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A film or digital technique that makes drawings or models appear to move.",
+    "examples": [
+      "It took three hundred artists two years to finish the computer animation film.",
+      "Smooth screen animation makes mobile weather apps feel much easier to use.",
+      "My younger sister wants to study character animation at an art college."
+    ],
+    "explanation": "Usually uncountable when talking about the film style or art form, and countable when referring to one animated clip.",
+    "ru": "анимация, мультипликация",
+    "review": false
+  },
+  {
+    "id": "prompt_verb",
+    "word": "prompt",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To cause someone to decide to do something, or to remind an actor of a line.",
+    "examples": [
+      "The sudden drop in sales will prompt the company to cut travel costs.",
+      "A polite warning email may prompt forgetful customers to pay overdue bills quickly.",
+      "During rehearsal, the director had to prompt the young actor twice on stage."
+    ],
+    "explanation": "Commonly follows the pattern 'prompt someone to do something'. Frequent in formal news reports about reactions to events.",
+    "ru": "побуждать, вызывать, подсказывать",
+    "review": false
+  },
+  {
+    "id": "probable_adjective",
+    "word": "probable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Likely to happen or to be true, though not completely certain.",
+    "examples": [
+      "Investigators said an electrical fault was the most probable cause of the warehouse fire.",
+      "Rain looks probable this afternoon, so pack a light umbrella in your bag.",
+      "It is probable that the train strike will continue into early next week."
+    ],
+    "explanation": "More formal than 'likely', often used in the pattern 'it is probable that...' or before nouns like 'cause' and 'outcome'.",
+    "ru": "вероятный, возможный",
+    "review": false
+  },
+  {
+    "id": "super_adjective",
+    "word": "super",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely good, enjoyable, or impressive in a casual, friendly way.",
+    "examples": [
+      "Thanks for the super dinner party and the delicious homemade apple pie last night.",
+      "Our tour guide was super helpful when we missed the ferry back to town.",
+      "The children had a super time building sandcastles along the sunny beach."
+    ],
+    "explanation": "Informal everyday word; avoid it in formal essays. In spoken English, it is also frequently used as an adverb meaning 'very' ('super easy').",
+    "ru": "отличный, превосходный, супер",
+    "review": false
+  },
+  {
+    "id": "sensor_noun",
+    "word": "sensor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small device that detects light, heat, movement, or pressure and sends a signal.",
+    "examples": [
+      "The garage light turns on automatically whenever a motion sensor detects a car.",
+      "Every smartphone contains a tiny light sensor that adjusts screen brightness indoors.",
+      "Mechanics replaced a broken temperature sensor inside the delivery van's cooling system."
+    ],
+    "explanation": "Countable technical noun often paired with what it measures ('motion sensor', 'smoke sensor', 'heat sensor').",
+    "ru": "датчик, сенсор",
+    "review": false
+  },
+  {
+    "id": "comply_verb",
+    "word": "comply",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To obey an official rule, law, or formal request.",
+    "examples": [
+      "All food factories must comply with strict national hygiene standards every single day.",
+      "The store agreed to comply with the safety order and replace faulty heaters.",
+      "Companies that fail to comply with privacy laws can face heavy government fines."
+    ],
+    "explanation": "Formal verb almost always followed by 'with' ('comply with rules'). Do not use a direct object after it.",
+    "ru": "соблюдать, подчиняться, выполнять",
+    "review": false
+  },
+  {
+    "id": "residence_noun",
+    "word": "residence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A house or building where someone lives, especially a large or official home.",
+    "examples": [
+      "The ambassador hosted foreign diplomats at her official residence near the river.",
+      "First-year students can apply for a room in a quiet campus residence hall.",
+      "Banks usually ask for a utility bill to verify your current home residence."
+    ],
+    "explanation": "Formal word for 'home'. Also used uncountably in official phrases such as 'residence permit' or 'take up residence'.",
+    "ru": "резиденция, место жительства, жильё",
+    "review": false
+  },
+  {
+    "id": "twist_noun",
+    "word": "twist",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unexpected change or surprising development in a story or situation.",
+    "examples": [
+      "The mystery novel ends with a shocking twist that nobody saw coming.",
+      "In a strange twist of fate, the two rivals ended up working together.",
+      "Our traditional lemon tart gets a fresh twist with a pinch of ginger."
+    ],
+    "explanation": "Countable noun common in storytelling and journalism ('plot twist', 'twist of fate'). Also refers to a sharp bend in a road or a turning motion.",
+    "ru": "неожиданный поворот, поворот сюжета",
+    "review": false
+  },
+  {
+    "id": "coverage_noun",
+    "word": "coverage",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The reporting of news events in the media, or protection provided by insurance.",
+    "examples": [
+      "Live television coverage of the championship final reached millions of fans worldwide.",
+      "Check whether your health insurance includes dental coverage before booking an appointment.",
+      "Poor mobile phone coverage in the mountains made calling for a ride difficult."
+    ],
+    "explanation": "Uncountable noun used in media ('news coverage'), insurance ('medical coverage'), and telecoms ('network coverage'). Never say 'a coverage'.",
+    "ru": "освещение, покрытие, страховое покрытие",
+    "review": false
+  },
+  {
+    "id": "shatter_verb",
+    "word": "shatter",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break suddenly into many tiny sharp pieces, or destroy hopes completely.",
+    "examples": [
+      "A stray baseball hit the greenhouse roof and made the glass pane shatter.",
+      "Extreme winter cold can shatter weak plastic pipes if water freezes inside them.",
+      "One careless mistake in the final round could shatter her Olympic dream."
+    ],
+    "explanation": "Works both with and without an object ('the glass shattered' or 'shatter the glass'). Figuratively pairs with 'hopes', 'dreams', and 'confidence'.",
+    "ru": "разбиваться вдребезги, разрушать",
+    "review": false
+  },
+  {
+    "id": "vanish_verb",
+    "word": "vanish",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To disappear suddenly and completely, often in a way that seems mysterious.",
+    "examples": [
+      "The deer seemed to vanish into the thick morning fog within three seconds.",
+      "Small independent bookstores began to vanish from main street as rents climbed.",
+      "Put your wet umbrella outside so the muddy puddles vanish from the hallway."
+    ],
+    "explanation": "Intransitive verb, so it never takes an object (you cannot 'vanish something'). Stronger and more sudden than 'disappear'.",
+    "ru": "исчезать, пропадать",
+    "review": false
+  },
+  {
+    "id": "transformation_noun",
+    "word": "transformation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A complete and major change in the appearance, character, or structure of something.",
+    "examples": [
+      "The abandoned train station underwent a stunning transformation into a bright public library.",
+      "Digital banking brought a rapid transformation in how people pay their daily bills.",
+      "After six months of coaching, the young swimmer showed a remarkable personal transformation."
+    ],
+    "explanation": "Often followed by 'into' (the result) or 'from ... to ...'. Common verbs used with it are 'undergo' and 'bring about'.",
+    "ru": "преображение, преобразование, трансформация",
+    "review": false
+  },
+  {
+    "id": "republic_noun",
+    "word": "republic",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A country governed by elected representatives and a president rather than a king or queen.",
+    "examples": [
+      "Citizens celebrate the founding of the republic with parades every summer in July.",
+      "The newly independent republic wrote a modern constitution protecting free public elections.",
+      "Historians studied how the ancient Roman republic gradually turned into a vast empire."
+    ],
+    "explanation": "Countable noun in politics and history. When part of an official country name ('Czech Republic'), 'Republic' is capitalized.",
+    "ru": "республика",
+    "review": false
+  },
+  {
+    "id": "workshop_noun",
+    "word": "workshop",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A room for repairing or making things, or a short practical training class.",
+    "examples": [
+      "My grandfather spends every Saturday morning building wooden toys in his backyard workshop.",
+      "Twenty nurses attended a practical two-hour workshop on emergency first aid skills.",
+      "The bike mechanic keeps specialized tools neatly organized above his clean workshop bench."
+    ],
+    "explanation": "Countable noun with two common meanings: a physical workspace with tools, or an interactive group learning session ('run a workshop').",
+    "ru": "мастерская, практикум, семинар",
+    "review": false
+  },
+  {
+    "id": "intensity_noun",
+    "word": "intensity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of being very strong, extreme, or deeply concentrated.",
+    "examples": [
+      "The summer storm grew in intensity until strong winds knocked down several trees.",
+      "Coaches closely watch training intensity so runners avoid serious muscle injuries.",
+      "Everyone in the theater felt the emotional intensity of the quiet final scene."
+    ],
+    "explanation": "Usually uncountable in general use ('increase in intensity'). Common collocations include 'high intensity', 'emotional intensity', and 'light intensity'.",
+    "ru": "интенсивность, сила, накал",
+    "review": false
+  },
+  {
+    "id": "secular_adjective",
+    "word": "secular",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not connected with religion or spiritual matters.",
+    "examples": [
+      "Public schools in the country follow a strictly secular curriculum for all students.",
+      "Many families enjoy winter holidays in a purely secular way with warm meals.",
+      "The festival features both traditional church hymns and lively secular folk songs."
+    ],
+    "explanation": "Formal adjective used in politics, history, and education, usually placed before a noun. Its direct opposite is 'religious'.",
+    "ru": "светский, нерелигиозный",
+    "review": false
+  }
+]

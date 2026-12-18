@@ -1,0 +1,377 @@
+[
+  {
+    "id": "exclusion_noun",
+    "word": "exclusion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of leaving someone or something out, or preventing entry.",
+    "examples": [
+      "Long-term social exclusion hurts community trust and leaves elderly neighbors feeling lonely.",
+      "Read every policy exclusion carefully so you know which repairs are not covered.",
+      "The athlete appealed his sudden exclusion from the national relay roster yesterday."
+    ],
+    "explanation": "Uncountable or countable noun ('social exclusion', 'to the exclusion of' = leaving everything else out). Opposite: 'inclusion'.",
+    "ru": "исключение, недопущение, отстранение",
+    "review": false
+  },
+  {
+    "id": "exclusive_adjective",
+    "word": "exclusive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Limited to only one person or group, expensive, or not shared elsewhere.",
+    "examples": [
+      "The sports magazine published an exclusive interview with the retiring Olympic swimmer.",
+      "Guests staying at the seaside hotel enjoy exclusive access to the private beach.",
+      "That quiet hillside neighborhood has several exclusive shops with very high prices."
+    ],
+    "explanation": "Used in journalism ('exclusive story'), contracts ('exclusive rights'), and luxury places ('exclusive club'). Also 'mutually exclusive' (cannot both happen).",
+    "ru": "эксклюзивный, исключительный, элитный",
+    "review": false
+  },
+  {
+    "id": "exclusively_adverb",
+    "word": "exclusively",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Only and completely for one person, group, or purpose, with nothing else.",
+    "examples": [
+      "Our small mountain bakery cooks exclusively with organic flour from nearby family farms.",
+      "This quiet library reading room is reserved exclusively for silent solo study.",
+      "She focuses exclusively on repairing antique grandfather clocks in her workshop."
+    ],
+    "explanation": "Formal synonym of 'only' or 'solely'. Often modifies verbs ('work exclusively on') or prepositional phrases ('exclusively for members').",
+    "ru": "исключительно, только",
+    "review": false
+  },
+  {
+    "id": "execute_verb",
+    "word": "execute",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To carry out a difficult plan or skill, or put a condemned criminal to death.",
+    "examples": [
+      "The figure skater jumped smoothly to execute a flawless triple turn on ice.",
+      "Experienced project managers know how to execute tight launch plans without panic.",
+      "In the past, kings could order courts to execute political rivals for treason."
+    ],
+    "explanation": "Formal transitive verb with three main senses: perform a plan/move ('execute a plan'), run computer code, and carry out a death sentence.",
+    "ru": "выполнять, исполнять, казнить",
+    "review": false
+  },
+  {
+    "id": "execution_noun",
+    "word": "execution",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The carrying out of a plan or skill, or legal killing as punishment.",
+    "examples": [
+      "A great business idea still fails without careful, steady daily execution.",
+      "Judges praised the dancer's graceful execution of every difficult stage leap.",
+      "Many European nations abolished legal execution for all crimes decades ago."
+    ],
+    "explanation": "Uncountable for performance/carrying out ('flawless execution') and countable/uncountable for capital punishment.",
+    "ru": "исполнение, выполнение, казнь",
+    "review": false
+  },
+  {
+    "id": "exile_noun",
+    "word": "exile",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Forced absence from your home country for political reasons, or a person sent away.",
+    "examples": [
+      "The poet spent twenty lonely years living in political exile across the sea.",
+      "Every exiled writer or political exile missed the familiar streets of home deeply.",
+      "Many peaceful activists returned from exile once free democratic elections resumed."
+    ],
+    "explanation": "Uncountable for the state ('live in exile', 'forced into exile') and countable for the person ('a political exile').",
+    "ru": "изгнание, ссылка, изгнанник",
+    "review": false
+  },
+  {
+    "id": "exotic_adjective",
+    "word": "exotic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Unusual, colorful, and exciting because it comes from a distant foreign place.",
+    "examples": [
+      "Warm glass houses inside the city park grow exotic orchids and palm trees.",
+      "The market stall sold exotic spices brought from small coastal farms in India.",
+      "Tourists traveled to remote coral islands seeking exotic birds and quiet beaches."
+    ],
+    "explanation": "Used for plants, animals, foods, or places that feel unfamiliar and fascinating ('exotic fruit', 'exotic destinations').",
+    "ru": "экзотический, диковинный, заморский",
+    "review": false
+  },
+  {
+    "id": "expansion_noun",
+    "word": "expansion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The process of becoming larger in size, number, space, or business activity.",
+    "examples": [
+      "Rapid urban expansion turned quiet green fields into busy suburban shopping streets.",
+      "A two-million-dollar expansion added twelve bright new science classrooms to our school.",
+      "Metal railroad tracks need small gaps for natural heat expansion during summer."
+    ],
+    "explanation": "Uncountable or countable noun ('economic expansion', 'rapid expansion'). Related verb: 'expand'.",
+    "ru": "расширение, увеличение, экспансия",
+    "review": false
+  },
+  {
+    "id": "expedition_noun",
+    "word": "expedition",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An organized long journey made for scientific study, exploration, or mountain climbing.",
+    "examples": [
+      "Marine biologists launched a three-week research expedition to map deep coral caves.",
+      "Our hiking club planned an ambitious summer expedition across the northern glacier.",
+      "We packed warm wool socks for a Saturday morning grocery shopping expedition."
+    ],
+    "explanation": "Countable noun ('mountaineering expedition', 'scientific expedition'), sometimes also used humorously for a tricky shopping trip.",
+    "ru": "экспедиция, поход",
+    "review": false
+  },
+  {
+    "id": "expenditure_noun",
+    "word": "expenditure",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The total amount of money, time, or energy spent by an organization or person.",
+    "examples": [
+      "Rising hospital costs increased public health expenditure by eight percent this year.",
+      "City auditors reviewed every major construction expenditure before approving next spring's budget.",
+      "Replacing broken classroom heaters was a necessary winter expenditure for the school."
+    ],
+    "explanation": "Formal uncountable or countable noun common in economics and accounting ('public expenditure', 'capital expenditure'). Everyday speech uses 'spending'.",
+    "ru": "расходы, затраты, трата",
+    "review": false
+  },
+  {
+    "id": "experimental_adjective",
+    "word": "experimental",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Using new, untested ideas or methods to learn how well something works.",
+    "examples": [
+      "Doctors tested an experimental allergy drop that showed promising results in small trials.",
+      "The downtown gallery displays experimental modern art made from recycled glass bottles.",
+      "Farmers planted an experimental plot of drought-resistant wheat near the river."
+    ],
+    "explanation": "Used in science ('experimental data', 'experimental drug') and arts ('experimental music'). Related noun: 'experiment'.",
+    "ru": "экспериментальный, опытный",
+    "review": false
+  },
+  {
+    "id": "expertise_noun",
+    "word": "expertise",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Special high-level skill or deep knowledge gained from study and practical experience.",
+    "examples": [
+      "Restoring centuries-old oil paintings requires rare chemical expertise and steady hands.",
+      "Our small clinic values Dr. Patel's pediatric expertise and warm bedside manner.",
+      "She shared her solar engineering expertise freely with community builders last week."
+    ],
+    "explanation": "Uncountable noun (never 'an expertise' or 'expertises'). Common collocations: 'technical expertise', 'area of expertise'.",
+    "ru": "экспертиза, глубокие знания, опыт",
+    "review": false
+  },
+  {
+    "id": "expire_verb",
+    "word": "expire",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To end officially after a fixed period, or become unsafe to eat or use.",
+    "examples": [
+      "Check when your international passport will expire before booking autumn flights abroad.",
+      "Fresh yogurt inside the refrigerator will expire within five days of opening.",
+      "Our three-year downtown library membership is set to expire next Tuesday afternoon."
+    ],
+    "explanation": "Intransitive verb used for documents ('driver's license expires'), contracts, coupons, and perishable food ('expiration date').",
+    "ru": "истекать, заканчиваться, портиться",
+    "review": false
+  },
+  {
+    "id": "explicit_adjective",
+    "word": "explicit",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Stated very clearly and directly with no hidden meaning, or showing adult content.",
+    "examples": [
+      "The surgeon gave explicit written instructions about resting our knee for two weeks.",
+      "Parents appreciated the explicit warning label printed on the loud video game box.",
+      "Our contract makes explicit mention of overtime pay for late weekend shifts."
+    ],
+    "explanation": "Used for clear, unambiguous rules ('explicit instructions') and graphic/adult media ('explicit language'). Opposite: 'implicit'.",
+    "ru": "чёткий, явный, недвусмысленный, откровенный",
+    "review": false
+  },
+  {
+    "id": "exploit_verb",
+    "word": "exploit",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To treat someone unfairly for personal gain, or make full use of a resource.",
+    "examples": [
+      "Fair labor inspectors protect young seasonal workers from employers who exploit them.",
+      "Fast strikers immediately exploit tiny defensive gaps near the opponent's goal.",
+      "Sunny coastal towns can exploit steady sea winds to generate clean electricity."
+    ],
+    "explanation": "Negative when used with people ('exploit workers'), and neutral or positive with opportunities/resources ('exploit an advantage', 'exploit solar power').",
+    "ru": "эксплуатировать, использовать в своих интересах",
+    "review": false
+  },
+  {
+    "id": "exploitation_noun",
+    "word": "exploitation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The unfair use of someone for profit, or using natural resources for gain.",
+    "examples": [
+      "Strong labor unions fight against the economic exploitation of low-paid factory workers.",
+      "Careless exploitation of deep forest timber damaged fragile mountain bird habitats.",
+      "Consumer groups demand transparency to prevent hidden exploitation in clothing supply chains."
+    ],
+    "explanation": "Uncountable noun ('economic exploitation', 'exploitation of resources'). Almost always carries critical or serious tone.",
+    "ru": "эксплуатация, недобросовестное использование",
+    "review": false
+  },
+  {
+    "id": "explosive_adjective",
+    "word": "explosive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Able to burst violently, or developing suddenly with huge energy or anger.",
+    "examples": [
+      "Keep matches far away from any explosive camping fuel canisters inside the garage.",
+      "Online video apps saw explosive growth among college students over two short years.",
+      "The sprinter showed explosive starting speed out of the blocks yesterday morning."
+    ],
+    "explanation": "Used literally for bombs/gases ('explosive material') and figuratively for sudden rapid growth, athletic power, or fierce arguments ('explosive temper').",
+    "ru": "взрывной, взрывоопасный, стремительный",
+    "review": false
+  },
+  {
+    "id": "explosive_noun",
+    "word": "explosive",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A chemical substance or device designed to blow up with violent force.",
+    "examples": [
+      "Mining engineers use a carefully measured explosive to clear rock for highway tunnels.",
+      "Trained airport dogs can detect even a tiny trace of hidden explosive.",
+      "Quarries store every industrial explosive inside locked bunkers far from town houses."
+    ],
+    "explanation": "Countable or uncountable noun, very often plural ('plastic explosives', 'detect explosives').",
+    "ru": "взрывчатое вещество, взрывчатка",
+    "review": false
+  },
+  {
+    "id": "exposure_noun",
+    "word": "exposure",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Contact with danger, sun, or weather, or public attention in the media.",
+    "examples": [
+      "Too much unprotected summer sun exposure damages skin cells and causes painful burns.",
+      "Playing at the city festival gave the young folk band valuable media exposure.",
+      "Long exposure to freezing wind without warm gloves can cause frostbite quickly."
+    ],
+    "explanation": "Usually uncountable ('sun exposure', 'exposure to noise', 'media exposure'). Countable in photography ('a long exposure').",
+    "ru": "воздействие, подверженность, огласка, выдержка",
+    "review": false
+  },
+  {
+    "id": "extension_noun",
+    "word": "extension",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Extra time added to a deadline, a new room built onto a house, or phone line.",
+    "examples": [
+      "I asked my biology professor for a two-day essay extension after catching flu.",
+      "The family built a sunny glass kitchen extension overlooking their small backyard.",
+      "Please dial office extension four-two-zero to reach the hospital billing desk."
+    ],
+    "explanation": "Countable or uncountable noun with wide everyday use: extra time ('deadline extension'), home additions, power cords ('extension cord'), and browser add-ons.",
+    "ru": "продление, пристройка, добавочный номер, расширение",
+    "review": false
+  },
+  {
+    "id": "extensive_adjective",
+    "word": "extensive",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Covering a very large area, long period, or wide range of details.",
+    "examples": [
+      "Winter floods caused extensive damage to wooden bridges across three rural counties.",
+      "The new cookbook includes extensive notes on baking sourdough bread at home.",
+      "She has extensive experience teaching adult English learners from twenty different countries."
+    ],
+    "explanation": "Formal adjective ('extensive damage', 'extensive research', 'extensive network'). Note: means wide/thorough, NOT 'expensive'!",
+    "ru": "обширный, широкий, значительный",
+    "review": false
+  },
+  {
+    "id": "extract_noun",
+    "word": "extract",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A short passage taken from a book, or a concentrated plant oil or flavor.",
+    "examples": [
+      "Stir one teaspoon of pure vanilla extract into the warm pancake batter.",
+      "The exam asks students to read a short extract from a classic novel.",
+      "Herbal tea bags often blend dried mint leaves with natural lemon extract."
+    ],
+    "explanation": "Countable for text excerpts ('an extract from her speech') and uncountable/countable for concentrated cooking flavors ('almond extract'). Stress on first syllable ('EX-tract').",
+    "ru": "экстракт, вытяжка, отрывок",
+    "review": false
+  },
+  {
+    "id": "extract_verb",
+    "word": "extract",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pull or remove something carefully from inside, or obtain data or juice.",
+    "examples": [
+      "Use a citrus press to extract fresh juice from sweet morning oranges.",
+      "The dentist needed twenty minutes to extract my cracked back wisdom tooth.",
+      "Clean scripts help analysts extract useful phone numbers from messy customer spreadsheets."
+    ],
+    "explanation": "Formal verb used in cooking/mining ('extract oil'), dentistry ('extract a tooth'), and computing ('extract files'). Stress on second syllable ('ex-TRACT').",
+    "ru": "извлекать, выжимать, удалять",
+    "review": false
+  },
+  {
+    "id": "extremist_noun",
+    "word": "extremist",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person holding extreme political or religious views who may support violence.",
+    "examples": [
+      "Community leaders spoke together against any violent extremist spreading fear online.",
+      "Law enforcement officers monitored the armed extremist closely after threats appeared.",
+      "Peaceful town residents rejected every extremist trying to divide local neighbors."
+    ],
+    "explanation": "Countable noun common in news and politics. Can also be used before nouns ('extremist groups', 'extremist views').",
+    "ru": "экстремист",
+    "review": false
+  },
+  {
+    "id": "fabric_noun",
+    "word": "fabric",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Woven or knitted cloth used for clothes and curtains, or a society's basic structure.",
+    "examples": [
+      "Soft breathable cotton fabric keeps summer shirts cool during humid August days.",
+      "My aunt bought bright floral fabric downtown to sew new kitchen curtains.",
+      "Volunteer firefighters and local schools strengthen the social fabric of small towns."
+    ],
+    "explanation": "Uncountable or countable for cloth ('silk fabric', 'natural fabrics'), and singular uncountable figuratively ('fabric of society').",
+    "ru": "ткань, материя, основа",
+    "review": false
+  }
+]

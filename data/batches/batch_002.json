@@ -1,0 +1,377 @@
+[
+  {
+    "id": "accumulation_noun",
+    "word": "accumulation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A gradual increase or collection of something over a long period.",
+    "examples": [
+      "The heavy accumulation of wet snow caused two old barn roofs to collapse.",
+      "Years of dirt accumulation inside the pipes slowed down the kitchen sink drain.",
+      "Gradual accumulation of wealth allowed the couple to retire comfortably before sixty."
+    ],
+    "explanation": "Used as either an uncountable noun for the process or a countable noun for a collected mass. Often pairs with 'of' ('an accumulation of dust').",
+    "ru": "накопление, скопление",
+    "review": false
+  },
+  {
+    "id": "accuracy_noun",
+    "word": "accuracy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The quality of being completely correct, exact, and free from mistakes.",
+    "examples": [
+      "The editor checked every historical date for accuracy before printing the textbook.",
+      "Regular calibration improves the accuracy of digital kitchen scales and medical thermometers.",
+      "The young archer practiced every afternoon to improve her speed and accuracy."
+    ],
+    "explanation": "Uncountable noun. Common collocations include 'high accuracy', 'with accuracy', and 'question the accuracy of'.",
+    "ru": "точность, правильность",
+    "review": false
+  },
+  {
+    "id": "accurately_adverb",
+    "word": "accurately",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a way that is completely correct and without mistakes or errors.",
+    "examples": [
+      "Modern weather satellites can predict tropical storms far more accurately than before.",
+      "Please fill out the customs declaration form accurately before boarding your flight.",
+      "A good interpreter translates both words and tone accurately during live meetings."
+    ],
+    "explanation": "Usually placed after the verb or object, or before a past participle ('accurately described'). Opposite of 'inaccurately'.",
+    "ru": "точно, правильно",
+    "review": false
+  },
+  {
+    "id": "accusation_noun",
+    "word": "accusation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A statement claiming that someone has done something wrong, dishonest, or illegal.",
+    "examples": [
+      "The senator strongly denied every accusation of taking illegal campaign donations.",
+      "Making a false accusation at work can permanently damage a colleague's reputation.",
+      "Police investigators found no evidence to support the witness's serious accusation."
+    ],
+    "explanation": "Countable noun often used with verbs like 'make', 'face', or 'deny'. Pattern: 'an accusation of something' or 'an accusation against someone'.",
+    "ru": "обвинение",
+    "review": false
+  },
+  {
+    "id": "accused_noun",
+    "word": "accused",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who is formally charged with committing a crime in a court of law.",
+    "examples": [
+      "The defense lawyer spoke quietly with the accused before the jury entered.",
+      "Under national law, the accused has the right to remain silent during questioning.",
+      "Security officers escorted the accused out of the courtroom after the hearing."
+    ],
+    "explanation": "Used with 'the' in legal contexts and has the same form for singular and plural ('the accused'). Often replaced by 'defendant' in everyday speech.",
+    "ru": "обвиняемый, подсудимый",
+    "review": false
+  },
+  {
+    "id": "acid_noun",
+    "word": "acid",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A chemical substance, often a liquid, that tastes sour and can burn or dissolve materials.",
+    "examples": [
+      "Students wore safety goggles while pouring weak acid into glass test tubes.",
+      "Lemon juice contains natural citric acid that keeps sliced apples from turning brown.",
+      "Stomach acid helps break down solid food quickly after a large meal."
+    ],
+    "explanation": "Can be uncountable when referring to the substance in general, or countable when naming specific chemical types ('amino acids', 'citric acid').",
+    "ru": "кислота",
+    "review": false
+  },
+  {
+    "id": "acid_adjective",
+    "word": "acid",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having a sour taste or containing corrosive chemicals; also describing sharp, critical remarks.",
+    "examples": [
+      "Blueberries grow best in moist, slightly acid soil under shady pine trees.",
+      "Industrial pollution caused acid rain that damaged ancient stone statues across Europe.",
+      "The theater critic was famous for his acid comments about dull musicals."
+    ],
+    "explanation": "For soil or chemical taste, 'acidic' is also common; 'acid rain' is a fixed compound. Figuratively, it describes biting or sarcastic speech.",
+    "ru": "кислотный, кислый, едкий",
+    "review": false
+  },
+  {
+    "id": "acquisition_noun",
+    "word": "acquisition",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of buying or getting something, or a newly bought object or company.",
+    "examples": [
+      "The museum celebrated its latest acquisition, a rare landscape painting from 1890.",
+      "Early childhood is the easiest period for natural second language acquisition.",
+      "Shareholders approved the bank's acquisition of a smaller regional software firm."
+    ],
+    "explanation": "Formal noun used in business, art, and linguistics ('language acquisition', 'mergers and acquisitions'). Can be countable or uncountable.",
+    "ru": "приобретение, покупка, усвоение",
+    "review": false
+  },
+  {
+    "id": "acre_noun",
+    "word": "acre",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A traditional unit for measuring land area, equal to about 4,047 square meters.",
+    "examples": [
+      "My grandparents bought an old wooden farmhouse sitting on one quiet acre.",
+      "Local farmers planted sweet corn across every fertile acre near the river.",
+      "Even a single acre of urban parkland provides shade for nearby homes."
+    ],
+    "explanation": "Countable measurement unit used mainly in the US and UK ('an acre of land'). Roughly equal to 0.4 hectares.",
+    "ru": "акр",
+    "review": false
+  },
+  {
+    "id": "activate_verb",
+    "word": "activate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make a device, system, or chemical process start working.",
+    "examples": [
+      "You must call this toll-free number to activate your new credit card.",
+      "Opening the back door after midnight will automatically activate the security alarm.",
+      "Warm water helps activate dry yeast before you knead the bread dough."
+    ],
+    "explanation": "Transitive verb used for machines, accounts, alarms, and biological processes. Opposite of 'deactivate'.",
+    "ru": "активировать, включать, приводить в действие",
+    "review": false
+  },
+  {
+    "id": "activation_noun",
+    "word": "activation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act or process of making a device, account, or system start working.",
+    "examples": [
+      "Check your email inbox for a six-digit code to finish account activation.",
+      "Airbag activation happens within milliseconds during a serious front-end car collision.",
+      "The phone company charges a small fee for new SIM card activation."
+    ],
+    "explanation": "Usually uncountable, often used before another noun ('activation code', 'activation fee'). Noun form of 'activate'.",
+    "ru": "активация, включение",
+    "review": false
+  },
+  {
+    "id": "activist_noun",
+    "word": "activist",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who works actively to achieve political or social change.",
+    "examples": [
+      "A local community activist organized volunteers to clean plastic from the beach.",
+      "As a young environmental activist, she spoke at city hall every Tuesday.",
+      "The human rights activist received an international award for defending free speech."
+    ],
+    "explanation": "Countable noun often preceded by a modifier showing the cause ('climate activist', 'animal rights activist').",
+    "ru": "активист, общественный деятель",
+    "review": false
+  },
+  {
+    "id": "acute_adjective",
+    "word": "acute",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very serious, severe, or intense; also describing a sudden illness or sharp senses.",
+    "examples": [
+      "Coastal towns face an acute shortage of clean drinking water every August.",
+      "He went to the emergency room after feeling acute pain in his chest.",
+      "Owls rely on acute hearing to hunt small mice in total darkness."
+    ],
+    "explanation": "In medicine, 'acute' means sudden and severe, opposite of 'chronic'. Also used in geometry for an angle less than 90 degrees.",
+    "ru": "острый, сильный, резкий",
+    "review": false
+  },
+  {
+    "id": "adaptation_noun",
+    "word": "adaptation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of changing to fit a new situation, or a movie or play based on a book.",
+    "examples": [
+      "The new television adaptation of the classic novel won three drama awards.",
+      "Thick white fur is a natural adaptation that helps polar bears survive.",
+      "Smooth adaptation to remote work required better internet tools and clear communication."
+    ],
+    "explanation": "Countable when referring to a film/stage version or a specific biological trait; uncountable for the general process of adjusting.",
+    "ru": "адаптация, приспособление, экранизация",
+    "review": false
+  },
+  {
+    "id": "addiction_noun",
+    "word": "addiction",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A strong, unhealthy need to keep taking a substance or doing an activity.",
+    "examples": [
+      "Support groups help people recover from gambling addiction without feeling ashamed.",
+      "Late-night phone scrolling can slowly turn into a harmful screen addiction.",
+      "Doctors treat nicotine addiction with counseling, patches, and steady medical support."
+    ],
+    "explanation": "Usually paired with 'to' ('an addiction to sugar'). Can be countable or uncountable.",
+    "ru": "зависимость, пагубная привычка",
+    "review": false
+  },
+  {
+    "id": "additionally_adverb",
+    "word": "additionally",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Used to add another fact or point to what has already been mentioned.",
+    "examples": [
+      "The museum stays open late on Fridays; additionally, entry is free after six.",
+      "Rent covers heating and water, and you must pay electricity charges additionally.",
+      "Additionally, all passengers need to show photo identification at the boarding gate."
+    ],
+    "explanation": "Formal linking adverb often placed at the start of a sentence followed by a comma. Synonym of 'in addition' or 'moreover'.",
+    "ru": "дополнительно, кроме того",
+    "review": false
+  },
+  {
+    "id": "adequate_adjective",
+    "word": "adequate",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Enough in amount or good enough in quality for a particular need or purpose.",
+    "examples": [
+      "Make sure the attic has adequate lighting before you carry boxes upstairs.",
+      "Her starting salary was barely adequate to cover rent and food downtown.",
+      "The camping tent offered adequate shelter during the light spring rainstorm."
+    ],
+    "explanation": "Means 'sufficient, though not impressive'. Often followed by 'for' or 'to + infinitive'. Opposite of 'inadequate'.",
+    "ru": "достаточный, подходящий, приемлемый",
+    "review": false
+  },
+  {
+    "id": "adhere_verb",
+    "word": "adhere",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stick firmly to a surface, or to strictly follow a rule, belief, or agreement.",
+    "examples": [
+      "All laboratory workers must adhere strictly to safety rules when handling glass.",
+      "Wet snow will easily adhere to bare tree branches in freezing weather.",
+      "Journalists should adhere to high ethical standards and verify every fact carefully."
+    ],
+    "explanation": "Always followed by 'to' ('adhere to rules', 'adhere to a surface'). Formal verb; in daily speech, 'stick to' or 'follow' is more common.",
+    "ru": "придерживаться, соблюдать, прилипать",
+    "review": false
+  },
+  {
+    "id": "adjacent_adjective",
+    "word": "adjacent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Next to or very close to another building, room, or area.",
+    "examples": [
+      "Our hotel room was adjacent to the noisy elevator shaft on floor four.",
+      "Customers can park behind the bakery or in the adjacent grocery lot.",
+      "The fire spread quickly from the garage to an adjacent wooden shed."
+    ],
+    "explanation": "Formal adjective meaning 'right next to'. Usually followed by 'to' ('adjacent to the station'), or placed before a plural noun ('adjacent rooms').",
+    "ru": "соседний, смежный, прилегающий",
+    "review": false
+  },
+  {
+    "id": "adjust_verb",
+    "word": "adjust",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To change something slightly so it works better, or to get used to a new situation.",
+    "examples": [
+      "Always adjust your car mirrors and seat height before starting the engine.",
+      "It took a few weeks for me to adjust to the cold climate.",
+      "Could you adjust the microphone stand so shorter speakers can reach comfortably?"
+    ],
+    "explanation": "Used with an object for equipment/settings ('adjust the volume') or with 'to' when adapting ('adjust to a new job').",
+    "ru": "регулировать, настраивать, приспосабливаться",
+    "review": false
+  },
+  {
+    "id": "adjustment_noun",
+    "word": "adjustment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small change made to improve something, or the process of getting used to new conditions.",
+    "examples": [
+      "A quick adjustment to the bicycle brakes made riding down hills much safer.",
+      "Moving from a small village to Tokyo was a major lifestyle adjustment.",
+      "The tailor made one final adjustment to the sleeves before wrapping the suit."
+    ],
+    "explanation": "Commonly pairs with 'make an adjustment to'. Can be countable (a specific tweak) or uncountable (the period of adapting).",
+    "ru": "регулировка, корректировка, привыкание",
+    "review": false
+  },
+  {
+    "id": "administer_verb",
+    "word": "administer",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To manage an organization or system, or to officially give medicine or a test.",
+    "examples": [
+      "School nurses are trained to administer emergency medicine during severe allergic reactions.",
+      "A small regional committee will administer the new scholarship fund for students.",
+      "Teachers must administer the standardized reading test under strict quiet conditions."
+    ],
+    "explanation": "Formal verb with two main uses: managing programs/justice ('administer a program') and giving medical treatment or exams ('administer a vaccine').",
+    "ru": "управлять, назначать, вводить",
+    "review": false
+  },
+  {
+    "id": "administrative_adjective",
+    "word": "administrative",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Related to organizing and managing the daily business or official paperwork of an organization.",
+    "examples": [
+      "Our clinic hired an administrative assistant to schedule appointments and answer phone calls.",
+      "Teachers often complain that heavy administrative duties leave less time for planning lessons.",
+      "A minor administrative error delayed the shipment of passports by three full days."
+    ],
+    "explanation": "Formal adjective used before nouns, not after linking verbs. Common collocations include 'administrative assistant', 'administrative work', and 'administrative costs'.",
+    "ru": "административный, управленческий, организационный",
+    "review": false
+  },
+  {
+    "id": "administrator_noun",
+    "word": "administrator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person whose job is to manage the rules, staff, or system of an organization.",
+    "examples": [
+      "Ask the network administrator to reset your forgotten office email password today.",
+      "A hospital administrator coordinates budgets, staff schedules, and daily building operations.",
+      "As a senior university administrator, she oversees admissions and student housing."
+    ],
+    "explanation": "Countable noun used in business, schools, government, and IT ('system administrator', 'school administrator').",
+    "ru": "администратор, управляющий",
+    "review": false
+  },
+  {
+    "id": "admission_noun",
+    "word": "admission",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Permission to enter a place or join an institution, or a statement admitting a fault.",
+    "examples": [
+      "Museum admission is completely free for children under twelve on Sunday mornings.",
+      "Competition for admission to the medical school grows tougher every single year.",
+      "His quiet admission of guilt surprised both his lawyer and the judge."
+    ],
+    "explanation": "Has three common meanings: entrance fee ('admission is $10'), acceptance into a school/hospital, and confessing something ('an admission of guilt').",
+    "ru": "вход, поступление, признание",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "variable_noun",
+    "word": "variable",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A factor or number that can change and affect the result of an experiment or program.",
+    "examples": [
+      "Good science experiments change only one test variable at a time carefully.",
+      "In computer coding, store the player's current score inside a named numeric variable.",
+      "Unpredictable mountain wind was the biggest variable during Sunday's archery contest."
+    ],
+    "explanation": "Countable noun in math, science, and programming ('control variable', 'declare a variable'). Opposite: 'constant'.",
+    "ru": "переменная, изменяющийся фактор",
+    "review": false
+  },
+  {
+    "id": "variable_adjective",
+    "word": "variable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Changing frequently and unpredictably in quality, weather, rate, or amount.",
+    "examples": [
+      "April weather in coastal towns stays famously variable between sunshine and sudden hail.",
+      "Bank loans with variable interest rates cost more if national rates climb later.",
+      "Early restaurant reviews praised fresh bread yet noted slightly variable evening service."
+    ],
+    "explanation": "Formal adjective ('variable weather', 'variable speed', 'variable quality'). Opposite: 'constant' or 'fixed'.",
+    "ru": "переменчивый, изменчивый, переменный",
+    "review": false
+  },
+  {
+    "id": "variation_noun",
+    "word": "variation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small difference in form, amount, or version from the usual standard.",
+    "examples": [
+      "Every region in Italy cooks its own delicious local variation of vegetable soup.",
+      "Seasonal temperature variation between January and July is extreme across central plains.",
+      "Our spelling app checks British versus American spelling variation automatically without confusion."
+    ],
+    "explanation": "Countable or uncountable noun ('slight variation', 'regional variation'). Related verb: 'vary'.",
+    "ru": "вариация, изменение, разновидность",
+    "review": false
+  },
+  {
+    "id": "varied_adjective",
+    "word": "varied",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Containing many different kinds, colors, sizes, or experiences rather than being identical.",
+    "examples": [
+      "Eating a varied diet filled with colorful vegetables keeps energy steady all week.",
+      "Our museum guide has had a wonderfully varied career working in five countries.",
+      "Spring gardens look liveliest with varied heights of tulips, herbs, and bushes."
+    ],
+    "explanation": "Positive adjective ('varied menu', 'varied experience', 'rich and varied'). Never say 'very varied'—use 'widely varied'.",
+    "ru": "разнообразный, различный",
+    "review": false
+  },
+  {
+    "id": "vegan_noun",
+    "word": "vegan",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who avoids eating or using all animal products including dairy and eggs.",
+    "examples": [
+      "Every vegan guest at our dinner party loved the warm roasted lentil stew.",
+      "Since becoming a vegan three years ago, my brother cooks inventive bean dishes.",
+      "Most modern airport cafes now carry oat milk sandwiches for a traveling vegan."
+    ],
+    "explanation": "Countable noun ('strict vegan'). Unlike a vegetarian (who may eat dairy/eggs), a vegan avoids all animal-derived foods and leather/wool.",
+    "ru": "веган",
+    "review": false
+  },
+  {
+    "id": "vegan_adjective",
+    "word": "vegan",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Containing no meat, fish, milk, cheese, honey, eggs, or animal materials.",
+    "examples": [
+      "Our corner bakery sells rich dark chocolate vegan cupcakes every Wednesday and Saturday.",
+      "She bought sturdy winter hiking boots crafted from soft waterproof vegan leather.",
+      "Coconut milk and fresh ginger make a creamy vegan curry soup in minutes."
+    ],
+    "explanation": "Used before nouns ('vegan menu', 'vegan cheese') or after 'be' ('this cake is vegan').",
+    "ru": "веганский",
+    "review": false
+  },
+  {
+    "id": "vein_noun",
+    "word": "vein",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A blood tube carrying blood back to the heart, or a thin leaf/rock line.",
+    "examples": [
+      "The gentle nurse found a clear arm vein smoothly for my blood test.",
+      "Hold the green maple leaf toward sunlight to see every tiny branching vein.",
+      "In a lighter vein, the speaker shared funny travel stories before closing."
+    ],
+    "explanation": "Countable noun in anatomy ('varicose veins'), botany/geology ('gold vein'), and the formal phrase 'in a similar/lighter vein' (in that mood/style).",
+    "ru": "вена, жилка (листа), прожилка",
+    "review": false
+  },
+  {
+    "id": "venture_noun",
+    "word": "venture",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A new business project or risky journey whose success is not yet certain.",
+    "examples": [
+      "Opening a cozy waterfront waffle stand was our sisters' first joint business venture.",
+      "Both investors agreed the risky solar ferry venture needed steady municipal backing.",
+      "Every bold creative venture carries some fear alongside exciting possibilities for growth."
+    ],
+    "explanation": "Countable noun ('joint venture', 'business venture', 'venture capital' = money invested in risky new startups).",
+    "ru": "рискованное предприятие, начинание, проект",
+    "review": false
+  },
+  {
+    "id": "venture_verb",
+    "word": "venture",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To go somewhere unfamiliar or dangerous bravely, or politely risk saying an opinion.",
+    "examples": [
+      "Curious fox cubs rarely venture far outside their warm forest burrow before dusk.",
+      "I would venture to suggest leaving thirty minutes earlier because snow is falling.",
+      "Few small fishing boats venture past the sheltered harbor wall during winter gales."
+    ],
+    "explanation": "Slightly formal or literary verb ('venture outside', 'venture into business', 'venture to say').",
+    "ru": "отваживаться, рисковать, осмелиться сказать",
+    "review": false
+  },
+  {
+    "id": "verbal_adjective",
+    "word": "verbal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Spoken aloud in words rather than written down, or connected with words.",
+    "examples": [
+      "Always ask for written confirmation after receiving any informal verbal rental agreement.",
+      "Crossword puzzles and storytelling build strong verbal fluency in both children and adults.",
+      "Teachers quickly stopped angry verbal insults between players along the basketball sidelines."
+    ],
+    "explanation": "Used in business/law ('verbal contract', 'verbal warning') and psychology/testing ('verbal skills'). Contrasts with 'written' or 'physical'.",
+    "ru": "устный, словесный, вербальный",
+    "review": false
+  },
+  {
+    "id": "verdict_noun",
+    "word": "verdict",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official decision reached by a court jury, or a clear opinion after testing.",
+    "examples": [
+      "Crowds waited quietly outside the courthouse until jurors announced a unanimous verdict.",
+      "After tasting three homemade apple pies, everyone's cheerful verdict favored the cinnamon crust.",
+      "Mechanics delivered a grim verdict: our rusty engine needed replacing before winter."
+    ],
+    "explanation": "Countable noun ('reach a verdict', 'guilty verdict', 'the final verdict'). Used both in law courts and everyday reviews.",
+    "ru": "вердикт, приговор, решение",
+    "review": false
+  },
+  {
+    "id": "verify_verb",
+    "word": "verify",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To check carefully and prove that facts, numbers, or identities are completely true.",
+    "examples": [
+      "Careful journalists always verify quotes with two separate witnesses before publishing stories.",
+      "Check your text messages for a six-digit code to verify your phone number.",
+      "Show a photo passport so hotel clerks can verify your reservation name quickly."
+    ],
+    "explanation": "Formal transitive verb ('verify identity', 'verify facts'). Related noun: 'verification'.",
+    "ru": "проверять, подтверждать, удостоверять",
+    "review": false
+  },
+  {
+    "id": "verse_noun",
+    "word": "verse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "One short section of a song or poem, or poetry writing in general.",
+    "examples": [
+      "Everyone joined singing the cheerful second verse of the classic winter folk song.",
+      "Classic Shakespeare plays blend lively spoken prose alongside flowing rhythmic blank verse.",
+      "Write one short rhyming verse inside your friend's handmade birthday greeting card."
+    ],
+    "explanation": "Countable for a stanza/song section ('first verse' vs 'chorus') or Bible sentence, and uncountable for poetic writing ('written in verse').",
+    "ru": "куплет, стих, строфа, поэзия",
+    "review": false
+  },
+  {
+    "id": "versus_conjunction",
+    "word": "versus",
+    "pos": "conjunction",
+    "level": "C1",
+    "definition": "Against (in sports matches or court cases), or in comparison between two choices.",
+    "examples": [
+      "Tonight's exciting city soccer final matches North High versus West Academy at seven.",
+      "Parents often debate home cooking versus quick takeout dinners during busy workweeks.",
+      "Our economics class weighed paper books versus digital readers in cost and comfort."
+    ],
+    "explanation": "Formal linking word often abbreviated 'vs.' (or 'v.' in legal case names). Pronounced 'VER-sus'.",
+    "ru": "против, в сравнении с",
+    "review": false
+  },
+  {
+    "id": "vertical_adjective",
+    "word": "vertical",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Standing or pointing straight up and down at ninety degrees to flat ground.",
+    "examples": [
+      "Experienced rock climbers scaled the steep vertical granite cliff using chalk and ropes.",
+      "Draw a clean vertical line down the middle of your notebook page first.",
+      "Tall vertical garden towers let city balconies grow crisp herbs in tiny spaces."
+    ],
+    "explanation": "Geometric and everyday adjective ('vertical drop', 'vertical stripe'). Direct opposite: 'horizontal'.",
+    "ru": "вертикальный",
+    "review": false
+  },
+  {
+    "id": "vessel_noun",
+    "word": "vessel",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large ship or boat, a tube carrying blood in your body, or a container.",
+    "examples": [
+      "A sturdy coast guard rescue vessel sailed safely through tall harbor waves overnight.",
+      "Doctors examined a tiny blocked blood vessel using high-resolution hospital scans.",
+      "Museum shelves displayed a painted clay drinking vessel dug from ancient coastal ruins."
+    ],
+    "explanation": "Formal countable noun with three specialized domains: ships/boats, anatomy ('blood vessel'), and pottery containers.",
+    "ru": "судно, корабль, сосуд",
+    "review": false
+  },
+  {
+    "id": "veteran_noun",
+    "word": "veteran",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A former soldier who served in war/military, or someone with decades of experience.",
+    "examples": [
+      "Our town honored every elderly military veteran with a quiet parade every November.",
+      "As a thirty-year newsroom veteran, she mentored nervous new reporters calmly every morning.",
+      "The injured soccer veteran returned to guide younger defenders from the sideline."
+    ],
+    "explanation": "Countable noun ('war veteran', 'veteran journalist' as modifier). Opposite in experience: 'rookie' or 'beginner'.",
+    "ru": "ветеран, опытный специалист",
+    "review": false
+  },
+  {
+    "id": "viable_adjective",
+    "word": "viable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Practical, realistic, and able to work successfully under real conditions.",
+    "examples": [
+      "Solar ferries are becoming a financially viable alternative to smoky diesel harbor boats.",
+      "Without steady winter snow, small ski lodges lack any viable seasonal income.",
+      "Engineers presented three viable bridge designs within the town's strict repair budget."
+    ],
+    "explanation": "Formal adjective common in business, policy, and biology ('viable option', 'economically viable'). Opposite: 'unviable'.",
+    "ru": "жизнеспособный, осуществимый, реальный",
+    "review": false
+  },
+  {
+    "id": "vibrant_adjective",
+    "word": "vibrant",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Full of bright lively color, energy, music, and exciting activity.",
+    "examples": [
+      "Saturday's outdoor flower market turned the gray square into a vibrant spring scene.",
+      "She wore a vibrant orange wool scarf that stood out in snowy crowds.",
+      "Small independent bookstores help keep historic neighborhood streets lively and vibrant."
+    ],
+    "explanation": "Positive adjective used for vivid colors ('vibrant yellow'), lively cities/cultures ('vibrant community'), and energetic personalities.",
+    "ru": "яркий, оживлённый, энергичный",
+    "review": false
+  },
+  {
+    "id": "vice_noun",
+    "word": "vice",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A harmful moral weakness or bad habit, or organized illegal business.",
+    "examples": [
+      "Drinking three sugary sodas every afternoon is my one harmless little sweet vice.",
+      "Classic fables often contrast quiet honesty against greedy vice and selfish pride.",
+      "Specialized police vice squads investigate illegal gambling dens across big port cities."
+    ],
+    "explanation": "Countable or uncountable noun ('virtue and vice'). Note: unrelated to the prefix/title 'vice president' (second-in-command) or British spelling 'vise' (metal clamp).",
+    "ru": "порок, недостаток, вредная привычка",
+    "review": false
+  },
+  {
+    "id": "vicious_adjective",
+    "word": "vicious",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Deliberately cruel, violent, and fierce, or dangerously severe.",
+    "examples": [
+      "Spreading a vicious false rumor online can hurt an innocent classmate deeply.",
+      "Skipping meals leads to a vicious cycle of late-night snacking and poor sleep.",
+      "A vicious winter wind blew freezing sleet horizontally across the dark coastal road."
+    ],
+    "explanation": "Strong negative adjective ('vicious attack', 'vicious dog', 'vicious circle/cycle' = a problem that keeps making itself worse).",
+    "ru": "жестокий, злобный, порочный (круг)",
+    "review": false
+  },
+  {
+    "id": "viewpoint_noun",
+    "word": "viewpoint",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A particular way of thinking about or judging a situation or topic.",
+    "examples": [
+      "Reading international newspapers helps students understand a complex conflict from another viewpoint.",
+      "From a financial viewpoint, renting an apartment makes more sense than buying right now.",
+      "Everyone in the workshop shared a different viewpoint on the new design."
+    ],
+    "explanation": "Neutral and slightly formal synonym of 'point of view'. Commonly used with 'from a ... viewpoint' or 'from someone's viewpoint'.",
+    "ru": "точка зрения, позиция, взгляд",
+    "review": false
+  },
+  {
+    "id": "villain_noun",
+    "word": "villain",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The main evil character in a story or film, or a real criminal.",
+    "examples": [
+      "Every classic adventure movie needs a clever hero and an unforgettable villain.",
+      "In the children's play, the greedy villain tries to steal winter firewood.",
+      "Greedy landlords rarely see themselves as the villain in neighborhood housing arguments."
+    ],
+    "explanation": "Countable noun ('movie villain', 'pantomime villain'). Contrasts with 'hero'.",
+    "ru": "злодей, негодяй",
+    "review": false
+  },
+  {
+    "id": "violate_verb",
+    "word": "violate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break an official law, promise, safety rule, or someone's private rights.",
+    "examples": [
+      "Factories that violate clean river pollution limits face steep fines and closure.",
+      "Publishing private family health records would violate strict hospital privacy rules.",
+      "Parking across painted fire hydrant curbs will violate local city safety ordinances."
+    ],
+    "explanation": "Formal transitive verb ('violate the law', 'violate privacy', 'violate a treaty'). Related noun: 'violation'.",
+    "ru": "нарушать (закон, права), посягать",
+    "review": false
+  },
+  {
+    "id": "violation_noun",
+    "word": "violation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An act that breaks a law, rule, contract, or personal right.",
+    "examples": [
+      "Speeding past a stopped yellow school bus is a serious traffic violation.",
+      "Reading someone else's locked diary is a clear violation of personal trust.",
+      "Kitchen inspectors closed the cafe temporarily after finding one major hygiene violation."
+    ],
+    "explanation": "Countable or uncountable legal/formal noun ('in violation of', 'traffic violation', 'rights violation').",
+    "ru": "нарушение",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "viral_adjective",
+    "word": "viral",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Caused by a microscopic virus, or spreading very rapidly online via shares.",
+    "examples": [
+      "Rest and warm fluids help your body recover smoothly from a viral cold.",
+      "A short video of our dancing parrot went viral overnight across two continents.",
+      "Antibiotics treat bacterial infections, yet they cannot cure ordinary viral winter coughs."
+    ],
+    "explanation": "Used in medicine ('viral infection') and internet culture ('go viral', 'viral post').",
+    "ru": "вирусный",
+    "review": false
+  },
+  {
+    "id": "virtue_noun",
+    "word": "virtue",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A good moral quality such as honesty or patience, or a useful advantage.",
+    "examples": [
+      "Patience is an essential virtue when teaching nervous beginners how to drive.",
+      "Old wooden chairs have the simple virtue of lasting fifty years with care.",
+      "By virtue of daily practice, even shy learners build steady spoken confidence."
+    ],
+    "explanation": "Countable or uncountable noun ('patience is a virtue', 'by virtue of' = because of). Opposite: 'vice'.",
+    "ru": "добродетель, достоинство, преимущество",
+    "review": false
+  },
+  {
+    "id": "visa_noun",
+    "word": "visa",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official passport stamp or document permitting entry, study, or work abroad.",
+    "examples": [
+      "Check whether your destination country requires an electronic tourist visa before booking flights.",
+      "She applied months early for a two-year student visa to study architecture.",
+      "Border officers checked every traveler's valid work visa smoothly at the terminal."
+    ],
+    "explanation": "Countable travel/legal noun ('apply for a visa', 'tourist visa', 'visa expires').",
+    "ru": "виза",
+    "review": false
+  },
+  {
+    "id": "visible_adjective",
+    "word": "visible",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Able to be seen with your eyes or clearly noticed.",
+    "examples": [
+      "On a clear winter morning, the snowy mountain peak is visible from town.",
+      "The old wooden table had several visible scratches across its polished dark surface.",
+      "Heavy fog made the road signs barely visible to drivers on the bridge."
+    ],
+    "explanation": "Often used after 'be' or before nouns ('visible damage', 'barely visible'). Commonly followed by 'to' or 'from'; its opposite is 'invisible'.",
+    "ru": "видимый, заметный",
+    "review": false
+  },
+  {
+    "id": "vocal_adjective",
+    "word": "vocal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with singing or voice, or speaking out loudly and strongly.",
+    "examples": [
+      "Warm lemon water soothes a tired singer's vocal cords before evening concerts.",
+      "Parents became very vocal about adding safer crosswalk lights near primary schools.",
+      "Regular humming exercises strengthen vocal control without straining your throat."
+    ],
+    "explanation": "Used in music/anatomy ('vocal cords', 'vocal range') and public debate ('vocal critic', 'be vocal about').",
+    "ru": "голосовой, вокальный, громко заявляющий о чём-то",
+    "review": false
+  },
+  {
+    "id": "voluntary_adjective",
+    "word": "voluntary",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Done willingly by your own free choice without payment or legal force.",
+    "examples": [
+      "She spends Saturday mornings doing voluntary reading help at the neighborhood senior center.",
+      "Filling out the post-concert feedback card is completely voluntary for departing guests.",
+      "Many small rural villages depend on voluntary firefighters during dry August summers."
+    ],
+    "explanation": "Opposite of 'compulsory' or 'mandatory' ('voluntary work', 'voluntary basis'). Adverb: 'voluntarily'.",
+    "ru": "добровольный, волонтёрский",
+    "review": false
+  },
+  {
+    "id": "voting_noun",
+    "word": "voting",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act or process of choosing candidates or laws by casting ballots.",
+    "examples": [
+      "Early mail voting makes participating easy for busy nurses and night-shift workers.",
+      "Town hall voting booths open sharply at seven tomorrow morning for residents.",
+      "Fair, transparent voting strengthens citizen trust in every local council decision."
+    ],
+    "explanation": "Uncountable noun ('right to voting', 'voting age', 'voting booth'). Related noun/verb: 'vote'.",
+    "ru": "голосование",
+    "review": false
+  },
+  {
+    "id": "vow_verb",
+    "word": "vow",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a serious, solemn promise to do or never do something.",
+    "examples": [
+      "Young newlyweds vow to support each other kindly through happy and hard years.",
+      "After forgetting umbrellas twice, travelers often vow never to pack lightly again.",
+      "City engineers vow to finish repaving the main school crosswalk before September."
+    ],
+    "explanation": "Formal and dramatic verb common in weddings, news headlines, and firm personal promises ('vow to return'). Also a noun ('wedding vows').",
+    "ru": "клясться, торжественно обещать",
+    "review": false
+  },
+  {
+    "id": "vulnerability_noun",
+    "word": "vulnerability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Being easily hurt, attacked, or affected, or a security flaw in software.",
+    "examples": [
+      "Prompt software updates patch any hidden security vulnerability before hackers find it.",
+      "Sharing honest worries takes courage and shows healthy emotional vulnerability among friends.",
+      "Coastal marshes reduce town vulnerability to strong autumn storm tides naturally."
+    ],
+    "explanation": "Uncountable for weakness/openness ('sense of vulnerability') and countable (plural 'vulnerabilities') in cybersecurity and disaster risk.",
+    "ru": "уязвимость, ранимость",
+    "review": false
+  },
+  {
+    "id": "vulnerable_adjective",
+    "word": "vulnerable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Weak, unprotected, and easily harmed physically, emotionally, or financially.",
+    "examples": [
+      "Free winter flu shots protect elderly and medically vulnerable residents across town.",
+      "Young sea turtle hatchlings stay dangerously vulnerable until reaching deep ocean water.",
+      "Reusing identical weak passwords leaves online shopping accounts vulnerable to theft."
+    ],
+    "explanation": "Follow with 'to' ('vulnerable to disease', 'vulnerable to attack'). Opposite: 'invulnerable' or 'protected'.",
+    "ru": "уязвимый, беззащитный, ранимый",
+    "review": false
+  },
+  {
+    "id": "wander_verb",
+    "word": "wander",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To walk slowly around without a fixed route or hurry, or lose focus.",
+    "examples": [
+      "We loved to wander aimlessly through sunlit narrow cobblestone alleys in old Lisbon.",
+      "During long afternoon lectures, tired students feel their attention begin to wander.",
+      "Do not let curious toddlers wander out near unfenced garden ponds alone."
+    ],
+    "explanation": "Intransitive or with place ('wander the streets', 'mind wanders'). Do not confuse spelling with 'wonder' (think/be amazed)!",
+    "ru": "бродить, прогуливаться, отвлекаться (о мыслях)",
+    "review": false
+  },
+  {
+    "id": "ward_noun",
+    "word": "ward",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large hospital room sharing beds, or an administrative voting district of a city.",
+    "examples": [
+      "Colorful painted murals brighten every wall inside the children's hospital ward.",
+      "Our city ward elected an active neighborhood teacher to the council last month.",
+      "Quiet nurses checked patient charts gently throughout the maternity ward before dawn."
+    ],
+    "explanation": "Countable noun ('emergency ward', 'hospital ward', 'city ward'). Also a legal term for a child under court protection.",
+    "ru": "больничная палата, избирательный округ, подопечный",
+    "review": false
+  },
+  {
+    "id": "warehouse_noun",
+    "word": "warehouse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large plain building where goods are stored before delivery to stores or buyers.",
+    "examples": [
+      "Forklifts stack tall cardboard boxes neatly inside the harbor supply warehouse daily.",
+      "Artists converted the abandoned brick furniture warehouse into bright sunny painting studios.",
+      "Online orders ship fastest when a local warehouse sits near your town."
+    ],
+    "explanation": "Countable compound noun written as one solid word.",
+    "ru": "склад, хранилище",
+    "review": false
+  },
+  {
+    "id": "warfare_noun",
+    "word": "warfare",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The activity and methods of fighting a war between armed groups or nations.",
+    "examples": [
+      "Modern cyber warfare threatens power grids and hospital networks far beyond physical battlefields.",
+      "Museum books explain how railway logistics reshaped nineteenth-century land warfare completely.",
+      "Peace treaties aim to protect civilians from the terrible cruelty of urban warfare."
+    ],
+    "explanation": "Uncountable noun (never 'a warfare'). Focuses on the methods or ongoing state of war ('trench warfare', 'chemical warfare', 'cyber warfare').",
+    "ru": "ведение войны, боевые действия",
+    "review": false
+  },
+  {
+    "id": "warming_noun",
+    "word": "warming",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The gradual process of becoming warmer, especially Earth's rising climate temperatures.",
+    "examples": [
+      "Scientists track polar ice melt carefully to measure ongoing global climate warming.",
+      "Clean solar and wind power help slow dangerous ocean warming across coral reefs.",
+      "Five minutes of gentle jogging provides easy muscle warming before stretching outdoors."
+    ],
+    "explanation": "Uncountable noun, very commonly paired with 'global' ('global warming'). Also used for heating food or muscles.",
+    "ru": "потепление, нагревание",
+    "review": false
+  },
+  {
+    "id": "warrant_noun",
+    "word": "warrant",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official written court order allowing police to search a place or arrest someone.",
+    "examples": [
+      "Police must obtain a signed search warrant from a judge before entering homes.",
+      "Court records showed an unpaid arrest warrant for the missing fraud suspect.",
+      "Officers presented the valid legal warrant politely at the warehouse front gate."
+    ],
+    "explanation": "Countable legal noun ('search warrant', 'arrest warrant'). Also a financial certificate in investing.",
+    "ru": "ордер, разрешение, гарантия",
+    "review": false
+  },
+  {
+    "id": "warrant_verb",
+    "word": "warrant",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a strong reaction, punishment, or extra attention necessary and deserved.",
+    "examples": [
+      "Sudden strange chest pain can easily warrant a quick visit to urgent care.",
+      "One minor punctuation slip does not warrant rewriting an entire five-page essay.",
+      "Repeated safety complaints clearly warrant an immediate inspection of the kitchen roof."
+    ],
+    "explanation": "Formal transitive verb ('warrant attention', 'warrant investigation'). Never confuses with 'guarantee' in this verb sense.",
+    "ru": "заслуживать, оправдывать, требовать",
+    "review": false
+  },
+  {
+    "id": "warrior_noun",
+    "word": "warrior",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A brave experienced fighter in ancient history, or someone fighting fiercely for a cause.",
+    "examples": [
+      "Ancient bronze helmets and shields honored a fallen village warrior inside the tomb.",
+      "My grandmother is a gentle yet fearless health warrior fighting for clean parks.",
+      "Classic epic poems describe a lonely warrior sailing home across stormy seas."
+    ],
+    "explanation": "Countable noun used in history, myths/games, and admiring metaphors ('weekend warrior' = someone doing intense sports only on weekends).",
+    "ru": "воин, боец",
+    "review": false
+  },
+  {
+    "id": "weaken_verb",
+    "word": "weaken",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become less strong, firm, or healthy, or make something lose strength.",
+    "examples": [
+      "Skipping sleep for several nights can weaken your immune defense against winter colds.",
+      "Warm inland air helped the coastal hurricane weaken rapidly before reaching mountain towns.",
+      "Heavy spring rust began to weaken old iron bolts along the garden gate."
+    ],
+    "explanation": "Works with an object ('weaken support') or without one ('her resolve weakened'). Direct opposite: 'strengthen'.",
+    "ru": "ослаблять, ослабевать",
+    "review": false
+  },
+  {
+    "id": "weave_verb",
+    "word": "weave",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make cloth or baskets by crossing threads, or combine ideas smoothly.",
+    "examples": [
+      "Skilled village artisans weave colorful wool blankets on wooden looms every winter.",
+      "Great storytellers weave real family memories into lively fiction novels effortlessly.",
+      "Watch cyclists weave carefully around open car doors along narrow downtown streets."
+    ],
+    "explanation": "Irregular verb ('wove', 'woven') for cloth and stories ('weave a rug', 'weave a tale'); regular ('weaved') when steering smoothly through traffic/crowds.",
+    "ru": "ткать, плести, вплетать, лавировать",
+    "review": false
+  },
+  {
+    "id": "weed_noun",
+    "word": "weed",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Any wild unwanted plant growing quickly in gardens or lawns and crowding crops.",
+    "examples": [
+      "Pull up every stubborn dandelion weed by its root after warm spring rain.",
+      "Thick pine bark mulch keeps backyard flower beds clean without endless garden weed pulling.",
+      "Thick river weed tangled softly around our wooden canoe paddle near shore."
+    ],
+    "explanation": "Countable for unwanted garden plants ('pull weeds'). Also uncountable in informal slang for marijuana/cannabis.",
+    "ru": "сорняк, водоросль",
+    "review": false
+  },
+  {
+    "id": "weekly_adjective",
+    "word": "weekly",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Happening, published, or paid once every seven days.",
+    "examples": [
+      "Our friendly book club holds a lively weekly coffee meetup every Sunday morning.",
+      "Write down a simple weekly grocery list before visiting Saturday farmers markets.",
+      "She buys a fresh local weekly magazine at the train kiosk Fridays."
+    ],
+    "explanation": "Both an adjective ('weekly meeting') and an adverb ('paid weekly'). Opposite frequency: 'daily' or 'monthly'.",
+    "ru": "еженедельный",
+    "review": false
+  },
+  {
+    "id": "weird_adjective",
+    "word": "weird",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Very strange, unusual, or slightly mysterious in an unexpected way.",
+    "examples": [
+      "Hearing owls hoot right outside our city apartment balcony sounded pretty weird!",
+      "I had a weird dream last night about teaching dogs how to bake bread.",
+      "Check the fridge because that open yogurt cup has a slightly weird smell."
+    ],
+    "explanation": "Common informal everyday adjective ('that's weird!'). Spelling watch: breaks the 'i before e' rule—it's 'w-e-i-r-d'!",
+    "ru": "странный, чудной, необычный",
+    "review": false
+  },
+  {
+    "id": "welfare_noun",
+    "word": "welfare",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Physical and financial well-being, or government cash aid for needy citizens.",
+    "examples": [
+      "Kind zookeepers check daily animal welfare standards across every warm outdoor habitat.",
+      "Temporary government welfare payments help unemployed parents buy groceries between steady jobs.",
+      "Parents naturally care deeply about their children's happiness, safety, and long-term welfare."
+    ],
+    "explanation": "Uncountable noun ('child welfare', 'animal welfare', 'social welfare'). Never say 'a welfare'.",
+    "ru": "благополучие, социальное обеспечение, пособие",
+    "review": false
+  },
+  {
+    "id": "well_noun",
+    "word": "well",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A deep hole dug into the ground to draw water or oil.",
+    "examples": [
+      "Grandmother drew cool clear drinking water from the stone backyard well every morning.",
+      "Rural farms test private drinking well water yearly after heavy spring snowmelt.",
+      "Engineers capped the old dry oil well safely before planting tall grass."
+    ],
+    "explanation": "Countable noun ('water well', 'oil well', 'wishing well'). Unrelated to the adverb 'well' (good) or interjection 'Well,...'.",
+    "ru": "колодец, скважина",
+    "review": false
+  }
+]

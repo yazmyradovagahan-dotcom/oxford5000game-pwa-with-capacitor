@@ -1,0 +1,377 @@
+[
+  {
+    "id": "replacement_noun",
+    "word": "replacement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or thing that takes the place of another, or the act of changing something.",
+    "examples": [
+      "The electronics store sent a free replacement within two days after our toaster broke.",
+      "Our department needs to hire a qualified replacement before the senior accountant retires.",
+      "Regular battery replacement keeps smoke alarms working reliably throughout the whole year."
+    ],
+    "explanation": "Countable when referring to the new person or object ('find a replacement'), and uncountable when referring to the process ('knee replacement surgery').",
+    "ru": "замена, сменщик, замещение",
+    "review": false
+  },
+  {
+    "id": "reportedly_adverb",
+    "word": "reportedly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "According to what people or news sources say, although not yet officially confirmed.",
+    "examples": [
+      "The famous film director is reportedly working on a historical drama in northern Italy.",
+      "Several rare paintings were reportedly damaged during the sudden museum basement flood.",
+      "That local bakery will reportedly open a second café near the central train station."
+    ],
+    "explanation": "Common in journalism to distance the writer from unverified claims. Usually placed before the main verb or right after 'be'.",
+    "ru": "по сообщениям, как сообщается, якобы",
+    "review": false
+  },
+  {
+    "id": "reporting_noun",
+    "word": "reporting",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The activity of collecting news or financial facts and presenting them to others.",
+    "examples": [
+      "Her careful investigative reporting uncovered serious safety problems inside the old mine.",
+      "Modern companies follow strict rules for quarterly financial reporting to their shareholders.",
+      "Accurate weather reporting helped coastal residents prepare well ahead of the strong storm."
+    ],
+    "explanation": "Uncountable noun used mainly in journalism ('news reporting') and business ('financial reporting'). Note that a single written piece is a 'report', not 'a reporting'.",
+    "ru": "репортаж, освещение событий, отчётность",
+    "review": false
+  },
+  {
+    "id": "representation_noun",
+    "word": "representation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of speaking or acting on behalf of a group, or a visual depiction.",
+    "examples": [
+      "Young workers called for stronger representation on the company's annual planning committee.",
+      "The museum displays an accurate wooden representation of the medieval harbor and its ships.",
+      "Fair legal representation ensures every accused citizen receives a proper defense in court."
+    ],
+    "explanation": "Uncountable for political or legal advocacy ('equal representation'), and countable for a picture, model, or symbol ('a representation of...').",
+    "ru": "представительство, изображение, представление",
+    "review": false
+  },
+  {
+    "id": "reproduce_verb",
+    "word": "reproduce",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make an exact copy of something, or for living things to produce young.",
+    "examples": [
+      "Modern color printers can reproduce delicate watercolor paintings with surprising accuracy.",
+      "Many desert plants reproduce quickly after heavy spring rainstorms bring brief moisture.",
+      "Scientists tried to reproduce the laboratory experiment under identical temperature conditions."
+    ],
+    "explanation": "Used both transitively ('reproduce a sound', 'reproduce a document') and intransitively in biology ('animals reproduce').",
+    "ru": "воспроизводить, копировать, размножаться",
+    "review": false
+  },
+  {
+    "id": "republic_noun",
+    "word": "republic",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A country governed by elected representatives and a president rather than a king or queen.",
+    "examples": [
+      "Citizens celebrate the founding of the republic with parades every summer in July.",
+      "The newly independent republic wrote a modern constitution protecting free public elections.",
+      "Historians studied how the ancient Roman republic gradually turned into a vast empire."
+    ],
+    "explanation": "Countable noun in politics and history. When part of an official country name ('Czech Republic'), 'Republic' is capitalized.",
+    "ru": "республика",
+    "review": false
+  },
+  {
+    "id": "resemble_verb",
+    "word": "resemble",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To look like or have similar qualities to another person or thing.",
+    "examples": [
+      "People often say that the twins closely resemble their grandmother in old photos.",
+      "From the airplane window, the winding rivers began to resemble silver ribbons below.",
+      "These new electric buses resemble classic streetcars in both shape and bright color."
+    ],
+    "explanation": "Transitive state verb taking a direct object without 'to' or 'like' (say 'resemble someone', never 'resemble to someone'). Rarely used in continuous tenses.",
+    "ru": "напоминать, походить, быть похожим",
+    "review": false
+  },
+  {
+    "id": "reside_verb",
+    "word": "reside",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To live in a particular house, city, or country, especially permanently or officially.",
+    "examples": [
+      "Most full-time university professors reside within twenty minutes of the main campus.",
+      "Foreign citizens must hold valid visas to reside legally inside the country.",
+      "Real decision-making power seems to reside with the small regional board."
+    ],
+    "explanation": "Formal verb usually followed by a place preposition ('reside in', 'reside at'). In abstract usage, 'reside in/with' means a quality or power belongs to someone.",
+    "ru": "проживать, жить, находиться",
+    "review": false
+  },
+  {
+    "id": "residence_noun",
+    "word": "residence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A house or building where someone lives, especially a large or official home.",
+    "examples": [
+      "The ambassador hosted foreign diplomats at her official residence near the river.",
+      "First-year students can apply for a room in a quiet campus residence hall.",
+      "Banks usually ask for a utility bill to verify your current home residence."
+    ],
+    "explanation": "Formal word for 'home'. Also used uncountably in official phrases such as 'residence permit' or 'take up residence'.",
+    "ru": "резиденция, место жительства, жильё",
+    "review": false
+  },
+  {
+    "id": "residential_adjective",
+    "word": "residential",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Designed for people to live in rather than for offices, shops, or factories.",
+    "examples": [
+      "Heavy delivery trucks are banned from driving through quiet residential streets at night.",
+      "A new residential neighborhood with small parks is being built beside the lake.",
+      "The summer music camp offers residential housing where teenagers stay for two weeks."
+    ],
+    "explanation": "Used before nouns such as 'area', 'neighborhood', 'building', or 'care'. Contrast with 'commercial' or 'industrial'.",
+    "ru": "жилой, спальный",
+    "review": false
+  },
+  {
+    "id": "resign_verb",
+    "word": "resign",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To officially tell your employer or organization that you are leaving your job or position.",
+    "examples": [
+      "The head coach decided to resign after the team lost six straight home games.",
+      "She plans to resign from her marketing job and start an online design studio.",
+      "Several board members threatened to resign unless the company improved workplace safety."
+    ],
+    "explanation": "Can be used with 'from' ('resign from a job') or without a preposition ('resign your post'). Note the silent 'g' in pronunciation.",
+    "ru": "увольняться, уходить в отставку, слагать полномочия",
+    "review": false
+  },
+  {
+    "id": "resignation_noun",
+    "word": "resignation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of formally leaving a job, or a formal letter announcing that decision.",
+    "examples": [
+      "The manager handed in his written resignation on Monday morning without giving details.",
+      "News of the finance minister's sudden resignation caused stock prices to fall slightly.",
+      "With quiet resignation, travelers accepted the three-hour ferry delay due to fog."
+    ],
+    "explanation": "Used in work and politics ('hand in your resignation', 'accept someone's resignation'). It can also mean calmly accepting an unpleasant situation you cannot change.",
+    "ru": "отставка, увольнение, смирение",
+    "review": false
+  },
+  {
+    "id": "resilience_noun",
+    "word": "resilience",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The ability to recover quickly from illness, difficulty, change, or serious misfortune.",
+    "examples": [
+      "Local shop owners showed remarkable resilience while rebuilding after the coastal storm.",
+      "Regular sleep and supportive friendships build emotional resilience during stressful exam periods.",
+      "Engineers tested the bridge's structural resilience against strong river currents and wind."
+    ],
+    "explanation": "Uncountable positive noun widely used in psychology, ecology, and engineering ('climate resilience', 'mental resilience').",
+    "ru": "устойчивость, стойкость, жизнестойкость",
+    "review": false
+  },
+  {
+    "id": "resistance_noun",
+    "word": "resistance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Refusal to accept or obey something, or a force that slows down movement or disease.",
+    "examples": [
+      "The new parking fee met strong resistance from commuters and downtown store owners.",
+      "Overusing antibiotics can increase bacterial resistance and make common infections harder to treat.",
+      "Swimming underwater feels tiring because water creates far more resistance than air."
+    ],
+    "explanation": "Uncountable noun in most uses ('meet resistance', 'air resistance', 'resistance to change'). Takes 'the' when naming an underground movement ('the resistance').",
+    "ru": "сопротивление, неприятие, стойкость",
+    "review": false
+  },
+  {
+    "id": "resolution_noun",
+    "word": "resolution",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A firm decision to do something, a formal vote, or the solution to a conflict.",
+    "examples": [
+      "My New Year's resolution is to cook healthy dinners at home four nights weekly.",
+      "Diplomatic talks finally led to a peaceful resolution of the long border dispute.",
+      "A high-resolution camera captures sharper mountain details than a standard phone lens."
+    ],
+    "explanation": "Has several common meanings: personal promise ('New Year's resolution'), formal decision ('pass a resolution'), problem-solving, and screen/image sharpness.",
+    "ru": "решение, резолюция, разрешение",
+    "review": false
+  },
+  {
+    "id": "respective_adjective",
+    "word": "respective",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Belonging separately to each person or thing that has just been mentioned.",
+    "examples": [
+      "After the ceremony, the guests returned to their respective seats in the concert hall.",
+      "Both athletes thanked their respective coaches during the live television interview.",
+      "The three writers went back to their respective hometowns once the festival ended."
+    ],
+    "explanation": "Always used before a plural noun, usually after a possessive ('their respective roles', 'our respective countries'). Formal style.",
+    "ru": "соответствующий, свой",
+    "review": false
+  },
+  {
+    "id": "respectively_adverb",
+    "word": "respectively",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In the same order as the people or things just mentioned.",
+    "examples": [
+      "Maria and David won first and second prize in the marathon, respectively.",
+      "Milk and bread prices rose by four percent and six percent, respectively.",
+      "The morning and afternoon trains depart at eight and two o'clock, respectively."
+    ],
+    "explanation": "Placed at the end of a sentence or clause after a comma to match two parallel lists in exact order.",
+    "ru": "соответственно",
+    "review": false
+  },
+  {
+    "id": "restoration_noun",
+    "word": "restoration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The work of repairing an old building, painting, or system back to its original condition.",
+    "examples": [
+      "Careful restoration of the sixteenth-century wooden ceiling took skilled artists three full years.",
+      "Utility crews worked overnight to speed up the restoration of electricity after the storm.",
+      "Volunteers joined a wetland restoration effort to bring back native water birds."
+    ],
+    "explanation": "Usually uncountable ('art restoration', 'ecosystem restoration'), or singular with 'the'. Often paired with 'of'.",
+    "ru": "реставрация, восстановление",
+    "review": false
+  },
+  {
+    "id": "restore_verb",
+    "word": "restore",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To repair something or bring back an earlier situation, feeling, or condition.",
+    "examples": [
+      "Local carpenters plan to restore the historic wooden theater using traditional hand tools.",
+      "A peaceful weekend in the forest helped restore my energy after final exams.",
+      "Technicians worked quickly to restore internet access across all three office floors."
+    ],
+    "explanation": "Transitive verb used for objects ('restore a painting'), services ('restore power'), and abstract states ('restore confidence', 'restore order').",
+    "ru": "восстанавливать, реставрировать, возвращать",
+    "review": false
+  },
+  {
+    "id": "restraint_noun",
+    "word": "restraint",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Calm self-control over strong emotions or actions, or a rule or device limiting movement.",
+    "examples": [
+      "The referee showed admirable restraint even when angry players shouted near his face.",
+      "Drivers must fasten every child safety restraint properly before starting the car engine.",
+      "Budget restraint forced the city to postpone building the new sports center."
+    ],
+    "explanation": "Uncountable when meaning self-control ('show restraint', 'exercise restraint'), and countable for physical straps or official limits ('safety restraints').",
+    "ru": "сдержанность, ограничение, удерживающее устройство",
+    "review": false
+  },
+  {
+    "id": "restrict_verb",
+    "word": "restrict",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To limit the size, amount, movement, or freedom of something or someone.",
+    "examples": [
+      "New city rules restrict street parking near the hospital to thirty minutes.",
+      "Tight clothing can restrict your breathing during intense mountain climbing or running.",
+      "Parents often restrict screen time on school nights so children sleep earlier."
+    ],
+    "explanation": "Transitive verb commonly followed by 'to' ('restrict access to members', 'restrict speed to 50 km/h').",
+    "ru": "ограничивать, сдерживать",
+    "review": false
+  },
+  {
+    "id": "restriction_noun",
+    "word": "restriction",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official rule or limit that controls what people can do or how much happens.",
+    "examples": [
+      "The airline enforces a strict weight restriction on every checked suitcase.",
+      "During summer droughts, towns often place a restriction on watering private lawns.",
+      "Travelers can enter the national park without any special permit or restriction."
+    ],
+    "explanation": "Usually countable ('impose a restriction', 'lift restrictions'). Often followed by 'on' ('restrictions on smoking').",
+    "ru": "ограничение, запрет",
+    "review": false
+  },
+  {
+    "id": "resume_verb",
+    "word": "resume",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To start doing something again after stopping or pausing for a period of time.",
+    "examples": [
+      "Ferry service will resume tomorrow morning once the heavy coastal fog clears away.",
+      "After a short coffee break, the committee members decided to resume their budget discussion.",
+      "Please resume your seats quickly because the second act begins in two minutes."
+    ],
+    "explanation": "Used both with and without an object ('talks will resume', 'resume talks'). More formal than 'start again' or 'go back to'.",
+    "ru": "возобновлять, продолжать",
+    "review": false
+  },
+  {
+    "id": "résumé_noun",
+    "word": "résumé",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A short written summary of your education, skills, and work experience for job applications.",
+    "examples": [
+      "Update your résumé with recent volunteer work before applying for summer internships.",
+      "Keep your résumé clear and concise so hiring managers can read it easily.",
+      "She attached a neat one-page résumé and cover letter to her email application."
+    ],
+    "explanation": "Countable noun mainly used in North American English; British English usually uses 'CV'. Often spelled with accents to distinguish it from the verb 'resume'.",
+    "ru": "резюме",
+    "review": false
+  },
+  {
+    "id": "retail_noun",
+    "word": "retail",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The business of selling goods directly to individual customers in shops or online.",
+    "examples": [
+      "She worked in clothing retail for five years before managing an online warehouse.",
+      "Holiday discounts usually boost retail across shopping malls during late December.",
+      "Many young graduates find their first part-time jobs in food and book retail."
+    ],
+    "explanation": "Uncountable noun often used before another noun ('retail store', 'retail price', 'retail worker'). Contrast with 'wholesale' (selling in bulk to businesses).",
+    "ru": "розничная торговля, розница",
+    "review": false
+  }
+]

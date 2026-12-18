@@ -1,0 +1,377 @@
+[
+  {
+    "id": "cheer_noun",
+    "word": "cheer",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A loud shout of happiness or support from people watching, or a joyful mood.",
+    "examples": [
+      "A massive cheer went up when the home team scored in overtime.",
+      "Hot cocoa and twinkling street lights bring warm holiday cheer during December.",
+      "The speaker ended her graduation speech with a joyful cheer from students."
+    ],
+    "explanation": "Countable for a shout ('give a loud cheer') and uncountable for festive happiness ('holiday cheer'). Note plural 'Cheers!' is used for toasts or informal 'thanks/bye'.",
+    "ru": "радостный возглас, одобрение, хорошее настроение",
+    "review": false
+  },
+  {
+    "id": "chill_noun",
+    "word": "chill",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unpleasant cold feeling in the air or in your body.",
+    "examples": [
+      "There was a sharp autumn chill in the morning air after sunrise.",
+      "Put on a wool sweater to keep the evening chill off your shoulders.",
+      "The frightening mystery story sent a sudden chill down my spine."
+    ],
+    "explanation": "Countable singular ('a chill in the air', 'catch a chill'). Idiom: 'send a chill down your spine' means make you feel scared or thrilled.",
+    "ru": "прохлада, холод, озноб",
+    "review": false
+  },
+  {
+    "id": "chill_verb",
+    "word": "chill",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make food, drink, or air cold, or to relax calmly (informal).",
+    "examples": [
+      "Place the fresh lemon dessert in the fridge to chill for two hours.",
+      "Always chill white wine slightly before serving it alongside grilled sea fish.",
+      "After finishing final exams, we just wanted to chill at home all weekend."
+    ],
+    "explanation": "Common in cooking ('chill the dough') and informal speech ('chill' or 'chill out' = relax and stop worrying).",
+    "ru": "охлаждать, остужать, расслабляться",
+    "review": false
+  },
+  {
+    "id": "choir_noun",
+    "word": "choir",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An organized group of people who sing together, especially in a church or school.",
+    "examples": [
+      "Our community choir practices traditional folk songs every Thursday night at church.",
+      "Thirty young voices in the school choir filled the hall with clear harmony.",
+      "My sister joined the college choir during her very first week on campus."
+    ],
+    "explanation": "Countable noun; can take a singular or plural verb depending on whether you mean the unit or its members. Pronounced 'KWY-er'.",
+    "ru": "хор",
+    "review": false
+  },
+  {
+    "id": "chop_verb",
+    "word": "chop",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To cut food, wood, or something solid into smaller pieces using a knife or axe.",
+    "examples": [
+      "Use a sharp chef knife to chop fresh onions and carrots into small cubes.",
+      "My grandfather used to chop dry oak logs before every winter storm.",
+      "Remember to chop some fresh green herbs right before serving the hot soup."
+    ],
+    "explanation": "Common in cooking ('chop finely', 'chop up'). Do not confuse with 'slice' (cut into thin flat pieces) or 'peel' (remove skin).",
+    "ru": "рубить, нарезать, крошить",
+    "review": false
+  },
+  {
+    "id": "chronic_adjective",
+    "word": "chronic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Continuing for a long time and hard to cure or solve, especially an illness or problem.",
+    "examples": [
+      "Gentle swimming helps many older adults manage chronic lower back pain safely.",
+      "The city faces a chronic shortage of affordable apartments near downtown train lines.",
+      "Doctors provide ongoing care for patients living with chronic lung conditions."
+    ],
+    "explanation": "Formal adjective used in medicine ('chronic pain', 'chronic illness') and social issues ('chronic unemployment'). Opposite of 'acute' (short and sudden).",
+    "ru": "хронический, затяжной, постоянный",
+    "review": false
+  },
+  {
+    "id": "chunk_noun",
+    "word": "chunk",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A fairly large, thick piece of something, or a significant amount of time or money.",
+    "examples": [
+      "She broke off a thick chunk of dark chocolate to share with friends.",
+      "Monthly rent takes up a huge chunk of every young worker's paycheck.",
+      "Study vocabulary in one focused chunk of twenty minutes rather than cramming."
+    ],
+    "explanation": "Informal countable noun used for solid pieces ('chunk of cheese') and large portions ('a large chunk of time/budget').",
+    "ru": "кусок, ломоть, значительная часть",
+    "review": false
+  },
+  {
+    "id": "circuit_noun",
+    "word": "circuit",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A closed path that electric current flows around, or a circular track or route.",
+    "examples": [
+      "Too many kitchen appliances plugged in together overloaded the main electric circuit.",
+      "Racing drivers completed fifty fast laps around the winding Italian mountain circuit.",
+      "Morning joggers follow a three-mile paved circuit around the central lake."
+    ],
+    "explanation": "Countable noun used in electronics ('short circuit', 'circuit board'), racing/sports ('race circuit'), and fitness ('circuit training').",
+    "ru": "цепь, схема, круг, трасса",
+    "review": false
+  },
+  {
+    "id": "circulate_verb",
+    "word": "circulate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move continuously around a closed system or place, or pass news among people.",
+    "examples": [
+      "Ceiling fans help cool air circulate evenly throughout every upstairs bedroom.",
+      "False rumors began to circulate online hours before the company gave any statement.",
+      "Regular light exercise helps blood circulate smoothly to cold hands and feet."
+    ],
+    "explanation": "Works without an object ('air circulates') or with an object ('circulate a memo' = send copies around an office).",
+    "ru": "циркулировать, распространяться, передавать",
+    "review": false
+  },
+  {
+    "id": "circulation_noun",
+    "word": "circulation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The movement of blood or air around a system, or total copies of a newspaper sold.",
+    "examples": [
+      "Warm wool socks help improve poor blood circulation during freezing winter walks.",
+      "Daily print newspaper circulation has fallen steadily as readers moved to mobile news.",
+      "Old torn paper banknotes are slowly taken out of public circulation by banks."
+    ],
+    "explanation": "Usually uncountable ('blood circulation', 'in circulation'). Countable when comparing newspaper sales ('a daily circulation of 50,000').",
+    "ru": "кровообращение, циркуляция, тираж, обращение",
+    "review": false
+  },
+  {
+    "id": "citizenship_noun",
+    "word": "citizenship",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The legal right and status of belonging to a particular country.",
+    "examples": [
+      "After living here for six years, Elena proudly applied for national citizenship.",
+      "Applicants must pass a basic history interview before receiving official citizenship.",
+      "Dual citizenship allows travelers to hold valid passports from two separate nations."
+    ],
+    "explanation": "Uncountable legal noun ('apply for citizenship', 'grant citizenship'). Never say 'a citizenship'.",
+    "ru": "гражданство",
+    "review": false
+  },
+  {
+    "id": "civic_adjective",
+    "word": "civic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with a city, town, or the duties and rights of people living there.",
+    "examples": [
+      "Voting in local school board elections is an important civic duty for residents.",
+      "Volunteers gathered outside the civic center to plant trees along the sidewalk.",
+      "Neighbors showed strong civic pride by cleaning up litter every spring Saturday."
+    ],
+    "explanation": "Formal adjective used only before nouns. Common collocations: 'civic duty', 'civic pride', 'civic center', and 'civic leader'.",
+    "ru": "гражданский, городской, общественный",
+    "review": false
+  },
+  {
+    "id": "civilian_noun",
+    "word": "civilian",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who is not a member of the armed forces or the police.",
+    "examples": [
+      "International law requires every army to protect each innocent civilian during a conflict.",
+      "After twenty years in the navy, my uncle enjoys life as a civilian.",
+      "Volunteers helped guide the injured civilian safely away from the damaged apartment building."
+    ],
+    "explanation": "Countable noun frequently used in the plural ('protect civilians') in news and military contexts. Can also function as an adjective ('civilian clothes').",
+    "ru": "гражданское лицо, мирный житель",
+    "review": false
+  },
+  {
+    "id": "civilian_adjective",
+    "word": "civilian",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to ordinary people or public life rather than the military or police.",
+    "examples": [
+      "Soldiers changed back into comfortable civilian clothes during their short weekend leave.",
+      "An independent civilian board reviews serious public complaints against local police officers.",
+      "Airlines share busy sky routes safely alongside military and civilian cargo flights."
+    ],
+    "explanation": "Used directly before nouns ('civilian population', 'civilian life', 'civilian airport'). Opposite of 'military'.",
+    "ru": "гражданский, штатский, невоенный",
+    "review": false
+  },
+  {
+    "id": "civilization_noun",
+    "word": "civilization",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A well-organized human society with its own culture, cities, laws, and government.",
+    "examples": [
+      "Archaeologists uncovered clay pottery left behind by an ancient Mediterranean civilization.",
+      "Reliable river farming helped early human civilization grow into larger towns.",
+      "After camping without phone signal for five days, returning to civilization felt strange."
+    ],
+    "explanation": "Countable when naming a specific historical society ('ancient civilizations'), and uncountable for modern organized society in general.",
+    "ru": "цивилизация, культура",
+    "review": false
+  },
+  {
+    "id": "clarify_verb",
+    "word": "clarify",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make an unclear statement or idea easier to understand by explaining details.",
+    "examples": [
+      "Could you please clarify the delivery date before I confirm our online order?",
+      "The teacher drew a quick timeline to clarify the difference between those two tenses.",
+      "City officials released a short note to clarify new Sunday parking rules."
+    ],
+    "explanation": "Formal and helpful workplace verb ('clarify a point', 'clarify your meaning'). Do not confuse with 'purify' (clean liquids).",
+    "ru": "прояснять, уточнять, разъяснять",
+    "review": false
+  },
+  {
+    "id": "clarity_noun",
+    "word": "clarity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The quality of being easy to understand, see, or hear clearly.",
+    "examples": [
+      "Readers praised the writer's remarkable clarity when explaining difficult physics ideas.",
+      "Cold mountain streams flow with crystal clarity over smooth gray pebbles.",
+      "Please review your contract wording for clarity so no hidden surprises remain."
+    ],
+    "explanation": "Uncountable noun used for clear writing/thinking ('clarity of thought') and sharp images or sound ('audio clarity').",
+    "ru": "ясность, чёткость, прозрачность",
+    "review": false
+  },
+  {
+    "id": "clash_noun",
+    "word": "clash",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sharp fight, disagreement, or conflict between people, ideas, or schedules.",
+    "examples": [
+      "A brief clash between angry rival fans delayed the start of Saturday's match.",
+      "We had to move Monday's dentist appointment because of a schedule clash.",
+      "The debate turned into a lively clash of ideas about city bike lanes."
+    ],
+    "explanation": "Countable noun used for physical fights, strong disagreements ('culture clash'), clashing colors, or overlapping events ('time clash').",
+    "ru": "столкновение, конфликт, несовпадение",
+    "review": false
+  },
+  {
+    "id": "classification_noun",
+    "word": "classification",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A system or process of grouping things into clear categories by shared features.",
+    "examples": [
+      "Biologists use a strict classification system to group newly discovered forest insects.",
+      "Clear document classification helps hospital staff locate patient files within seconds.",
+      "The film received an adult age classification because of several violent scenes."
+    ],
+    "explanation": "Uncountable for the process and countable for a specific category or system. Common in science, libraries, and data organization.",
+    "ru": "классификация, распределение по группам, категория",
+    "review": false
+  },
+  {
+    "id": "classify_verb",
+    "word": "classify",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To sort people or things into groups based on their shared type or quality.",
+    "examples": [
+      "Botanists classify tomatoes as fruit even though cooks treat them like vegetables.",
+      "Our library uses color labels to classify children's books by reading level.",
+      "Survey teams classify local roads according to traffic volume and surface condition."
+    ],
+    "explanation": "Usually used with 'as' ('classify X as Y') or 'by/into' ('classify books by topic').",
+    "ru": "классифицировать, распределять, относить к",
+    "review": false
+  },
+  {
+    "id": "cliff_noun",
+    "word": "cliff",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A high, steep rock wall, especially along the sea coast or a mountain edge.",
+    "examples": [
+      "White ocean waves crashed loudly against the tall limestone cliff below the lighthouse.",
+      "Stay behind the wooden safety fence when photographing the steep canyon cliff.",
+      "Seabirds built hundreds of safe nests along narrow ledges on the coastal cliff."
+    ],
+    "explanation": "Countable noun. Useful idiom: 'on a cliffhanger' comes from stories ending right when someone is hanging from a cliff.",
+    "ru": "утёс, скала, обрыв",
+    "review": false
+  },
+  {
+    "id": "cling_verb",
+    "word": "cling",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hold onto someone or something very tightly, or refuse to give up an idea.",
+    "examples": [
+      "Small children often cling to a parent's hand when crossing busy city streets.",
+      "Wet autumn leaves began to cling stubbornly to the warm car windshield.",
+      "Many people still cling to old habits even after learning better methods."
+    ],
+    "explanation": "Always followed by 'to' ('cling to hope', 'cling to the railing'). Irregular past form: 'clung'.",
+    "ru": "цепляться, держаться, льнуть",
+    "review": false
+  },
+  {
+    "id": "clinic_noun",
+    "word": "clinic",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A medical center or part of a hospital where outpatients receive treatment or advice.",
+    "examples": [
+      "Our neighborhood health clinic offers free seasonal flu shots every Tuesday afternoon.",
+      "She visited the local dental clinic for a routine cleaning before her trip.",
+      "A traveling veterinary clinic stopped in the village to vaccinate farm dogs."
+    ],
+    "explanation": "Countable noun ('dental clinic', 'walk-in clinic'). Also used for short coaching workshops ('a weekend tennis clinic').",
+    "ru": "клиника, поликлиника, амбулатория",
+    "review": false
+  },
+  {
+    "id": "clinical_adjective",
+    "word": "clinical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Related to medical treatment and testing, or cool and unemotional in manner.",
+    "examples": [
+      "Volunteers joined a clinical trial to test the safety of a new vaccine.",
+      "Nurses gain hands-on clinical experience during their final two years of training.",
+      "White walls and bright lights gave the empty lobby a cold, clinical feel."
+    ],
+    "explanation": "Used in medicine ('clinical trial', 'clinical study') and figuratively to mean detached or overly sterile ('clinical precision').",
+    "ru": "клинический, медицинский, бесстрастный",
+    "review": false
+  },
+  {
+    "id": "clip_noun",
+    "word": "clip",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small metal or plastic fastener, or a short extract from a video or film.",
+    "examples": [
+      "Use a small silver paper clip to keep those five printed pages together.",
+      "She shared a funny ten-second video clip of her dancing cat online.",
+      "Fasten the plastic hair clip securely before going out in the windy weather."
+    ],
+    "explanation": "Countable noun with two very common meanings: a fastener ('paper clip', 'hair clip') and a short audio/video excerpt ('news clip').",
+    "ru": "скрепка, зажим, видеоклип, отрывок",
+    "review": false
+  }
+]

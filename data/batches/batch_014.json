@@ -1,0 +1,377 @@
+[
+  {
+    "id": "closure_noun",
+    "word": "closure",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The permanent or temporary shutting down of a business, road, or school.",
+    "examples": [
+      "Heavy snow forced the immediate closure of three mountain highways this morning.",
+      "Workers were sad to hear about the sudden closure of the historic steel mill.",
+      "Talking openly after the trial finally gave the family some emotional closure."
+    ],
+    "explanation": "Uncountable or countable noun ('road closure', 'factory closure'). Also used in psychology to mean feeling emotionally ready to move on.",
+    "ru": "закрытие, завершение, успокоение",
+    "review": false
+  },
+  {
+    "id": "cluster_noun",
+    "word": "cluster",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small tight group of similar things, plants, or people close together.",
+    "examples": [
+      "A small cluster of wooden cottages sits peacefully beside the northern bay.",
+      "We spotted a bright cluster of stars shining clearly above the dark desert.",
+      "Doctors investigated an unusual cluster of flu cases inside one downtown office."
+    ],
+    "explanation": "Countable noun usually followed by 'of' plus a plural noun ('a cluster of trees', 'a cluster of shops').",
+    "ru": "группа, скопление, гроздь, кластер",
+    "review": false
+  },
+  {
+    "id": "coalition_noun",
+    "word": "coalition",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A temporary union of different political parties or groups working toward one goal.",
+    "examples": [
+      "Three moderate parties formed a governing coalition after the close national election.",
+      "A broad coalition of parents and doctors pushed for safer school lunch menus.",
+      "Disagreements over tax cuts threatened to break the fragile political coalition."
+    ],
+    "explanation": "Countable noun common in politics and activism ('coalition government', 'build a coalition').",
+    "ru": "коалиция, союз, объединение",
+    "review": false
+  },
+  {
+    "id": "coastal_adjective",
+    "word": "coastal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Located on or near the land along a sea or ocean shore.",
+    "examples": [
+      "Strong autumn winds battered small fishing boats in several coastal towns.",
+      "We rented bicycles to ride along the scenic coastal road past sandy beaches.",
+      "Rising sea levels pose serious flooding risks to low coastal neighborhoods."
+    ],
+    "explanation": "Used directly before nouns ('coastal waters', 'coastal city', 'coastal erosion'). Never placed after 'be'.",
+    "ru": "прибрежный, береговой",
+    "review": false
+  },
+  {
+    "id": "cocktail_noun",
+    "word": "cocktail",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An alcoholic drink mixed with juice or flavorings, or a dangerous mix of things.",
+    "examples": [
+      "The bartender mixed a refreshing lemon cocktail with fresh mint and sparkling water.",
+      "Guests enjoyed appetizers and a signature fruit cocktail on the hotel terrace.",
+      "Lack of sleep and high stress created a dangerous cocktail for tired drivers."
+    ],
+    "explanation": "Countable noun. Also used before nouns ('cocktail party', 'cocktail dress') and figuratively for unusual combinations ('a toxic cocktail').",
+    "ru": "коктейль, смесь",
+    "review": false
+  },
+  {
+    "id": "cognitive_adjective",
+    "word": "cognitive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with mental processes such as thinking, learning, remembering, and understanding.",
+    "examples": [
+      "Regular sleep plays a vital role in healthy cognitive development for young children.",
+      "Solving daily crossword puzzles may help older adults maintain strong cognitive skills.",
+      "The psychologist studied how stress affects cognitive performance during difficult exams."
+    ],
+    "explanation": "Formal and academic adjective almost always placed before a noun. Common collocations are 'cognitive skills', 'cognitive ability', and 'cognitive decline'.",
+    "ru": "когнитивный, познавательный, умственный",
+    "review": false
+  },
+  {
+    "id": "coincide_verb",
+    "word": "coincide",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To happen at the exact same time by chance, or match closely in opinion.",
+    "examples": [
+      "The city's music festival was scheduled to coincide with the spring flower parade.",
+      "My vacation happened to coincide with the worst summer heat wave in years.",
+      "Our tastes in movies rarely coincide, so picking a Friday film takes time."
+    ],
+    "explanation": "Intransitive verb usually followed by 'with' ('coincide with a holiday'). Often describes happy or unlucky timing.",
+    "ru": "совпадать",
+    "review": false
+  },
+  {
+    "id": "coincidence_noun",
+    "word": "coincidence",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A surprising situation where two unrelated things happen at the same time by chance.",
+    "examples": [
+      "Meeting my childhood neighbor on a train in Tokyo was an amazing coincidence.",
+      "It was pure coincidence that we both wore identical green sweaters to work.",
+      "By happy coincidence, the bookstore opened right beside my favorite coffee shop."
+    ],
+    "explanation": "Countable or uncountable noun. Common phrases: 'pure coincidence', 'by coincidence', and 'what a coincidence!'.",
+    "ru": "совпадение, случайность",
+    "review": false
+  },
+  {
+    "id": "collaborate_verb",
+    "word": "collaborate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To work together with another person or group to create or achieve something.",
+    "examples": [
+      "Local chefs will collaborate with organic farmers to plan an autumn harvest dinner.",
+      "Our software engineers collaborate closely with designers every morning on new features.",
+      "Two universities agreed to collaborate on clean battery research for three years."
+    ],
+    "explanation": "Formal verb followed by 'with' (the partner) and 'on' (the project). In wartime contexts, it can negatively mean helping an enemy.",
+    "ru": "сотрудничать, работать совместно",
+    "review": false
+  },
+  {
+    "id": "collaboration_noun",
+    "word": "collaboration",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of working jointly with others to produce a shared project or result.",
+    "examples": [
+      "The popular children's book grew out of a joyful collaboration between two sisters.",
+      "Close collaboration between doctors and nurses keeps emergency rooms running smoothly.",
+      "Our museum exhibition was created in collaboration with three regional art schools."
+    ],
+    "explanation": "Uncountable or countable noun. Very common phrase: 'in collaboration with' (e.g., 'made in collaboration with').",
+    "ru": "сотрудничество, совместная работа, коллаборация",
+    "review": false
+  },
+  {
+    "id": "collective_adjective",
+    "word": "collective",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Shared, owned, or done together by every member of a group.",
+    "examples": [
+      "Cleaning up the flooded school gym required a huge collective effort from parents.",
+      "Workers signed a collective agreement guaranteeing fair overtime pay and safe breaks.",
+      "Everyone let out a collective sigh of relief when the storm finally passed."
+    ],
+    "explanation": "Formal adjective used directly before nouns ('collective responsibility', 'collective action', 'collective memory').",
+    "ru": "коллективный, совместный, общий",
+    "review": false
+  },
+  {
+    "id": "collector_noun",
+    "word": "collector",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who gathers special objects as a hobby, or collects fees and taxes.",
+    "examples": [
+      "An avid stamp collector paid top dollar for the rare 1920s envelope.",
+      "Every weekday morning, a ticket collector walks through the commuter train cars.",
+      "My uncle is a passionate vinyl record collector with three thousand albums."
+    ],
+    "explanation": "Countable noun ('art collector', 'coin collector', 'tax collector'). Before nouns, use possessive or singular form ('collector's item').",
+    "ru": "коллекционер, собиратель, сборщик",
+    "review": false
+  },
+  {
+    "id": "collision_noun",
+    "word": "collision",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An accident in which two moving vehicles or objects crash violently into each other.",
+    "examples": [
+      "Thick morning fog caused a minor collision between two delivery vans on highway six.",
+      "Quick braking by the bus driver prevented a serious head-on collision yesterday.",
+      "Physicists study how particle collision inside large labs reveals hidden forces."
+    ],
+    "explanation": "Countable or uncountable noun ('head-on collision', 'collision course'). Figuratively describes a sharp clash of beliefs or interests.",
+    "ru": "столкновение, авария",
+    "review": false
+  },
+  {
+    "id": "colony_noun",
+    "word": "colony",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A country ruled by a distant nation, or a large group of animals living together.",
+    "examples": [
+      "A noisy colony of sea birds nests along those rocky northern cliffs every summer.",
+      "History lessons explain how the former island colony won independence in 1962.",
+      "Beekeepers carefully inspect each wooden hive housing a busy honeybee colony."
+    ],
+    "explanation": "Countable noun (plural 'colonies') used in history ('British colony') and biology ('ant colony', 'penguin colony').",
+    "ru": "колония, поселение",
+    "review": false
+  },
+  {
+    "id": "colorful_adjective",
+    "word": "colorful",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having many bright colors, or interesting, lively, and full of exciting details.",
+    "examples": [
+      "Fresh melons and peppers filled the outdoor market stalls with colorful displays.",
+      "My grandfather had a colorful career working on ships, farms, and small newspapers.",
+      "Children painted colorful paper lanterns to hang around the classroom for spring."
+    ],
+    "explanation": "Used literally for bright shades and figuratively for vivid personalities or language ('colorful history'). British spelling: 'colourful'.",
+    "ru": "красочный, яркий, колоритный",
+    "review": false
+  },
+  {
+    "id": "columnist_noun",
+    "word": "columnist",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A journalist who regularly writes personal opinion or advice articles in a publication.",
+    "examples": [
+      "A popular food columnist reviewed our tiny neighborhood noodle shop last Sunday.",
+      "Every Friday morning, readers turn straight to the local political columnist's page.",
+      "The longtime sports columnist retired after covering forty national tennis tournaments."
+    ],
+    "explanation": "Countable noun ('newspaper columnist', 'advice columnist'). Note the silent final 'n' in 'column', though 'n' IS pronounced in 'columnist'.",
+    "ru": "колумнист, обозреватель",
+    "review": false
+  },
+  {
+    "id": "combat_noun",
+    "word": "combat",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Active fighting during a war, especially between opposing armed soldiers.",
+    "examples": [
+      "Many brave medics treated wounded soldiers right near active combat zones.",
+      "Training teaches pilots how to stay calm under intense aerial combat conditions.",
+      "Ancient knights practiced hand-to-hand combat using heavy wooden training swords."
+    ],
+    "explanation": "Usually uncountable noun used in military contexts ('in combat', 'combat boots', 'single combat').",
+    "ru": "бой, сражение, боевые действия",
+    "review": false
+  },
+  {
+    "id": "combat_verb",
+    "word": "combat",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To take strong action to stop or reduce something bad or harmful.",
+    "examples": [
+      "City officials planted thousands of shade trees to combat extreme summer street heat.",
+      "Doctors recommend regular handwashing and vaccines to combat seasonal winter viruses.",
+      "New banking tools help small stores combat online credit card fraud effectively."
+    ],
+    "explanation": "Formal transitive verb used with problems like crime, poverty, disease, or climate change. Never used with 'against' ('combat crime', NOT 'combat against crime').",
+    "ru": "бороться с, противодействовать",
+    "review": false
+  },
+  {
+    "id": "comeback_noun",
+    "word": "comeback",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A return to success, popularity, or strong performance after failing or retiring.",
+    "examples": [
+      "After two knee surgeries, the veteran tennis champion made a thrilling comeback.",
+      "Vintage film cameras are enjoying a surprising comeback among young photographers today.",
+      "Trailing by three goals, the home team staged an unforgettable second-half comeback."
+    ],
+    "explanation": "Countable noun ('make a comeback', 'stage a comeback'). Also informally means a witty quick reply in an argument.",
+    "ru": "возвращение, камбэк, реванш",
+    "review": false
+  },
+  {
+    "id": "comedian_noun",
+    "word": "comedian",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An entertainer whose job is to make audiences laugh by telling jokes or acting funny.",
+    "examples": [
+      "The stand-up comedian kept the entire theater laughing for ninety straight minutes.",
+      "A famous television comedian hosted Saturday night's charity awards dinner.",
+      "Every skilled comedian knows how important timing is when delivering a short punchline."
+    ],
+    "explanation": "Countable noun used for both men and women ('stand-up comedian'). Related word for the genre is 'comedy'.",
+    "ru": "комик, юморист, сатирик",
+    "review": false
+  },
+  {
+    "id": "comic_adjective",
+    "word": "comic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Intended to make people laugh, or printed as a picture story with speech bubbles.",
+    "examples": [
+      "The actor showed wonderful comic timing during every funny kitchen scene.",
+      "My younger brother reads a colorful comic book before falling asleep each night.",
+      "Even serious Shakespeare tragedies include brief comic moments to relax the crowd."
+    ],
+    "explanation": "Usually placed before nouns ('comic strip', 'comic book', 'comic relief'). Unlike 'funny', it often refers to artistic style or genre.",
+    "ru": "комический, юмористический, комиксный",
+    "review": false
+  },
+  {
+    "id": "comic_noun",
+    "word": "comic",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A magazine containing picture stories with speech bubbles, or a stand-up comedian.",
+    "examples": [
+      "She bought a classic superhero comic at the corner shop after school.",
+      "A young local comic opened Friday's show with clever jokes about subway commutes.",
+      "Old boxes in the attic held every comic he collected during childhood."
+    ],
+    "explanation": "Countable noun. In British English, 'comic' often means a children's comic magazine; in American English it commonly means a stand-up comedian.",
+    "ru": "комикс, комик",
+    "review": false
+  },
+  {
+    "id": "commander_noun",
+    "word": "commander",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An officer in charge of a military group, ship, spacecraft, or police unit.",
+    "examples": [
+      "The navy commander ordered the supply ship back to port before the hurricane.",
+      "Astronauts listened carefully as the mission commander checked every cabin pressure gauge.",
+      "A senior police commander briefed reporters outside city hall after the parade."
+    ],
+    "explanation": "Countable noun ('army commander', 'fleet commander'). Also a specific senior naval rank.",
+    "ru": "командир, командующий",
+    "review": false
+  },
+  {
+    "id": "commence_verb",
+    "word": "commence",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To begin or start something, especially a formal event, ceremony, or official work.",
+    "examples": [
+      "Bridge repair work will commence next Monday morning at six o'clock sharp.",
+      "The outdoor graduation ceremony cannot commence until every guest finds a seat.",
+      "Let the annual charity boat race commence once the horn sounds!"
+    ],
+    "explanation": "Formal synonym of 'begin' or 'start', common in legal notices, ceremonies, and schedules. Can take a noun or '-ing'.",
+    "ru": "начинать, начинаться, приступать",
+    "review": false
+  },
+  {
+    "id": "commentary_noun",
+    "word": "commentary",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Spoken descriptions of a live event, or written opinions explaining a topic or text.",
+    "examples": [
+      "Radio listeners enjoyed lively commentary during every minute of the exciting soccer final.",
+      "Her latest novel offers sharp social commentary on modern city apartment living.",
+      "The museum audio guide gives helpful commentary beside each famous oil painting."
+    ],
+    "explanation": "Uncountable for live broadcast descriptions or social criticism, and countable for a written set of notes on a book.",
+    "ru": "комментарий, репортаж, толкование",
+    "review": false
+  }
+]

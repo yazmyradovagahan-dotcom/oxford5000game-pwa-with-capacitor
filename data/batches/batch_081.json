@@ -1,0 +1,377 @@
+[
+  {
+    "id": "trading_noun",
+    "word": "trading",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The activity of buying and selling goods, services, or financial shares.",
+    "examples": [
+      "Online trading allows individual investors to buy and sell stocks from home.",
+      "Saturday street trading brings hundreds of local farmers into the town square.",
+      "The stock exchange stopped all trading for an hour after the system error."
+    ],
+    "explanation": "Uncountable noun commonly used in business and finance. Frequent combinations include 'insider trading', 'stock trading', and 'trading hours'.",
+    "ru": "торговля, торги, трейдинг",
+    "review": false
+  },
+  {
+    "id": "trafficking_noun",
+    "word": "trafficking",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The illegal business of buying, selling, or transporting people or forbidden goods.",
+    "examples": [
+      "Border police launched a new operation to stop illegal wildlife trafficking across regions.",
+      "International agencies cooperate closely to combat human trafficking and protect vulnerable victims.",
+      "The documentary exposed how organized crime networks profit from art trafficking."
+    ],
+    "explanation": "Uncountable noun used in legal and news contexts. Almost always paired with 'human', 'drug', 'arms', or 'wildlife' to specify what is traded illegally.",
+    "ru": "незаконная торговля, торговля людьми",
+    "review": false
+  },
+  {
+    "id": "tragedy_noun",
+    "word": "tragedy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A very sad event involving serious suffering or death, or a sad play.",
+    "examples": [
+      "The sudden ferry accident was a terrible tragedy for the small island community.",
+      "In her final year at university, she directed a classic Greek tragedy.",
+      "Friends gathered quietly to support the family after the unexpected tragedy."
+    ],
+    "explanation": "Can be countable (a specific sad event or dramatic play) or uncountable (sadness and suffering in general, as in 'touched by tragedy').",
+    "ru": "трагедия",
+    "review": false
+  },
+  {
+    "id": "tragic_adjective",
+    "word": "tragic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Causing deep sadness because it involves death, loss, or terrible misfortune.",
+    "examples": [
+      "Everyone in the village mourned the tragic loss of the young firefighter.",
+      "The museum tells the tragic story of the ship that sank in winter.",
+      "What seemed like a minor mistake led to a tragic outcome for both families."
+    ],
+    "explanation": "Usually placed before a noun ('tragic accident', 'tragic death', 'tragic mistake'). Stronger and more serious than 'sad' or 'unfortunate'.",
+    "ru": "трагический, трагичный",
+    "review": false
+  },
+  {
+    "id": "trail_noun",
+    "word": "trail",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A narrow path through countryside, or marks left behind by someone or something.",
+    "examples": [
+      "We followed the rocky mountain trail up to the wooden lookout tower.",
+      "The wet dog left a muddy trail across the clean kitchen floor.",
+      "Detectives traced a digital trail of bank transfers back to the suspect."
+    ],
+    "explanation": "Countable noun with two main senses: an outdoor walking path ('hiking trail') and a series of clues or marks ('leave a trail', 'on the trail of').",
+    "ru": "тропа, след",
+    "review": false
+  },
+  {
+    "id": "trail_verb",
+    "word": "trail",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move behind someone, lose in a game, or drag along the ground.",
+    "examples": [
+      "Our local basketball team continued to trail by eight points at halftime.",
+      "A tired child began to trail behind his parents through the crowded airport.",
+      "Her long silk scarf seemed to trail softly over the stone steps."
+    ],
+    "explanation": "Common in sports reporting ('trail by three goals') and descriptions of slow movement ('trail behind'). Also used when a plant or fabric hangs down.",
+    "ru": "отставать, плестись, волочиться",
+    "review": false
+  },
+  {
+    "id": "trailer_noun",
+    "word": "trailer",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A short video preview of a film, or a vehicle pulled behind another.",
+    "examples": [
+      "The studio released an exciting new trailer for the science fiction film.",
+      "He loaded all his camping equipment into a small trailer behind his car.",
+      "During summer festivals, actors often rest inside an air-conditioned trailer between scenes."
+    ],
+    "explanation": "Countable noun with three common meanings: a movie preview, an unpowered wheeled container towed by a vehicle, or a mobile home.",
+    "ru": "трейлер, прицеп, автофургон",
+    "review": false
+  },
+  {
+    "id": "trait_noun",
+    "word": "trait",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A particular quality in someone's character or a physical feature passed between generations.",
+    "examples": [
+      "Patience is a valuable personal trait for anyone who teaches young children.",
+      "Curly dark hair is a genetic trait shared by all three sisters.",
+      "Interviewers often look for curiosity as a key trait in new graduates."
+    ],
+    "explanation": "Countable noun frequently paired with adjectives like 'personality', 'character', or 'genetic'. Common verb collocations include 'share a trait' and 'inherit a trait'.",
+    "ru": "черта, особенность, свойство",
+    "review": false
+  },
+  {
+    "id": "trans_adjective",
+    "word": "trans",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Describing a person whose gender identity differs from the sex recorded at their birth.",
+    "examples": [
+      "The community center offers free legal advice and health support for trans youth.",
+      "Several trans athletes spoke openly about fairness and inclusion in college sports.",
+      "Our company updated its workplace handbook to protect trans employees from unfair treatment."
+    ],
+    "explanation": "Common, respectful short form of 'transgender' used before nouns or after 'be'. Always use it as an adjective, not as a noun.",
+    "ru": "трансгендерный",
+    "review": false
+  },
+  {
+    "id": "transaction_noun",
+    "word": "transaction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An occasion when money, goods, or services are exchanged between people or businesses.",
+    "examples": [
+      "Your bank app sends an instant alert after every online card transaction.",
+      "The shopkeeper printed a paper receipt once the cash transaction was complete.",
+      "International property sales require careful legal checks for each financial transaction."
+    ],
+    "explanation": "Countable noun common in banking, retail, and law. Frequently paired with 'financial', 'business', or 'online', and verbs like 'complete' or 'process'.",
+    "ru": "сделка, операция, транзакция",
+    "review": false
+  },
+  {
+    "id": "transcript_noun",
+    "word": "transcript",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An exact written copy of spoken words, or an official record of school grades.",
+    "examples": [
+      "The journalist read the full transcript of the mayor's speech before writing her article.",
+      "You must send an official college transcript along with your scholarship application form.",
+      "Every podcast episode includes a free transcript so deaf listeners can follow along."
+    ],
+    "explanation": "Countable noun used in legal, media, and academic contexts. In American English, an academic transcript lists all courses and grades.",
+    "ru": "стенограмма, расшифровка, выписка оценок",
+    "review": false
+  },
+  {
+    "id": "transformation_noun",
+    "word": "transformation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A complete and major change in the appearance, character, or structure of something.",
+    "examples": [
+      "The abandoned train station underwent a stunning transformation into a bright public library.",
+      "Digital banking brought a rapid transformation in how people pay their daily bills.",
+      "After six months of coaching, the young swimmer showed a remarkable personal transformation."
+    ],
+    "explanation": "Often followed by 'into' (the result) or 'from ... to ...'. Common verbs used with it are 'undergo' and 'bring about'.",
+    "ru": "преображение, преобразование, трансформация",
+    "review": false
+  },
+  {
+    "id": "transit_noun",
+    "word": "transit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The movement of people or goods from one place to another, or public transport.",
+    "examples": [
+      "Passengers waiting in transit at the airport can use free shower facilities.",
+      "My new laptop was carefully packed to prevent damage during international transit.",
+      "The city invested heavily in public transit to reduce morning traffic jams."
+    ],
+    "explanation": "Usually uncountable. Common phrases are 'in transit' (while being transported or between flights) and 'mass/public transit' (especially in North American English).",
+    "ru": "транзит, перевозка, общественный транспорт",
+    "review": false
+  },
+  {
+    "id": "transmission_noun",
+    "word": "transmission",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of sending signals, messages, or diseases, or a car's gear system.",
+    "examples": [
+      "Bad weather interrupted the live satellite transmission of the championship match.",
+      "Washing your hands regularly helps prevent the transmission of common winter viruses.",
+      "The mechanic checked the automatic transmission before we drove across the mountains."
+    ],
+    "explanation": "Uncountable when referring to sending signals or spreading illness, and countable for a broadcast or a vehicle's gearbox.",
+    "ru": "передача, трансляция, коробка передач",
+    "review": false
+  },
+  {
+    "id": "transmit_verb",
+    "word": "transmit",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To send out electronic signals or messages, or to pass a disease on.",
+    "examples": [
+      "The coastal weather station can transmit storm warnings directly to fishing boats.",
+      "Certain mosquitoes transmit tropical infections when they bite people at dusk.",
+      "Fiber optic cables transmit huge amounts of internet data across the ocean."
+    ],
+    "explanation": "Formal transitive verb used in technology, biology, and communication. Often paired with 'signals', 'data', 'images', or 'diseases'.",
+    "ru": "передавать, транслировать, распространять",
+    "review": false
+  },
+  {
+    "id": "transparency_noun",
+    "word": "transparency",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Openness and honesty in sharing information, or the quality of letting light pass through.",
+    "examples": [
+      "Voters demanded greater financial transparency from local council members before the election.",
+      "The museum chose special glass for its high transparency and UV protection.",
+      "Publishing salary ranges in job adverts improves pay transparency across the industry."
+    ],
+    "explanation": "Uncountable noun most often used today in politics and business to mean clear, honest, open decision-making without hidden secrets.",
+    "ru": "прозрачность, открытость",
+    "review": false
+  },
+  {
+    "id": "transparent_adjective",
+    "word": "transparent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Easy to see through, or completely open and honest with no hidden motives.",
+    "examples": [
+      "Clean mountain water was so transparent that we saw pebbles on the riverbed.",
+      "Customers trust companies that are transparent about their fees and return policies.",
+      "Store fresh herbs inside a transparent plastic container so you remember them."
+    ],
+    "explanation": "Used both literally for clear materials like glass or water, and figuratively for honest people or clear processes ('transparent about').",
+    "ru": "прозрачный, открытый, явный",
+    "review": false
+  },
+  {
+    "id": "trap_verb",
+    "word": "trap",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To catch an animal or keep someone in a place they cannot leave.",
+    "examples": [
+      "Heavy snow blocked the mountain pass and threatened to trap drivers overnight.",
+      "Farmers set safe cages to trap rabbits before they ruin young vegetables.",
+      "Thick curtains help trap warm air inside the bedroom during cold winter nights."
+    ],
+    "explanation": "Often used in the passive ('be trapped in a lift/building/situation'). Can also describe keeping heat, gas, or water inside a space.",
+    "ru": "поймать в ловушку, запереть, удерживать",
+    "review": false
+  },
+  {
+    "id": "trap_noun",
+    "word": "trap",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A device for catching animals, or a clever plan to trick or catch someone.",
+    "examples": [
+      "The clever fox avoided the metal trap hidden under dry autumn leaves.",
+      "Ignoring small monthly fees can become a dangerous debt trap for students.",
+      "In the spy novel, the secret meeting turned out to be a trap."
+    ],
+    "explanation": "Common collocations include 'set a trap', 'fall into a trap', 'tourist trap', and 'poverty trap'.",
+    "ru": "ловушка, капкан, западня",
+    "review": false
+  },
+  {
+    "id": "trauma_noun",
+    "word": "trauma",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Deep emotional shock caused by a terrible experience, or a severe physical injury.",
+    "examples": [
+      "Counselors helped the children recover from the emotional trauma of the earthquake.",
+      "Emergency doctors at the trauma center treat patients with serious road injuries.",
+      "Talking openly with supportive friends can slowly heal years of hidden trauma."
+    ],
+    "explanation": "Can be uncountable (general mental suffering or medical injury) or countable (a specific shocking event). Common adjective: 'traumatic'.",
+    "ru": "травма, душевное потрясение",
+    "review": false
+  },
+  {
+    "id": "treasure_noun",
+    "word": "treasure",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A collection of gold, jewels, or valuable objects, or something loved and valued.",
+    "examples": [
+      "Divers discovered ancient silver coins and buried treasure near the rocky coast.",
+      "That wooden music box from my grandmother is my favorite personal treasure.",
+      "National parks are a priceless natural treasure that every generation should protect."
+    ],
+    "explanation": "Uncountable when referring to gold and jewels in general ('search for buried treasure'), and countable when referring to a single prized object or artwork.",
+    "ru": "сокровище, клад",
+    "review": false
+  },
+  {
+    "id": "treaty_noun",
+    "word": "treaty",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal written agreement signed between two or more countries.",
+    "examples": [
+      "Leaders from twelve nations met in Geneva to sign the new climate treaty.",
+      "The historic peace treaty ended decades of tension along the northern border.",
+      "Parliament must vote before the international trade treaty can take legal effect."
+    ],
+    "explanation": "Countable noun used in politics, law, and history. Common verbs used with it are 'sign', 'ratify', 'negotiate', and 'break'.",
+    "ru": "договор, пакт, международное соглашение",
+    "review": false
+  },
+  {
+    "id": "tremendous_adjective",
+    "word": "tremendous",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very large in amount or degree, or extremely good and impressive.",
+    "examples": [
+      "The charity concert was a tremendous success and raised money for three schools.",
+      "Working two jobs while studying requires tremendous energy and careful time management.",
+      "We had a tremendous view of the harbor from our top-floor balcony."
+    ],
+    "explanation": "Used to emphasize size, effort, or quality ('tremendous amount', 'tremendous help', 'tremendous relief'). Do not confuse with 'terrible'; it is usually positive or neutral-intense.",
+    "ru": "огромный, колоссальный, потрясающий",
+    "review": false
+  },
+  {
+    "id": "tribal_adjective",
+    "word": "tribal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to a traditional social group or strong group loyalty.",
+    "examples": [
+      "The museum exhibited colorful tribal textiles woven in remote mountain villages.",
+      "Local tribal elders gathered to decide how to share the winter water supply.",
+      "Modern political debates often feel surprisingly tribal on social media platforms."
+    ],
+    "explanation": "Used both literally in anthropology ('tribal customs', 'tribal leader') and figuratively to describe strong us-versus-them loyalty in politics or sports.",
+    "ru": "племенной, родовой",
+    "review": false
+  },
+  {
+    "id": "tribe_noun",
+    "word": "tribe",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A group of people with the same language, customs, and shared history.",
+    "examples": [
+      "The documentary tells how a nomadic tribe travels across the desert each spring.",
+      "Members of the local tribe worked together to protect their ancestral forest.",
+      "Anthropologists spent two years learning the traditional songs of the mountain tribe."
+    ],
+    "explanation": "Countable noun usually referring to traditional or indigenous communities. In informal English, it can also playfully mean a close-knit group of friends or fans.",
+    "ru": "племя, род",
+    "review": false
+  }
+]

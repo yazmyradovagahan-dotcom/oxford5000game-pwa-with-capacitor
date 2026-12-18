@@ -1,0 +1,377 @@
+[
+  {
+    "id": "likewise_adverb",
+    "word": "likewise",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In the same way, or used politely to return a kind greeting or wish.",
+    "examples": [
+      "Morning trains were crowded today, and evening buses will likewise run full.",
+      "When Maya said she loved hiking in snow, Leo smiled and replied, 'Likewise!'",
+      "Clean kitchens stay healthier, and organizing study desks likewise helps your daily focus."
+    ],
+    "explanation": "Formal linking adverb in writing ('similarly') and a warm, polite one-word reply in speech ('Nice to meet you!' — 'Likewise!').",
+    "ru": "также, точно так же, взаимно",
+    "review": false
+  },
+  {
+    "id": "limb_noun",
+    "word": "limb",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An arm or leg of a human or animal, or a large main tree branch.",
+    "examples": [
+      "Doctors gently splinted the hiker's injured limb before carrying him down the trail.",
+      "Heavy wet snow snapped a thick oak limb right beside our garage roof.",
+      "Stretching every stiff limb before running helps prevent painful calf cramps."
+    ],
+    "explanation": "Countable noun ('broken limb', 'tree limb'). Note silent 'b' at the end ('lim'). Idiom: 'go out on a limb' (take a bold risk).",
+    "ru": "конечность, ветвь дерева",
+    "review": false
+  },
+  {
+    "id": "limitation_noun",
+    "word": "limitation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A rule, boundary, or weakness that restricts what someone or something can do.",
+    "examples": [
+      "Short battery life was the main limitation of early electric city buses.",
+      "Every honest scientist explains each data limitation clearly inside their published paper.",
+      "Knowing your personal time limitation helps you avoid promising too many favors."
+    ],
+    "explanation": "Countable or uncountable noun ('know your limitations', 'limitation on').",
+    "ru": "ограничение, предел, недостаток",
+    "review": false
+  },
+  {
+    "id": "linear_adjective",
+    "word": "linear",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Moving straight along a single line, or progressing cleanly step by step.",
+    "examples": [
+      "Learning a new language is rarely a smooth linear path without occasional plateaus.",
+      "Math students plotted a simple linear graph linking hours worked to weekly pay.",
+      "The museum tour follows a clear linear timeline from ancient tools to laptops."
+    ],
+    "explanation": "Academic and technical adjective ('linear equation', 'linear progression'). Pronounced 'LIN-ee-er'. Opposite: 'nonlinear'.",
+    "ru": "линейный, последовательный",
+    "review": false
+  },
+  {
+    "id": "lineup_noun",
+    "word": "lineup",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The list of musicians, players, or products scheduled to appear together.",
+    "examples": [
+      "This summer's jazz festival features an exciting lineup of young international guitarists.",
+      "Our coach announced the starting basketball lineup twenty minutes before tipoff.",
+      "The tech company unveiled its colorful autumn lineup of lightweight tablets yesterday."
+    ],
+    "explanation": "Countable noun common in sports, music festivals, TV schedules, and police witness checks ('police lineup').",
+    "ru": "состав, программа выступлений, линейка товаров",
+    "review": false
+  },
+  {
+    "id": "linger_verb",
+    "word": "linger",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stay somewhere slightly longer than needed because you are reluctant to leave.",
+    "examples": [
+      "Guests love to linger over hot coffee and warm pastries on Sunday mornings.",
+      "The sweet smell of baking cinnamon rolls continued to linger down the hallway.",
+      "Do not linger near icy riverbanks after sunset when temperatures drop fast."
+    ],
+    "explanation": "Intransitive verb used for people staying warmly ('linger over dinner'), smells/memories remaining, or illnesses lasting ('a lingering cough').",
+    "ru": "задерживаться, медлить, сохраняться",
+    "review": false
+  },
+  {
+    "id": "listing_noun",
+    "word": "listing",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official entry or advertisement in a directory, website, or catalog.",
+    "examples": [
+      "Read every apartment rental listing carefully to check whether heating bills are included.",
+      "Check tomorrow's local theater listing before heading downtown for evening tickets.",
+      "Our small bookstore added a fresh online job listing for weekend helpers."
+    ],
+    "explanation": "Countable noun common in real estate ('house listing'), jobs, TV/cinema guides ('TV listings'), and stock markets.",
+    "ru": "объявление, запись в списке, листинг",
+    "review": false
+  },
+  {
+    "id": "liter_noun",
+    "word": "liter",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A standard metric unit for measuring liquids, equal to 1,000 milliliters.",
+    "examples": [
+      "Fill a reusable bottle holding at least one liter of water before hiking.",
+      "This soup recipe calls for one full liter of warm chicken broth.",
+      "Compact hybrid cars burn far less fuel per hundred kilometers than one liter."
+    ],
+    "explanation": "Countable metric unit noun. American spelling is 'liter', whereas British/international English spells it 'litre'.",
+    "ru": "литр",
+    "review": false
+  },
+  {
+    "id": "literacy_noun",
+    "word": "literacy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The ability to read and write well, or basic competence in a key field.",
+    "examples": [
+      "Free evening classes boost adult literacy across rural farming communities every year.",
+      "Schools now teach digital literacy alongside basic arithmetic and clear essay writing.",
+      "Early bedtime stories help young children build strong reading literacy before kindergarten."
+    ],
+    "explanation": "Uncountable noun ('adult literacy', 'financial literacy', 'digital literacy'). Opposite: 'illiteracy'.",
+    "ru": "грамотность",
+    "review": false
+  },
+  {
+    "id": "literally_adverb",
+    "word": "literally",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In the exact, true, word-for-word sense without any exaggeration or metaphor.",
+    "examples": [
+      "Our hotel sits literally ten steps away from the sandy ocean boardwalk.",
+      "Never translate foreign idioms literally word by word without checking their real meaning.",
+      "Heavy rain literally flooded our basement within twenty minutes during yesterday's storm."
+    ],
+    "explanation": "Traditionally means 'actually/truly, not figuratively'. In casual speech people sometimes use it just for emphasis ('I literally died laughing'), though avoid that in formal writing.",
+    "ru": "буквально, дословно",
+    "review": false
+  },
+  {
+    "id": "literary_adjective",
+    "word": "literary",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with writing, novels, poetry, and serious works of literature.",
+    "examples": [
+      "Her debut novel won a prestigious national literary prize in late autumn.",
+      "Classic poets often use bright nature metaphors as a favorite literary device.",
+      "We visited a quiet historic bookstore famous for Saturday evening literary readings."
+    ],
+    "explanation": "Always used before nouns ('literary critic', 'literary magazine', 'literary style'). Do not confuse with 'literal' (exact) or 'literate' (able to read).",
+    "ru": "литературный",
+    "review": false
+  },
+  {
+    "id": "litter_noun",
+    "word": "litter",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Small pieces of trash dropped carelessly outdoors, or baby animals born together.",
+    "examples": [
+      "Volunteers spent Saturday morning picking up plastic litter along the park creek.",
+      "Our neighbor's dog just had a healthy litter of six spotted puppies.",
+      "Keep a small covered cat litter box in the quiet laundry corner."
+    ],
+    "explanation": "Uncountable when meaning street trash ('drop litter', 'no littering'), and countable for newborn puppies/kittens ('a litter of kittens') or pet bedding.",
+    "ru": "мусор, сор, помёт (детёныши), наполнитель",
+    "review": false
+  },
+  {
+    "id": "liver_noun",
+    "word": "liver",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large reddish organ inside your body that cleans blood and aids digestion.",
+    "examples": [
+      "The human liver quietly filters harmful substances out of blood every single day.",
+      "Doctors check routine liver enzyme levels before prescribing certain strong pain pills.",
+      "Traditional French cooks prepare rich chicken liver spread served on crisp toast."
+    ],
+    "explanation": "Countable organ noun (plural 'livers') and uncountable meat noun in cooking.",
+    "ru": "печень",
+    "review": false
+  },
+  {
+    "id": "lobby_noun",
+    "word": "lobby",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The large entrance hall of a hotel or building, or an organized persuasion group.",
+    "examples": [
+      "Meet me near the warm fireplace inside the hotel lobby at seven.",
+      "A strong clean-energy lobby urged lawmakers to fund faster rural charging stations.",
+      "Visitors wait in the bright glass clinic lobby before nurses call names."
+    ],
+    "explanation": "Countable noun (plural 'lobbies') for entrance halls ('hotel lobby') and political interest groups ('farm lobby').",
+    "ru": "вестибюль, холл, фойе, лобби",
+    "review": false
+  },
+  {
+    "id": "lobby_verb",
+    "word": "lobby",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To try to persuade politicians or officials to support or change a law.",
+    "examples": [
+      "Local cyclists plan to lobby city council members for wider bike lanes.",
+      "Hospital nurses traveled to the capital to lobby lawmakers for safer staffing ratios.",
+      "Parent groups often lobby school boards to keep healthy hot lunches affordable."
+    ],
+    "explanation": "Transitive or intransitive political verb ('lobby for cleaner buses', 'lobby officials'). Derived from people waiting in parliament lobbies to speak with lawmakers.",
+    "ru": "лоббировать, добиваться, оказывать давление",
+    "review": false
+  },
+  {
+    "id": "logic_noun",
+    "word": "logic",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Clear, sensible step-by-step reasoning based on solid facts rather than guesswork.",
+    "examples": [
+      "Follow the simple logic of her budget plan and you see real savings.",
+      "Computer scientists use formal mathematical logic when designing reliable software search rules.",
+      "There was no sensible logic behind scheduling three big exams on one morning."
+    ],
+    "explanation": "Uncountable noun ('faulty logic', 'defy logic', 'follow the logic'). Related adjective: 'logical'.",
+    "ru": "логика",
+    "review": false
+  },
+  {
+    "id": "logo_noun",
+    "word": "logo",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small recognizable symbol or graphic design representing a company, club, or brand.",
+    "examples": [
+      "Our graphic designer drew a simple green leaf logo for the organic bakery.",
+      "Every jersey wore the team's golden eagle logo stitched neatly over the chest.",
+      "Print the festival logo clearly on tote bags and paper coffee cups."
+    ],
+    "explanation": "Countable noun (plural 'logos'). Common verbs: 'design a logo', 'display a logo'.",
+    "ru": "логотип, эмблема",
+    "review": false
+  },
+  {
+    "id": "long-standing_adjective",
+    "word": "long-standing",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having existed or continued steadily for a very long time.",
+    "examples": [
+      "Both neighboring towns enjoy a long-standing friendship built on annual summer sports.",
+      "City engineers finally fixed a long-standing drainage problem along flooded Oak Street.",
+      "My aunt honored a long-standing family tradition by baking honey cake every October."
+    ],
+    "explanation": "Formal compound adjective placed before nouns ('long-standing agreement', 'long-standing customer'). Usually hyphenated.",
+    "ru": "давний, многолетний, давнишний",
+    "review": false
+  },
+  {
+    "id": "longtime_adjective",
+    "word": "longtime",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having stayed in a role, friendship, or place for many years.",
+    "examples": [
+      "Our longtime neighbor Mr. Davis always waters our roses whenever we travel.",
+      "Fans applauded the club's longtime coach before his final home match on Sunday.",
+      "Two longtime friends opened a cozy neighborhood bookstore together after retiring."
+    ],
+    "explanation": "American English adjective always placed directly before a noun ('longtime resident', 'longtime fan'). Never placed after 'be'.",
+    "ru": "давний, многолетний, старый",
+    "review": false
+  },
+  {
+    "id": "loom_verb",
+    "word": "loom",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To appear large and slightly threatening ahead, or feel uncomfortably close in time.",
+    "examples": [
+      "Tall dark cliffs began to loom through thick sea fog ahead of our ferry.",
+      "As final essay deadlines loom closer, campus libraries stay packed until midnight.",
+      "Rising winter energy bills loom large over many retired households on fixed incomes."
+    ],
+    "explanation": "Intransitive literary/journalistic verb ('loom large', 'loom ahead', 'looming crisis'). As a noun, a 'loom' is a wooden weaving machine.",
+    "ru": "маячить, вырисовываться, надвигаться",
+    "review": false
+  },
+  {
+    "id": "loop_noun",
+    "word": "loop",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A curved round shape made by crossing string or paths, or repeating code.",
+    "examples": [
+      "Tie each shoelace into a neat double loop so it stays secure outdoors.",
+      "Morning joggers love the scenic three-mile paved loop around our park lake.",
+      "Keep all project teammates in the loop by sharing quick Friday email notes."
+    ],
+    "explanation": "Countable noun used in knots, trails ('loop trail'), software ('infinite loop'), and idioms ('in the loop' = kept informed).",
+    "ru": "петля, кольцо, замкнутый круг, цикл",
+    "review": false
+  },
+  {
+    "id": "lottery_noun",
+    "word": "lottery",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A game of chance selling numbered tickets for cash prizes, or pure luck.",
+    "examples": [
+      "My uncle buys one cheap state lottery ticket every Friday hoping for luck.",
+      "Admission to that popular public art magnet school works by random student lottery.",
+      "Getting a sunny dry wedding weekend in April always feels like a weather lottery."
+    ],
+    "explanation": "Countable noun (plural 'lotteries'). Used for cash prize games ('win the lottery'), fair random selection, and unpredictable luck.",
+    "ru": "лотерея, розыгрыш, случайность",
+    "review": false
+  },
+  {
+    "id": "loyal_adjective",
+    "word": "loyal",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Always staying faithful, supportive, and dependable toward a friend, team, or brand.",
+    "examples": [
+      "A loyal golden dog waited patiently beside the front porch for its owner.",
+      "Regular Saturday morning customers keep our small neighborhood bakery busy and loyal.",
+      "True friends stay loyal and kind even when your plans go badly."
+    ],
+    "explanation": "Follow with 'to' ('loyal to your friends', 'remain loyal to the club'). Opposite: 'disloyal'.",
+    "ru": "верный, преданный, лояльный",
+    "review": false
+  },
+  {
+    "id": "loyalty_noun",
+    "word": "loyalty",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Strong, steady faithfulness and support toward someone, a country, or a brand.",
+    "examples": [
+      "Fair prices and warm smiles build lasting customer loyalty at small local shops.",
+      "The captain earned his teammates' deep loyalty by taking blame after tough losses.",
+      "Many companies offer free birthday coffee through digital loyalty card apps."
+    ],
+    "explanation": "Uncountable or countable noun ('brand loyalty', 'loyalty card', 'divided loyalties'). Often followed by 'to'.",
+    "ru": "верность, преданность, лояльность",
+    "review": false
+  },
+  {
+    "id": "lyric_noun",
+    "word": "lyric",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The written words of a song, or a single poetic line sung with music.",
+    "examples": [
+      "Read every cheerful Spanish song lyric aloud to practice smooth vowel sounds.",
+      "Fans sang along passionately whenever the band reached each famous chorus lyric.",
+      "Her simple acoustic ballad pairs gentle guitar chords with an unforgettable opening lyric."
+    ],
+    "explanation": "Countable noun, almost always used in the plural ('song lyrics', 'write the lyrics') when talking about all words of a song.",
+    "ru": "текст песни, строка песни, лирика",
+    "review": false
+  }
+]

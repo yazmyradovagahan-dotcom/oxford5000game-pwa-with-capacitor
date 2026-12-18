@@ -1,0 +1,377 @@
+[
+  {
+    "id": "commentator_noun",
+    "word": "commentator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person on television, radio, or in print who describes events or gives expert opinions.",
+    "examples": [
+      "A former Olympic runner now works as a calm track-and-field television commentator.",
+      "Every political commentator predicted a close vote before Tuesday's election began.",
+      "The radio commentator described each fast basketball pass with amazing energy."
+    ],
+    "explanation": "Countable noun ('sports commentator', 'political commentator'). Often followed by 'on' ('commentator on world affairs').",
+    "ru": "комментатор, обозреватель",
+    "review": false
+  },
+  {
+    "id": "commerce_noun",
+    "word": "commerce",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The large-scale buying and selling of goods and services between businesses or nations.",
+    "examples": [
+      "Wide paved roads and safe ports helped regional commerce grow rapidly in spring.",
+      "Digital payment apps have transformed modern international commerce over the past decade.",
+      "Our local chamber of commerce supports family bakeries and small bookstores downtown."
+    ],
+    "explanation": "Formal uncountable noun ('chamber of commerce', 'electronic commerce'). Used for trade at a broad economic level rather than small shop purchases.",
+    "ru": "торговля, коммерция",
+    "review": false
+  },
+  {
+    "id": "commissioner_noun",
+    "word": "commissioner",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A senior official appointed to lead a government department, police force, or sports league.",
+    "examples": [
+      "The city's health commissioner urged parents to book summer vaccinations early.",
+      "Reporters questioned the baseball league commissioner about updated pitch clock rules.",
+      "Each county elects a local parks commissioner to oversee trails and playgrounds."
+    ],
+    "explanation": "Countable noun used in government, policing ('police commissioner'), and North American pro sports.",
+    "ru": "комиссар, уполномоченный, руководитель ведомства",
+    "review": false
+  },
+  {
+    "id": "commodity_noun",
+    "word": "commodity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A raw material or basic farm product traded in bulk, or something very useful.",
+    "examples": [
+      "Coffee beans remain the most valuable export commodity for many mountain farms.",
+      "During exam week, quiet library desk space becomes a scarce commodity on campus.",
+      "Global commodity prices for wheat and copper rose sharply after shipping delays."
+    ],
+    "explanation": "Countable noun (plural 'commodities') used in economics ('commodity market') and figuratively ('time is a precious commodity').",
+    "ru": "товар, сырьевой товар, ценный ресурс",
+    "review": false
+  },
+  {
+    "id": "communist_adjective",
+    "word": "communist",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Supporting or following a political system where the state owns major property and industry.",
+    "examples": [
+      "Our history class studied how communist parties gained power across Eastern Europe.",
+      "Old factories from the former communist era are now bright art studios.",
+      "Several European countries still have small communist groups active in local politics."
+    ],
+    "explanation": "Used before nouns ('communist party', 'communist rule'). Capitalized when part of an official party name.",
+    "ru": "коммунистический",
+    "review": false
+  },
+  {
+    "id": "companion_noun",
+    "word": "companion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or animal who spends time or travels closely with you.",
+    "examples": [
+      "My loyal golden retriever has been a wonderful walking companion for eight years.",
+      "She proved to be a cheerful travel companion throughout our rainy train trip.",
+      "This pocket bird guide makes an ideal companion for weekend forest hikes."
+    ],
+    "explanation": "Countable noun ('travel companion', 'constant companion'). Can also describe a helpful guidebook or matching item.",
+    "ru": "спутник, компаньон, товарищ",
+    "review": false
+  },
+  {
+    "id": "comparable_adjective",
+    "word": "comparable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Similar enough in size, quality, or importance to be fairly compared with another.",
+    "examples": [
+      "Electric bicycles offer a clean alternative at a price comparable to cheap scooters.",
+      "Our town's winter rainfall is comparable to last year's average total.",
+      "Students in both schools achieved comparable reading scores after the new program."
+    ],
+    "explanation": "Formal adjective often followed by 'to' or 'with' ('comparable to'). Also means worth comparing.",
+    "ru": "сопоставимый, сравнимый",
+    "review": false
+  },
+  {
+    "id": "comparative_adjective",
+    "word": "comparative",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Involving the examination of similarities and differences, or relative to something else.",
+    "examples": [
+      "The university offers a popular course in comparative literature and modern drama.",
+      "After busy city life, moving to the quiet village felt like comparative peace.",
+      "Researchers published a comparative study of solar costs across twelve sunny regions."
+    ],
+    "explanation": "Used before nouns ('comparative study', 'comparative comfort'). Also a grammar term for adjectives like 'taller' or 'more useful'.",
+    "ru": "сравнительный, относительный",
+    "review": false
+  },
+  {
+    "id": "compassion_noun",
+    "word": "compassion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A deep feeling of care and sympathy for people or animals who are suffering.",
+    "examples": [
+      "Nurses at the children's ward treated every frightened young patient with gentle compassion.",
+      "Volunteers showed genuine compassion by delivering warm meals to isolated elderly neighbors.",
+      "Good leaders combine clear firm decisions with patience and human compassion."
+    ],
+    "explanation": "Uncountable noun ('show compassion', 'have compassion for'). Related adjective: 'compassionate'.",
+    "ru": "сострадание, сочувствие, милосердие",
+    "review": false
+  },
+  {
+    "id": "compel_verb",
+    "word": "compel",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To force someone to do something through law, duty, or strong circumstances.",
+    "examples": [
+      "Strict safety laws compel every airline to inspect cabin doors before takeoff.",
+      "A sudden snowstorm did not compel the stubborn climbers to turn back early.",
+      "Only a court order can compel private banks to release confidential customer files."
+    ],
+    "explanation": "Formal verb usually used in 'compel someone to do something' or passive 'feel compelled to'. Stronger and more formal than 'make'.",
+    "ru": "вынуждать, принуждать, заставлять",
+    "review": false
+  },
+  {
+    "id": "compelling_adjective",
+    "word": "compelling",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "So interesting, powerful, or convincing that you must pay attention or agree.",
+    "examples": [
+      "The lawyer presented compelling video evidence that cleared her client within minutes.",
+      "Every chapter of that historical mystery is so compelling I finished overnight.",
+      "Lower bus fares offer a compelling reason to leave your car at home."
+    ],
+    "explanation": "High-level adjective common in reviews and debates ('compelling argument', 'compelling story', 'compelling evidence').",
+    "ru": "убедительный, захватывающий, неотразимый",
+    "review": false
+  },
+  {
+    "id": "compensate_verb",
+    "word": "compensate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pay someone for loss or injury, or balance out a weakness or disadvantage.",
+    "examples": [
+      "The airline promised to compensate passengers whose bags arrived two days late.",
+      "Extra bright lighting helps compensate for small windows in our basement office.",
+      "No amount of money can fully compensate a family for losing heirloom photos."
+    ],
+    "explanation": "Use 'compensate someone for something' for payments, and 'compensate for something' for balancing out a flaw.",
+    "ru": "компенсировать, возмещать",
+    "review": false
+  },
+  {
+    "id": "compensation_noun",
+    "word": "compensation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money paid to someone for damage, injury, or work done, or balancing a loss.",
+    "examples": [
+      "Travelers received full cash compensation after the sudden ferry cancellation.",
+      "Workers asked for fair overtime compensation when holiday shifts ran late.",
+      "She won financial compensation following a minor wrist injury at the warehouse."
+    ],
+    "explanation": "Uncountable noun ('claim compensation', 'receive compensation'). Also a standard business term for total salary and benefits.",
+    "ru": "компенсация, возмещение, вознаграждение",
+    "review": false
+  },
+  {
+    "id": "competence_noun",
+    "word": "competence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The practical ability and skill to do a job or task properly.",
+    "examples": [
+      "Driving instructors test every student's parallel parking competence before issuing licenses.",
+      "Nobody doubted the young surgeon's technical competence during the long operation.",
+      "Clear written instructions show strong professional competence in client emails."
+    ],
+    "explanation": "Uncountable noun ('technical competence', 'professional competence'). Note plural 'competences' or 'competencies' refers to specific job skills.",
+    "ru": "компетентность, умение, квалификация",
+    "review": false
+  },
+  {
+    "id": "competent_adjective",
+    "word": "competent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having enough skill, knowledge, and experience to do something well.",
+    "examples": [
+      "Every clinic needs a competent receptionist who stays polite under heavy pressure.",
+      "After six months of lessons, he became a very competent piano player.",
+      "Make sure a competent licensed electrician checks the old kitchen wiring."
+    ],
+    "explanation": "Polite, solid praise meaning capable and reliable (though less enthusiastic than 'brilliant'). Often followed by 'at' or 'in'.",
+    "ru": "компетентный, способный, умелый",
+    "review": false
+  },
+  {
+    "id": "compile_verb",
+    "word": "compile",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To collect information, texts, or songs from different sources into one organized list.",
+    "examples": [
+      "Librarians helped compile a useful reading list for teens visiting this summer.",
+      "Our accounting team will compile all travel receipts into one quarterly report.",
+      "She loves to compile upbeat playlists before taking long road trips."
+    ],
+    "explanation": "Formal verb used for lists, reports, dictionaries, and playlists ('compile data', 'compile a list'). Also used in programming for converting source code.",
+    "ru": "составлять, собирать, компилировать",
+    "review": false
+  },
+  {
+    "id": "complement_verb",
+    "word": "complement",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To combine well with something else so that both look or work better together.",
+    "examples": [
+      "Fresh lemon juice and garlic complement grilled fish without hiding its flavor.",
+      "Dark blue curtains complement the warm oak bookshelves inside our living room.",
+      "Practical lab exercises nicely complement morning chemistry lectures for college students."
+    ],
+    "explanation": "Do not confuse 'complement' (go well with / complete, spelled with 'e') with 'compliment' (praise someone politely, spelled with 'i').",
+    "ru": "дополнять, гармонировать с",
+    "review": false
+  },
+  {
+    "id": "completion_noun",
+    "word": "completion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act or state of finishing a piece of work, project, or course.",
+    "examples": [
+      "The bridge is scheduled for completion before the heavy winter snow arrives.",
+      "Each student receives a printed certificate upon successful completion of the language course.",
+      "Bad weather delayed the completion of our new kitchen by nearly three weeks."
+    ],
+    "explanation": "Formal uncountable noun common in business and construction. Frequent phrases include 'upon completion of', 'near completion', and 'completion date'.",
+    "ru": "завершение, окончание",
+    "review": false
+  },
+  {
+    "id": "complexity_noun",
+    "word": "complexity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of having many connected parts that make something hard to understand.",
+    "examples": [
+      "Good teachers explain scientific topics simply without losing their true complexity.",
+      "The sheer complexity of local tax rules frustrates many small shop owners.",
+      "Modern passenger jets display an amazing level of engineering complexity."
+    ],
+    "explanation": "Uncountable for general difficulty ('the complexity of the problem') and countable ('complexities') for specific complicated details.",
+    "ru": "сложность, запутанность",
+    "review": false
+  },
+  {
+    "id": "compliance_noun",
+    "word": "compliance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The practice of obeying an official rule, safety standard, or legal request.",
+    "examples": [
+      "Inspectors visited the factory to verify full compliance with clean water rules.",
+      "Every medical lab employs a compliance officer to check privacy procedures.",
+      "Strict compliance with helmet laws reduced bike head injuries across the city."
+    ],
+    "explanation": "Formal uncountable noun paired with 'with' ('in compliance with the law'). Common in business, law, and healthcare.",
+    "ru": "соблюдение, соответствие, подчинение",
+    "review": false
+  },
+  {
+    "id": "complication_noun",
+    "word": "complication",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unexpected new problem that makes an existing situation or illness harder.",
+    "examples": [
+      "Snowstorms added an unwanted travel complication right before our morning flight.",
+      "Doctors watched closely to prevent any minor infection complication after surgery.",
+      "Registering early avoids last-minute paperwork complication on moving day."
+    ],
+    "explanation": "Countable noun, frequently used in the plural ('medical complications', 'avoid complications').",
+    "ru": "осложнение, трудность, помеха",
+    "review": false
+  },
+  {
+    "id": "comply_verb",
+    "word": "comply",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To obey an official rule, law, or formal request.",
+    "examples": [
+      "All food factories must comply with strict national hygiene standards every single day.",
+      "The store agreed to comply with the safety order and replace faulty heaters.",
+      "Companies that fail to comply with privacy laws can face heavy government fines."
+    ],
+    "explanation": "Formal verb almost always followed by 'with' ('comply with rules'). Do not use a direct object after it.",
+    "ru": "соблюдать, подчиняться, выполнять",
+    "review": false
+  },
+  {
+    "id": "compose_verb",
+    "word": "compose",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To write music, poetry, or a careful letter, or calm your feelings.",
+    "examples": [
+      "Mozart began to compose short piano pieces when he was only five.",
+      "Take a deep breath to compose yourself before walking onto the stage.",
+      "She took twenty minutes to compose a polite email declining the invitation."
+    ],
+    "explanation": "Also widely used in the passive 'be composed of' meaning 'made up of parts' ('water is composed of hydrogen and oxygen').",
+    "ru": "сочинять, составлять, успокаиваться",
+    "review": false
+  },
+  {
+    "id": "composer_noun",
+    "word": "composer",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who writes original music, especially classical pieces or film scores.",
+    "examples": [
+      "The famous film composer wrote a thrilling orchestra theme for the space movie.",
+      "Vienna honors every classical composer who lived and worked there centuries ago.",
+      "Our local symphony commissioned a young female composer to write opening music."
+    ],
+    "explanation": "Countable noun usually used for classical, choral, or film music writers; for pop/rock songs, 'songwriter' is more common.",
+    "ru": "композитор",
+    "review": false
+  },
+  {
+    "id": "composition_noun",
+    "word": "composition",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A piece of music or art, a short school essay, or how parts combine.",
+    "examples": [
+      "Photography students learned how lighting and balance improve a portrait's visual composition.",
+      "Scientists tested the chemical composition of soil samples from the mountain crater.",
+      "Her violin composition won first prize at the regional youth music contest."
+    ],
+    "explanation": "Countable for an artwork, song, or student essay, and uncountable for the makeup or arrangement of parts ('chemical composition').",
+    "ru": "композиция, сочинение, состав",
+    "review": false
+  }
+]

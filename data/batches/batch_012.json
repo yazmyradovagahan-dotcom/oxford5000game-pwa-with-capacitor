@@ -1,0 +1,377 @@
+[
+  {
+    "id": "castle_noun",
+    "word": "castle",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large strong stone building built in the past to protect rulers from attack.",
+    "examples": [
+      "Tourists climbed stone stairs inside the medieval castle to see the green valley.",
+      "Every weekend, children build a tall sand castle near the ocean waves.",
+      "The royal family lived in that hilltop castle for over three hundred years."
+    ],
+    "explanation": "Countable noun. Note that the letter 't' is completely silent in pronunciation ('KA-suhl').",
+    "ru": "замок, крепость",
+    "review": false
+  },
+  {
+    "id": "casual_adjective",
+    "word": "casual",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Relaxed and informal, not strict, planned, or suitable for formal occasions.",
+    "examples": [
+      "Our tech office has a casual dress code, so jeans are always fine.",
+      "We stopped by a casual corner cafe for quick sandwiches after work.",
+      "A casual remark from her neighbor sparked an interesting idea for our garden."
+    ],
+    "explanation": "Opposite of 'formal'. Used for clothes ('casual wear'), speech ('casual tone'), work ('casual job'), and unplanned meetings.",
+    "ru": "повседневный, неформальный, случайный",
+    "review": false
+  },
+  {
+    "id": "casualty_noun",
+    "word": "casualty",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who is injured or killed in a war, accident, or disaster.",
+    "examples": [
+      "Rescue teams searched damaged houses to ensure no local casualty was left behind.",
+      "Fortunately, the train derailment caused only one minor casualty and zero deaths.",
+      "Small neighborhood bookstores became another casualty of rising downtown shop rents."
+    ],
+    "explanation": "Countable noun (plural 'casualties') used in news reports for both deaths and injuries, or figuratively for victims of economic change.",
+    "ru": "пострадавший, жертва, потеря",
+    "review": false
+  },
+  {
+    "id": "catalog_noun",
+    "word": "catalog",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A printed book or digital list showing all items available to buy or borrow.",
+    "examples": [
+      "You can search the university library catalog online from any home computer.",
+      "The garden center mailed a thick spring flower catalog to regular customers.",
+      "Browse the autumn furniture catalog before ordering new wooden chairs for your kitchen."
+    ],
+    "explanation": "Countable noun. American English uses 'catalog', whereas British English usually spells it 'catalogue'.",
+    "ru": "каталог, перечень, справочник",
+    "review": false
+  },
+  {
+    "id": "cater_verb",
+    "word": "cater",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To provide food and drinks for an event, or serve a specific group's needs.",
+    "examples": [
+      "A local family restaurant will cater our sister's outdoor wedding dinner next Saturday.",
+      "Modern hotels try to cater to business travelers who need fast desk internet.",
+      "That mountain resort does not cater well for guests traveling without private cars."
+    ],
+    "explanation": "Use 'cater an event' for serving food, and 'cater to/for' when talking about meeting particular customer needs.",
+    "ru": "обслуживать, поставлять еду, удовлетворять запросы",
+    "review": false
+  },
+  {
+    "id": "cattle_noun",
+    "word": "cattle",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Cows and bulls kept on farms for their milk, meat, or leather.",
+    "examples": [
+      "Early each morning, dairy farmers guide their cattle across green hillside pastures.",
+      "Heavy summer heat forced ranchers to move cattle closer to shaded river water.",
+      "Several beef cattle escaped through an open wooden gate onto the country road."
+    ],
+    "explanation": "Plural-only noun: never add '-s' (never 'cattles') and never say 'a cattle'. Always use a plural verb ('cattle are grazing').",
+    "ru": "крупный рогатый скот",
+    "review": false
+  },
+  {
+    "id": "caution_noun",
+    "word": "caution",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Great care and attention taken to avoid danger, mistakes, or unwanted risks.",
+    "examples": [
+      "Drive with extreme caution along icy mountain roads during early winter mornings.",
+      "Doctors urged patients to treat unverified health advice online with sensible caution.",
+      "Yellow signs near the wet floor warned shoppers to step with caution."
+    ],
+    "explanation": "Usually uncountable ('exercise caution', 'proceed with caution', 'use caution'). Can also be countable for a formal police warning.",
+    "ru": "осторожность, осмотрительность, предупреждение",
+    "review": false
+  },
+  {
+    "id": "cautious_adjective",
+    "word": "cautious",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Careful to avoid danger or mistakes by thinking well before acting.",
+    "examples": [
+      "Investors remained cautious about spending money until new trade rules became clear.",
+      "The cautious hiker checked the weather forecast twice before climbing the ridge.",
+      "She gave a cautious yes while waiting to see the final work schedule."
+    ],
+    "explanation": "Often followed by 'about' ('cautious about sharing data'). Opposite is 'reckless' or 'rash'.",
+    "ru": "осторожный, осмотрительный, сдержанный",
+    "review": false
+  },
+  {
+    "id": "cave_noun",
+    "word": "cave",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large natural hollow space inside the side of a hill, cliff, or underground rock.",
+    "examples": [
+      "Hikers carried bright headlamps inside the cool dark limestone cave on the tour.",
+      "Ancient hunters painted wild horses on the smooth walls of this French cave.",
+      "Our guide warned us not to touch delicate rock formations inside the cave."
+    ],
+    "explanation": "Countable noun. Related verb phrase 'cave in' means a roof or ground collapses, or someone finally gives up in an argument.",
+    "ru": "пещера, грот",
+    "review": false
+  },
+  {
+    "id": "cease_verb",
+    "word": "cease",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stop happening or stop doing something completely.",
+    "examples": [
+      "Heavy snow forced bus routes across the northern valley to cease overnight.",
+      "Factory operations will cease next Friday while technicians upgrade the main power lines.",
+      "Without steady rain, small mountain streams soon cease to flow in August."
+    ],
+    "explanation": "Formal synonym of 'stop'. Can be followed by a noun, 'to do', or '-ing' ('cease trading', 'cease to exist').",
+    "ru": "прекращать, переставать, останавливаться",
+    "review": false
+  },
+  {
+    "id": "cemetery_noun",
+    "word": "cemetery",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A peaceful piece of land where dead people are buried, usually with stone markers.",
+    "examples": [
+      "Tall oak trees shade the quiet stone paths inside the old city cemetery.",
+      "Every May, families bring fresh wildflowers to the hillside cemetery outside town.",
+      "Historians read dates on worn graves in the historic cemetery near the harbor."
+    ],
+    "explanation": "Countable noun (plural 'cemeteries'). Unlike 'churchyard', a cemetery is usually separate from a church building.",
+    "ru": "кладбище",
+    "review": false
+  },
+  {
+    "id": "certainty_noun",
+    "word": "certainty",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The state of being completely sure, or a fact that will definitely happen.",
+    "examples": [
+      "Nobody can predict next year's summer rainfall with complete scientific certainty.",
+      "Rising housing costs seem like an unfortunate certainty in fast-growing coastal cities.",
+      "She spoke with quiet certainty because she had checked every figure twice."
+    ],
+    "explanation": "Uncountable when meaning confidence ('with certainty') and countable for guaranteed events ('a mathematical certainty').",
+    "ru": "уверенность, достоверность, неизбежность",
+    "review": false
+  },
+  {
+    "id": "certificate_noun",
+    "word": "certificate",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official printed document proving that you completed a course, passed, or registered.",
+    "examples": [
+      "You will need an original birth certificate when applying for a new passport.",
+      "Every graduate received a signed course certificate at the end of June.",
+      "The bakery proudly framed its food safety certificate beside the front cash register."
+    ],
+    "explanation": "Countable noun ('birth certificate', 'marriage certificate', 'gift certificate'). Shorter than a university degree.",
+    "ru": "сертификат, свидетельство, удостоверение",
+    "review": false
+  },
+  {
+    "id": "challenging_adjective",
+    "word": "challenging",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Difficult in a stimulating way that tests your skill, patience, or determination.",
+    "examples": [
+      "Learning medical vocabulary in a second language is rewarding yet genuinely challenging.",
+      "Our hiking club chose a challenging steep trail up the snowy northern peak.",
+      "Working in an emergency clinic can be emotionally challenging during busy winter nights."
+    ],
+    "explanation": "Polite, constructive way to describe hard work or problems, often preferred over 'difficult' or 'impossible' in workplaces.",
+    "ru": "сложный, трудный, требующий усилий",
+    "review": false
+  },
+  {
+    "id": "chamber_noun",
+    "word": "chamber",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large official room for meetings or lawmaking, or an enclosed space inside something.",
+    "examples": [
+      "Elected lawmakers gathered inside the main wooden chamber to debate the budget.",
+      "Blood flows smoothly into each upper chamber of the human heart every second.",
+      "Local business owners joined the city chamber of commerce for monthly networking breakfasts."
+    ],
+    "explanation": "Formal countable noun used in politics ('council chamber'), science/mechanics ('gas chamber', 'vacuum chamber'), music ('chamber music'), and business ('chamber of commerce').",
+    "ru": "палата, зал, камера",
+    "review": false
+  },
+  {
+    "id": "championship_noun",
+    "word": "championship",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A major sports competition held to find the best player or team.",
+    "examples": [
+      "Our college women's soccer team won the regional championship after an exciting final.",
+      "Athletes from forty countries will compete at the world swimming championship in August.",
+      "She defended her national chess championship title for three straight years."
+    ],
+    "explanation": "Countable noun ('win a championship', 'world championship'). Also used in the plural ('the European Championships') for multi-event tournaments.",
+    "ru": "чемпионат, первенство",
+    "review": false
+  },
+  {
+    "id": "chaos_noun",
+    "word": "chaos",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A state of complete confusion, disorder, and total lack of organization.",
+    "examples": [
+      "Sudden power outages caused morning traffic chaos across downtown intersections.",
+      "Lost luggage and canceled flights turned the airport terminal into total chaos.",
+      "Clear written checklists help bring calm order out of busy kitchen chaos."
+    ],
+    "explanation": "Uncountable noun (never 'a chaos'). Pronounced 'KAY-oss'. Common collocations: 'complete chaos', 'economic chaos', and 'cause chaos'.",
+    "ru": "хаос, беспорядок, неразбериха",
+    "review": false
+  },
+  {
+    "id": "characterize_verb",
+    "word": "characterize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To be a typical quality of something, or describe someone's main traits.",
+    "examples": [
+      "Bright colors and simple shapes characterize her early modern paintings.",
+      "Historians characterize that peaceful decade as a turning point for public education.",
+      "How would you characterize your ideal working environment during an interview?"
+    ],
+    "explanation": "Formal verb often used in the passive ('be characterized by') when describing typical features in academic writing.",
+    "ru": "характеризовать, отличать",
+    "review": false
+  },
+  {
+    "id": "charm_noun",
+    "word": "charm",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A pleasant quality that makes people like someone or something, or a lucky trinket.",
+    "examples": [
+      "Narrow stone alleys give the old coastal town timeless charm for visitors.",
+      "She used warm humor and natural charm to put nervous guests at ease.",
+      "My grandmother wears a tiny silver elephant charm on her favorite bracelet."
+    ],
+    "explanation": "Uncountable for personal attractiveness or pleasant character ('full of charm'), and countable for small bracelet pieces or lucky objects ('lucky charm').",
+    "ru": "очарование, обаяние, талисман",
+    "review": false
+  },
+  {
+    "id": "charming_adjective",
+    "word": "charming",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very pleasant, polite, and attractive in a warm, likable way.",
+    "examples": [
+      "We stayed at a charming wooden guesthouse overlooking a quiet apple orchard.",
+      "Our new neighbor was so charming that everyone invited him to dinner.",
+      "The children performed a charming puppet play inside the neighborhood library."
+    ],
+    "explanation": "Positive adjective for people, places, and manners. Note that when said sarcastically, it can mean the opposite (rude).",
+    "ru": "очаровательный, обаятельный, прелестный",
+    "review": false
+  },
+  {
+    "id": "charter_noun",
+    "word": "charter",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official written document stating an organization's rights and rules, or a hired plane.",
+    "examples": [
+      "The city's founding charter guarantees free public access to all riverside parks.",
+      "Fans booked a special charter flight to attend the away football final.",
+      "University leaders signed a new student charter protecting free academic debate."
+    ],
+    "explanation": "Countable noun used in law/institutions ('royal charter', 'UN Charter') and travel ('charter bus', 'charter flight').",
+    "ru": "устав, хартия, чартер",
+    "review": false
+  },
+  {
+    "id": "chase_verb",
+    "word": "chase",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To run quickly after someone or something in order to catch them.",
+    "examples": [
+      "Our excited puppy loves to chase yellow tennis balls across the backyard.",
+      "Police officers had to chase the speeding motorcycle down three narrow side streets.",
+      "Young athletes should chase steady daily improvement rather than quick online fame."
+    ],
+    "explanation": "Used both literally ('chase a bus') and figuratively ('chase a dream', 'chase overdue payments').",
+    "ru": "гнаться, преследовать, догонять",
+    "review": false
+  },
+  {
+    "id": "chase_noun",
+    "word": "chase",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of running or driving quickly after someone or something to catch them.",
+    "examples": [
+      "After a brief chase through the park, the owner caught her runaway dog.",
+      "The action movie opens with an exciting rooftop chase above crowded city streets.",
+      "Police ended the highway chase safely without harming any nearby drivers."
+    ],
+    "explanation": "Countable noun ('car chase', 'give chase'). Useful idiom: 'cut to the chase' means get straight to the main point.",
+    "ru": "погоня, преследование",
+    "review": false
+  },
+  {
+    "id": "cheek_noun",
+    "word": "cheek",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The soft side part of your face below the eye, or rude bold behavior.",
+    "examples": [
+      "Cold winter wind turned every child's left cheek bright pink after sledding.",
+      "Grandmother kissed the baby softly on the cheek before saying goodnight.",
+      "He actually had the cheek to ask for dessert before helping wash dishes."
+    ],
+    "explanation": "Countable for the face part (usually plural 'cheeks'), and informal uncountable in British English for impolite boldness ('have the cheek to').",
+    "ru": "щека, наглость",
+    "review": false
+  },
+  {
+    "id": "cheer_verb",
+    "word": "cheer",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To shout loudly to show happiness, encouragement, or support for someone.",
+    "examples": [
+      "Thousands of stadium fans stood up to cheer as the marathon winner entered.",
+      "Parents waited near the finish line to cheer loudly for every tired runner.",
+      "A funny phone call from an old friend can always cheer me up."
+    ],
+    "explanation": "Works alone ('crowds cheered'), with 'for' ('cheer for your team'), or as 'cheer someone up' (make someone happier).",
+    "ru": "подбадривать, приветствовать криками, радоваться",
+    "review": false
+  }
+]

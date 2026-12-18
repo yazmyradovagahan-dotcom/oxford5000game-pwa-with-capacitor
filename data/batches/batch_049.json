@@ -1,0 +1,377 @@
+[
+  {
+    "id": "marketplace_noun",
+    "word": "marketplace",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An open public area or commercial environment where goods and services are bought and sold.",
+    "examples": [
+      "Local farmers sell fresh cheese and honey at the busy weekend marketplace.",
+      "Small startups face fierce competition in the global digital marketplace today.",
+      "Tourists love wandering through the colorful marketplace to buy handmade ceramic bowls."
+    ],
+    "explanation": "Countable noun used both literally for an outdoor square with stalls and figuratively for the world of business and trade ('in the global marketplace').",
+    "ru": "рынок, торговая площадь",
+    "review": false
+  },
+  {
+    "id": "mask_noun",
+    "word": "mask",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A covering worn over the face for protection, disguise, or medical safety.",
+    "examples": [
+      "Every surgeon wore a clean surgical mask before entering the operating room.",
+      "The child painted a bright lion mask for the autumn school parade.",
+      "Workers must put on a protective dust mask while sanding the wooden floor."
+    ],
+    "explanation": "Countable noun pairing with verbs like 'wear', 'put on', and 'take off'. Figuratively, it can mean a false expression used to hide true feelings.",
+    "ru": "маска",
+    "review": false
+  },
+  {
+    "id": "massacre_noun",
+    "word": "massacre",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The violent and cruel killing of a large number of defenseless people.",
+    "examples": [
+      "Historians still study the events that led to the tragic village massacre.",
+      "The museum built a quiet stone garden to remember victims of the massacre.",
+      "International observers demanded a full investigation into the recent border massacre."
+    ],
+    "explanation": "Countable noun used in news, history, and formal writing for mass killings. In very informal speech, it can also refer to a heavy defeat in sports.",
+    "ru": "резня, бойня, массовое убийство",
+    "review": false
+  },
+  {
+    "id": "mate_noun",
+    "word": "mate",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A close friend, a working partner, or an animal's sexual partner.",
+    "examples": [
+      "I am meeting an old school mate for coffee after work tonight.",
+      "The male penguin brings smooth pebbles to attract a loyal mate.",
+      "My flat mate always washes the dinner dishes before going to bed."
+    ],
+    "explanation": "Very common in British and Australian English as an informal word for a friend. In biology, it refers to a breeding partner, and it also forms compounds like 'classmate' or 'teammate'.",
+    "ru": "приятель, товарищ, партнёр",
+    "review": false
+  },
+  {
+    "id": "mate_verb",
+    "word": "mate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To join together as animals to produce young.",
+    "examples": [
+      "Many migratory birds return to the northern coast to mate in spring.",
+      "Zookeepers hope the two giant pandas will mate before the season ends.",
+      "Some deep-sea fish travel hundreds of miles just to mate near reefs."
+    ],
+    "explanation": "Used in biology and nature documentaries, typically with 'with' ('mate with a partner') or without an object when talking about a pair.",
+    "ru": "спариваться",
+    "review": false
+  },
+  {
+    "id": "mathematical_adjective",
+    "word": "mathematical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to numbers, shapes, calculations, or the science of logic and quantities.",
+    "examples": [
+      "The engineers used a complex mathematical model to predict river flood levels.",
+      "She solved the difficult mathematical puzzle in less than five minutes.",
+      "Accurate weather forecasts depend heavily on advanced mathematical calculations and satellite data."
+    ],
+    "explanation": "Used before nouns such as 'formula', 'model', 'skill', or 'proof'. The adverb form is 'mathematically'.",
+    "ru": "математический",
+    "review": false
+  },
+  {
+    "id": "mature_adjective",
+    "word": "mature",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Behaving in a sensible, adult way, or fully grown and developed.",
+    "examples": [
+      "Maya gave a remarkably mature response to the harsh criticism from her coach.",
+      "These cherry trees take seven years to become fully mature and fruitful.",
+      "Our chef prefers using mature cheddar cheese for the rich pasta sauce."
+    ],
+    "explanation": "Describes people with good judgment, fully grown plants/animals, or aged food and wine. Its opposite is 'immature'.",
+    "ru": "зрелый, взрослый, выдержанный",
+    "review": false
+  },
+  {
+    "id": "mature_verb",
+    "word": "mature",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become fully developed emotionally, physically, or in quality over time.",
+    "examples": [
+      "Living alone in a new city helped the young musician mature quickly.",
+      "The sweet red wine must mature in oak barrels for two years.",
+      "As children mature, they usually gain more confidence and better self-control."
+    ],
+    "explanation": "Usually intransitive when talking about people, plants, or wine developing over time. In finance, it means a bond or investment reaches its payment date.",
+    "ru": "зреть, взрослеть, созревать",
+    "review": false
+  },
+  {
+    "id": "maximize_verb",
+    "word": "maximize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To increase something to the greatest possible amount, size, or level.",
+    "examples": [
+      "Large south-facing windows help maximize natural daylight inside the small studio.",
+      "The airline adjusted ticket prices to maximize profits during the holiday season.",
+      "Athletes follow strict sleep schedules to maximize their energy before major races."
+    ],
+    "explanation": "Transitive verb common in business, science, and everyday advice ('maximize efficiency', 'maximize space'). In British English, it is often spelled 'maximise'.",
+    "ru": "максимизировать, увеличивать до предела",
+    "review": false
+  },
+  {
+    "id": "meaningful_adjective",
+    "word": "meaningful",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Important, useful, and having a serious purpose or real value.",
+    "examples": [
+      "Volunteering at the shelter gave retired teachers a deeply meaningful daily routine.",
+      "Both sides agreed to hold meaningful talks about reducing factory air pollution.",
+      "She keeps every meaningful letter from her grandmother in a wooden box."
+    ],
+    "explanation": "Often describes conversations, relationships, work, or changes that truly matter. Its opposite is 'meaningless'.",
+    "ru": "значимый, осмысленный, содержательный",
+    "review": false
+  },
+  {
+    "id": "meantime_noun",
+    "word": "meantime",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The period of time between two events, especially while waiting for something else.",
+    "examples": [
+      "Dinner will be ready soon, so please set the table in the meantime.",
+      "The road opens next month; in the meantime, drivers must use another route.",
+      "Our new laptop arrives Friday, and in the meantime we share one desktop."
+    ],
+    "explanation": "Almost always used in the fixed phrase 'in the meantime'. It connects two sentences or clauses smoothly like 'meanwhile'.",
+    "ru": "промежуток времени, тем временем",
+    "review": false
+  },
+  {
+    "id": "mechanic_noun",
+    "word": "mechanic",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A skilled worker whose job is to repair vehicles and other machines.",
+    "examples": [
+      "The local mechanic replaced our worn brake pads in under an hour.",
+      "Ask a qualified mechanic to inspect the engine before buying a used car.",
+      "My cousin trained as an aircraft mechanic at a technical college in Munich."
+    ],
+    "explanation": "Countable noun for the person who fixes engines and machinery. The plural noun 'mechanics' can also refer to the scientific study of forces and motion.",
+    "ru": "механик, автомеханик",
+    "review": false
+  },
+  {
+    "id": "mechanical_adjective",
+    "word": "mechanical",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Operated by a machine or engine, or relating to machines and their parts.",
+    "examples": [
+      "The ferry was delayed for two hours due to a minor mechanical problem.",
+      "He prefers wearing an old mechanical watch instead of a modern smartwatch.",
+      "Many students study mechanical engineering to design cleaner cars and wind turbines."
+    ],
+    "explanation": "Commonly pairs with 'problem', 'failure', 'engineering', and 'device'. It can also describe someone doing an action automatically without thinking or feeling.",
+    "ru": "механический, машинный",
+    "review": false
+  },
+  {
+    "id": "mechanism_noun",
+    "word": "mechanism",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A set of moving parts that performs a task in a machine, or a system for doing something.",
+    "examples": [
+      "The clockmaker carefully oiled the delicate brass mechanism inside the antique clock.",
+      "Sweating is the body's natural mechanism for cooling down during hot weather.",
+      "The bank introduced a new security mechanism to stop online payment fraud."
+    ],
+    "explanation": "Countable noun used both for physical machine parts ('locking mechanism') and abstract systems or processes ('coping mechanism', 'defense mechanism').",
+    "ru": "механизм, устройство",
+    "review": false
+  },
+  {
+    "id": "medal_noun",
+    "word": "medal",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small flat piece of metal given as a prize in sports or for bravery.",
+    "examples": [
+      "The young swimmer won her first Olympic gold medal in the final race.",
+      "Soldiers gathered in the square to receive a medal for saving trapped civilians.",
+      "Every runner who finishes the city marathon earns a shiny silver medal."
+    ],
+    "explanation": "Countable noun that commonly collocates with 'win', 'earn', 'award', and 'gold/silver/bronze'. Do not confuse its spelling with 'metal'.",
+    "ru": "медаль",
+    "review": false
+  },
+  {
+    "id": "medication_noun",
+    "word": "medication",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A drug or other medical substance taken to treat or prevent an illness.",
+    "examples": [
+      "Always ask your doctor before taking this allergy medication with other pills.",
+      "The nurse reminded the patient to take his blood pressure medication every morning.",
+      "This strong pain medication may cause drowsiness, so avoid driving after taking it."
+    ],
+    "explanation": "Usually uncountable in general use ('on medication', 'take medication'), though countable when referring to different types of drugs. Slightly more formal than 'medicine'.",
+    "ru": "лекарство, медикамент, препарат",
+    "review": false
+  },
+  {
+    "id": "medieval_adjective",
+    "word": "medieval",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with the period of European history between about 500 and 1500 AD.",
+    "examples": [
+      "Tourists climbed the narrow stone tower of the well-preserved medieval castle.",
+      "Our history class visited a museum display of colorful medieval manuscripts.",
+      "The old town center still keeps its original medieval walls and cobbled streets."
+    ],
+    "explanation": "Usually placed before a noun ('medieval art', 'medieval history'). In informal speech, it can occasionally describe something seen as very old-fashioned or cruel.",
+    "ru": "средневековый",
+    "review": false
+  },
+  {
+    "id": "meditation_noun",
+    "word": "meditation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The practice of focusing your mind calmly in silence to relax or for spiritual reasons.",
+    "examples": [
+      "Ten minutes of morning meditation helps me stay calm during busy workdays.",
+      "Many hospitals now offer guided meditation classes for patients recovering from surgery.",
+      "She sat quietly on a cushion and began her daily breathing meditation."
+    ],
+    "explanation": "Usually uncountable ('practice meditation'), though countable for a specific session or piece of serious reflection. Often pairs with 'guided', 'daily', and 'mindfulness'.",
+    "ru": "медитация, размышление",
+    "review": false
+  },
+  {
+    "id": "melody_noun",
+    "word": "melody",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A series of musical notes arranged to form a pleasant tune.",
+    "examples": [
+      "I could not stop humming the catchy melody from that movie all week.",
+      "The violinist played a gentle folk melody while everyone listened in silence.",
+      "Strong lyrics work best when paired with a simple and memorable melody."
+    ],
+    "explanation": "Countable noun in music, often synonymous with 'tune'. Common adjectives include 'catchy', 'sweet', 'haunting', and 'simple'.",
+    "ru": "мелодия, мотив, напев",
+    "review": false
+  },
+  {
+    "id": "membership_noun",
+    "word": "membership",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The state of belonging to a club, organization, or group, or the total number of people in it.",
+    "examples": [
+      "Annual membership at the neighborhood swimming pool includes free weekend fitness classes.",
+      "You must show your student membership card to get a discount at the theater.",
+      "The environmental club doubled its membership after organizing a clean-up along the beach."
+    ],
+    "explanation": "Used with 'of' or 'in' when naming the group ('membership of the union'). Can be countable for individual subscriptions ('buy a membership') or uncountable for the group as a whole.",
+    "ru": "членство, состав участников",
+    "review": false
+  },
+  {
+    "id": "memo_noun",
+    "word": "memo",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A short official note sent from one person or department to others within an organization.",
+    "examples": [
+      "The manager sent an internal memo explaining the new remote work policy.",
+      "Did you read the brief memo about the fire drill scheduled for Friday?",
+      "She pinned a reminder memo above her desk so she would not forget."
+    ],
+    "explanation": "Short, standard business form of 'memorandum'. The plural is 'memos', and common verbs are 'send', 'issue', and 'circulate'.",
+    "ru": "служебная записка, памятка",
+    "review": false
+  },
+  {
+    "id": "memoir_noun",
+    "word": "memoir",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A written account of a person's own life experiences, especially someone famous.",
+    "examples": [
+      "The retired astronaut published a bestselling memoir about life aboard the space station.",
+      "In her moving memoir, she describes growing up in a small coastal village.",
+      "I enjoy reading an honest memoir more than reading a dry historical textbook."
+    ],
+    "explanation": "Can be singular ('a memoir') or plural ('memoirs' for a full collection of life stories). Unlike a full biography, it often focuses on specific periods or themes.",
+    "ru": "мемуары, воспоминания",
+    "review": false
+  },
+  {
+    "id": "memorable_adjective",
+    "word": "memorable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Special, unusual, or impressive enough to be easily remembered for a long time.",
+    "examples": [
+      "Watching the sunrise from the mountain peak was the most memorable moment.",
+      "The host gave a warm and memorable speech at his sister's wedding.",
+      "Good advertisers create short, memorable slogans that customers recognize right away."
+    ],
+    "explanation": "Usually describes positive or striking experiences, events, quotes, or performances ('a memorable trip'). Do not confuse it with 'memorial'.",
+    "ru": "памятный, незабываемый, запоминающийся",
+    "review": false
+  },
+  {
+    "id": "memorial_noun",
+    "word": "memorial",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A statue, building, or structure built to remind people of a dead person or important event.",
+    "examples": [
+      "Visitors placed white flowers beside the stone war memorial in the town center.",
+      "The city unveiled a bronze memorial honoring the firefighters who died in the blaze.",
+      "A quiet riverside memorial marks the spot where the historic bridge once stood."
+    ],
+    "explanation": "Countable noun usually followed by 'to' ('a memorial to the victims'). It can also be used as an adjective before 'service' or 'day'.",
+    "ru": "памятник, мемориал",
+    "review": false
+  },
+  {
+    "id": "mentor_noun",
+    "word": "mentor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An experienced person who advises and helps someone with less experience over time.",
+    "examples": [
+      "Every new nurse at the hospital is paired with a friendly senior mentor.",
+      "My high school art teacher became a lifelong mentor who encouraged my career.",
+      "Young entrepreneurs often seek advice from a business mentor before launching a company."
+    ],
+    "explanation": "Countable noun common in education and workplace development. It can also be used as a verb meaning to guide or train someone.",
+    "ru": "наставник, ментор",
+    "review": false
+  }
+]

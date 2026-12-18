@@ -1,0 +1,377 @@
+[
+  {
+    "id": "subtle_adjective",
+    "word": "subtle",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not obvious or loud, yet clever, delicate, and noticeable when you pay attention.",
+    "examples": [
+      "Fresh thyme adds a subtle earthy flavor to simple roasted winter carrots.",
+      "There is a subtle difference between feeling lonely and enjoying quiet solitude.",
+      "Her polite smile hid a subtle joke that only close friends caught."
+    ],
+    "explanation": "Positive adjective ('subtle difference', 'subtle hint', 'subtle flavor'). Pronunciation watch: the letter 'b' is silent ('SUH-tuhl').",
+    "ru": "тонкий, едва уловимый, деликатный",
+    "review": false
+  },
+  {
+    "id": "suburb_noun",
+    "word": "suburb",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A residential neighborhood or small town located just outside a big city.",
+    "examples": [
+      "Many young families move to a quiet green suburb for larger schoolyards.",
+      "Morning commuter trains link every western suburb directly to downtown offices quickly.",
+      "She grew up in a leafy Boston suburb before studying medicine downtown."
+    ],
+    "explanation": "Countable noun ('in the suburbs', 'northern suburb'). Contrasts with 'city center' or 'rural countryside'.",
+    "ru": "пригород, окраина",
+    "review": false
+  },
+  {
+    "id": "suburban_adjective",
+    "word": "suburban",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to quiet residential neighborhoods outside a major city.",
+    "examples": [
+      "Rows of neat brick houses line peaceful suburban streets shaded by old oaks.",
+      "Our suburban train station gets packed every weekday morning before eight o'clock.",
+      "Weekend bike paths weave cleanly through suburban parks and small neighborhood shopping plazas."
+    ],
+    "explanation": "Used before nouns ('suburban life', 'suburban neighborhood', 'suburban rail'). Opposite: 'urban' (city) or 'rural' (countryside).",
+    "ru": "пригородный",
+    "review": false
+  },
+  {
+    "id": "succession_noun",
+    "word": "succession",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A series of similar events or people following one right after another.",
+    "examples": [
+      "Heavy spring rain brought a quick succession of sunny rainbows above valley farms.",
+      "Winning four games in quick succession lifted our hockey club into first place.",
+      "History books trace royal succession carefully whenever an aging king passed the crown."
+    ],
+    "explanation": "Singular noun ('in quick succession', 'a succession of'). Also means inheriting a throne or leadership role.",
+    "ru": "череда, последовательность, преемственность",
+    "review": false
+  },
+  {
+    "id": "successive_adjective",
+    "word": "successive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Following immediately one after another in continuous order without breaks.",
+    "examples": [
+      "Our swimmers won the regional title for three successive summers in a row.",
+      "Drought hit northern wheat fields across two successive dry harvests, hurting small farms.",
+      "Each successive software update made the spelling app noticeably faster and simpler."
+    ],
+    "explanation": "Formal adjective placed directly before nouns ('successive days', 'successive governments'). Never confuse with 'successful' (achieving success)!",
+    "ru": "последовательный, идущий подряд",
+    "review": false
+  },
+  {
+    "id": "successor_noun",
+    "word": "successor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or product that replaces an earlier one in a job or role.",
+    "examples": [
+      "Before retiring, our beloved principal helped train her thoughtful successor for three months.",
+      "Engineers designed this quiet hybrid sedan as a cleaner successor to older vans.",
+      "Every board member voted unanimously to approve the veteran coach's young successor."
+    ],
+    "explanation": "Countable noun ('appoint a successor', 'successor to'). Opposite: 'predecessor' (the person who held the role before).",
+    "ru": "преемник, последователь",
+    "review": false
+  },
+  {
+    "id": "suck_verb",
+    "word": "suck",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pull liquid or air into your mouth or machine, or be awful (slang).",
+    "examples": [
+      "Use a paper straw to suck cold lemonade smoothly without spilling on shirts.",
+      "Powerful kitchen fans help suck smoky cooking steam cleanly out through ceiling vents.",
+      "Babies often suck their thumbs gently while falling asleep in quiet rooms."
+    ],
+    "explanation": "Everyday verb ('suck through a straw', 'suck in air'). Note very informal US slang 'that sucks!' means 'that is awful' (avoid in polite/formal situations).",
+    "ru": "сосать, всасывать, затягивать",
+    "review": false
+  },
+  {
+    "id": "sue_verb",
+    "word": "sue",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To take legal action against a person or company in civil court for money.",
+    "examples": [
+      "Tenants threatened to sue the careless landlord over unsafe broken winter stairwell rails.",
+      "Clear safety warnings help small manufacturers avoid people trying to sue over misuse.",
+      "Rarely do neighbors sue each other when polite face-to-face talks solve tree disputes."
+    ],
+    "explanation": "Legal verb ('sue someone for damages'). Used in civil courts for compensation, unlike criminal prosecution.",
+    "ru": "подавать в суд, предъявлять иск",
+    "review": false
+  },
+  {
+    "id": "suffering_noun",
+    "word": "suffering",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Great physical pain or deep emotional sadness experienced by people or animals.",
+    "examples": [
+      "Clean clinics and gentle nurses relieve tremendous daily suffering across rural mountain towns.",
+      "Quick emergency donations helped ease winter suffering after severe earthquakes damaged homes.",
+      "Veterinarians treat injured wildlife carefully to prevent unnecessary physical pain and suffering."
+    ],
+    "explanation": "Usually uncountable ('relieve suffering', 'human suffering'). Plural 'sufferings' is sometimes used in formal or literary texts.",
+    "ru": "страдание, мучение, боль",
+    "review": false
+  },
+  {
+    "id": "sufficient_adjective",
+    "word": "sufficient",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "As much as is needed for a particular purpose; enough.",
+    "examples": [
+      "Pack sufficient warm drinking water for at least six hours on sunny trails.",
+      "We do not have sufficient wooden chairs for thirty extra dinner guests tonight.",
+      "Ten minutes of daily review is usually sufficient to remember ten new words."
+    ],
+    "explanation": "Formal synonym of 'enough' ('sufficient time', 'sufficient to do something'). Opposite: 'insufficient'.",
+    "ru": "достаточный",
+    "review": false
+  },
+  {
+    "id": "suicide_noun",
+    "word": "suicide",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The tragic act of deliberately ending your own life, or ruining yourself.",
+    "examples": [
+      "Free confidential phone hotlines offer compassionate counseling for youth suicide prevention every night.",
+      "Doctors encourage honest open talks about depression as vital protection against suicide.",
+      "Ignoring customer safety complaints is pure financial suicide for any small neighborhood restaurant."
+    ],
+    "explanation": "Uncountable or countable serious noun ('suicide prevention', 'career suicide' figuratively). Note: modern style prefers 'die by suicide' rather than 'commit suicide'.",
+    "ru": "самоубийство, суицид",
+    "review": false
+  },
+  {
+    "id": "suite_noun",
+    "word": "suite",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A connected set of hotel rooms, matching furniture, or grouped software programs.",
+    "examples": [
+      "Our family booked a sunny two-room hotel suite overlooking the calm harbor bay.",
+      "The company uses a free office software suite for documents, spreadsheets, and slides.",
+      "Musicians performed Bach's quiet cello suite inside the historic stone candlelit chapel."
+    ],
+    "explanation": "Countable noun ('hotel suite', 'office suite', 'orchestral suite'). Pronunciation watch: sounds identical to 'sweet' ('SWEET'), NOT 'suit'!",
+    "ru": "номер люкс, комплект, пакет программ, сюита",
+    "review": false
+  },
+  {
+    "id": "summit_noun",
+    "word": "summit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The highest pointed top of a mountain, or a high-level meeting of world leaders.",
+    "examples": [
+      "Tired climbers smiled warmly upon reaching the snowy mountain summit right before noon.",
+      "World leaders gathered in Geneva for a three-day climate summit on clean energy.",
+      "Winning the Olympic gold medal marked the proud summit of her swimming career."
+    ],
+    "explanation": "Countable noun used in mountaineering ('reach the summit'), diplomacy ('peace summit'), and figuratively for the highest peak of achievement.",
+    "ru": "вершина, саммит, встреча на высшем уровне",
+    "review": false
+  },
+  {
+    "id": "super_adjective",
+    "word": "super",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely good, enjoyable, or impressive in a casual, friendly way.",
+    "examples": [
+      "Thanks for the super dinner party and the delicious homemade apple pie last night.",
+      "Our tour guide was super helpful when we missed the ferry back to town.",
+      "The children had a super time building sandcastles along the sunny beach."
+    ],
+    "explanation": "Informal everyday word; avoid it in formal essays. In spoken English, it is also frequently used as an adverb meaning 'very' ('super easy').",
+    "ru": "отличный, превосходный, супер",
+    "review": false
+  },
+  {
+    "id": "superb_adjective",
+    "word": "superb",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Of the very highest quality, brilliant, and truly impressive.",
+    "examples": [
+      "Our neighborhood bistro serves superb crispy flatbread pizzas straight from brick ovens.",
+      "The young violinist gave a superb solo performance without missing one single note.",
+      "Clear autumn sunlight gave photographers superb views across the colorful mountain valley."
+    ],
+    "explanation": "Extreme positive adjective ('superb quality', 'superb acting'). Never say 'very superb'—use 'truly superb' or 'simply superb'.",
+    "ru": "превосходный, великолепный, изумительный",
+    "review": false
+  },
+  {
+    "id": "superintendent_noun",
+    "word": "superintendent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A senior official overseeing schools, parks, police, or an apartment building.",
+    "examples": [
+      "Our school district superintendent announced snow-day closing plans at six this morning.",
+      "Call the friendly building superintendent if basement radiator pipes start leaking tonight.",
+      "A national park superintendent spoke with campers about protecting wild forest trails."
+    ],
+    "explanation": "Countable American English noun ('school superintendent', building 'super' for short). In UK policing, a senior rank.",
+    "ru": "управляющий, суперинтендант, начальник округа",
+    "review": false
+  },
+  {
+    "id": "superior_adjective",
+    "word": "superior",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Better in quality, skill, or rank than another, or snobbishly proud.",
+    "examples": [
+      "Hand-stitched leather hiking boots offer superior durability compared with cheap glued sneakers.",
+      "Nobody likes a coworker who acts superior and ignores helpful beginner suggestions.",
+      "Fresh homemade broth gives noodle soup a noticeably superior flavor over dry cubes."
+    ],
+    "explanation": "Always use 'to' when comparing ('superior to cheap plastics'), NEVER 'superior than'! Also used as a noun for your boss ('my immediate superior').",
+    "ru": "превосходящий, высший, высокомерный",
+    "review": false
+  },
+  {
+    "id": "supervise_verb",
+    "word": "supervise",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To watch over workers, children, or an activity to ensure safety and quality.",
+    "examples": [
+      "Lifeguards carefully supervise swimmers from tall wooden chairs along the busy pool.",
+      "Two experienced professors will supervise graduate students during summer chemistry lab projects.",
+      "Always supervise young toddlers closely whenever they play near warm kitchen stoves."
+    ],
+    "explanation": "Transitive or intransitive verb ('supervise staff', 'supervise children'). Related nouns: 'supervision' and 'supervisor'.",
+    "ru": "наблюдать, контролировать, руководить",
+    "review": false
+  },
+  {
+    "id": "supervision_noun",
+    "word": "supervision",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of watching and guiding people or work to keep things safe and accurate.",
+    "examples": [
+      "Young children may use sharp wooden carving tools only under adult supervision.",
+      "New apprentice electricians work under close supervision during their first six months.",
+      "Our sunny summer camp provides calm, attentive supervision throughout all lake canoe trips."
+    ],
+    "explanation": "Uncountable noun ('under supervision', 'parental supervision', 'without supervision'). Never say 'a supervision'.",
+    "ru": "надзор, контроль, присмотр, руководство",
+    "review": false
+  },
+  {
+    "id": "supervisor_noun",
+    "word": "supervisor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A manager or teacher whose job is overseeing staff, students, or daily work.",
+    "examples": [
+      "Ask your shift supervisor before swapping Friday evening schedules with another cashier.",
+      "My friendly thesis supervisor meets me every Tuesday to review chapter drafts.",
+      "A warehouse safety supervisor checked every forklift brake before morning loading started."
+    ],
+    "explanation": "Countable workplace and academic noun ('shift supervisor', 'PhD supervisor').",
+    "ru": "руководитель, начальник, научный руководитель",
+    "review": false
+  },
+  {
+    "id": "supplement_noun",
+    "word": "supplement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something extra added to complete a diet, income, newspaper, or fee.",
+    "examples": [
+      "Many northern residents take a daily vitamin D supplement during dark winter months.",
+      "Sunday's newspaper included a colorful twenty-page travel supplement covering coastal hiking inns.",
+      "Solo travelers sometimes pay an annoying single room supplement on group tours."
+    ],
+    "explanation": "Countable noun ('dietary supplement', 'iron supplement', 'Sunday supplement'). Noun ends with '-ment' sound.",
+    "ru": "добавка, приложение, доплата",
+    "review": false
+  },
+  {
+    "id": "supplement_verb",
+    "word": "supplement",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To add something extra to improve or increase what already exists.",
+    "examples": [
+      "She tutors high school math evenings to supplement her steady museum salary.",
+      "Audio pronunciation clips help supplement written flashcards when studying tricky English spelling.",
+      "Gardeners supplement sandy backyard soil with rich dark autumn leaf compost."
+    ],
+    "explanation": "Transitive verb ('supplement A with B'). Verb ends with '-ment' sound too, though sometimes slightly stressed.",
+    "ru": "дополнять, восполнять, прирабатывать",
+    "review": false
+  },
+  {
+    "id": "supportive_adjective",
+    "word": "supportive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Kind, encouraging, and ready to help someone through hard work or troubles.",
+    "examples": [
+      "Having supportive teammates kept our goalkeeper smiling even after an early mistake.",
+      "Parents stayed warmly supportive while their son practiced violin scales every evening.",
+      "Soft cushioned insoles provide supportive arch comfort during long hospital walking shifts."
+    ],
+    "explanation": "Follow with 'of' ('supportive of her decision'). Used mostly for caring people, and also for comfortable shoes/chairs.",
+    "ru": "поддерживающий, отзывчивый, участливый",
+    "review": false
+  },
+  {
+    "id": "supposedly_adverb",
+    "word": "supposedly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "According to what many people claim, often hinting you doubt it is true.",
+    "examples": [
+      "That old harbor lighthouse is supposedly haunted, though nobody has seen ghosts.",
+      "This supposedly waterproof jacket soaked through completely during five minutes of drizzle!",
+      "Supposedly, the secret bakery recipe uses three kinds of roasted mountain honey."
+    ],
+    "explanation": "Skeptical adverb meaning 'people say so, though I'm not sure'. Compare with 'allegedly' (used specifically in crime/legal news).",
+    "ru": "предположительно, якобы, как считается",
+    "review": false
+  },
+  {
+    "id": "suppress_verb",
+    "word": "suppress",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stop something by force, hide a strong feeling, or prevent symptoms.",
+    "examples": [
+      "She bit her lip hard to suppress a laugh during the serious ceremony.",
+      "Modern allergy tablets help suppress morning sneezing without making office workers sleepy.",
+      "Unfair rulers sometimes try to suppress independent local newspapers during political protests."
+    ],
+    "explanation": "Formal transitive verb used for feelings ('suppress a smile', 'suppress anger'), medical symptoms ('suppress a cough'), and protests/freedom.",
+    "ru": "подавлять, сдерживать, скрывать",
+    "review": false
+  }
+]

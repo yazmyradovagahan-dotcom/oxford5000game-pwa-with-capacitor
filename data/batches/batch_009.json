@@ -1,0 +1,377 @@
+[
+  {
+    "id": "billionaire_noun",
+    "word": "billionaire",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A very rich person whose money and property are worth at least one thousand million dollars or pounds.",
+    "examples": [
+      "The young software billionaire donated half of his fortune to public schools.",
+      "Every local newspaper wrote about the billionaire who bought the old football club.",
+      "Living like a billionaire does not always guarantee true peace or happiness."
+    ],
+    "explanation": "Countable noun referring to extreme wealth. Often placed before another noun, as in 'billionaire investor' or 'billionaire founder'.",
+    "ru": "миллиардер",
+    "review": false
+  },
+  {
+    "id": "bind_verb",
+    "word": "bind",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To tie things tightly together with rope or string, or to unite people through a shared duty or agreement.",
+    "examples": [
+      "Use strong twine to bind the heavy stacks of old newspapers before recycling.",
+      "Shared memories and hard times often bind a family closer together over time.",
+      "This written contract will bind both companies to deliver goods on schedule."
+    ],
+    "explanation": "Irregular verb (bind, bound, bound). Used literally for tying objects or figuratively for legal obligations and emotional ties.",
+    "ru": "связывать, переплетать, обязывать",
+    "review": false
+  },
+  {
+    "id": "biography_noun",
+    "word": "biography",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A detailed book or written account of a real person's life written by someone else.",
+    "examples": [
+      "I just finished reading a fascinating biography about the famous female pilot.",
+      "Her latest biography sold thousands of copies during its first week in bookstores.",
+      "Writing an honest biography requires years of careful research and personal interviews."
+    ],
+    "explanation": "Countable noun for a life story written by another author; contrast with 'autobiography', which a person writes about themselves.",
+    "ru": "биография",
+    "review": false
+  },
+  {
+    "id": "biological_adjective",
+    "word": "biological",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with living organisms, natural body processes, or family relationships by birth.",
+    "examples": [
+      "Sunlight and darkness control our natural biological clock every single day.",
+      "Many adopted adults eventually decide to search for their biological parents.",
+      "Scientists collected biological samples from the deep ocean floor for careful study."
+    ],
+    "explanation": "Usually placed directly before a noun. Common collocations include 'biological clock', 'biological parents', and 'biological diversity'.",
+    "ru": "биологический, родной",
+    "review": false
+  },
+  {
+    "id": "bishop_noun",
+    "word": "bishop",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A senior priest in some Christian churches who oversees a large district and other priests, or a wooden chess piece.",
+    "examples": [
+      "The local bishop led a special prayer service at the ancient cathedral.",
+      "In the third game, he moved his white bishop across the chessboard.",
+      "People waited outside the church to greet the newly appointed bishop."
+    ],
+    "explanation": "Countable noun used in religious contexts and in chess. Capitalized only when used as a title before a person's name.",
+    "ru": "епископ, слон",
+    "review": false
+  },
+  {
+    "id": "bizarre_adjective",
+    "word": "bizarre",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very strange, unusual, or difficult to explain in an ordinary way.",
+    "examples": [
+      "I woke up this morning after having a completely bizarre dream about flying fish.",
+      "Wearing a heavy winter coat on the sunny beach seemed quite bizarre.",
+      "Witnesses reported seeing a bizarre bright light moving silently across the sky."
+    ],
+    "explanation": "Stronger than 'strange' or 'odd'. Can be used both before a noun ('bizarre behavior') and after linking verbs like 'seem' or 'look'.",
+    "ru": "странный, причудливый, нелепый",
+    "review": false
+  },
+  {
+    "id": "blade_noun",
+    "word": "blade",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The flat, sharp metal part of a knife, tool, or weapon, or a single narrow leaf of grass.",
+    "examples": [
+      "Be careful when washing that sharp steel blade in warm soapy water.",
+      "A single green blade of grass pushed up through the dry pavement.",
+      "Every morning he changes the razor blade before shaving in front of the mirror."
+    ],
+    "explanation": "Countable noun also used for the wide flat arm of a fan, propeller, or oar ('helicopter blade', 'shoulder blade').",
+    "ru": "лезвие, клинок, лопасть",
+    "review": false
+  },
+  {
+    "id": "blanket_noun",
+    "word": "blanket",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large piece of soft, thick cloth used on a bed or sofa to keep a person warm.",
+    "examples": [
+      "Please bring an extra wool blanket because the bedroom gets cold tonight.",
+      "We spread a bright cotton blanket on the green grass for our picnic.",
+      "A thick white blanket of fresh snow covered the quiet village overnight."
+    ],
+    "explanation": "Countable noun often used metaphorically as 'a blanket of snow/fog' to describe a thick layer covering a surface.",
+    "ru": "одеяло, плед, покров",
+    "review": false
+  },
+  {
+    "id": "blast_noun",
+    "word": "blast",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A powerful explosion, or a sudden strong rush of wind, air, or loud sound.",
+    "examples": [
+      "The loud blast from the gas pipe broke windows across the whole street.",
+      "Opening the front door brought a freezing blast of winter air inside.",
+      "Everyone jumped when the ship gave a sudden blast on its horn."
+    ],
+    "explanation": "Countable noun common in news reports about explosions and weather. Informally, 'have a blast' means to have a wonderful time.",
+    "ru": "взрыв, порыв, гудок",
+    "review": false
+  },
+  {
+    "id": "blast_verb",
+    "word": "blast",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To blow something apart with explosives, play very loud sound, or criticize someone harshly.",
+    "examples": [
+      "Workers had to blast through solid mountain rock to build the new tunnel.",
+      "Please do not blast loud music through your speakers late at night.",
+      "Angry commuters began to blast the railway company over constant morning delays."
+    ],
+    "explanation": "Used in literal physical contexts (explosives, loud sound) and informally in journalism to mean 'strongly criticize'.",
+    "ru": "взрывать, греметь, резко критиковать",
+    "review": false
+  },
+  {
+    "id": "bleed_verb",
+    "word": "bleed",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To lose red liquid from the body because of a cut or injury.",
+    "examples": [
+      "Press a clean cloth firmly on the cut until it stops trying to bleed.",
+      "His nose started to bleed slightly after the basketball hit his face.",
+      "A small scratch on your finger can bleed more than you expect."
+    ],
+    "explanation": "Irregular verb (bleed, bled, bled). Usually intransitive ('her knee bled'), though it can be transitive in phrases like 'bleed the radiators'.",
+    "ru": "кровоточить, истекать кровью",
+    "review": false
+  },
+  {
+    "id": "blend_verb",
+    "word": "blend",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To mix two or more substances, flavors, or styles smoothly together into one.",
+    "examples": [
+      "Use a sharp kitchen machine to blend the ripe bananas with cold milk.",
+      "Modern architects tried to blend glass walls with the historic stone buildings.",
+      "Green insects easily blend into the bright leaves to hide from hungry birds."
+    ],
+    "explanation": "Common in cooking ('blend ingredients'), design, and the phrasal verb 'blend in' (look similar to the surroundings).",
+    "ru": "смешивать, сочетать, сливаться",
+    "review": false
+  },
+  {
+    "id": "blend_noun",
+    "word": "blend",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A smooth mixture of different things, qualities, or flavors combined together.",
+    "examples": [
+      "This morning coffee is a rich blend of beans from three countries.",
+      "Her latest novel offers a clever blend of humor, mystery, and history.",
+      "This soft winter sweater is made from a warm blend of wool and silk."
+    ],
+    "explanation": "Countable noun almost always followed by 'of' ('a blend of spices', 'a blend of styles'). Common in food, tea, coffee, and fashion.",
+    "ru": "смесь, сочетание, купаж",
+    "review": false
+  },
+  {
+    "id": "bless_verb",
+    "word": "bless",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To ask God to protect someone or something, or to bring good fortune to someone.",
+    "examples": [
+      "The village priest came to bless the new fishing boats before their voyage.",
+      "We always say bless you politely whenever someone near us sneezes loudly.",
+      "Parents often hope good health and kind friends will bless their children."
+    ],
+    "explanation": "Often used in the passive ('be blessed with good health') and in fixed polite expressions like 'Bless you!'.",
+    "ru": "благословлять, освящать",
+    "review": false
+  },
+  {
+    "id": "blessing_noun",
+    "word": "blessing",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A helpful or lucky thing that brings happiness, or a prayer asking for divine protection.",
+    "examples": [
+      "Having supportive neighbors nearby is a real blessing for elderly people living alone.",
+      "Losing that stressful job turned out to be a blessing in disguise.",
+      "The young couple asked both sets of parents for their blessing before marrying."
+    ],
+    "explanation": "Countable noun used both religiously and in everyday speech. Note the common idiom 'a blessing in disguise' (something bad that brings good results).",
+    "ru": "благословение, благо, удача",
+    "review": false
+  },
+  {
+    "id": "blow_noun",
+    "word": "blow",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A hard hit with a hand or object, or a sudden disappointing shock or setback.",
+    "examples": [
+      "The boxer landed a heavy blow to his opponent's shoulder during round three.",
+      "Closing the town's main factory dealt a severe blow to the local economy.",
+      "Losing their star striker was a bitter blow before the championship match."
+    ],
+    "explanation": "Countable noun commonly paired with verbs like 'deal', 'suffer', or 'deliver' ('deal a heavy blow to someone').",
+    "ru": "удар, потрясение",
+    "review": false
+  },
+  {
+    "id": "boast_verb",
+    "word": "boast",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To talk too proudly about your own achievements or possessions, or to have something impressive.",
+    "examples": [
+      "Nobody likes colleagues who constantly boast about how much money they earn.",
+      "This small coastal town can boast three sandy beaches and a historic castle.",
+      "She never liked to boast about winning first prize at the science fair."
+    ],
+    "explanation": "When describing people, 'boast about' has a negative tone (showing off). In travel or business writing ('the hotel boasts a pool'), it is neutral and positive.",
+    "ru": "хвастаться, гордиться, располагать",
+    "review": false
+  },
+  {
+    "id": "bold_adjective",
+    "word": "bold",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Brave and confident without fear of risk, or very clear and dark in printing or color.",
+    "examples": [
+      "Leaving a steady office job to start a bakery was a bold decision.",
+      "Important dates are printed in bold letters at the top of each page.",
+      "The young chef uses bold flavors like fresh ginger and hot chili."
+    ],
+    "explanation": "Used for courageous actions ('bold move'), strong colors/flavors, and thick dark text ('bold type' or 'in bold').",
+    "ru": "смелый, дерзкий, жирный",
+    "review": false
+  },
+  {
+    "id": "bolster_verb",
+    "word": "bolster",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To strengthen, support, or improve something so it becomes more successful or secure.",
+    "examples": [
+      "The city hired fifty extra nurses to bolster the local hospital staff.",
+      "Positive test results helped bolster her confidence before the final math exam.",
+      "Lower interest rates are designed to bolster consumer spending across the country."
+    ],
+    "explanation": "Formal verb common in news, business, and politics. Typical objects include 'confidence', 'support', 'morale', and 'economy'.",
+    "ru": "укреплять, поддерживать, усиливать",
+    "review": false
+  },
+  {
+    "id": "bombing_noun",
+    "word": "bombing",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An attack in which explosive devices are dropped from aircraft or placed to destroy a target.",
+    "examples": [
+      "Emergency rescue teams arrived within minutes after the tragic bombing in the market.",
+      "The historic stone bridge survived heavy bombing during the Second World War.",
+      "Police opened an urgent investigation following the overnight bombing of the empty office."
+    ],
+    "explanation": "Can be countable ('a bombing', 'several bombings') for specific attacks, or uncountable ('heavy bombing') for sustained military action.",
+    "ru": "бомбардировка, взрыв, теракт",
+    "review": false
+  },
+  {
+    "id": "bonus_noun",
+    "word": "bonus",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Extra money added to regular pay as a reward, or an unexpected pleasant benefit.",
+    "examples": [
+      "Every salesperson received a generous Christmas bonus after beating the annual target.",
+      "Having a quiet park behind the apartment building was an unexpected bonus.",
+      "The company promised a cash bonus to workers who completed the project early."
+    ],
+    "explanation": "Countable noun common in workplace contexts ('annual bonus', 'performance bonus') and everyday speech ('an added bonus').",
+    "ru": "премия, бонус, приятное дополнение",
+    "review": false
+  },
+  {
+    "id": "booking_noun",
+    "word": "booking",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An arrangement made in advance to keep a hotel room, table, seat, or ticket for someone.",
+    "examples": [
+      "Please check your email confirmation before changing your online hotel booking.",
+      "That popular seafood restaurant rarely accepts customers without a prior table booking.",
+      "You can cancel your flight booking free of charge within twenty-four hours."
+    ],
+    "explanation": "Countable noun widely used in British and international English for travel and restaurants. In American English, 'reservation' is more common.",
+    "ru": "бронирование, бронь, заказ",
+    "review": false
+  },
+  {
+    "id": "boom_noun",
+    "word": "boom",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A period of rapid economic growth and success, or a deep, loud echoing sound.",
+    "examples": [
+      "The coastal town enjoyed a huge tourism boom after the new airport opened.",
+      "A distant boom of thunder warned the hikers to leave the open hill.",
+      "Low housing prices created a sudden construction boom in the northern suburbs."
+    ],
+    "explanation": "Countable noun used frequently in economics ('economic boom', 'baby boom', 'housing boom') and for deep sounds like thunder or explosions.",
+    "ru": "бум, подъём, гул",
+    "review": false
+  },
+  {
+    "id": "boost_verb",
+    "word": "boost",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To increase, improve, or help something grow stronger and more successful.",
+    "examples": [
+      "Eating a healthy breakfast can boost your energy levels during the morning.",
+      "The town launched a bright festival to boost local tourism during autumn.",
+      "Kind praise from a teacher can really boost a shy student's confidence."
+    ],
+    "explanation": "Transitive verb very common in business, health, and everyday speech. Frequent objects are 'confidence', 'sales', 'morale', and 'energy'.",
+    "ru": "повышать, стимулировать, укреплять",
+    "review": false
+  },
+  {
+    "id": "boost_noun",
+    "word": "boost",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An increase, improvement, or action that gives someone or something more strength or confidence.",
+    "examples": [
+      "Winning the away match gave the whole team a huge confidence boost.",
+      "Lower fuel taxes provided a welcome boost to small delivery businesses.",
+      "Fresh air and a brisk walk offered an instant boost to my mood."
+    ],
+    "explanation": "Countable noun often used with 'give' or 'provide' ('give a boost to'). Very common in journalism and everyday conversation.",
+    "ru": "подъём, стимул, толчок",
+    "review": false
+  }
+]

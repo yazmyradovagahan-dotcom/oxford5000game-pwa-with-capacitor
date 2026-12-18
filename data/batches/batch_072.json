@@ -1,0 +1,377 @@
+[
+  {
+    "id": "snap_verb",
+    "word": "snap",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break suddenly with a sharp crack, speak angrily, or take a quick photo.",
+    "examples": [
+      "Dry winter twigs snap cleanly under hikers' boots along the quiet forest trail.",
+      "Try not to snap angrily at tired coworkers during busy Friday afternoon shifts.",
+      "Tourists paused beside the harbor lighthouse to snap bright sunset photos together."
+    ],
+    "explanation": "Regular verb with double 'p' ('snapped', 'snapping'). Used for breaking sticks, sudden anger ('snap at someone'), dogs biting, and quick photos.",
+    "ru": "ломаться с треском, рявкнуть, щёлкнуть (фото)",
+    "review": false
+  },
+  {
+    "id": "soak_verb",
+    "word": "soak",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To leave something completely wet in liquid, or absorb water or sunshine deeply.",
+    "examples": [
+      "Let burnt soup pots soak in warm soapy water before scrubbing them gently.",
+      "Sit on the sunny park bench to soak up warm spring afternoon light.",
+      "Steady April rain will slowly soak dry backyard garden soil without washing seeds."
+    ],
+    "explanation": "Works with or without an object ('beans soaked overnight', 'soak laundry'). Common phrasal verb: 'soak up' (absorb liquid, sun, or knowledge).",
+    "ru": "замачивать, пропитывать, впитывать",
+    "review": false
+  },
+  {
+    "id": "soar_verb",
+    "word": "soar",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To fly high effortlessly in air, or rise very rapidly in number or price.",
+    "examples": [
+      "Golden eagles love to soar effortlessly on warm rising mountain air currents.",
+      "Summer airfare prices often soar sharply during July and August school vacation weeks.",
+      "Spirits began to soar when our goalkeeper saved two straight final penalties."
+    ],
+    "explanation": "Intransitive verb ('soar into the sky', 'soaring temperatures', 'soaring inflation'). Note: 'sore' means painful, while 'soar' means fly/rise high.",
+    "ru": "парить, взмывать, стремительно расти",
+    "review": false
+  },
+  {
+    "id": "so-called_adjective",
+    "word": "so-called",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Commonly called by a name, often hinting the label is misleading or untrue.",
+    "examples": [
+      "That so-called shortcut through muddy woods actually added twenty minutes to our walk.",
+      "Consumers complained that so-called budget phone plans hid steep monthly billing fees.",
+      "Scientists tested several so-called miracle sleep teas and found zero real effect."
+    ],
+    "explanation": "Always placed directly before a noun and hyphenated. Usually expresses skepticism or disagreement with the label people use.",
+    "ru": "так называемый",
+    "review": false
+  },
+  {
+    "id": "socialist_adjective",
+    "word": "socialist",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Supporting public ownership of key industries and strong economic equality for workers.",
+    "examples": [
+      "Early twentieth-century socialist reformers campaigned strongly for eight-hour workdays and safer factories.",
+      "Several European coalitions include moderate socialist parties alongside green environmental groups.",
+      "University history seminars compare different socialist and market approaches to public housing."
+    ],
+    "explanation": "Political adjective placed before nouns ('socialist party', 'socialist ideas'). Also a countable noun for a supporter.",
+    "ru": "социалистический",
+    "review": false
+  },
+  {
+    "id": "sole_adjective",
+    "word": "sole",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Being the only single one, with no others involved or sharing.",
+    "examples": [
+      "Safety must remain the sole priority whenever airlines inspect winter runway ice.",
+      "My aunt became the sole owner of the family hardware shop after retiring.",
+      "Saving money was not our sole reason for biking to work every morning."
+    ],
+    "explanation": "Formal adjective placed only directly before nouns ('sole survivor', 'sole purpose', 'sole responsibility'). Unrelated to the bottom of a foot/shoe ('sole').",
+    "ru": "единственный, исключительный",
+    "review": false
+  },
+  {
+    "id": "solely_adverb",
+    "word": "solely",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Only and completely, without anyone or anything else involved.",
+    "examples": [
+      "Never judge a student's overall English skill solely on one timed spelling test.",
+      "Our small mountain hut runs solely on rooftop solar power and stored batteries.",
+      "Choosing healthy meals depends not solely on price, yet convenience matters too."
+    ],
+    "explanation": "Formal synonym of 'only' or 'exclusively' ('rely solely on', 'responsible solely for').",
+    "ru": "исключительно, только, единственно",
+    "review": false
+  },
+  {
+    "id": "solidarity_noun",
+    "word": "solidarity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Strong unity and mutual support among people sharing common goals or hardships.",
+    "examples": [
+      "Nurses wore matching blue ribbons to show quiet solidarity with striking bus drivers.",
+      "Flooded town neighbors showed moving solidarity by sharing warm generators and hot soup.",
+      "International student solidarity helped raise funds for the damaged school library."
+    ],
+    "explanation": "Uncountable noun ('show solidarity with', 'stand in solidarity'). Common in labor, community, and human rights topics.",
+    "ru": "солидарность, сплочённость",
+    "review": false
+  },
+  {
+    "id": "solo_adjective",
+    "word": "solo",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Done completely alone by one person without partners or a group.",
+    "examples": [
+      "Pilot students celebrate joyfully after completing their very first solo airplane landing.",
+      "She took a relaxing solo train trip across northern Scotland last September.",
+      "After leaving the rock band, the singer recorded a quiet acoustic solo album."
+    ],
+    "explanation": "Used before nouns ('solo flight', 'solo traveler', 'solo career') and as an adverb ('fly solo', 'travel solo').",
+    "ru": "сольный, одиночный, самостоятельный",
+    "review": false
+  },
+  {
+    "id": "solo_noun",
+    "word": "solo",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A musical piece or section performed alone by one singer or player.",
+    "examples": [
+      "The audience clapped warmly after her breathtaking three-minute flute solo ended.",
+      "Every guitarist in our jazz club gets a short solo during Friday sets.",
+      "Our young choir singer practiced his quiet opening solo all week."
+    ],
+    "explanation": "Countable noun (plural 'solos'). Used in music and dance ('drum solo', 'guitar solo').",
+    "ru": "соло",
+    "review": false
+  },
+  {
+    "id": "somehow_adverb",
+    "word": "somehow",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a way that is unknown, unexplained, or surprising, or by any method.",
+    "examples": [
+      "Even without speaking fluent Portuguese, we somehow ordered delicious grilled fish easily.",
+      "My tiny red scarf somehow ended up inside my brother's sports gym bag.",
+      "Do not worry—we will somehow finish painting the fence before Sunday's dinner."
+    ],
+    "explanation": "Common conversational adverb meaning 'in some way' or 'for some reason I can't explain'. Written as one word.",
+    "ru": "как-то, каким-то образом, почему-то",
+    "review": false
+  },
+  {
+    "id": "sometime_adverb",
+    "word": "sometime",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "At an unstated or uncertain time in the future or past.",
+    "examples": [
+      "Let us meet for hot coffee and apple pie sometime next week!",
+      "Our grandparents visited sunny coastal Greece sometime back in the late seventies.",
+      "The plumber promised to stop by sometime before Thursday afternoon."
+    ],
+    "explanation": "Do not confuse 'sometime' (an indefinite moment) with 'sometimes' (occasionally) or 'some time' (a period of duration: 'take some time').",
+    "ru": "как-нибудь, когда-нибудь, однажды",
+    "review": false
+  },
+  {
+    "id": "sophisticated_adjective",
+    "word": "sophisticated",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Advanced and complex in design, or worldly, cultured, and tasteful.",
+    "examples": [
+      "Modern weather satellites use sophisticated sensors to track hurricanes days before landfall.",
+      "Even simple children's books can teach sophisticated emotional lessons with gentle humor.",
+      "That quiet downtown gallery attracts sophisticated art collectors from across the region."
+    ],
+    "explanation": "Positive adjective for high technology ('sophisticated software'), refined taste/manners, or subtle ideas. Opposite: 'simple' or 'unsophisticated'.",
+    "ru": "сложный, совершенный, утончённый, искушённый",
+    "review": false
+  },
+  {
+    "id": "sophomore_noun",
+    "word": "sophomore",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A student in their second year of American high school or four-year college.",
+    "examples": [
+      "As an eager college sophomore, Maya joined the campus rowing team last autumn.",
+      "Every tenth-grade sophomore takes world history and chemistry before junior year begins.",
+      "Bands often struggle with a tough sophomore album after an amazing first hit."
+    ],
+    "explanation": "American English countable noun (year 1 = freshman, year 2 = sophomore, year 3 = junior, year 4 = senior). Also used figuratively for a second film/album.",
+    "ru": "второкурсник, десятиклассник",
+    "review": false
+  },
+  {
+    "id": "sound_adjective",
+    "word": "sound",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Healthy and undamaged, wise and sensible, or deep and peaceful (of sleep).",
+    "examples": [
+      "Inspectors confirmed the century-old oak roof beams remain completely solid and sound.",
+      "Saving ten percent of every paycheck is very sound practical financial advice.",
+      "A tired baby slept in sound peace throughout the quiet afternoon train ride."
+    ],
+    "explanation": "Formal positive adjective ('safe and sound', 'sound judgment', 'sound mind', 'sound sleeper'). Note: 'sound' as an adverb also exists ('sound asleep').",
+    "ru": "здоровый, надёжный, здравый, крепкий",
+    "review": false
+  },
+  {
+    "id": "sovereignty_noun",
+    "word": "sovereignty",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The complete independent legal power of a nation or ruler to govern itself.",
+    "examples": [
+      "International treaties require countries to respect each neighbor's borders and national sovereignty.",
+      "Small island nations fiercely protect food and fishing sovereignty over surrounding seas.",
+      "Citizens voted peacefully to keep local lawmaking sovereignty inside town councils."
+    ],
+    "explanation": "Formal uncountable noun in politics and international law ('national sovereignty'). Spelling watch: silent 'g' ('s-o-v-e-r-e-i-g-n-t-y').",
+    "ru": "суверенитет, верховная власть",
+    "review": false
+  },
+  {
+    "id": "span_verb",
+    "word": "span",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stretch completely across a space, river, or long period of time.",
+    "examples": [
+      "Two graceful steel bridges span the wide river linking old and new districts.",
+      "Her photography collection features portraits that span fifty years of city life.",
+      "Friendly online reading clubs span twelve time zones every Sunday evening."
+    ],
+    "explanation": "Transitive verb ('span a river', 'span three centuries', 'span generations'). Double 'n' in 'spanned' and 'spanning'.",
+    "ru": "охватывать, простираться, перекрывать",
+    "review": false
+  },
+  {
+    "id": "span_noun",
+    "word": "span",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The full length of time, space, or focus covered from start to end.",
+    "examples": [
+      "Average human life span grew steadily over the last hundred years worldwide.",
+      "Short animated lessons fit neatly inside a young child's brief attention span.",
+      "The iron bridge's central span stretches four hundred meters above river barges."
+    ],
+    "explanation": "Countable noun ('life span', 'attention span', 'wing span', 'within the span of a year').",
+    "ru": "промежуток, период, размах, пролёт",
+    "review": false
+  },
+  {
+    "id": "spare_adjective",
+    "word": "spare",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extra and kept ready in case needed, or free from work and duties.",
+    "examples": [
+      "Always keep a spare house key with a trusted neighbor near home.",
+      "In my spare time, I practice sketching quiet trees inside small notebooks.",
+      "Check your trunk spare tire pressure before driving long highway road trips."
+    ],
+    "explanation": "Used before nouns ('spare room', 'spare key', 'spare parts', 'spare time').",
+    "ru": "запасной, лишний, свободный (о времени)",
+    "review": false
+  },
+  {
+    "id": "spare_verb",
+    "word": "spare",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To give extra time or money you can afford, or save someone from harm.",
+    "examples": [
+      "Could you spare five quick minutes after lunch to review my slides?",
+      "Good winter rain managed to spare northern berry farms from summer drought.",
+      "Parents worked hard to spare young children from worrying about adult bills."
+    ],
+    "explanation": "Transitive verb ('spare a moment', 'spare no expense' = spend whatever is needed, 'spare someone's life/feelings').",
+    "ru": "уделять, делиться, щадить, избавлять",
+    "review": false
+  },
+  {
+    "id": "spark_verb",
+    "word": "spark",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cause something sudden to start—like a fire, lively debate, or creative idea.",
+    "examples": [
+      "One careless campfire coal can spark a dangerous forest blaze in dry August.",
+      "Visiting a noisy science museum helped spark my niece's love for astronomy.",
+      "Higher bus ticket prices threatened to spark loud protests across downtown neighborhoods."
+    ],
+    "explanation": "Used physically for electric sparks/fires and very commonly figuratively ('spark interest', 'spark debate', 'spark outrage').",
+    "ru": "вызывать, разжигать, искрить",
+    "review": false
+  },
+  {
+    "id": "specialize_verb",
+    "word": "specialize",
+    "pos": "verb",
+    "level": "B1",
+    "definition": "To study or focus your work deeply on one specific subject, skill, or product.",
+    "examples": [
+      "After medical school, she chose to specialize in treating young children's allergies.",
+      "Our corner bookstore decided to specialize in travel maps and pocket field guides.",
+      "Small independent bakeries often specialize in warm crusty sourdough loaves rather than cakes."
+    ],
+    "explanation": "Always followed by 'in' ('specialize in cardiology', 'specialize in Italian food'). British English can spell it 'specialise'.",
+    "ru": "специализироваться",
+    "review": false
+  },
+  {
+    "id": "specialized_adjective",
+    "word": "specialized",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Designed or trained closely for one specific technical task, field, or purpose.",
+    "examples": [
+      "Fixing modern electric car batteries requires specialized training and insulated rubber gloves.",
+      "The library keeps rare centuries-old maps inside a specialized climate-controlled vault.",
+      "Every surgical team relies on specialized stainless tools laid out cleanly beforehand."
+    ],
+    "explanation": "Used before nouns ('specialized knowledge', 'specialized equipment') or after 'highly'. Opposite: 'general'.",
+    "ru": "специализированный, узкоспециальный",
+    "review": false
+  },
+  {
+    "id": "specification_noun",
+    "word": "specification",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A detailed technical description listing exact sizes, materials, or rules required.",
+    "examples": [
+      "Builders followed every bridge steel specification down to the exact millimeter.",
+      "Check the laptop battery specification sheet carefully before choosing a travel model.",
+      "The bakery baked wedding trays strictly to the customer's exact allergy specification."
+    ],
+    "explanation": "Countable engineering and business noun, often plural ('technical specifications', abbreviated 'specs').",
+    "ru": "спецификация, техническое требование, характеристика",
+    "review": false
+  },
+  {
+    "id": "specify_verb",
+    "word": "specify",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To state something clearly and in exact detail rather than leaving it vague.",
+    "examples": [
+      "Please specify which shoe size and color you prefer in your order note.",
+      "Recipe books should specify whether to use salted or unsalted kitchen butter.",
+      "Company travel rules clearly specify maximum nightly hotel rates for staff trips."
+    ],
+    "explanation": "Formal transitive verb ('specify a date', 'specify clearly', 'unless otherwise specified').",
+    "ru": "указывать точно, уточнять, определять",
+    "review": false
+  }
+]

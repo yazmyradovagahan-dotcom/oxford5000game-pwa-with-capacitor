@@ -1,0 +1,377 @@
+[
+  {
+    "id": "aspire_verb",
+    "word": "aspire",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To have a strong wish or ambition to achieve something important.",
+    "examples": [
+      "Many young musicians aspire to perform at the national concert hall one day.",
+      "Our small design team should aspire to higher quality rather than faster output.",
+      "Few amateur runners aspire to finish a mountain race in freezing winter wind."
+    ],
+    "explanation": "Formal verb always followed by 'to' ('aspire to a goal' or 'aspire to do something'). Never used directly with a noun object.",
+    "ru": "стремиться, мечтать о чём-либо",
+    "review": false
+  },
+  {
+    "id": "assassination_noun",
+    "word": "assassination",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The deliberate murder of an important political leader or famous public figure.",
+    "examples": [
+      "The sudden assassination of the reform leader shocked citizens across the entire country.",
+      "Security guards foiled an assassination plot outside the parliament building last Tuesday.",
+      "History textbooks explain how one political assassination sparked a major European war."
+    ],
+    "explanation": "Countable or uncountable noun used only for targeted killings of prominent public figures for political or ideological reasons.",
+    "ru": "политическое убийство, покушение",
+    "review": false
+  },
+  {
+    "id": "assault_noun",
+    "word": "assault",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A violent physical attack on someone, or a strong verbal or military attack.",
+    "examples": [
+      "Police arrested the suspect for physical assault outside a downtown train station.",
+      "Troops launched a sudden morning assault across the river toward the hill.",
+      "The newspaper article felt like an unfair assault on the teacher's honest reputation."
+    ],
+    "explanation": "Countable and uncountable noun used in legal, military, and figurative contexts ('assault on freedom'). Followed by 'on' or 'against'.",
+    "ru": "нападение, штурм, насилие",
+    "review": false
+  },
+  {
+    "id": "assault_verb",
+    "word": "assault",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To physically attack someone violently, or criticize something fiercely.",
+    "examples": [
+      "Security cameras filmed two men try to assault a delivery driver near midnight.",
+      "Under strict stadium rules, players who assault a referee face an immediate ban.",
+      "Loud construction drills seemed to assault our ears from seven o'clock every morning."
+    ],
+    "explanation": "Formal transitive verb used mainly in legal and police reports, taking the victim directly as the object ('assault someone').",
+    "ru": "нападать, избивать, атаковать",
+    "review": false
+  },
+  {
+    "id": "assemble_verb",
+    "word": "assemble",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To bring people or parts together in one place, or put pieces together.",
+    "examples": [
+      "It took us two hours to assemble the wooden bookshelf using only one screwdriver.",
+      "Students were asked to assemble in the main courtyard before the fire drill.",
+      "Editors will assemble the best travel photos into a bright summer magazine issue."
+    ],
+    "explanation": "Can be used with an object ('assemble furniture', 'assemble a team') or without an object ('crowds assembled outside').",
+    "ru": "собирать, монтировать, собираться",
+    "review": false
+  },
+  {
+    "id": "assembly_noun",
+    "word": "assembly",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large meeting of people for a shared purpose, or putting parts together.",
+    "examples": [
+      "Every Monday morning, the principal speaks at a whole-school assembly in the gym.",
+      "Workers along the modern car assembly line check each door seal with care.",
+      "The national legislative assembly voted in favor of cleaner public bus routes."
+    ],
+    "explanation": "Countable for meetings or lawmaking bodies ('school assembly', 'general assembly'), and uncountable for factory building ('assembly line', 'easy assembly').",
+    "ru": "собрание, ассамблея, сборка",
+    "review": false
+  },
+  {
+    "id": "assert_verb",
+    "word": "assert",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To state something firmly and confidently as a fact, or defend your rights.",
+    "examples": [
+      "The defense lawyer continued to assert her client's innocence throughout the long trial.",
+      "Shy employees sometimes struggle to assert themselves during loud group brainstorming meetings.",
+      "Several studies assert that early music lessons improve children's listening memory."
+    ],
+    "explanation": "Formal verb. Common patterns: 'assert that...', 'assert your rights/authority', and 'assert yourself' (speak up confidently).",
+    "ru": "утверждать, заявлять, отстаивать",
+    "review": false
+  },
+  {
+    "id": "assertion_noun",
+    "word": "assertion",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A confident and forceful statement that something is true, often without full proof.",
+    "examples": [
+      "The scientist backed up her bold assertion with three years of lab measurements.",
+      "I completely disagree with his assertion that printed books will soon disappear.",
+      "Making an unproven assertion in a court report can damage your credibility."
+    ],
+    "explanation": "Formal countable noun, commonly followed by a 'that' clause ('the assertion that...'). Stronger and more confident than 'claim'.",
+    "ru": "утверждение, заявление",
+    "review": false
+  },
+  {
+    "id": "asset_noun",
+    "word": "asset",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A useful or valuable quality, person, or piece of property owned by someone.",
+    "examples": [
+      "Speaking three languages fluently is a huge asset when applying for travel jobs.",
+      "Our reliable delivery van is the bakery's most valuable physical asset right now.",
+      "Calm communication under stress makes her a real asset to the nursing team."
+    ],
+    "explanation": "Countable noun. Used in finance for property/money ('company assets') and everyday English for helpful people or skills ('be an asset to').",
+    "ru": "актив, ценность, преимущество",
+    "review": false
+  },
+  {
+    "id": "assign_verb",
+    "word": "assign",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To give a particular job, task, or place to someone for a specific purpose.",
+    "examples": [
+      "Our history teacher will assign two short essays before the winter break starts.",
+      "Managers usually assign experienced mentors to guide newly hired software engineers.",
+      "The airline system did not assign seats together for our three family tickets."
+    ],
+    "explanation": "Takes two patterns: 'assign someone a task' or 'assign a task to someone'. Common objects include 'tasks', 'duties', 'homework', and 'seats'.",
+    "ru": "назначать, поручать, распределять",
+    "review": false
+  },
+  {
+    "id": "assistance_noun",
+    "word": "assistance",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Help or support given to someone who needs to complete a task or solve trouble.",
+    "examples": [
+      "Please press the red help button if you need immediate roadside assistance today.",
+      "With financial assistance from local charities, the shelter bought warm winter blankets.",
+      "Elderly passengers can request airport wheelchair assistance free of charge online."
+    ],
+    "explanation": "Formal uncountable noun; never say 'an assistance'. Common collocations: 'offer assistance', 'need assistance', 'financial assistance', and 'with the assistance of'.",
+    "ru": "помощь, содействие, поддержка",
+    "review": false
+  },
+  {
+    "id": "assumption_noun",
+    "word": "assumption",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Something you accept as true without checking or having solid proof first.",
+    "examples": [
+      "Never make an unfair assumption about someone's skill based only on their age.",
+      "Our travel budget rests on the assumption that train tickets stay affordable.",
+      "That common assumption turned out to be completely wrong after the test."
+    ],
+    "explanation": "Countable noun. Key collocations are 'make an assumption', 'challenge an assumption', and 'on the assumption that'.",
+    "ru": "предположение, допущение",
+    "review": false
+  },
+  {
+    "id": "assurance_noun",
+    "word": "assurance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A serious promise that something is true or will happen, or calm self-confidence.",
+    "examples": [
+      "The builder gave us a written assurance that the roof leaks were fixed.",
+      "She answered every tough question during the interview with quiet assurance.",
+      "Customers wanted clear assurance that their personal bank details remained completely safe."
+    ],
+    "explanation": "Countable when meaning a promise ('give an assurance'), and uncountable when meaning confidence or quality control ('quality assurance').",
+    "ru": "заверение, гарантия, уверенность",
+    "review": false
+  },
+  {
+    "id": "assure_verb",
+    "word": "assure",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To tell someone firmly and kindly that something is true so they stop worrying.",
+    "examples": [
+      "The pilot came on the speaker to assure passengers that turbulence would end soon.",
+      "I can assure you that your lost suitcase will arrive safely tomorrow morning.",
+      "Doctors tried to assure the worried mother that the minor surgery went smoothly."
+    ],
+    "explanation": "Always needs a person as the object ('assure someone that...'), unlike 'ensure' or 'make sure' which take a fact or result.",
+    "ru": "уверять, заверять, гарантировать",
+    "review": false
+  },
+  {
+    "id": "astonishing_adjective",
+    "word": "astonishing",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely surprising and hard to believe because it is so unusual or impressive.",
+    "examples": [
+      "The young pianist showed astonishing skill during her very first national concert.",
+      "It is astonishing how quickly wildflowers bloom across the dry valley after rain.",
+      "Rescuers climbed the icy ridge with astonishing speed before darkness fell."
+    ],
+    "explanation": "Strong extreme adjective, so use 'truly' or 'quite' rather than 'very'. Use 'astonished' for how a person feels.",
+    "ru": "поразительный, изумительный, удивительный",
+    "review": false
+  },
+  {
+    "id": "asylum_noun",
+    "word": "asylum",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Official protection given by a country to people fleeing danger in their homeland.",
+    "examples": [
+      "Hundreds of displaced families applied for political asylum after crossing the northern border.",
+      "A local legal clinic helps refugees prepare documents to seek asylum safely.",
+      "International treaties protect the basic right of threatened people to request asylum."
+    ],
+    "explanation": "Uncountable noun in modern usage ('seek asylum', 'grant asylum', 'asylum seeker'). Historically also meant a mental hospital.",
+    "ru": "убежище, политическое убежище",
+    "review": false
+  },
+  {
+    "id": "athletic_adjective",
+    "word": "athletic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Physically strong, active, and skilled at sports, or related to sports activities.",
+    "examples": [
+      "Her tall, athletic build made her a natural star on the volleyball court.",
+      "The college built a new athletic track with bright lights for evening practice.",
+      "Comfortable athletic shoes protect your knees during long runs on hard city pavement."
+    ],
+    "explanation": "Used for both people ('athletic build', 'very athletic') and sports equipment or facilities ('athletic club', 'athletic gear').",
+    "ru": "атлетический, спортивный, крепкий",
+    "review": false
+  },
+  {
+    "id": "attachment_noun",
+    "word": "attachment",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A file sent along with an email, or a strong emotional bond with someone.",
+    "examples": [
+      "Please check the PDF attachment at the bottom of my message for prices.",
+      "Young children form a deep emotional attachment to a favorite blanket or toy.",
+      "This vacuum cleaner comes with a narrow brush attachment for cleaning car seats."
+    ],
+    "explanation": "Countable or uncountable noun with three everyday uses: email files, extra tool parts, and warm emotional bonds ('attachment to').",
+    "ru": "вложение, привязанность, насадка",
+    "review": false
+  },
+  {
+    "id": "attain_verb",
+    "word": "attain",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To succeed in reaching or achieving a high level, goal, or age after effort.",
+    "examples": [
+      "Through steady daily practice, any dedicated learner can attain fluency in Spanish.",
+      "Our factory hopes to attain zero waste production within the next five years.",
+      "Few mountain climbers attain the snowy summit without weeks of careful training."
+    ],
+    "explanation": "Formal verb used with abstract goals, standards, or levels ('attain success', 'attain a level', 'attain a degree'), rather than physical objects.",
+    "ru": "достигать, добиваться",
+    "review": false
+  },
+  {
+    "id": "attendance_noun",
+    "word": "attendance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The fact of being present at an event, or the number of people who come.",
+    "examples": [
+      "Regular class attendance is required for every student hoping to pass the lab.",
+      "Museum attendance reached a record high during the free Sunday art festival.",
+      "Doctors recommend taking attendance quickly at the start of each safety workshop."
+    ],
+    "explanation": "Usually uncountable ('in attendance', 'take attendance', 'high attendance'). Plural 'attendances' is occasionally used for total visitor counts across events.",
+    "ru": "посещаемость, присутствие, явка",
+    "review": false
+  },
+  {
+    "id": "attribute_verb",
+    "word": "attribute",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To say or believe that something was caused, created, or said by someone or something.",
+    "examples": [
+      "Coach Lee prefers to attribute the team's winning streak to calm daily preparation.",
+      "Art historians attribute this unsigned oil painting to a young Venetian master.",
+      "Farmers attribute the poor apple harvest to late frost back in early April."
+    ],
+    "explanation": "Formal verb always used as 'attribute A to B'. Note the stress on the second syllable ('at-TRIB-ute') for the verb.",
+    "ru": "приписывать, относить на счёт, объяснять чем-то",
+    "review": false
+  },
+  {
+    "id": "attribute_noun",
+    "word": "attribute",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A positive quality, feature, or characteristic that belongs to a person or thing.",
+    "examples": [
+      "Patience is probably the single most important attribute for a kindergarten teacher.",
+      "Fast battery charging is a key attribute shoppers compare when buying new phones.",
+      "Honesty and kindness remain each leader's most respected personal attribute in our town."
+    ],
+    "explanation": "Formal countable noun similar to 'quality' or 'feature'. Note the stress on the first syllable ('AT-tri-bute') for the noun.",
+    "ru": "свойство, качество, признак, атрибут",
+    "review": false
+  },
+  {
+    "id": "auction_noun",
+    "word": "auction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A public sale where items are sold to whichever buyer offers the highest price.",
+    "examples": [
+      "A rare baseball card sold for fifty thousand dollars at an online auction.",
+      "Our school raised money for library books by holding a fun charity auction.",
+      "Collectors traveled from three countries to attend the antique furniture auction."
+    ],
+    "explanation": "Countable noun. Common phrases include 'at auction', 'put up for auction', 'hold an auction', and 'online auction'.",
+    "ru": "аукцион, торги",
+    "review": false
+  },
+  {
+    "id": "audit_noun",
+    "word": "audit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official, careful inspection of an organization's financial accounts or safety records.",
+    "examples": [
+      "An independent accounting firm completed a full financial audit of the charity last month.",
+      "Every restaurant must pass an unannounced kitchen hygiene audit twice each year.",
+      "The energy audit showed that old window frames were wasting half our heat."
+    ],
+    "explanation": "Countable noun common in business and compliance ('conduct an audit', 'tax audit', 'safety audit'). Can also be used as a verb.",
+    "ru": "аудит, проверка, ревизия",
+    "review": false
+  },
+  {
+    "id": "authentic_adjective",
+    "word": "authentic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Real, genuine, and true to the original rather than copied or fake.",
+    "examples": [
+      "A museum expert confirmed that the signed letter from Lincoln was completely authentic.",
+      "We found a tiny family cafe serving authentic homemade ramen near the station.",
+      "Readers enjoy memoirs that feel honest and authentic rather than overly polished."
+    ],
+    "explanation": "Used for art/documents ('authentic signature'), traditional food/culture ('authentic recipe'), and honest personality ('authentic voice').",
+    "ru": "подлинный, настоящий, аутентичный",
+    "review": false
+  }
+]

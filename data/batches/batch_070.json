@@ -1,0 +1,377 @@
+[
+  {
+    "id": "selective_adjective",
+    "word": "selective",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Careful when choosing only the best items or people instead of accepting everything.",
+    "examples": [
+      "Top music conservatories stay highly selective and admit only twenty violinists every autumn.",
+      "My cousin is very selective about buying ripe tomatoes at Saturday farm markets.",
+      "Using selective crop sprays helps protect helpful garden honeybees from accidental harm."
+    ],
+    "explanation": "Follow with 'about' ('selective about food'). In schools/colleges, 'selective' means admission requires high grades or auditions.",
+    "ru": "избирательный, разборчивый, отборный",
+    "review": false
+  },
+  {
+    "id": "seminar_noun",
+    "word": "seminar",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small university class or professional workshop focused on active group discussion.",
+    "examples": [
+      "Twelve history students gathered around a wooden table for Tuesday's afternoon seminar.",
+      "Local librarians hosted a free weekend seminar on spotting fake health news online.",
+      "Every graduate student must present one short research paper during their spring seminar."
+    ],
+    "explanation": "Countable noun ('attend a seminar', 'lead a seminar'). Smaller and more interactive than a large university lecture.",
+    "ru": "семинар, практикум",
+    "review": false
+  },
+  {
+    "id": "sensation_noun",
+    "word": "sensation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A physical feeling in the body, or intense public excitement over something new.",
+    "examples": [
+      "Stepping barefoot onto cold winter tile creates an instant chilly sensation indoors.",
+      "The teenage swimmer became an overnight national sensation after breaking two world records.",
+      "A gentle tingling sensation returned slowly as my sleeping foot woke back up."
+    ],
+    "explanation": "Countable or uncountable noun ('burning sensation', 'cause a sensation'). Related adjective: 'sensational'.",
+    "ru": "ощущение, чувство, сенсация",
+    "review": false
+  },
+  {
+    "id": "sensitivity_noun",
+    "word": "sensitivity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Kind understanding of others' feelings, or reacting strongly to light, food, or pain.",
+    "examples": [
+      "Nurses showed gentle sensitivity while comforting frightened children inside the busy clinic.",
+      "Cold ice cream can trigger sharp tooth sensitivity if enamel wears slightly thin.",
+      "Handle delicate family disagreements with quiet patience and genuine cultural sensitivity."
+    ],
+    "explanation": "Uncountable or countable noun ('sensitivity to cold', 'cultural sensitivity'). Related adjective: 'sensitive'.",
+    "ru": "чувствительность, чуткость, деликатность",
+    "review": false
+  },
+  {
+    "id": "sensor_noun",
+    "word": "sensor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small device that detects light, heat, movement, or pressure and sends a signal.",
+    "examples": [
+      "The garage light turns on automatically whenever a motion sensor detects a car.",
+      "Every smartphone contains a tiny light sensor that adjusts screen brightness indoors.",
+      "Mechanics replaced a broken temperature sensor inside the delivery van's cooling system."
+    ],
+    "explanation": "Countable technical noun often paired with what it measures ('motion sensor', 'smoke sensor', 'heat sensor').",
+    "ru": "датчик, сенсор",
+    "review": false
+  },
+  {
+    "id": "sentiment_noun",
+    "word": "sentiment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A general feeling, opinion, or emotional attitude shared by a person or public.",
+    "examples": [
+      "Public sentiment strongly favored keeping neighborhood parks open longer during warm summer nights.",
+      "That cheerful birthday card captured our family's warm sentiment without sounding overly dramatic.",
+      "Consumer sentiment improved steadily as grocery prices cooled across local markets."
+    ],
+    "explanation": "Uncountable or countable formal noun ('public sentiment', 'anti-war sentiment', 'express a sentiment').",
+    "ru": "настроение, чувство, мнение",
+    "review": false
+  },
+  {
+    "id": "separation_noun",
+    "word": "separation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Keeping two things or people apart, or a couple deciding to live separately.",
+    "examples": [
+      "Sorting paper and glass supports clean waste separation at home every week.",
+      "After an amicable separation, both parents shared weekend care for their two children.",
+      "Constitutions rely on a clear separation of powers between judges and lawmakers."
+    ],
+    "explanation": "Uncountable or countable noun ('separation from', 'separation between', 'trial separation'). Related verb: 'separate'.",
+    "ru": "разделение, разлука, разрыв отношений",
+    "review": false
+  },
+  {
+    "id": "sequel_noun",
+    "word": "sequel",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A book, film, or game continuing the story of an earlier popular work.",
+    "examples": [
+      "Young readers waited eagerly all winter for the exciting fantasy novel sequel.",
+      "Rarely does a big adventure film sequel feel fresher than the original story.",
+      "Our favorite mystery writer just finished drafting a coastal sequel set five years later."
+    ],
+    "explanation": "Countable noun ('a sequel to the film'). Opposite in story order: 'prequel'.",
+    "ru": "продолжение, сиквел",
+    "review": false
+  },
+  {
+    "id": "serial_adjective",
+    "word": "serial",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening repeatedly in the same pattern, or printed and broadcast in regular parts.",
+    "examples": [
+      "Check the tiny printed serial number beneath your laptop before registering factory warranty.",
+      "My uncle is a serial hobbyist who starts knitting, beekeeping, or pottery every spring.",
+      "Victorian magazines published classic Charles Dickens novels in lively serial monthly chapters."
+    ],
+    "explanation": "Placed before nouns ('serial number', 'serial killer', 'serial offender').",
+    "ru": "серийный, последовательный, многосерийный",
+    "review": false
+  },
+  {
+    "id": "settlement_noun",
+    "word": "settlement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official agreement ending a dispute, or a new village built by people.",
+    "examples": [
+      "Both companies reached a fair financial settlement outside court to end the dispute.",
+      "Archaeologists uncovered clay bowls from a tiny coastal settlement built two millennia ago.",
+      "Prompt bill settlement keeps friendly small suppliers happy to deliver fresh bread daily."
+    ],
+    "explanation": "Countable or uncountable noun ('reach a settlement', 'peace settlement', 'early settlement'). Related verb: 'settle'.",
+    "ru": "урегулирование, соглашение, поселение",
+    "review": false
+  },
+  {
+    "id": "settler_noun",
+    "word": "settler",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who moves with others to live permanently in a newly opened region.",
+    "examples": [
+      "Each early prairie settler built sturdy log cabins before freezing winter winds arrived.",
+      "History museums display cast-iron pots carried west by one brave nineteenth-century settler family.",
+      "Every new farm settler learned local berry foraging and winter fishing from indigenous neighbors."
+    ],
+    "explanation": "Countable historical and social noun ('early settlers').",
+    "ru": "поселенец, переселенец",
+    "review": false
+  },
+  {
+    "id": "setup_noun",
+    "word": "setup",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The way equipment, a room, or an organization is arranged and working.",
+    "examples": [
+      "Her neat desk setup includes two bright monitors and an ergonomic wooden chair.",
+      "Follow the simple three-step setup guide to connect wireless speakers within two minutes.",
+      "Under our current office setup, design and testing teams share weekly review meetings."
+    ],
+    "explanation": "Countable noun ('desk setup', 'audio setup'). Note: the noun is one word ('setup'), while the phrasal verb is two words ('set up').",
+    "ru": "устройство, организация, установка, настройка",
+    "review": false
+  },
+  {
+    "id": "severely_adverb",
+    "word": "severely",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Very badly, seriously, or harshly to an extreme degree.",
+    "examples": [
+      "Falling trees severely damaged three parked cars along Elm Street during last night's storm.",
+      "Heavy ice storms can severely delay morning commuter trains across northern valleys.",
+      "Luckily, nobody was severely hurt when the kitchen delivery scooter slid on gravel."
+    ],
+    "explanation": "Commonly modifies verbs/participles of harm or restriction ('severely injured', 'severely damaged', 'severely limited').",
+    "ru": "сильно, серьёзно, сурово",
+    "review": false
+  },
+  {
+    "id": "sexuality_noun",
+    "word": "sexuality",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person's sexual feelings, attraction, identity, and capacity for romantic intimacy.",
+    "examples": [
+      "Respectful schools ensure teenagers never face bullying over race, faith, or personal sexuality.",
+      "Modern novels explore love, friendship, and human sexuality with far greater honesty today.",
+      "Health educators answer student questions about body changes and sexuality calmly and clearly."
+    ],
+    "explanation": "Uncountable or countable formal noun used in health, psychology, and social science.",
+    "ru": "сексуальность, половая принадлежность",
+    "review": false
+  },
+  {
+    "id": "sexy_adjective",
+    "word": "sexy",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Sexually attractive and appealing, or exciting and glamorous in informal speech.",
+    "examples": [
+      "She wore a sleek black evening dress that looked confident and subtly sexy.",
+      "Repairing leaky water pipes is not a sexy job, yet cities need plumbers.",
+      "Perfume ads always try to make ordinary glass bottles seem mysterious and sexy."
+    ],
+    "explanation": "Informal everyday adjective; avoid using it about coworkers in professional settings. Figuratively means exciting/glamorous in journalism.",
+    "ru": "сексуальный, привлекательный, эффектный",
+    "review": false
+  },
+  {
+    "id": "shaped_adjective",
+    "word": "shaped",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having a particular physical form or outline, often combined with another word.",
+    "examples": [
+      "We baked sweet heart-shaped butter cookies and star shaped biscuits for guests.",
+      "Look for a tall dome-shaped tent that stands firmly even in coastal winds.",
+      "Children drew bright fish shaped like fat moons on blue paper."
+    ],
+    "explanation": "Used in compounds ('heart-shaped', 'L-shaped', 'pear-shaped') or followed by 'like' ('shaped like a crescent').",
+    "ru": "имеющий форму, формованный",
+    "review": false
+  },
+  {
+    "id": "shareholder_noun",
+    "word": "shareholder",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person or institution owning shares of stock in a public or private company.",
+    "examples": [
+      "Every registered shareholder receives an annual financial report before the spring company meeting.",
+      "Calm long-term planning protects both loyal factory workers and patient everyday shareholder savings.",
+      "Our neighborhood cooperative lets every local customer become an equal voting shareholder."
+    ],
+    "explanation": "Countable business/finance noun ('major shareholder', 'shareholder value'). Synonym in US English: 'stockholder'.",
+    "ru": "акционер, владелец акций",
+    "review": false
+  },
+  {
+    "id": "shatter_verb",
+    "word": "shatter",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break suddenly into many tiny sharp pieces, or destroy hopes completely.",
+    "examples": [
+      "A stray baseball hit the greenhouse roof and made the glass pane shatter.",
+      "Extreme winter cold can shatter weak plastic pipes if water freezes inside them.",
+      "One careless mistake in the final round could shatter her Olympic dream."
+    ],
+    "explanation": "Works both with and without an object ('the glass shattered' or 'shatter the glass'). Figuratively pairs with 'hopes', 'dreams', and 'confidence'.",
+    "ru": "разбиваться вдребезги, разрушать",
+    "review": false
+  },
+  {
+    "id": "shed_verb",
+    "word": "shed",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To drop leaves, fur, or tears naturally, or get rid of something unwanted.",
+    "examples": [
+      "Thick furry husky dogs shed huge clouds of hair indoors every warm spring.",
+      "Old maple trees shed crisp golden leaves gently across our lawn each October.",
+      "New witness records helped shed fresh light on the century-old shipwreck mystery."
+    ],
+    "explanation": "Irregular verb ('shed', 'shed'). Key collocations: 'shed light on' (explain/clarify), 'shed tears', 'shed weight', 'shed leaves/fur'.",
+    "ru": "сбрасывать, линять, проливать (свет, слёзы)",
+    "review": false
+  },
+  {
+    "id": "sheer_adjective",
+    "word": "sheer",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Pure and complete, almost vertical and steep, or very thin and transparent.",
+    "examples": [
+      "Winning the spelling match took hours of sheer hard work rather than luck.",
+      "Mountain goats walked calmly along a sheer cliff drop above the river.",
+      "White sheer curtains let soft morning sunshine brighten our quiet bedroom easily."
+    ],
+    "explanation": "Emphatic adjective before nouns ('sheer luck', 'sheer size', 'sheer willpower'), steep cliffs ('sheer drop'), and thin fabric.",
+    "ru": "чистый, сущий, отвесный, прозрачный",
+    "review": false
+  },
+  {
+    "id": "shipping_noun",
+    "word": "shipping",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Sending goods and parcels to buyers, or commercial cargo ships as an industry.",
+    "examples": [
+      "Online bookstores often offer free standard shipping on orders over thirty-five dollars.",
+      "Thick sea fog delayed commercial container shipping outside the busy harbor for hours.",
+      "Check the total price including taxes and international shipping before clicking checkout."
+    ],
+    "explanation": "Uncountable business and transport noun ('shipping costs', 'free shipping', 'shipping lane').",
+    "ru": "доставка, перевозка, судоходство",
+    "review": false
+  },
+  {
+    "id": "shocking_adjective",
+    "word": "shocking",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Causing sudden upset, surprise, anger, or disgust because it is terrible.",
+    "examples": [
+      "Seeing tons of plastic bottles washed onto clean beaches was truly shocking.",
+      "The report revealed shocking safety neglect inside the aging downtown parking garage.",
+      "That icy winter storm brought shocking damage to century-old orchard oak trees."
+    ],
+    "explanation": "Strong negative adjective ('shocking news', 'shocking waste'). Use 'shocked' for how a person feels ('we were shocked').",
+    "ru": "шокирующий, возмутительный, ужасный",
+    "review": false
+  },
+  {
+    "id": "shoot_noun",
+    "word": "shoot",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A fresh young green stem growing from a plant, or a photo/film session.",
+    "examples": [
+      "Every tiny green bamboo shoot grows remarkably fast after warm spring rain arrives.",
+      "Models arrived at dawn for a breezy beach magazine photo shoot today.",
+      "Protect each tender new rose shoot from hungry backyard rabbits with wire mesh."
+    ],
+    "explanation": "Countable noun used in gardening/botany ('new green shoots') and media ('photo shoot', 'film shoot').",
+    "ru": "росток, побег, съёмка",
+    "review": false
+  },
+  {
+    "id": "shore_noun",
+    "word": "shore",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The land edge directly bordering an ocean, sea, or large lake.",
+    "examples": [
+      "Tired kayakers paddled steadily back toward the sandy lake shore before sunset.",
+      "Smooth colorful sea glass washed up gently along the rocky Atlantic shore.",
+      "Sailors cheered gratefully upon spotting distant green mountains from far off shore."
+    ],
+    "explanation": "Countable or uncountable noun ('on shore', 'off shore', 'along the shore'). Unlike 'beach' (sandy swimming area), 'shore' can be rocky, muddy, or wide.",
+    "ru": "берег (моря, озера), побережье",
+    "review": false
+  },
+  {
+    "id": "shortage_noun",
+    "word": "shortage",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A serious situation where there is not enough of something essential needed.",
+    "examples": [
+      "Dry summer weather caused a temporary fresh water shortage in two hill towns.",
+      "Many hospitals face a tiring nursing shortage during busy winter flu months.",
+      "There is no shortage of delicious fruit pies at Saturday's autumn fair."
+    ],
+    "explanation": "Countable or uncountable noun followed by 'of' ('water shortage', 'housing shortage', 'no shortage of' = plenty of).",
+    "ru": "нехватка, дефицит",
+    "review": false
+  }
+]

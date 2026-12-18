@@ -1,0 +1,377 @@
+[
+  {
+    "id": "allege_verb",
+    "word": "allege",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To state publicly that someone did something wrong or illegal without proving it yet.",
+    "examples": [
+      "Local reporters allege that the former official accepted secret gifts from builders.",
+      "Prosecutors allege the suspect drove away before police arrived at the scene.",
+      "Several former workers allege unsafe conditions inside the old chemical factory."
+    ],
+    "explanation": "Formal verb common in legal and news reporting to stay neutral before proof exists. Usually followed by a 'that' clause.",
+    "ru": "утверждать, заявлять бездоказательно",
+    "review": false
+  },
+  {
+    "id": "allegedly_adverb",
+    "word": "allegedly",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "According to what someone claims, though the statement has not been proved true.",
+    "examples": [
+      "The driver allegedly ran a red light just before hitting the parked truck.",
+      "Two men allegedly stole valuable paintings from the quiet city museum overnight.",
+      "She was dismissed after allegedly sharing confidential customer files with a rival firm."
+    ],
+    "explanation": "Used in journalism and court reporting to avoid stating unproved claims as facts. Usually placed right before the main verb.",
+    "ru": "якобы, по утверждениям, предположительно",
+    "review": false
+  },
+  {
+    "id": "alliance_noun",
+    "word": "alliance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal agreement between countries, groups, or people to work together and support each other.",
+    "examples": [
+      "Three neighboring nations formed a strong trade alliance to lower border taxes.",
+      "The two software firms announced a strategic alliance to build safer cloud tools.",
+      "Smaller parties built a political alliance before the national autumn election."
+    ],
+    "explanation": "Countable noun common in politics and business. Frequently pairs with verbs like 'form', 'build', 'join', and 'forge'.",
+    "ru": "союз, альянс, объединение",
+    "review": false
+  },
+  {
+    "id": "allocate_verb",
+    "word": "allocate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To divide and give a specific amount of money, time, or resources for a purpose.",
+    "examples": [
+      "City leaders will allocate extra funds to repair damaged rural bridges next spring.",
+      "Make sure to allocate thirty minutes each evening for reading English short stories.",
+      "The committee decided to allocate half of the office space to new engineers."
+    ],
+    "explanation": "Formal verb often followed by 'to' or 'for' ('allocate money to schools'). Common in management and budgeting.",
+    "ru": "выделять, распределять, назначать",
+    "review": false
+  },
+  {
+    "id": "allocation_noun",
+    "word": "allocation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of sharing out money, space, or supplies, or the specific share given.",
+    "examples": [
+      "Fair allocation of hospital beds became the director's top priority during winter.",
+      "Each university department receives an annual budget allocation for buying laboratory supplies.",
+      "The team reviewed the weekly time allocation across three major client projects."
+    ],
+    "explanation": "Can be uncountable (the process) or countable (a specific share). Common collocations include 'budget allocation' and 'resource allocation'.",
+    "ru": "распределение, выделение, квота",
+    "review": false
+  },
+  {
+    "id": "allowance_noun",
+    "word": "allowance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money given regularly to someone, or an official limit on how much is permitted.",
+    "examples": [
+      "Every Friday, my parents gave me a small weekly allowance for doing chores.",
+      "Passengers on this budget flight have a free baggage allowance of ten kilograms.",
+      "The company provides a monthly travel allowance for staff visiting regional clients."
+    ],
+    "explanation": "Countable noun with two main senses: pocket money or expense payments, and a permitted limit ('baggage allowance', 'tax allowance').",
+    "ru": "пособие, карманные деньги, норма",
+    "review": false
+  },
+  {
+    "id": "all-time_adjective",
+    "word": "all-time",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Greater, better, or worse than at any other moment in recorded history.",
+    "examples": [
+      "Summer temperatures across the southern desert reached an all-time high yesterday afternoon.",
+      "The animated film set an all-time box office record over the holiday weekend.",
+      "Consumer trust in the old bank fell to an all-time low after the scandal."
+    ],
+    "explanation": "Always used directly before a noun, most often 'high', 'low', 'record', or 'favorite'. Never placed after 'be'.",
+    "ru": "рекордный, за всю историю, абсолютный",
+    "review": false
+  },
+  {
+    "id": "ally_noun",
+    "word": "ally",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A country or person who supports and helps another during a conflict or effort.",
+    "examples": [
+      "During difficult negotiations, the mayor proved to be a loyal ally of small shops.",
+      "Each European ally agreed to send medical aid after the strong earthquake.",
+      "Our coach found an unexpected ally in the school principal during budget talks."
+    ],
+    "explanation": "Countable noun (plural 'allies'). Common collocations include 'close ally', 'key ally', and 'natural ally'.",
+    "ru": "союзник, сторонник, соратник",
+    "review": false
+  },
+  {
+    "id": "alongside_preposition",
+    "word": "alongside",
+    "pos": "preposition",
+    "level": "B2",
+    "definition": "Next to the side of something, or working closely together with someone else.",
+    "examples": [
+      "A narrow bike path runs alongside the quiet canal for five miles.",
+      "Young doctors train alongside experienced surgeons during their first hospital year.",
+      "The captain parked the fishing boat alongside the wooden pier before sunset."
+    ],
+    "explanation": "Used for physical position ('parked alongside the curb') as well as cooperation or coexistence ('work alongside', 'exist alongside').",
+    "ru": "рядом с, вдоль, вместе с",
+    "review": false
+  },
+  {
+    "id": "altogether_adverb",
+    "word": "altogether",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Completely and entirely, or when counting everything together in total.",
+    "examples": [
+      "After moving closer to the office, he stopped driving to work altogether.",
+      "There were twenty-four guests altogether at the quiet Sunday family dinner.",
+      "Moving to a new country is an altogether different experience from visiting as a tourist."
+    ],
+    "explanation": "Do not confuse 'altogether' (completely / in total) with 'all together' (everyone in the same place or at the same time).",
+    "ru": "совсем, полностью, всего",
+    "review": false
+  },
+  {
+    "id": "aluminum_noun",
+    "word": "aluminum",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A very light, silver-colored metal commonly used for cans, foil, and aircraft parts.",
+    "examples": [
+      "Please rinse every empty aluminum soda can before dropping it into the recycling bin.",
+      "Modern bicycle frames often use strong aluminum because it never rusts easily.",
+      "Wrap the baked potatoes tightly in aluminum foil so they stay warm."
+    ],
+    "explanation": "Uncountable noun. Note the American spelling 'aluminum' (4 syllables), whereas British English uses 'aluminium' (5 syllables).",
+    "ru": "алюминий",
+    "review": false
+  },
+  {
+    "id": "amateur_adjective",
+    "word": "amateur",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Done for enjoyment rather than pay, or lacking professional skill and training.",
+    "examples": [
+      "An amateur photographer captured the rare eagle flying over our town lake.",
+      "Our neighborhood runs an amateur theater group that performs two plays every spring.",
+      "The first draft looked slightly amateur, so a designer fixed the layout."
+    ],
+    "explanation": "Used before nouns ('amateur sport', 'amateur chef'). Can be neutral (unpaid hobbyist) or slightly negative (unskilled).",
+    "ru": "любительский, непрофессиональный",
+    "review": false
+  },
+  {
+    "id": "amateur_noun",
+    "word": "amateur",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Someone who does a sport or activity for pleasure rather than as a paid job.",
+    "examples": [
+      "The annual city tennis tournament welcomes both experienced pros and any keen amateur.",
+      "Even as an amateur, she paints portraits nearly as well as gallery artists.",
+      "Compared with veteran mechanics, I am still a complete amateur at fixing engines."
+    ],
+    "explanation": "Countable noun; opposite of 'professional'. Often used with 'rank' or 'complete' when someone lacks experience.",
+    "ru": "любитель, дилетант",
+    "review": false
+  },
+  {
+    "id": "ambassador_noun",
+    "word": "ambassador",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A senior official sent by a government to represent its country abroad.",
+    "examples": [
+      "The French ambassador attended the cultural opening at the national history museum.",
+      "A former Olympic swimmer now serves as a goodwill ambassador for clean oceans.",
+      "The newly appointed ambassador presented official letters to the president this morning."
+    ],
+    "explanation": "Countable noun used mainly in diplomacy ('ambassador to Japan') and figuratively for people promoting a brand or cause.",
+    "ru": "посол, представитель",
+    "review": false
+  },
+  {
+    "id": "ambitious_adjective",
+    "word": "ambitious",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Strongly wanting success, power, or achievement, or requiring great effort to finish.",
+    "examples": [
+      "Our ambitious young intern hopes to lead her own design studio before thirty.",
+      "Building a high-speed railway across those steep mountains is an ambitious engineering project.",
+      "The company set an ambitious goal to cut plastic packaging by half."
+    ],
+    "explanation": "Describes both people ('ambitious student') and big plans ('ambitious target'). Usually positive, though it can hint at excessive drive.",
+    "ru": "амбициозный, честолюбивый, масштабный",
+    "review": false
+  },
+  {
+    "id": "ambulance_noun",
+    "word": "ambulance",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A special medical vehicle used to carry sick or injured people quickly to hospital.",
+    "examples": [
+      "Neighbors heard the loud siren as an ambulance rushed down the snowy avenue.",
+      "Someone called an ambulance right away after the cyclist fell near the bridge.",
+      "Drivers pulled over to the curb to let the bright yellow ambulance pass."
+    ],
+    "explanation": "Countable noun. Common collocations include 'call an ambulance' and 'ambulance crew'.",
+    "ru": "скорая помощь, машина скорой помощи",
+    "review": false
+  },
+  {
+    "id": "amend_verb",
+    "word": "amend",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make small formal changes to a law, contract, or document to improve it.",
+    "examples": [
+      "Lawmakers voted to amend the traffic law to add stricter fines for speeding.",
+      "Both companies agreed to amend the delivery contract before signing the final copy.",
+      "Please review your tax form carefully if you need to amend any numbers."
+    ],
+    "explanation": "Formal verb used mainly for laws, rules, contracts, and official statements, rather than casual texts (where 'edit' or 'fix' is better).",
+    "ru": "вносить поправки, исправлять, изменять",
+    "review": false
+  },
+  {
+    "id": "amendment_noun",
+    "word": "amendment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal change or addition made to an existing law, rule, or official text.",
+    "examples": [
+      "Voters approved a constitutional amendment that guarantees free library access for every town.",
+      "The committee proposed one minor amendment to clarify how overtime pay is calculated.",
+      "Several lawyers debated the wording of the new safety amendment all afternoon."
+    ],
+    "explanation": "Countable noun common in law and government. Often pairs with 'propose', 'pass', 'approve', or 'to' ('an amendment to the bill').",
+    "ru": "поправка, дополнение, изменение",
+    "review": false
+  },
+  {
+    "id": "amid_preposition",
+    "word": "amid",
+    "pos": "preposition",
+    "level": "C1",
+    "definition": "In the middle of or surrounded by something, especially noise, trouble, or change.",
+    "examples": [
+      "The ferry sailed safely into harbor amid heavy rain and rising coastal winds.",
+      "She stayed remarkably calm amid loud cheers from thousands of excited stadium fans.",
+      "Retail stores are cutting prices amid growing fears of slower holiday spending."
+    ],
+    "explanation": "Formal or journalistic preposition, common in news headlines and articles ('amid concerns', 'amid protests'). Never used with singular countable nouns.",
+    "ru": "среди, посреди, на фоне",
+    "review": false
+  },
+  {
+    "id": "amusing_adjective",
+    "word": "amusing",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Funny and entertaining in a pleasant way that makes you smile or laugh.",
+    "examples": [
+      "My uncle told an amusing story about getting lost during his first train trip.",
+      "The comic strip offers an amusing look at everyday life with three noisy cats.",
+      "Guests found the speaker's short opening joke both clever and very amusing."
+    ],
+    "explanation": "Describes things or stories that cause laughter; use 'amused' to describe how a person feels ('we were amused').",
+    "ru": "забавный, смешной, занимательный",
+    "review": false
+  },
+  {
+    "id": "analogy_noun",
+    "word": "analogy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A comparison between two different things that share similar features to explain an idea.",
+    "examples": [
+      "Our biology teacher used a city traffic analogy to explain how blood flows.",
+      "Drawing an analogy between computer memory and a desk helps beginners understand storage.",
+      "That historical analogy breaks down because modern markets move much faster today."
+    ],
+    "explanation": "Countable noun common in academic writing and teaching. Frequently used in 'draw an analogy between A and B' or 'by analogy'.",
+    "ru": "аналогия, сходство",
+    "review": false
+  },
+  {
+    "id": "analyst_noun",
+    "word": "analyst",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A specialist whose job is to examine detailed information and explain trends or problems.",
+    "examples": [
+      "A senior financial analyst predicted lower interest rates before the end of winter.",
+      "The software security analyst discovered a hidden flaw in the login page.",
+      "Every morning, a sports data analyst reviews player speed stats for the coach."
+    ],
+    "explanation": "Countable noun widely used in finance, politics, sports, and technology ('data analyst', 'political analyst', 'systems analyst').",
+    "ru": "аналитик",
+    "review": false
+  },
+  {
+    "id": "analytics_noun",
+    "word": "analytics",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The use of computer data and math to find useful patterns and guide decisions.",
+    "examples": [
+      "Online shops rely on web analytics to learn which products visitors view longest.",
+      "Our marketing team uses customer analytics before launching any major seasonal discount campaign.",
+      "Modern basketball coaches study shot analytics to improve defense near the basket."
+    ],
+    "explanation": "Uncountable noun that ends in '-s' and usually takes a singular verb ('analytics helps teams decide'). Common in business and tech.",
+    "ru": "аналитика",
+    "review": false
+  },
+  {
+    "id": "ancestor_noun",
+    "word": "ancestor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A family member from a much earlier generation, or an early type of something.",
+    "examples": [
+      "Scientists believe every domestic dog shares a common wolf ancestor from long ago.",
+      "Researching old church records helped Maria trace one distant ancestor back to Lisbon.",
+      "The bulky 1980s mobile phone was an early ancestor of today's slim smartphone."
+    ],
+    "explanation": "Countable noun, usually used in the plural ('our ancestors'). Opposite in family direction is 'descendant'.",
+    "ru": "предок, прародитель",
+    "review": false
+  },
+  {
+    "id": "anchor_noun",
+    "word": "anchor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A heavy metal hook dropped from a boat to hold it in place, or a news host.",
+    "examples": [
+      "The crew dropped the heavy iron anchor into the calm bay before lunch.",
+      "A trusted evening news anchor calmly explained the election results to millions watching.",
+      "Family support served as a steady anchor during her hardest year at college."
+    ],
+    "explanation": "Countable noun meaning a ship's anchor, a TV news presenter ('news anchor'), or something giving emotional stability.",
+    "ru": "якорь, ведущий новостей, опора",
+    "review": false
+  }
+]

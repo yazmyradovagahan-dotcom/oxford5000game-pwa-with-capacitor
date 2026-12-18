@@ -1,0 +1,377 @@
+[
+  {
+    "id": "machinery_noun",
+    "word": "machinery",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Large heavy machines as a group, or the working parts inside an engine or system.",
+    "examples": [
+      "Wear protective ear plugs around loud factory machinery during every morning shift.",
+      "Farmers parked heavy harvest machinery inside the dry wooden barn before autumn storms.",
+      "Transparent rules keep the slow legal machinery of city government working fairly."
+    ],
+    "explanation": "Uncountable collective noun! Never say 'a machinery' or 'machineries' (for one unit, say 'a machine' or 'a piece of machinery').",
+    "ru": "оборудование, техника, механизмы",
+    "review": false
+  },
+  {
+    "id": "magical_adjective",
+    "word": "magical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Wonderful and exciting in a special way, or involving supernatural powers.",
+    "examples": [
+      "Watching the northern lights dance above the snowy mountains felt truly magical.",
+      "The novel tells a story about a young baker who finds a magical oven.",
+      "Soft string music created a magical atmosphere at the outdoor summer wedding."
+    ],
+    "explanation": "Used literally in fairy tales and fantasy, and figuratively to describe unforgettable moments. Note that 'magic' is more common before nouns like 'trick' or 'wand'.",
+    "ru": "волшебный, магический, чарующий",
+    "review": false
+  },
+  {
+    "id": "magnetic_adjective",
+    "word": "magnetic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Able to attract iron and steel objects, or strongly charming and fascinating.",
+    "examples": [
+      "Children stuck colorful magnetic alphabet letters across the white kitchen refrigerator door.",
+      "Earth's natural magnetic field guides migrating songbirds safely south every autumn.",
+      "The stage actor had a warm, magnetic presence that held every viewer."
+    ],
+    "explanation": "Used in physics ('magnetic pole', 'magnetic stripe') and figuratively for charismatic people ('magnetic personality').",
+    "ru": "магнитный, притягательный, обаятельный",
+    "review": false
+  },
+  {
+    "id": "magnificent_adjective",
+    "word": "magnificent",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Extremely impressive, grand, and beautiful to look at or experience.",
+    "examples": [
+      "From the top floor balcony, guests enjoyed a magnificent view of the harbor.",
+      "The orchestra gave a magnificent performance of Beethoven's symphony on opening night.",
+      "We walked inside the magnificent stone cathedral and admired its tall painted windows."
+    ],
+    "explanation": "Stronger than 'nice' or 'beautiful', so do not use 'very' before it; use 'truly' or 'absolutely' instead.",
+    "ru": "великолепный, величественный, потрясающий",
+    "review": false
+  },
+  {
+    "id": "magnitude_noun",
+    "word": "magnitude",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The great size, scale, or seriousness of something, or earthquake strength.",
+    "examples": [
+      "Few residents understood the full magnitude of winter flood damage until daylight.",
+      "Geologists measured a moderate magnitude four earthquake thirty miles offshore before dawn.",
+      "Cleaning up plastic waste across oceans is a challenge of immense magnitude."
+    ],
+    "explanation": "Formal uncountable or singular noun ('of this magnitude', 'order of magnitude' = roughly 10x scale, and earthquake scales).",
+    "ru": "величина, масштаб, значимость, магнитуда",
+    "review": false
+  },
+  {
+    "id": "mainland_noun",
+    "word": "mainland",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The large continuous main landmass of a country or continent, excluding nearby islands.",
+    "examples": [
+      "A yellow ferry carries fresh groceries from the mainland to island shops daily.",
+      "Summer bridges connect the tiny fishing village directly to the rocky mainland.",
+      "Winter storms sometimes cut off boat travel between coastal islands and mainland."
+    ],
+    "explanation": "Usually singular with 'the' ('on the mainland', 'mainland Europe'). Also used as a noun modifier ('mainland coast').",
+    "ru": "материк, большая земля, континент",
+    "review": false
+  },
+  {
+    "id": "mainstream_noun",
+    "word": "mainstream",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The ideas, styles, and beliefs shared and accepted by most ordinary people.",
+    "examples": [
+      "Recycling household glass has moved from niche activism straight into the mainstream.",
+      "Indie folk bands rarely enter the pop music mainstream without major radio play.",
+      "Plant-based milk options quickly entered the everyday grocery mainstream over five years."
+    ],
+    "explanation": "Singular uncountable noun, almost always used with 'the' ('enter the mainstream', 'outside the mainstream').",
+    "ru": "мейнстрим, основное направление",
+    "review": false
+  },
+  {
+    "id": "mainstream_adjective",
+    "word": "mainstream",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Accepted as normal, popular, and traditional by the majority of people.",
+    "examples": [
+      "Electric bicycles are becoming a mainstream choice for commuters in hilly cities.",
+      "Major mainstream newspapers reported the clean energy agreement on their front pages.",
+      "Local cinemas balance big mainstream comedies with quiet independent foreign films."
+    ],
+    "explanation": "Used before nouns ('mainstream media', 'mainstream culture') or after 'become'. Opposite: 'alternative' or 'fringe'.",
+    "ru": "традиционный, массовый, общепринятый",
+    "review": false
+  },
+  {
+    "id": "maintenance_noun",
+    "word": "maintenance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Regular repair and care work keeping buildings, roads, or machines running safely.",
+    "examples": [
+      "Routine bicycle brake maintenance takes ten minutes and prevents nasty rainy-day slips.",
+      "The swimming pool closes next Monday for annual summer tile maintenance.",
+      "Consistent highway maintenance extends the life of rural asphalt roads by years."
+    ],
+    "explanation": "Uncountable noun (never 'a maintenance'). Spelling watch: 'm-a-i-n-t-e-n-a-n-c-e' (NOT '-tain-' like 'maintain'!).",
+    "ru": "техническое обслуживание, ремонт, содержание",
+    "review": false
+  },
+  {
+    "id": "makeup_noun",
+    "word": "makeup",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Cosmetics worn on the face, or the way parts combine to form something.",
+    "examples": [
+      "Always wash off heavy stage makeup gently before going to sleep at night.",
+      "She keeps lip balm and light everyday makeup inside a small travel pouch.",
+      "Decades of steady migration reshaped the cultural makeup of our harbor neighborhood."
+    ],
+    "explanation": "Uncountable noun ('wear makeup', 'genetic makeup'). In American English usually one word ('makeup'); British English also uses 'make-up'. Also used before nouns ('makeup exam').",
+    "ru": "макияж, косметика, состав",
+    "review": false
+  },
+  {
+    "id": "making_noun",
+    "word": "making",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The process of producing or creating something, or natural potential.",
+    "examples": [
+      "Bread making fills the whole house with a wonderful warm yeast aroma.",
+      "Seeing old workshop photos shows the making of our town's wooden ferry boats.",
+      "That patient, curious student has the making of a brilliant science teacher."
+    ],
+    "explanation": "Uncountable in compounds ('decision making', 'film making'), 'in the making' (currently developing), and 'have the makings of' (have the qualities to become).",
+    "ru": "изготовление, создание, задатки",
+    "review": false
+  },
+  {
+    "id": "mandate_noun",
+    "word": "mandate",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Official authority given by voters or laws, or a strict official requirement.",
+    "examples": [
+      "The newly elected mayor won a clear public mandate to expand bus routes.",
+      "Safety officials issued a strict helmet mandate for every rental electric scooter.",
+      "Our local parks board operates under a clear mandate protecting wild wetlands."
+    ],
+    "explanation": "Countable formal noun common in politics and law ('democratic mandate', 'federal mandate').",
+    "ru": "мандат, полномочие, предписание",
+    "review": false
+  },
+  {
+    "id": "mandatory_adjective",
+    "word": "mandatory",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Required strictly by law or official rule; not optional.",
+    "examples": [
+      "Lifeguards completed mandatory water rescue training before public beaches opened in June.",
+      "Wearing closed-toe shoes is mandatory inside every college chemistry lab for safety.",
+      "Automakers include mandatory rear backup cameras on all new passenger vehicles."
+    ],
+    "explanation": "Formal synonym of 'compulsory', especially common in American English ('mandatory rule', 'mandatory training'). Opposite: 'optional' or 'voluntary'.",
+    "ru": "обязательный, принудительный",
+    "review": false
+  },
+  {
+    "id": "manifest_verb",
+    "word": "manifest",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To show a feeling, illness, or quality clearly through visible signs or actions.",
+    "examples": [
+      "Workplace stress can quickly manifest itself through stiff shoulders and poor sleep.",
+      "Early allergy symptoms often manifest as itchy eyes and mild morning sneezing.",
+      "Good leaders manifest quiet confidence through calm listening rather than loud speeches."
+    ],
+    "explanation": "Formal verb often used reflexively ('manifest itself as') or intransitively ('symptoms manifest'). Related noun: 'manifestation'.",
+    "ru": "проявляться, обнаруживать, показывать",
+    "review": false
+  },
+  {
+    "id": "manipulate_verb",
+    "word": "manipulate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To control someone cleverly and unfairly, or handle tools and data skillfully.",
+    "examples": [
+      "Clever advertisements sometimes manipulate shoppers' emotions into buying things they never need.",
+      "Watchmakers use tiny tweezers to manipulate delicate metal gears under bright lamps.",
+      "Spreadsheet filters make it easy to manipulate monthly sales numbers without errors."
+    ],
+    "explanation": "Negative when influencing people unfairly ('manipulate public opinion'), and neutral/technical when controlling hands, instruments, or digital data.",
+    "ru": "манипулировать, умело обращаться, управлять",
+    "review": false
+  },
+  {
+    "id": "manipulation_noun",
+    "word": "manipulation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Clever, dishonest control over people or facts, or skillful handling with hands.",
+    "examples": [
+      "Careful photo checks help editors spot digital image manipulation before publishing news.",
+      "Media literacy lessons protect young readers from clever emotional manipulation online.",
+      "Physical therapists use gentle joint manipulation to ease tight neck muscles safely."
+    ],
+    "explanation": "Uncountable noun ('data manipulation', 'emotional manipulation'). Usually negative unless referring to medical therapy or mechanical skill.",
+    "ru": "манипуляция, подтасовка, ручная обработка",
+    "review": false
+  },
+  {
+    "id": "manufacture_verb",
+    "word": "manufacture",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make goods in large quantities using machines inside factories.",
+    "examples": [
+      "Two local factories manufacture sturdy stainless-steel water bottles for outdoor hikers.",
+      "Automakers need specialized computer chips to manufacture modern electric family cars.",
+      "Cheap shortcuts cannot manufacture true artistic trust with readers overnight."
+    ],
+    "explanation": "Transitive verb for industrial production ('manufacture goods'). Figuratively, 'manufacture an excuse/scandal' means invent a fake one.",
+    "ru": "производить, изготавливать, фабриковать",
+    "review": false
+  },
+  {
+    "id": "manufacturing_noun",
+    "word": "manufacturing",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The industry and business of making finished products in factories.",
+    "examples": [
+      "Clean solar panel manufacturing created four hundred skilled technician jobs in town.",
+      "Global manufacturing slowed briefly when cargo ships waited outside busy Pacific ports.",
+      "Robotics training helps workers adapt smoothly inside modern car manufacturing plants."
+    ],
+    "explanation": "Uncountable noun ('manufacturing sector', 'manufacturing jobs'). Contrasts with 'services' and 'agriculture'.",
+    "ru": "производство, обрабатывающая промышленность",
+    "review": false
+  },
+  {
+    "id": "marathon_noun",
+    "word": "marathon",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A long foot race of 42 kilometers, or any exhausting lengthy task or session.",
+    "examples": [
+      "Thousands of smiling runners crossed the city marathon finish line before noon.",
+      "Training safely for a first full marathon takes at least sixteen steady weeks.",
+      "Saturday turned into a rainy afternoon movie marathon with popcorn and blankets."
+    ],
+    "explanation": "Countable noun ('run a marathon'). Used literally for the 26.2-mile (42.195 km) race and informally for long sessions ('study marathon').",
+    "ru": "марафон",
+    "review": false
+  },
+  {
+    "id": "march_noun",
+    "word": "march",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An organized walk by soldiers or protesters, or steady forward progress.",
+    "examples": [
+      "Teachers and parents joined a peaceful march supporting cleaner neighborhood school buses.",
+      "The school brass band played a lively march during the spring parade.",
+      "Rapid technological march keeps changing how travelers book train tickets worldwide."
+    ],
+    "explanation": "Countable noun ('protest march', 'wedding march'). Note: lowercase 'march' is the walk/music, while capitalized 'March' is the third month.",
+    "ru": "марш, шествие, продвижение",
+    "review": false
+  },
+  {
+    "id": "march_verb",
+    "word": "march",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To walk in regular firm steps together like soldiers, or walk angrily and purposefully.",
+    "examples": [
+      "High school musicians learned how to march in neat straight rows while playing.",
+      "Thousands of citizens decided to march peacefully downtown for cleaner river water.",
+      "Wait before letting angry customers march straight into the manager's quiet office."
+    ],
+    "explanation": "Usually intransitive ('march down the street'), though also transitive when forcing someone ('march someone out the door').",
+    "ru": "маршировать, шагать, шествовать",
+    "review": false
+  },
+  {
+    "id": "margin_noun",
+    "word": "margin",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The empty space along the edge of a printed or written page.",
+    "examples": [
+      "Write helpful vocabulary notes in the wide left margin of your notebook page.",
+      "Please leave at least one inch on every margin before printing your essay.",
+      "The teacher marked a small red question mark in the margin beside line ten."
+    ],
+    "explanation": "Countable noun; also widely used in business and sports for a small difference ('profit margin', 'win by a narrow margin').",
+    "ru": "поле, край страницы",
+    "review": false
+  },
+  {
+    "id": "marginal_adjective",
+    "word": "marginal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very small and slight in effect or amount, or near the outer edge.",
+    "examples": [
+      "Adding a lighter roof rack brought only a marginal improvement in fuel economy.",
+      "Farmers struggled to grow wheat on steep marginal land with rocky dry soil.",
+      "Tight budgets allow just a marginal difference between first and second place."
+    ],
+    "explanation": "Formal adjective common in economics, science, and reviews ('marginal difference', 'marginal improvement'). Adverb: 'marginally'.",
+    "ru": "незначительный, минимальный, предельный",
+    "review": false
+  },
+  {
+    "id": "marine_adjective",
+    "word": "marine",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with the ocean, sea life, or ships and sea trade.",
+    "examples": [
+      "A marine biologist spends weeks diving near coral reefs to count colorful fish.",
+      "Plastic bottle waste poses serious danger to seals and other marine wildlife.",
+      "Use waterproof marine varnish when repainting wooden rowboats kept outdoors all summer."
+    ],
+    "explanation": "Used only directly before nouns ('marine life', 'marine biology', 'marine weather'). Also a capitalized noun for sea-trained soldiers ('the Marines').",
+    "ru": "морской",
+    "review": false
+  },
+  {
+    "id": "marker_noun",
+    "word": "marker",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A thick felt-tip colored pen, or an object showing a spot, border, or measure.",
+    "examples": [
+      "Use a bright yellow marker to highlight unfamiliar verbs inside your reading workbook.",
+      "Snowy trail poles serve as a clear safety marker when mountain fog thickens.",
+      "Doctors measure a simple blood marker to check inflammation inside aching joints."
+    ],
+    "explanation": "Countable noun ('dry-erase marker', 'mile marker', 'grave marker', 'biological marker').",
+    "ru": "маркер, фломастер, указатель, признак",
+    "review": false
+  }
+]

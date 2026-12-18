@@ -1,0 +1,377 @@
+[
+  {
+    "id": "elbow_noun",
+    "word": "elbow",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The middle joint where your arm bends, or the curved part of a sleeve or pipe.",
+    "examples": [
+      "He rested his left elbow on the wooden table while reading the newspaper.",
+      "I bumped my elbow against the narrow kitchen doorframe while carrying laundry.",
+      "Plumbers replaced a rusty copper pipe elbow beneath our upstairs bathroom sink."
+    ],
+    "explanation": "Countable noun ('bend your elbow', 'elbow room' = space to move). Can also be used as a verb meaning push gently with your elbow.",
+    "ru": "локоть, колено трубы",
+    "review": false
+  },
+  {
+    "id": "electoral_adjective",
+    "word": "electoral",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with elections, voting systems, and how political leaders are chosen.",
+    "examples": [
+      "Lawmakers debated major electoral reforms to make mail voting faster and simpler.",
+      "Every adult citizen should check the local electoral register before November arrives.",
+      "Smaller rural towns carry strong influence under our current national electoral map."
+    ],
+    "explanation": "Formal political adjective placed directly before nouns ('electoral system', 'electoral college', 'electoral defeat').",
+    "ru": "избирательный, выборный",
+    "review": false
+  },
+  {
+    "id": "electronics_noun",
+    "word": "electronics",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Devices powered by microchips and circuits, or the science of building them.",
+    "examples": [
+      "Always recycle broken consumer electronics at approved drop-off centers rather than regular bins.",
+      "She studied electrical engineering and modern digital electronics at a technical college.",
+      "Airport security asks travelers to remove large electronics from carry-on bags quickly."
+    ],
+    "explanation": "Uncountable when meaning the field of study (takes singular verb: 'electronics is growing'), and plural when referring to gadgets ('electronics are pricey').",
+    "ru": "электроника",
+    "review": false
+  },
+  {
+    "id": "elegant_adjective",
+    "word": "elegant",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Graceful, stylish, and attractive in a simple, tasteful way, or clever and neat.",
+    "examples": [
+      "She wore an elegant dark green wool coat to the winter violin concert.",
+      "The math professor showed us an elegant three-line proof for the hard puzzle.",
+      "Soft candlelight made the small corner bistro look warm and genuinely elegant."
+    ],
+    "explanation": "Used for appearance/style ('elegant dress', 'elegant handwriting') and smart design or solutions ('an elegant solution').",
+    "ru": "элегантный, изящный, изысканный",
+    "review": false
+  },
+  {
+    "id": "elementary_adjective",
+    "word": "elementary",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Basic and introductory, or relating to the first six years of school.",
+    "examples": [
+      "Young children learn reading, addition, and teamwork during their six elementary school years.",
+      "This beginner workbook covers elementary Spanish grammar for tourists traveling this summer.",
+      "Mixing vinegar and baking soda is an elementary science experiment kids enjoy."
+    ],
+    "explanation": "In American English, 'elementary school' is ages 5–11 (similar to 'primary school' in British English). Also means simple/fundamental.",
+    "ru": "начальный, элементарный, базовый",
+    "review": false
+  },
+  {
+    "id": "elevate_verb",
+    "word": "elevate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To lift something up higher physically, or raise someone's rank, mood, or status.",
+    "examples": [
+      "Doctors advise keeping an injured ankle resting on pillows to elevate it gently.",
+      "Fresh cracked black pepper can instantly elevate a simple bowl of tomato soup.",
+      "Strong mentorship programs help elevate promising young nurses into hospital leadership roles."
+    ],
+    "explanation": "Formal verb used in medicine ('elevate your leg'), cooking/design ('elevate flavor'), and careers ('elevate someone to director').",
+    "ru": "поднимать, повышать, возвышать",
+    "review": false
+  },
+  {
+    "id": "eligible_adjective",
+    "word": "eligible",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Meeting all official conditions to receive, join, or be chosen for something.",
+    "examples": [
+      "Full-time college students are eligible for half-price monthly city subway passes.",
+      "Every employee working over two years becomes eligible to apply for extra leave.",
+      "Only residents aged eighteen or older are eligible to vote on Tuesday."
+    ],
+    "explanation": "Always followed by 'for' + noun ('eligible for a grant') or 'to' + verb ('eligible to apply'). Opposite: 'ineligible'.",
+    "ru": "имеющий право, подходящий, правомочный",
+    "review": false
+  },
+  {
+    "id": "eliminate_verb",
+    "word": "eliminate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To completely remove something unwanted, or defeat a team so they leave a contest.",
+    "examples": [
+      "Careful proofreading helps eliminate careless spelling errors before printing your final essay.",
+      "Doctors hope widespread childhood vaccines will eliminate that dangerous fever forever.",
+      "One penalty shootout loss could eliminate our favorite club from the cup."
+    ],
+    "explanation": "Stronger than 'reduce'—means remove 100%. Common objects: 'mistakes', 'risks', 'waste', 'suspects', and 'teams' in knockout sports.",
+    "ru": "устранять, ликвидировать, исключать",
+    "review": false
+  },
+  {
+    "id": "elite_noun",
+    "word": "elite",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small privileged group of the richest, most powerful, or most skilled people.",
+    "examples": [
+      "For centuries, only a tiny wealthy elite could afford private music tutors.",
+      "National sports camps train the country's athletic elite for upcoming winter games.",
+      "Critics argued that city tax breaks mostly benefited a narrow business elite."
+    ],
+    "explanation": "Countable or collective noun ('the political elite'); can take singular or plural verbs. Often used as an adjective before nouns ('elite athletes').",
+    "ru": "элита, верхушка, лучшие",
+    "review": false
+  },
+  {
+    "id": "embark_verb",
+    "word": "embark",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To get onto a ship or plane, or begin an important new project or journey.",
+    "examples": [
+      "Passengers began to embark onto the coastal ferry at half past eight.",
+      "After saving for three years, she felt ready to embark on building a bakery.",
+      "Our research team will embark on a six-month marine study near Iceland soon."
+    ],
+    "explanation": "Use 'embark on/upon' when starting an ambitious activity or career ('embark on a journey/career'). Formal tone.",
+    "ru": "начинать, приступать, садиться на судно",
+    "review": false
+  },
+  {
+    "id": "embarrassment_noun",
+    "word": "embarrassment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An uncomfortable feeling of shame or awkwardness, or someone causing that feeling.",
+    "examples": [
+      "My face turned bright red with embarrassment when I tripped on the stage.",
+      "To avoid public embarrassment, always mute your microphone during large video meetings.",
+      "Repeated late train cancellations became a growing embarrassment for city transport leaders."
+    ],
+    "explanation": "Usually uncountable ('red with embarrassment', 'save someone embarrassment'), and countable when calling an event or person 'an embarrassment'.",
+    "ru": "смущение, неловкость, конфуз",
+    "review": false
+  },
+  {
+    "id": "embassy_noun",
+    "word": "embassy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The official building and staff representing a foreign government in a capital city.",
+    "examples": [
+      "Call your home country's nearest embassy immediately if you lose your passport abroad.",
+      "Visas for long-term work permits are issued directly through the Spanish embassy.",
+      "Flags flew at half-mast outside the embassy garden to honor the late diplomat."
+    ],
+    "explanation": "Countable noun (plural 'embassies'). An embassy is always in the host country's capital; smaller regional offices are called 'consulates'.",
+    "ru": "посольство",
+    "review": false
+  },
+  {
+    "id": "embed_verb",
+    "word": "embed",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To fix something firmly inside a surface, or insert media into a webpage.",
+    "examples": [
+      "Web designers can easily embed short tutorial videos directly inside help articles.",
+      "Strong waves managed to embed tiny smooth pebbles deep into wooden pier posts.",
+      "Good schools try to embed daily reading habits into every student's routine."
+    ],
+    "explanation": "Often used in the passive ('be deeply embedded in culture/stone') and in web publishing ('embed a video/map').",
+    "ru": "встраивать, внедрять, заделывать",
+    "review": false
+  },
+  {
+    "id": "embody_verb",
+    "word": "embody",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To represent or express an abstract idea, quality, or value in visible form.",
+    "examples": [
+      "Brave volunteer firefighters truly embody community spirit during dangerous summer wildfire seasons.",
+      "The quiet stone memorial was designed to embody peace, patience, and national memory.",
+      "Fair playground rules should embody respect for younger children as well as older ones."
+    ],
+    "explanation": "Formal transitive verb used for ideals, values, and qualities ('embody courage', 'embody principles'). Never used in continuous tenses like 'is embodying' for traits.",
+    "ru": "воплощать, олицетворять, выражать",
+    "review": false
+  },
+  {
+    "id": "embrace_verb",
+    "word": "embrace",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To hug someone warmly, or accept a new idea, opportunity, or change eagerly.",
+    "examples": [
+      "Old friends rushed across the arrival hall to embrace after five years apart.",
+      "Local teachers were quick to embrace interactive spelling games during afternoon review lessons.",
+      "Many traditional family restaurants now embrace online ordering to reach busy neighbors."
+    ],
+    "explanation": "Used warmly for hugging ('embrace warmly') and positively for welcoming ideas/change ('embrace technology', 'embrace diversity').",
+    "ru": "обнимать, принимать, охватывать",
+    "review": false
+  },
+  {
+    "id": "emergence_noun",
+    "word": "emergence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The process of coming into view, becoming known, or starting to exist.",
+    "examples": [
+      "The rapid emergence of electric bikes changed how downtown commuters travel to work.",
+      "Gardeners celebrated the spring emergence of green tulip shoots through melting snow.",
+      "Doctors closely monitored the emergence of new seasonal flu strains this winter."
+    ],
+    "explanation": "Formal uncountable noun ('the emergence of'). Do not confuse spelling or meaning with 'emergency' (an urgent dangerous crisis).",
+    "ru": "появление, возникновение, выход",
+    "review": false
+  },
+  {
+    "id": "emission_noun",
+    "word": "emission",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Gas, heat, or light sent out into the air, especially car or factory pollution.",
+    "examples": [
+      "Modern electric buses produce zero tailpipe carbon emission along busy city streets.",
+      "Stricter clean-air laws require annual vehicle emission testing in our state.",
+      "Solar rooftops help cut greenhouse gas emission from old coal power plants."
+    ],
+    "explanation": "Countable or uncountable noun, very frequently used in the plural ('carbon emissions', 'cut emissions') in climate and transport topics.",
+    "ru": "выброс, излучение, эмиссия",
+    "review": false
+  },
+  {
+    "id": "empire_noun",
+    "word": "empire",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A large group of countries ruled by one monarch or state, or huge business.",
+    "examples": [
+      "Ancient stone bridges still stand across lands once ruled by the Roman empire.",
+      "Starting from one tiny bakery, she built a nationwide gourmet cookie empire.",
+      "History books describe how maritime trade helped the island empire grow rich."
+    ],
+    "explanation": "Countable noun used in history ('build an empire', 'fall of an empire') and business journalism ('media empire').",
+    "ru": "империя",
+    "review": false
+  },
+  {
+    "id": "empower_verb",
+    "word": "empower",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To give someone the confidence, tools, or legal authority to take control and act.",
+    "examples": [
+      "Free financial literacy workshops empower young adults to manage savings without fear.",
+      "New city rules empower neighborhood committees to plant street trees anywhere needed.",
+      "Clear health information helps empower patients to ask better questions during visits."
+    ],
+    "explanation": "Formal, positive verb commonly following the pattern 'empower someone to do something'. Popular in education, business, and social policy.",
+    "ru": "наделять полномочиями, расширять права, вдохновлять",
+    "review": false
+  },
+  {
+    "id": "enact_verb",
+    "word": "enact",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially pass a proposed bill into law, or act out a story.",
+    "examples": [
+      "Lawmakers voted Tuesday to enact stronger clean water rules for coastal rivers.",
+      "It took three years of public hearings before parliament could enact privacy protections.",
+      "Elementary students love to enact classic fairy tales during Friday afternoon drama class."
+    ],
+    "explanation": "Formal verb used primarily in government/law ('enact legislation', 'enact a law') and occasionally in theater ('enact a scene').",
+    "ru": "принимать (закон), вводить в действие, разыгрывать",
+    "review": false
+  },
+  {
+    "id": "encompass_verb",
+    "word": "encompass",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To include a wide range of things, ideas, or areas completely within one whole.",
+    "examples": [
+      "The national park will encompass three wooded valleys and two clean mountain lakes.",
+      "Our introductory science course aims to encompass basic biology, chemistry, and physics.",
+      "Good urban planning should encompass safe crosswalks, affordable buses, and shaded parks."
+    ],
+    "explanation": "Formal transitive verb similar to 'cover' or 'include a wide variety of'. Never used in continuous forms like 'is encompassing'.",
+    "ru": "охватывать, включать в себя, окружать",
+    "review": false
+  },
+  {
+    "id": "encouragement_noun",
+    "word": "encouragement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Kind words or support that give someone hope and confidence to keep going.",
+    "examples": [
+      "With warm encouragement from her piano teacher, Maya entered the youth festival.",
+      "A few words of gentle encouragement help nervous beginners speak English more freely.",
+      "Young writers need honest feedback balanced with steady encouragement from trusted readers."
+    ],
+    "explanation": "Usually uncountable ('offer encouragement', 'words of encouragement'). Related verb: 'encourage'.",
+    "ru": "поддержка, поощрение, ободрение",
+    "review": false
+  },
+  {
+    "id": "encouraging_adjective",
+    "word": "encouraging",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Giving hope, confidence, or positive signs that things are going well.",
+    "examples": [
+      "Early reading test scores showed encouraging progress across every second-grade classroom.",
+      "Our coach gave the tired runners an encouraging smile before the final lap.",
+      "Doctors shared encouraging news that the patient's recovery is moving faster than planned."
+    ],
+    "explanation": "Common collocations: 'encouraging sign', 'encouraging news', 'encouraging results'. Opposite is 'discouraging'.",
+    "ru": "обнадеживающий, ободряющий, поощрительный",
+    "review": false
+  },
+  {
+    "id": "endeavor_noun",
+    "word": "endeavor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A serious, determined attempt or effort to achieve something difficult or worthwhile.",
+    "examples": [
+      "Restoring the century-old wooden theater required years of patient community endeavor.",
+      "We wish you every success in your exciting new bookstore business endeavor.",
+      "Scientific endeavor depends on sharing test results honestly with researchers around the globe."
+    ],
+    "explanation": "Formal countable or uncountable noun ('a worthwhile endeavor', 'human endeavor'). British spelling is 'endeavour'.",
+    "ru": "попытка, начинание, стремление",
+    "review": false
+  },
+  {
+    "id": "endless_adjective",
+    "word": "endless",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Continuing forever or seeming to have no limit, finish, or boundary.",
+    "examples": [
+      "From the hilltop lookout, endless rows of golden wheat stretched toward the horizon.",
+      "Raising playful twin puppies takes huge energy and almost endless patience.",
+      "Everyone grew tired of sitting through endless afternoon budget meetings without decisions."
+    ],
+    "explanation": "Common hyperbole in everyday speech ('endless questions', 'endless summer') as well as literal descriptions ('endless ocean').",
+    "ru": "бесконечный, бескрайний, бесчисленный",
+    "review": false
+  }
+]

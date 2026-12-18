@@ -1,0 +1,377 @@
+[
+  {
+    "id": "endorse_verb",
+    "word": "endorse",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To publicly declare support or approval for a person, product, or plan.",
+    "examples": [
+      "Several respected local doctors chose to endorse the city's clean-air transit plan.",
+      "Famous tennis players often endorse athletic shoes and rackets in television commercials.",
+      "Remember to endorse the back of your paper check before depositing it."
+    ],
+    "explanation": "Formal verb used in politics ('endorse a candidate'), advertising ('endorse a brand'), and banking (signing the back of a check).",
+    "ru": "одобрять, поддерживать, рекламировать",
+    "review": false
+  },
+  {
+    "id": "endorsement_noun",
+    "word": "endorsement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Public support or official approval for a candidate, product, or policy.",
+    "examples": [
+      "Winning an endorsement from the teachers' union boosted the candidate's local campaign.",
+      "Clear safety data gave the vaccine strong endorsement from independent pediatric doctors.",
+      "A celebrity endorsement can double sneaker sales among young fans overnight."
+    ],
+    "explanation": "Countable or uncountable noun ('give endorsement to', 'celebrity endorsement'). Common in politics, marketing, and business.",
+    "ru": "одобрение, поддержка, рекомендация",
+    "review": false
+  },
+  {
+    "id": "endure_verb",
+    "word": "endure",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To suffer something painful or difficult patiently, or last for a long time.",
+    "examples": [
+      "Early Arctic explorers had to endure freezing winds and months of total darkness.",
+      "True friendships can easily endure long distances and busy years apart.",
+      "Commuters had to endure two weeks of noisy subway repairs every morning."
+    ],
+    "explanation": "Formal verb meaning 'bear patiently' ('endure pain') or 'survive/last' ('traditions endure'). Can take a noun or '-ing'.",
+    "ru": "выносить, терпеть, сохраняться",
+    "review": false
+  },
+  {
+    "id": "enforce_verb",
+    "word": "enforce",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make sure that people strictly obey a law, rule, or decision.",
+    "examples": [
+      "Park rangers actively enforce strict campfire bans during dry August heat waves.",
+      "Crossing guards help enforce slow twenty-mile speed limits outside elementary schools.",
+      "A rule means very little unless local authorities consistently enforce it."
+    ],
+    "explanation": "Transitive verb ('enforce a law', 'enforce rules', 'enforce discipline'). Do not confuse with 'reinforce' (make stronger).",
+    "ru": "обеспечивать соблюдение, принуждать к выполнению",
+    "review": false
+  },
+  {
+    "id": "enforcement_noun",
+    "word": "enforcement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of making people obey laws, safety rules, or official orders.",
+    "examples": [
+      "Stricter traffic enforcement reduced dangerous speeding along residential avenues this spring.",
+      "Local law enforcement officers partnered with schools to teach bicycle safety.",
+      "Fair enforcement of noise rules keeps apartment buildings peaceful after eleven."
+    ],
+    "explanation": "Uncountable noun. Very common collocation: 'law enforcement' (police and agencies responsible for keeping laws).",
+    "ru": "применение закона, контроль исполнения, правоприменение",
+    "review": false
+  },
+  {
+    "id": "engagement_noun",
+    "word": "engagement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Active involvement or attention, a formal promise to marry, or a scheduled meeting.",
+    "examples": [
+      "Interactive games noticeably increase student engagement during afternoon vocabulary practice.",
+      "They announced their happy engagement at a small family dinner on Sunday.",
+      "The mayor canceled an evening speaking engagement due to sudden heavy snow."
+    ],
+    "explanation": "Uncountable for active participation ('audience engagement', 'civic engagement') and countable for marriage promises ('engagement ring') or calendar appointments.",
+    "ru": "вовлечённость, помолвка, обязательство",
+    "review": false
+  },
+  {
+    "id": "engaging_adjective",
+    "word": "engaging",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Pleasant, lively, and interesting in a way that holds people's attention warmly.",
+    "examples": [
+      "Our history professor tells engaging stories that make ancient cities feel alive.",
+      "The museum created an engaging hands-on exhibit where kids build small bridges.",
+      "She has an engaging smile that immediately puts shy visitors at ease."
+    ],
+    "explanation": "Positive adjective for speakers, books, teachers, and activities ('an engaging host', 'highly engaging').",
+    "ru": "увлекательный, обаятельный, привлекательный",
+    "review": false
+  },
+  {
+    "id": "enjoyable_adjective",
+    "word": "enjoyable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Giving pleasure, fun, or a good pleasant feeling.",
+    "examples": [
+      "Thank you for an enjoyable afternoon walk through the sunny botanical gardens.",
+      "Clear audio and short chapters make this audiobook genuinely enjoyable on long drives.",
+      "Cooking dinner together with friends is far more enjoyable than eating alone."
+    ],
+    "explanation": "Polite, natural adjective used for experiences, books, meals, and events. Note spelling keeps the 'e' before '-able': 'enjoyable'.",
+    "ru": "приятный, доставляющий удовольствие",
+    "review": false
+  },
+  {
+    "id": "enrich_verb",
+    "word": "enrich",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To improve the quality, value, or flavor of something, or make someone richer.",
+    "examples": [
+      "Travel and foreign books greatly enrich our understanding of other daily cultures.",
+      "Gardeners add dark compost to enrich sandy soil before planting summer vegetables.",
+      "Community music festivals enrich small towns by bringing neighbors together outdoors."
+    ],
+    "explanation": "Positive transitive verb used for minds/lives ('enrich your life'), soil/food ('enrich flour with vitamins'), and culture.",
+    "ru": "обогащать, улучшать, украшать",
+    "review": false
+  },
+  {
+    "id": "enroll_verb",
+    "word": "enroll",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To officially join a school, course, club, or program, or register someone.",
+    "examples": [
+      "Over fifty adults decided to enroll in evening pottery classes this autumn.",
+      "Parents must enroll five-year-old children for kindergarten before the May deadline.",
+      "Please visit the campus office tomorrow to enroll in the beginner swim program."
+    ],
+    "explanation": "Use 'enroll in' (or British 'enrol on/in') a course or program. American spelling uses double 'l' ('enroll'), British uses single 'l' ('enrol').",
+    "ru": "записываться, поступать, зачислять",
+    "review": false
+  },
+  {
+    "id": "ensue_verb",
+    "word": "ensue",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To happen immediately afterward as a natural result of an earlier event.",
+    "examples": [
+      "When the stadium power suddenly failed, brief panic threatened to ensue among fans.",
+      "Once two players argued over the foul, a heated debate began to ensue.",
+      "Heavy spring rains caused flooding, and weeks of road repairs would soon ensue."
+    ],
+    "explanation": "Formal intransitive verb (never takes an object). Often appears as the participle 'ensuing' before nouns ('the ensuing chaos/months').",
+    "ru": "последовать, возникнуть в результате",
+    "review": false
+  },
+  {
+    "id": "enterprise_noun",
+    "word": "enterprise",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A business company, a bold difficult project, or energy and initiative.",
+    "examples": [
+      "Running a small neighborhood bookstore is a rewarding yet challenging family enterprise.",
+      "City grants help encourage local social enterprise focused on recycling household furniture.",
+      "Young graduates showed real enterprise by launching a solar repair cooperative."
+    ],
+    "explanation": "Countable for a company or bold project ('private enterprise', 'joint enterprise'), and uncountable for energetic business spirit.",
+    "ru": "предприятие, компания, предприимчивость",
+    "review": false
+  },
+  {
+    "id": "entertaining_adjective",
+    "word": "entertaining",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Interesting, amusing, and enjoyable to watch, read, or listen to.",
+    "examples": [
+      "The travel writer gave an entertaining talk filled with funny train stories.",
+      "We watched a lively, entertaining family comedy at the theater last night.",
+      "Good radio hosts keep long morning traffic reports both informative and entertaining."
+    ],
+    "explanation": "Used for performances, books, speakers, and evenings. Related verb: 'entertain'; related noun: 'entertainment'.",
+    "ru": "занимательный, развлекательный, интересный",
+    "review": false
+  },
+  {
+    "id": "enthusiast_noun",
+    "word": "enthusiast",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person who is deeply interested in and excited about a specific hobby or subject.",
+    "examples": [
+      "My neighbor is a classic car enthusiast who restores vintage engines every weekend.",
+      "Birdwatching clubs welcome every nature enthusiast regardless of age or binoculars.",
+      "A passionate coffee enthusiast opened a tiny roasting shop near the library."
+    ],
+    "explanation": "Countable noun usually preceded by the hobby ('fitness enthusiast', 'cycling enthusiast', 'history enthusiast').",
+    "ru": "энтузиаст, любитель, ценитель",
+    "review": false
+  },
+  {
+    "id": "entitle_verb",
+    "word": "entitle",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To give someone the official right to have or do something, or name a book.",
+    "examples": [
+      "This library card will entitle local residents to borrow five books free.",
+      "Delayed train passengers may be eligible, though short waits do not entitle refunds.",
+      "The author chose to entitle her memoir 'Letters from a Northern Garden'."
+    ],
+    "explanation": "Most commonly used in 'entitle someone to something/to do something' or passive 'be entitled to'. Also means give a title to a work.",
+    "ru": "давать право, озаглавливать",
+    "review": false
+  },
+  {
+    "id": "entity_noun",
+    "word": "entity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something that exists as an independent, distinct unit, organization, or living thing.",
+    "examples": [
+      "Although owned by the city, the public library operates as an independent entity.",
+      "Tax law treats a registered business as a separate legal entity from owners.",
+      "Each regional hospital functions as its own budgeting entity within the network."
+    ],
+    "explanation": "Formal countable noun (plural 'entities') common in law, business, and computer science ('legal entity', 'single entity').",
+    "ru": "организация, сущность, самостоятельная единица",
+    "review": false
+  },
+  {
+    "id": "entrepreneur_noun",
+    "word": "entrepreneur",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who starts new businesses and takes financial risks hoping for profit.",
+    "examples": [
+      "A young local entrepreneur turned her grandmother's jam recipe into a thriving brand.",
+      "Every successful entrepreneur learns from early mistakes instead of quitting too fast.",
+      "Small business workshops connect aspiring tech founders with an experienced entrepreneur mentor."
+    ],
+    "explanation": "Countable noun borrowed from French (note spelling: 'e-n-t-r-e-p-r-e-n-e-u-r'). Related adjective: 'entrepreneurial'.",
+    "ru": "предприниматель, бизнесмен",
+    "review": false
+  },
+  {
+    "id": "envelope_noun",
+    "word": "envelope",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A folded flat paper cover used to seal and mail a letter or card.",
+    "examples": [
+      "Write the street address clearly on the front of the white envelope.",
+      "She slipped a handwritten thank-you note inside a bright blue paper envelope.",
+      "Wait until everyone sits down before opening the sealed prize envelope."
+    ],
+    "explanation": "Countable noun. Idiom: 'push the envelope' means test limits or try innovative new ideas (originally from aviation).",
+    "ru": "конверт",
+    "review": false
+  },
+  {
+    "id": "epidemic_noun",
+    "word": "epidemic",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A sudden wide outbreak of an illness or problem spreading quickly through communities.",
+    "examples": [
+      "Doctors opened extra clinics when a winter flu epidemic hit coastal towns.",
+      "Public health nurses worked tirelessly to stop the measles epidemic from spreading.",
+      "Sleep experts warn of a quiet epidemic of exhaustion among busy teenagers."
+    ],
+    "explanation": "Countable noun. An 'epidemic' affects one region or country, whereas a 'pandemic' spreads across continents worldwide.",
+    "ru": "эпидемия, вспышка",
+    "review": false
+  },
+  {
+    "id": "equality_noun",
+    "word": "equality",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state where all people have the same rights, status, and fair opportunities.",
+    "examples": [
+      "Workplace laws promote equal pay and gender equality across every company department.",
+      "Fair access to clean libraries supports educational equality for rural village children.",
+      "Citizens marched peacefully to demand full legal equality before the courts."
+    ],
+    "explanation": "Uncountable noun ('racial equality', 'gender equality', 'equality of opportunity'). Opposite is 'inequality'.",
+    "ru": "равенство, равноправие",
+    "review": false
+  },
+  {
+    "id": "equation_noun",
+    "word": "equation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A mathematical statement showing two amounts are equal, or a complex balanced situation.",
+    "examples": [
+      "Students solved a simple algebra equation on the classroom whiteboard before lunch.",
+      "When planning family budgets, rent is always the biggest part of the equation.",
+      "Balance both sides of every chemical equation carefully during tomorrow's lab quiz."
+    ],
+    "explanation": "Countable noun used in math/science and figuratively ('part of the equation' = one factor in a complex situation).",
+    "ru": "уравнение, соотношение, ситуация",
+    "review": false
+  },
+  {
+    "id": "equip_verb",
+    "word": "equip",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To supply a person, room, or vehicle with necessary tools, gear, or skills.",
+    "examples": [
+      "The school raised funds to equip the new science lab with modern microscopes.",
+      "Every mountain guide must equip hikers with helmets and sturdy headlamps before entering.",
+      "Practical internships equip college graduates with real skills for first office jobs."
+    ],
+    "explanation": "Usually follows 'equip someone/something with something'. Note spelling: double 'p' in 'equipped' and 'equipping'.",
+    "ru": "оборудовать, оснащать, снабжать",
+    "review": false
+  },
+  {
+    "id": "equity_noun",
+    "word": "equity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Fairness and justice, or the financial value of a home or company shares.",
+    "examples": [
+      "Paying down your home mortgage slowly builds valuable personal equity over ten years.",
+      "City planners focused on neighborhood equity by adding parks to crowded districts.",
+      "Early startup employees often receive company equity alongside a modest monthly salary."
+    ],
+    "explanation": "Uncountable noun with two key domains: social fairness ('health equity') and finance ('home equity', 'private equity', company shares).",
+    "ru": "справедливость, собственный капитал, доля в компании",
+    "review": false
+  },
+  {
+    "id": "equivalent_noun",
+    "word": "equivalent",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person, word, or amount having the same value, meaning, or purpose.",
+    "examples": [
+      "One hundred centimeters is the exact metric equivalent of one full meter.",
+      "Could you tell me the closest English equivalent of this Russian proverb?",
+      "Two teaspoons of dried herbs are roughly the kitchen equivalent of fresh stems."
+    ],
+    "explanation": "Countable noun usually followed by 'of' ('the equivalent of').",
+    "ru": "эквивалент, аналог, соответствие",
+    "review": false
+  },
+  {
+    "id": "equivalent_adjective",
+    "word": "equivalent",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Equal in value, amount, meaning, or importance to something else.",
+    "examples": [
+      "A single two-liter bottle holds an amount equivalent to eight small glasses.",
+      "Candidates with equivalent work experience may apply even without a formal college degree.",
+      "Both train tickets cost an equivalent price when booked three weeks in advance."
+    ],
+    "explanation": "Always followed by 'to' when comparing ('equivalent to ten dollars'), never 'with'.",
+    "ru": "эквивалентный, равноценный, равный",
+    "review": false
+  }
+]

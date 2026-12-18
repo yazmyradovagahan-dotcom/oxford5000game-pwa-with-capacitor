@@ -1,0 +1,377 @@
+[
+  {
+    "id": "era_noun",
+    "word": "era",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A long, distinct period of history marked by particular events or technology.",
+    "examples": [
+      "Steam locomotives defined an exciting industrial era of rapid rail travel across continents.",
+      "When our beloved principal retired after thirty years, an era quietly ended.",
+      "We now live in a digital era where libraries fit inside thin tablets."
+    ],
+    "explanation": "Countable noun ('modern era', 'Victorian era', 'end of an era'). Usually longer and more distinct than a simple 'period'.",
+    "ru": "эпоха, эра",
+    "review": false
+  },
+  {
+    "id": "erect_verb",
+    "word": "erect",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To build, put up, or set upright a structure such as a fence or tent.",
+    "examples": [
+      "Workers will erect a tall wooden fence around the construction site tomorrow morning.",
+      "Town volunteers helped erect a stone monument honoring firefighters in the central park.",
+      "Campers worked quickly together to erect three dry tents before heavy rain began."
+    ],
+    "explanation": "Formal verb used for buildings, statues, signs, tents, and barriers ('erect a barrier', 'erect a building'). Also an adjective meaning upright.",
+    "ru": "возводить, сооружать, устанавливать",
+    "review": false
+  },
+  {
+    "id": "erupt_verb",
+    "word": "erupt",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To explode suddenly with ash and lava, or break out into loud noise.",
+    "examples": [
+      "Scientists monitored small earthquakes closely before the sleeping island volcano began to erupt.",
+      "Stadium crowds seemed ready to erupt with joy when the winning shot landed.",
+      "Brief arguments can quickly erupt whenever tired drivers block narrow parking exits."
+    ],
+    "explanation": "Intransitive verb used for volcanoes ('volcanoes erupt') and sudden bursts of emotion, applause, or violence ('laughter erupted', 'protests erupted').",
+    "ru": "извергаться, вспыхивать, разразиться",
+    "review": false
+  },
+  {
+    "id": "escalate_verb",
+    "word": "escalate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become much worse, larger, or more serious, or make a conflict grow.",
+    "examples": [
+      "Calm communication helps prevent minor office disagreements from starting to escalate into fights.",
+      "Heating bills began to escalate sharply after freezing Arctic winds arrived in January.",
+      "Neither neighbor wanted the fence dispute to escalate into a costly court battle."
+    ],
+    "explanation": "Works without an object ('prices escalated') or with an object ('escalate a conflict'). Related noun: 'escalation'.",
+    "ru": "обостряться, усиливаться, эскалировать",
+    "review": false
+  },
+  {
+    "id": "essence_noun",
+    "word": "essence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The most basic, important quality of something, or a concentrated plant flavor.",
+    "examples": [
+      "Helping neighbors quietly without expecting praise captures the true essence of kindness.",
+      "Add two drops of pure vanilla essence to sweeten the warm pancake batter.",
+      "In essence, both travel plans arrive at the same seaside village by noon."
+    ],
+    "explanation": "Uncountable or countable noun. Very useful phrase: 'in essence' (basically/fundamentally). Also used in cooking ('almond essence').",
+    "ru": "суть, сущность, эссенция",
+    "review": false
+  },
+  {
+    "id": "essentially_adverb",
+    "word": "essentially",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Relating to the most basic and important facts of a situation; basically.",
+    "examples": [
+      "Both smartphone models have different colors, yet they are essentially the exact same.",
+      "Cooking good bread essentially requires only four ingredients: flour, water, salt, and yeast.",
+      "The new train schedule is essentially unchanged except for one earlier weekend departure."
+    ],
+    "explanation": "Very natural word in speaking and essays for summarizing the core truth ('essentially the same', 'is essentially a...').",
+    "ru": "по существу, в основном, по сути",
+    "review": false
+  },
+  {
+    "id": "establishment_noun",
+    "word": "establishment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The founding of an organization, or a business, institution, or ruling group.",
+    "examples": [
+      "The establishment of a free community clinic greatly improved health care for seniors.",
+      "Our favorite corner bakery is the oldest family-run eating establishment in town.",
+      "Young artists often challenge ideas favored by the traditional art establishment."
+    ],
+    "explanation": "Uncountable for setting something up ('the establishment of'), countable for a shop/hotel/institution, and 'the Establishment' for powerful traditional elites.",
+    "ru": "учреждение, основание, заведение, истеблишмент",
+    "review": false
+  },
+  {
+    "id": "ethic_noun",
+    "word": "ethic",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A set of moral principles guiding how people work, behave, and make choices.",
+    "examples": [
+      "Our grandmother's strong work ethic inspired every grandchild to finish chores on time.",
+      "Doctors follow a strict professional ethic requiring complete honesty and patient care.",
+      "A shared team ethic helped the small crew rebuild the roof ahead of schedule."
+    ],
+    "explanation": "Countable noun ('work ethic'); in the plural ('ethics'), it refers to a whole system of moral rules ('medical ethics', 'business ethics').",
+    "ru": "этика, моральный принцип",
+    "review": false
+  },
+  {
+    "id": "ethnic_adjective",
+    "word": "ethnic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with a group of people sharing a common culture, language, or ancestry.",
+    "examples": [
+      "Our lively city festival celebrates diverse ethnic music, traditional dances, and home cooking.",
+      "Census surveys respect every family's right to describe their own ethnic background.",
+      "Downtown streets feature dozens of wonderful ethnic restaurants serving dishes from every continent."
+    ],
+    "explanation": "Used only directly before nouns ('ethnic group', 'ethnic diversity', 'ethnic food'). Related noun: 'ethnicity'.",
+    "ru": "этнический, национальный",
+    "review": false
+  },
+  {
+    "id": "evacuate_verb",
+    "word": "evacuate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move people away from a dangerous place quickly, or leave an unsafe building.",
+    "examples": [
+      "Firefighters ordered residents to evacuate the apartment building when thick smoke appeared.",
+      "Coastal towns prepared buses to evacuate elderly citizens before the strong hurricane arrived.",
+      "Everyone knew how to evacuate calmly down the stairs during our morning drill."
+    ],
+    "explanation": "Works with an object ('evacuate the town/residents') or without one ('residents evacuated quickly'). Common in emergencies.",
+    "ru": "эвакуировать, эвакуироваться",
+    "review": false
+  },
+  {
+    "id": "evaluation_noun",
+    "word": "evaluation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A careful judgment or written report measuring the quality, value, or success of something.",
+    "examples": [
+      "Every summer intern receives a helpful written performance evaluation from their mentor.",
+      "Independent safety evaluation showed the new playground swings meet strict national rules.",
+      "Teachers asked students to complete an honest course evaluation on the last day."
+    ],
+    "explanation": "Uncountable or countable formal noun ('performance evaluation', 'risk evaluation'). Related verb: 'evaluate'.",
+    "ru": "оценка, анализ, экспертиза",
+    "review": false
+  },
+  {
+    "id": "evident_adjective",
+    "word": "evident",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Clear and easy to see, notice, or understand without needing extra proof.",
+    "examples": [
+      "Her quiet relief was immediately evident when her lost dog ran back home.",
+      "It soon became evident that two chairs would not fit inside the narrow car.",
+      "Years of careful guitar practice were evident in his smooth, confident performance."
+    ],
+    "explanation": "Formal synonym of 'obvious' or 'clear'. Very common in 'it is evident that...' or 'evident from'.",
+    "ru": "очевидный, явный, заметный",
+    "review": false
+  },
+  {
+    "id": "evoke_verb",
+    "word": "evoke",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To bring a strong memory, feeling, or vivid mental picture into someone's mind.",
+    "examples": [
+      "The warm smell of cinnamon rolls can instantly evoke sweet childhood winter mornings.",
+      "Her quiet piano melody seemed to evoke lonely ocean waves under gray skies.",
+      "Old black-and-white street photos evoke strong memories of how our neighborhood looked."
+    ],
+    "explanation": "Formal literary or expressive verb ('evoke memories', 'evoke sympathy', 'evoke an image'). Stronger and more poetic than 'remind'.",
+    "ru": "вызывать (воспоминания, чувства), пробуждать",
+    "review": false
+  },
+  {
+    "id": "evolution_noun",
+    "word": "evolution",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The slow natural process by which living species or ideas change over generations.",
+    "examples": [
+      "Biology students studied Charles Darwin's theory of natural evolution on distant islands.",
+      "Museum exhibits trace the gradual evolution of mobile phones from heavy bricks to screens.",
+      "The peaceful evolution of local farm markets brought healthier food to city residents."
+    ],
+    "explanation": "Uncountable noun used in biology ('human evolution') and social/tech history ('the evolution of language'). Unlike 'revolution', change is gradual.",
+    "ru": "эволюция, постепенное развитие",
+    "review": false
+  },
+  {
+    "id": "evolutionary_adjective",
+    "word": "evolutionary",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with slow natural development over time, especially in biology or society.",
+    "examples": [
+      "Scientists found fossils showing a key evolutionary link between ancient fish and amphibians.",
+      "Biologists examine how camouflage offers a clear evolutionary advantage in snowy forests.",
+      "Our software followed an evolutionary path of steady small updates rather than sudden redesigns."
+    ],
+    "explanation": "Academic adjective placed directly before nouns ('evolutionary biology', 'evolutionary process'). Opposite of 'revolutionary'.",
+    "ru": "эволюционный",
+    "review": false
+  },
+  {
+    "id": "evolve_verb",
+    "word": "evolve",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To develop and change gradually over time into something more advanced or different.",
+    "examples": [
+      "Wild desert plants slowly evolve thick stems to store scarce rainwater safely.",
+      "Everyday spoken languages constantly evolve as younger speakers invent fresh expressions.",
+      "Our tiny neighborhood book swap managed to evolve into a lively weekly club."
+    ],
+    "explanation": "Usually intransitive ('evolve from A into B'), though also used transitively in business ('evolve a strategy').",
+    "ru": "развиваться, эволюционировать",
+    "review": false
+  },
+  {
+    "id": "exaggerate_verb",
+    "word": "exaggerate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make something sound bigger, better, worse, or more dramatic than it really is.",
+    "examples": [
+      "Fishermen love to exaggerate the size of fish that slipped off their hooks.",
+      "Please do not exaggerate minor delays when writing your official customer complaint email.",
+      "It is hard to exaggerate how helpful daily reading is for spelling confidence."
+    ],
+    "explanation": "Works with an object ('exaggerate a problem') or without one ('stop exaggerating'). Related noun: 'exaggeration'.",
+    "ru": "преувеличивать",
+    "review": false
+  },
+  {
+    "id": "exceed_verb",
+    "word": "exceed",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To be greater than a set number, speed, limit, or expectation.",
+    "examples": [
+      "Carry-on suitcases must not exceed twenty-two inches in height on this small airplane.",
+      "Quarterly vegetable sales look ready to exceed every target set last winter.",
+      "Drivers who exceed the school zone speed limit face automatic camera fines."
+    ],
+    "explanation": "Formal transitive verb ('exceed the limit', 'exceed expectations'). Never say 'exceed more than'—'exceed' already means 'go above'.",
+    "ru": "превышать, превосходить",
+    "review": false
+  },
+  {
+    "id": "excellence_noun",
+    "word": "excellence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The extremely high quality of being outstandingly good at something.",
+    "examples": [
+      "Our local hospital received a national award for excellence in emergency heart care.",
+      "Strict daily standards help the small bakery maintain culinary excellence year after year.",
+      "Teachers praised the orchestra's musical excellence after Sunday's flawless concert."
+    ],
+    "explanation": "Formal uncountable noun ('center of excellence', 'academic excellence'). Adjective form is 'excellent'.",
+    "ru": "превосходство, высокое качество, мастерство",
+    "review": false
+  },
+  {
+    "id": "exception_noun",
+    "word": "exception",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Someone or something not included in a general rule, pattern, or statement.",
+    "examples": [
+      "The library closes at six daily, with the sole exception of Thursday nights.",
+      "Most reptiles lay eggs, though a few snakes are an interesting natural exception.",
+      "Everyone must wear safety glasses inside the lab without a single exception."
+    ],
+    "explanation": "Countable noun. Key phrases: 'with the exception of', 'make an exception', 'without exception', and 'take exception to' (feel offended by).",
+    "ru": "исключение",
+    "review": false
+  },
+  {
+    "id": "exceptional_adjective",
+    "word": "exceptional",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Unusually good and outstanding, or very rare and outside normal rules.",
+    "examples": [
+      "The fourteen-year-old cellist showed truly exceptional talent during the national competition.",
+      "Emergency grants are only approved under exceptional circumstances such as severe floods.",
+      "Our hotel guide gave exceptional service when our luggage went missing."
+    ],
+    "explanation": "Strong positive adjective ('exceptional skill', 'exceptional weather'). Note that 'exceptional circumstances' means rare/special, not necessarily good.",
+    "ru": "исключительный, выдающийся, особый",
+    "review": false
+  },
+  {
+    "id": "excess_noun",
+    "word": "excess",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An amount larger than necessary or healthy, or extreme overindulgence.",
+    "examples": [
+      "Use a clean paper towel to blot away any excess oil after frying.",
+      "Drinking coffee in excess late at night makes falling asleep much harder.",
+      "We always donate our excess garden zucchini to the neighborhood food pantry."
+    ],
+    "explanation": "Uncountable or countable noun. Key phrases: 'in excess of' (more than), 'to excess' (too much), and 'excess of'.",
+    "ru": "избыток, излишек, чрезмерность",
+    "review": false
+  },
+  {
+    "id": "excess_adjective",
+    "word": "excess",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "More than is needed, permitted, or healthy in a given situation.",
+    "examples": [
+      "Airlines charge steep fees for any excess baggage weight over twenty kilograms.",
+      "Careful cooking methods help drain excess fat away from roasted meat.",
+      "Engineers designed a wide spillway to carry excess rainwater safely out to sea."
+    ],
+    "explanation": "Used only directly before nouns ('excess weight', 'excess moisture', 'excess capacity'). Similar to 'extra' or 'surplus', often with a negative hint.",
+    "ru": "избыточный, лишний, сверхнормативный",
+    "review": false
+  },
+  {
+    "id": "excessive_adjective",
+    "word": "excessive",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Much greater than what is reasonable, fair, safe, or normal.",
+    "examples": [
+      "Drivers complained about excessive parking fines near the downtown hospital entrance.",
+      "Long hours of excessive screen glare often leave office workers with tired eyes.",
+      "Police stopped the sports car for excessive speed through a quiet school zone."
+    ],
+    "explanation": "Always carries a negative judgment—meaning 'far too much'. Common collocations: 'excessive force', 'excessive noise', 'excessive heat'.",
+    "ru": "чрезмерный, излишний, непомерный",
+    "review": false
+  },
+  {
+    "id": "exclude_verb",
+    "word": "exclude",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To deliberately leave someone or something out, or decide something is impossible.",
+    "examples": [
+      "Our hotel price does not exclude taxes, so the total includes every fee.",
+      "Children should never exclude a new classmate from joining playground soccer games.",
+      "Doctors ran extra blood tests to exclude common food allergies first."
+    ],
+    "explanation": "Formal opposite of 'include'. Often followed by 'from' ('exclude someone from a group'). Related noun: 'exclusion'.",
+    "ru": "исключать, не допускать",
+    "review": false
+  }
+]

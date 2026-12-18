@@ -1,0 +1,377 @@
+[
+  {
+    "id": "devise_verb",
+    "word": "devise",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To invent or carefully plan a clever new method, system, or solution.",
+    "examples": [
+      "Teachers worked together to devise a fun spelling game for Friday afternoons.",
+      "Engineers must devise a cheaper battery recycling process before next year's deadline.",
+      "We managed to devise a simple schedule that lets everyone share kitchen chores."
+    ],
+    "explanation": "Formal transitive verb paired with 'a plan', 'a system', 'a strategy', or 'a way'. Note spelling: verb ends in '-ise', noun is 'device'.",
+    "ru": "разрабатывать, придумывать, изобретать",
+    "review": false
+  },
+  {
+    "id": "devote_verb",
+    "word": "devote",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To give most of your time, energy, money, or attention to something important.",
+    "examples": [
+      "She decided to devote every Saturday morning to volunteering at the animal shelter.",
+      "The history museum will devote an entire new gallery to local maritime heritage.",
+      "You should devote at least twenty minutes daily to reading aloud in English."
+    ],
+    "explanation": "Always used with 'to' ('devote time to something' or 'devote time to doing something'—never use a base verb after 'to'!).",
+    "ru": "посвящать, уделять",
+    "review": false
+  },
+  {
+    "id": "diabetes_noun",
+    "word": "diabetes",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A serious medical condition in which the body cannot properly control blood sugar levels.",
+    "examples": [
+      "Doctors recommend daily walking and balanced meals to help manage type two diabetes.",
+      "A simple blood test can quickly check whether a patient has early diabetes.",
+      "My uncle uses a small digital sensor every day to monitor his diabetes."
+    ],
+    "explanation": "Uncountable medical noun that always ends in '-s' and takes a singular verb ('diabetes is manageable'). Common collocations: 'develop diabetes', 'treat diabetes'.",
+    "ru": "диабет, сахарный диабет",
+    "review": false
+  },
+  {
+    "id": "diagnose_verb",
+    "word": "diagnose",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To identify an illness or technical problem by examining symptoms or test results.",
+    "examples": [
+      "An experienced eye doctor can diagnose early vision trouble during a quick exam.",
+      "Skilled mechanics use digital scanners to diagnose strange engine noises in minutes.",
+      "Blood tests helped physicians diagnose the rare allergy quickly and start safe care."
+    ],
+    "explanation": "Common medical and technical verb. Watch the prepositions: 'diagnose a disease' or 'diagnose a patient with diabetes'.",
+    "ru": "диагностировать, ставить диагноз",
+    "review": false
+  },
+  {
+    "id": "diagnosis_noun",
+    "word": "diagnosis",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A doctor's or expert's official statement identifying what illness or problem exists.",
+    "examples": [
+      "Getting an accurate early diagnosis helped my uncle choose the right heart medicine.",
+      "Patients often seek a second medical opinion before accepting a serious diagnosis.",
+      "The computer technician's quick diagnosis saved us from buying a brand-new laptop."
+    ],
+    "explanation": "Countable noun (irregular plural: 'diagnoses'). Common verbs: 'make a diagnosis', 'confirm a diagnosis'.",
+    "ru": "диагноз, диагностика",
+    "review": false
+  },
+  {
+    "id": "dictate_verb",
+    "word": "dictate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To say words aloud for someone else to write, or give strict orders.",
+    "examples": [
+      "Busy doctors sometimes dictate short patient notes into a handheld voice recorder.",
+      "Do not let temporary fear dictate major career choices you make this year.",
+      "Weather conditions often dictate when mountain guides open snowy hiking trails."
+    ],
+    "explanation": "Used in offices ('dictate a letter'), classrooms ('dictate spelling words'), and figuratively for controlling outcomes ('safety rules dictate that...').",
+    "ru": "диктовать, предписывать, определять",
+    "review": false
+  },
+  {
+    "id": "differ_verb",
+    "word": "differ",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To be unlike something else, or hold a different opinion from someone.",
+    "examples": [
+      "Regional bread recipes differ widely from northern villages to sunny coastal towns.",
+      "Two honest witnesses may differ slightly over what color jacket the runner wore.",
+      "Although twin sisters look identical, their musical tastes differ completely."
+    ],
+    "explanation": "Formal verb meaning 'be different'. Never use 'be differ'—say 'A and B differ' or 'A differs from B'.",
+    "ru": "отличаться, расходиться во мнениях",
+    "review": false
+  },
+  {
+    "id": "differentiate_verb",
+    "word": "differentiate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To see, show, or explain the exact difference between two similar things.",
+    "examples": [
+      "Color-coding helps young students differentiate between nouns and verbs in long sentences.",
+      "Fresh homemade broth helps differentiate our tiny noodle shop from big chain restaurants.",
+      "Even trained hikers sometimes struggle to differentiate safe mushrooms from toxic wild ones."
+    ],
+    "explanation": "Formal verb used with 'between' ('differentiate between A and B') or 'from' ('differentiate A from B').",
+    "ru": "различать, отличать, выделять",
+    "review": false
+  },
+  {
+    "id": "dignity_noun",
+    "word": "dignity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Calm, serious behavior deserving respect, or the basic value every human deserves.",
+    "examples": [
+      "Every hospital staff member should treat elderly patients with kindness and full dignity.",
+      "She accepted the disappointing race result with quiet grace and calm dignity.",
+      "Fair wages and safe workplaces protect the everyday dignity of working families."
+    ],
+    "explanation": "Uncountable noun ('human dignity', 'with dignity', 'beneath your dignity').",
+    "ru": "достоинство, чувство собственного достоинства",
+    "review": false
+  },
+  {
+    "id": "dilemma_noun",
+    "word": "dilemma",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A difficult choice between two options where neither feels completely easy or right.",
+    "examples": [
+      "Taking a high-paying job abroad or staying near aging parents is a tough dilemma.",
+      "The coach faced an unpleasant dilemma when two star players arrived late.",
+      "Honest doctors often discuss a difficult ethical dilemma during hospital training workshops."
+    ],
+    "explanation": "Countable noun ('face a dilemma', 'moral dilemma'). Traditionally means a choice between two equally hard paths.",
+    "ru": "дилемма, затруднительный выбор",
+    "review": false
+  },
+  {
+    "id": "dime_noun",
+    "word": "dime",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small silver coin in the United States and Canada worth ten cents.",
+    "examples": [
+      "I found a shiny silver dime under the sofa cushions while vacuuming today.",
+      "Drop one dime and one quarter into the parking meter for twenty minutes.",
+      "Used paperbacks at the library summer sale cost less than a dime."
+    ],
+    "explanation": "Countable North American coin noun. Useful idiom: 'a dime a dozen' means very common and cheap.",
+    "ru": "монета в 10 центов, дайм",
+    "review": false
+  },
+  {
+    "id": "dimension_noun",
+    "word": "dimension",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A measurement of length, width, or height, or one aspect of a situation.",
+    "examples": [
+      "Measure every doorway dimension carefully before ordering a wide new refrigerator online.",
+      "Live acoustic music added a warm emotional dimension to the outdoor poetry reading.",
+      "Travelers checked the strict bag size dimension rules before boarding the small plane."
+    ],
+    "explanation": "Countable noun, commonly plural ('dimensions') for object measurements, and singular or plural for aspects ('new dimension', '3-D' = three dimensions).",
+    "ru": "измерение, размер, грань, аспект",
+    "review": false
+  },
+  {
+    "id": "diminish_verb",
+    "word": "diminish",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become smaller, weaker, or less important, or make something seem less valuable.",
+    "examples": [
+      "Heavy afternoon rain helped diminish the dangerous wildfire smoke across the valley.",
+      "One honest mistake should not diminish years of dedicated work at the clinic.",
+      "Fear of public speaking will slowly diminish as you practice with friendly groups."
+    ],
+    "explanation": "Formal verb used with or without an object ('hopes diminished' or 'diminish the risk'). Synonym of 'decrease' or 'weaken'.",
+    "ru": "уменьшаться, ослабевать, умалять",
+    "review": false
+  },
+  {
+    "id": "dip_verb",
+    "word": "dip",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To put something briefly into liquid, or drop slightly for a short time.",
+    "examples": [
+      "Always dip your elbow into baby's bathwater first to test the warm temperature.",
+      "Fresh bread tastes wonderful when you dip slices into warm olive oil.",
+      "Evening temperatures may dip below freezing in northern valleys later this week."
+    ],
+    "explanation": "Used for quick liquid plunging ('dip a brush in paint'), dropping briefly ('sales dipped'), or headlights in UK English ('dip headlights').",
+    "ru": "окунать, макать, слегка снижаться",
+    "review": false
+  },
+  {
+    "id": "diplomat_noun",
+    "word": "diplomat",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official who represents their country abroad, or a very tactful person.",
+    "examples": [
+      "A senior diplomat worked quietly behind closed doors to calm the border dispute.",
+      "Every career diplomat learns to listen patiently and speak carefully during tense talks.",
+      "My sister is a natural diplomat who keeps noisy family dinners completely peaceful."
+    ],
+    "explanation": "Countable noun for embassy officials and also figuratively for anyone skilled at handling people gently.",
+    "ru": "дипломат",
+    "review": false
+  },
+  {
+    "id": "diplomatic_noun",
+    "word": "diplomatic",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Connected with managing relations between countries, or polite and tactful in speech.",
+    "examples": [
+      "Both neighboring governments agreed to reopen diplomatic talks early next spring.",
+      "She gave a very diplomatic answer when asked which friend cooked better pasta.",
+      "Embassies protect official diplomatic mailbags traveling between capital cities by air."
+    ],
+    "explanation": "Note: listed as 'n.' in the source PDF, though in standard English 'diplomatic' is an adjective ('diplomatic mission', 'tactful'). Flagged for review.",
+    "ru": "дипломатический, тактичный",
+    "review": true
+  },
+  {
+    "id": "disability_noun",
+    "word": "disability",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A physical or mental condition that limits a person's movement, senses, or activities.",
+    "examples": [
+      "Wide ramps and elevators make public libraries welcoming for visitors with any disability.",
+      "The athlete overcame a serious leg disability to win gold in wheelchair racing.",
+      "Schools provide extra reading time for students living with a diagnosed learning disability."
+    ],
+    "explanation": "Countable or uncountable noun (plural 'disabilities'). Person-first phrasing ('person with a disability') is standard and respectful.",
+    "ru": "инвалидность, ограниченные возможности",
+    "review": false
+  },
+  {
+    "id": "disabled_adjective",
+    "word": "disabled",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having a physical or mental condition that makes certain movements or tasks harder.",
+    "examples": [
+      "Please keep wide blue parking spaces near the entrance free for disabled drivers.",
+      "New city buses lower gently to the curb so disabled passengers board easily.",
+      "Our theater installed brighter hearing loops to assist deaf and disabled guests."
+    ],
+    "explanation": "Used before nouns ('disabled access') or after 'be'. Also used in computing for features turned off ('disabled notifications').",
+    "ru": "с ограниченными возможностями, нетрудоспособный, отключённый",
+    "review": false
+  },
+  {
+    "id": "disagreement_noun",
+    "word": "disagreement",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A situation where people have different opinions and argue or fail to agree.",
+    "examples": [
+      "Despite a minor disagreement over paint colors, both roommates furnished the apartment happily.",
+      "There is widespread disagreement among economists about how quickly home prices will fall.",
+      "Respectful listening turns a sharp workplace disagreement into a productive team discussion."
+    ],
+    "explanation": "Countable or uncountable noun ('have a disagreement about/over', 'in disagreement with'). Softer than 'fight' or 'quarrel'.",
+    "ru": "разногласие, несогласие, спор",
+    "review": false
+  },
+  {
+    "id": "disappoint_verb",
+    "word": "disappoint",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make someone feel sad or let down because expectations were not met.",
+    "examples": [
+      "I hated to disappoint my younger cousin, so I came to her play.",
+      "Rainy weather did not disappoint the cheerful campers cooking stew inside their tent.",
+      "High ticket prices and short sets might disappoint loyal fans at Friday's show."
+    ],
+    "explanation": "Transitive verb ('disappoint someone'). Often used as adjectives: 'disappointing' (causing sadness) vs 'disappointed' (feeling sad).",
+    "ru": "разочаровывать, огорчать",
+    "review": false
+  },
+  {
+    "id": "disappointment_noun",
+    "word": "disappointment",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Sadness felt when hopes fail, or a person or thing that lets you down.",
+    "examples": [
+      "To our great disappointment, the outdoor science museum closed early because of rain.",
+      "The sequel was a mild disappointment compared with the thrilling first adventure film.",
+      "Learning how to handle minor disappointment calmly helps young athletes bounce back fast."
+    ],
+    "explanation": "Uncountable for the feeling ('to my disappointment', 'hide disappointment') and countable for a letdown event ('a bitter disappointment').",
+    "ru": "разочарование, огорчение",
+    "review": false
+  },
+  {
+    "id": "disastrous_adjective",
+    "word": "disastrous",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely bad, harmful, or unsuccessful, causing huge damage or complete failure.",
+    "examples": [
+      "Cutting safety inspections had disastrous results when winter storms hit the old bridge.",
+      "A disastrous first ten minutes left our basketball team trailing by twenty points.",
+      "Adding salt instead of sugar led to a disastrous birthday cake in kitchen."
+    ],
+    "explanation": "Strong extreme adjective ('disastrous consequences', 'disastrous mistake'). Use 'truly' or 'utterly' rather than 'very'.",
+    "ru": "катастрофический, бедственный, провальный",
+    "review": false
+  },
+  {
+    "id": "discard_verb",
+    "word": "discard",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To throw away or get rid of something you no longer want or need.",
+    "examples": [
+      "Please discard expired canned food carefully when cleaning out deep pantry shelves.",
+      "Scientists must sometimes discard an early theory when fresh lab measurements disagree.",
+      "In this card game, players discard one unwanted card during every single turn."
+    ],
+    "explanation": "Formal synonym of 'throw away' or 'get rid of'. Used for physical trash, outdated ideas, and playing cards.",
+    "ru": "выбрасывать, отбрасывать, сбрасывать",
+    "review": false
+  },
+  {
+    "id": "discharge_verb",
+    "word": "discharge",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To allow a patient or soldier to leave officially, or release liquid or gas.",
+    "examples": [
+      "Doctors plan to discharge the recovering knee patient tomorrow morning after breakfast.",
+      "Factories face heavy fines if they discharge dirty chemicals into local fishing rivers.",
+      "Older car batteries can slowly discharge completely if left parked during freezing winters."
+    ],
+    "explanation": "Formal verb used in hospitals ('discharge a patient'), environment ('discharge waste'), military, and electricity/guns.",
+    "ru": "выписывать, увольнять, сбрасывать, разряжать",
+    "review": false
+  },
+  {
+    "id": "disclose_verb",
+    "word": "disclose",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make secret, private, or previously unknown information publicly known.",
+    "examples": [
+      "Every food package must disclose common nut allergies clearly on its back label.",
+      "The reporter refused to disclose who leaked the confidential city budget document.",
+      "Companies are legally required to disclose major security breaches to affected users promptly."
+    ],
+    "explanation": "Formal verb common in business, law, and journalism ('disclose information', 'disclose details'). Related noun: 'disclosure'.",
+    "ru": "раскрывать, разглашать, сообщать",
+    "review": false
+  }
+]

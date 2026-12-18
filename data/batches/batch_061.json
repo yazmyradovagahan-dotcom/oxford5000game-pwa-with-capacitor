@@ -1,0 +1,377 @@
+[
+  {
+    "id": "productivity_noun",
+    "word": "productivity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The rate at which goods are made or work is finished compared with effort.",
+    "examples": [
+      "Taking a short afternoon walk often boosts mental focus and office productivity.",
+      "Faster warehouse scanners improved shipping productivity by twenty percent before winter holidays.",
+      "Good sleep habits support steady study productivity without late-night coffee."
+    ],
+    "explanation": "Uncountable economics and workplace noun ('labor productivity', 'boost productivity'). Related adjective: 'productive'.",
+    "ru": "производительность, продуктивность",
+    "review": false
+  },
+  {
+    "id": "profitable_adjective",
+    "word": "profitable",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Making more money than is spent, or producing useful good results.",
+    "examples": [
+      "Selling fresh sourdough bread every morning turned the small corner shop profitable.",
+      "Our afternoon study group had a very profitable discussion about tricky verb tenses.",
+      "Solar rooftops have become an increasingly profitable investment for sunny rural farms."
+    ],
+    "explanation": "Used in business ('profitable company') and more generally for worthwhile time ('a profitable afternoon'). Opposite: 'unprofitable'.",
+    "ru": "прибыльный, выгодный, полезный",
+    "review": false
+  },
+  {
+    "id": "profound_adjective",
+    "word": "profound",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very deep, strong, or showing wise, thoughtful understanding of important things.",
+    "examples": [
+      "Clean tap water had a profound impact on infant health across rural towns.",
+      "Even simple folk songs can express profound sadness and quiet hope together.",
+      "Her calm advice offered profound wisdom when I worried about changing careers."
+    ],
+    "explanation": "Formal adjective used for big effects ('profound change'), deep feelings ('profound relief'), and deep wisdom ('profound insight').",
+    "ru": "глубокий, глубокомысленный, значительный",
+    "review": false
+  },
+  {
+    "id": "programming_noun",
+    "word": "programming",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The work of writing computer instructions, or the shows scheduled on TV or radio.",
+    "examples": [
+      "High school students learn basic Python computer programming in their Friday lab.",
+      "Public radio stations offer thoughtful cultural programming without noisy commercial breaks.",
+      "Careful programming prevents spelling quiz apps from repeating identical questions twice."
+    ],
+    "explanation": "Uncountable noun with two main uses: writing software code ('computer programming') and broadcast TV/radio shows ('children's programming').",
+    "ru": "программирование, телепрограммы",
+    "review": false
+  },
+  {
+    "id": "progressive_adjective",
+    "word": "progressive",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Supporting modern social reform and new ideas, or happening gradually step by step.",
+    "examples": [
+      "The progressive school principal introduced outdoor garden lessons and flexible reading groups.",
+      "Doctors observed a progressive improvement in the athlete's walking strength each week.",
+      "Many European cities adopted progressive clean-air rules encouraging electric delivery vans."
+    ],
+    "explanation": "Used in politics/education ('progressive policies') and medicine/science for gradual ongoing change ('progressive improvement', 'progressive illness').",
+    "ru": "прогрессивный, передовой, постепенный",
+    "review": false
+  },
+  {
+    "id": "prohibit_verb",
+    "word": "prohibit",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To officially forbid something by law, sign, or strict rule.",
+    "examples": [
+      "Dry summer rules strictly prohibit open campfires inside national pine forests.",
+      "Museum signs prohibit flash photography so bright light will not fade old paint.",
+      "High apartment costs often prohibit young families from buying homes downtown."
+    ],
+    "explanation": "Formal synonym of 'forbid' or 'ban' ('prohibit smoking', 'prohibit someone from doing something').",
+    "ru": "запрещать, препятствовать",
+    "review": false
+  },
+  {
+    "id": "projection_noun",
+    "word": "projection",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An estimate of future numbers, or an image shown onto a wall or screen.",
+    "examples": [
+      "Every budget projection assumes fuel prices stay stable throughout the upcoming winter.",
+      "Outdoor movie nights show bright films via a digital projection onto white sheets.",
+      "Economists updated their summer job growth projection after strong April factory numbers."
+    ],
+    "explanation": "Countable or uncountable noun used in business/weather forecasting ('sales projection'), cinema/slides, and maps ('map projection').",
+    "ru": "прогноз, оценка, проекция",
+    "review": false
+  },
+  {
+    "id": "prominent_adjective",
+    "word": "prominent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very well known and important, or easy to see because it stands out.",
+    "examples": [
+      "Place the emergency exit map in a prominent spot beside the elevator.",
+      "A prominent local architect helped restore the old brick harbor market hall.",
+      "Fresh herbs play a prominent role in traditional northern Italian pasta sauces."
+    ],
+    "explanation": "Used for respected people ('prominent scientist'), noticeable places ('prominent sign'), and key roles ('play a prominent part').",
+    "ru": "видный, заметный, выдающийся",
+    "review": false
+  },
+  {
+    "id": "promising_adjective",
+    "word": "promising",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Showing good signs that future success or improvement is very likely.",
+    "examples": [
+      "Early battery tests showed promising results for longer winter electric bus routes.",
+      "Our fourteen-year-old goalkeeper is a very promising young athlete with quick reflexes.",
+      "Clear sunny morning skies offered a promising start to our Saturday mountain hike."
+    ],
+    "explanation": "Positive adjective ('promising career', 'promising start', 'look promising').",
+    "ru": "многообещающий, перспективный, обнадёживающий",
+    "review": false
+  },
+  {
+    "id": "promotion_noun",
+    "word": "promotion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A move to a higher, better-paid job, or advertising activity to boost sales.",
+    "examples": [
+      "She earned a well-deserved promotion to head nurse after five steady years.",
+      "The bakery offered a weekend coffee promotion giving regular buyers free muffins.",
+      "Team sports help with the promotion of healthy teamwork habits among teens."
+    ],
+    "explanation": "Countable for career advancement ('get a promotion') and sales campaigns, and uncountable for encouraging an idea or cause ('promotion of health').",
+    "ru": "повышение по службе, продвижение, реклама",
+    "review": false
+  },
+  {
+    "id": "prompt_verb",
+    "word": "prompt",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To cause someone to decide to do something, or to remind an actor of a line.",
+    "examples": [
+      "The sudden drop in sales will prompt the company to cut travel costs.",
+      "A polite warning email may prompt forgetful customers to pay overdue bills quickly.",
+      "During rehearsal, the director had to prompt the young actor twice on stage."
+    ],
+    "explanation": "Commonly follows the pattern 'prompt someone to do something'. Frequent in formal news reports about reactions to events.",
+    "ru": "побуждать, вызывать, подсказывать",
+    "review": false
+  },
+  {
+    "id": "pronounced_adjective",
+    "word": "pronounced",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very clear, strong, and easily noticed compared with surrounding things.",
+    "examples": [
+      "There is a pronounced difference between coastal rain and dry inland valley weather.",
+      "He walked with a pronounced limp for two weeks after twisting his ankle.",
+      "Warm garlic adds a pronounced savory flavor to roasted winter root vegetables."
+    ],
+    "explanation": "Formal adjective meaning 'noticeable/marked' ('pronounced effect', 'pronounced accent'). Usually used before nouns or after 'become'.",
+    "ru": "ярко выраженный, заметный, отчётливый",
+    "review": false
+  },
+  {
+    "id": "propaganda_noun",
+    "word": "propaganda",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "One-sided, often misleading information spread to influence public political beliefs.",
+    "examples": [
+      "History students examine wartime posters to learn how state propaganda shapes emotion.",
+      "Reliable journalists check official facts carefully instead of repeating political propaganda.",
+      "Critical readers learn to spot biased propaganda quickly by comparing independent news sources."
+    ],
+    "explanation": "Uncountable noun (never 'a propaganda' or 'propagandas'). Almost always carries negative disapproval.",
+    "ru": "пропаганда",
+    "review": false
+  },
+  {
+    "id": "proportion_noun",
+    "word": "proportion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A part or share compared with the whole, or balanced size relationship.",
+    "examples": [
+      "A large proportion of local students ride bicycles safely to school daily.",
+      "Sketching faces accurately requires keeping nose and eye proportion natural on paper.",
+      "Do not blow a minor kitchen spill completely out of proportion!"
+    ],
+    "explanation": "Countable or uncountable noun ('a high proportion of', 'in proportion to', 'out of proportion' = exaggerated). Plural 'proportions' means physical dimensions.",
+    "ru": "доля, пропорция, соотношение",
+    "review": false
+  },
+  {
+    "id": "proposition_noun",
+    "word": "proposition",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal business or political offer, idea, or statement to consider.",
+    "examples": [
+      "Renting bikes instead of owning a downtown car sounded like an attractive proposition.",
+      "Local voters rejected a tax proposition on Tuesday's city election ballot.",
+      "Her clear business proposition convinced two careful bankers to fund the bakery."
+    ],
+    "explanation": "Formal countable noun ('an attractive proposition', 'value proposition'). Also a formal statement in logic or math.",
+    "ru": "предложение, утверждение, законопроект",
+    "review": false
+  },
+  {
+    "id": "prosecute_verb",
+    "word": "prosecute",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To bring official criminal charges against someone in a law court.",
+    "examples": [
+      "City attorneys decided to prosecute drivers caught speeding twice past school buses.",
+      "Store signs warn clearly that owners will prosecute shoplifters to the fullest extent.",
+      "Without solid witness evidence, lawyers cannot fairly prosecute an accused suspect."
+    ],
+    "explanation": "Legal verb ('prosecute someone for fraud'). Note the difference: 'prosecute' = put on trial in court; 'persecute' = treat cruelly for beliefs or identity.",
+    "ru": "привлекать к суду, преследовать по закону",
+    "review": false
+  },
+  {
+    "id": "prosecution_noun",
+    "word": "prosecution",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of bringing a criminal case to court, or the lawyers arguing against the accused.",
+    "examples": [
+      "During the morning trial, the prosecution presented clear bank records to jurors.",
+      "Factories dumping toxic paint into rivers face immediate criminal prosecution under law.",
+      "A key prosecution witness confirmed seeing the red truck leave before midnight."
+    ],
+    "explanation": "Uncountable for legal action ('face prosecution') and singular with 'the' for the state's legal side in court (contrasts with 'the defense').",
+    "ru": "судебное преследование, обвинение",
+    "review": false
+  },
+  {
+    "id": "prosecutor_noun",
+    "word": "prosecutor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A government lawyer whose job is proving criminal charges against someone in court.",
+    "examples": [
+      "The county prosecutor asked the judge for a fair sentence protecting community safety.",
+      "Every honest prosecutor must share exculpatory evidence with defense lawyers before trial.",
+      "After working five years as a public prosecutor, she became a city judge."
+    ],
+    "explanation": "Countable legal noun ('public prosecutor', 'chief prosecutor'). Contrasts with 'defense attorney'.",
+    "ru": "прокурор, обвинитель",
+    "review": false
+  },
+  {
+    "id": "prospective_adjective",
+    "word": "prospective",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Likely or expecting to become something specific in the near future.",
+    "examples": [
+      "Prospective college students toured science labs and sunny dorms with guides Saturday.",
+      "Always inspect kitchen faucets and windows carefully as a prospective apartment renter.",
+      "Managers met every prospective summer intern for short fifteen-minute coffee chats."
+    ],
+    "explanation": "Formal adjective always placed directly before a noun ('prospective buyer', 'prospective client', 'prospective student').",
+    "ru": "будущий, потенциальный, предполагаемый",
+    "review": false
+  },
+  {
+    "id": "prosperity_noun",
+    "word": "prosperity",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A healthy state of economic success, wealth, and comfortable living standards.",
+    "examples": [
+      "Good roads and fair schools helped bring lasting economic prosperity to the region.",
+      "Friends raised warm tea glasses to wish the couple health and prosperity.",
+      "Clean renewable jobs offer long-term financial prosperity for former coal mining towns."
+    ],
+    "explanation": "Uncountable noun ('economic prosperity', 'peace and prosperity'). Related verb: 'prosper'; adjective: 'prosperous'.",
+    "ru": "процветание, благополучие",
+    "review": false
+  },
+  {
+    "id": "protective_adjective",
+    "word": "protective",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Keeping someone or something safe from harm, or caring warmly to guard someone.",
+    "examples": [
+      "Always put on protective safety goggles before sawing wood inside the workshop.",
+      "A clear plastic screen guard adds an extra protective layer against drops.",
+      "Mother bears become fiercely protective whenever hikers wander near young cubs."
+    ],
+    "explanation": "Used for safety gear ('protective clothing', 'protective gear') and caring behavior ('be protective of someone').",
+    "ru": "защитный, оберегающий",
+    "review": false
+  },
+  {
+    "id": "protein_noun",
+    "word": "protein",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An essential natural nutrient in beans, eggs, fish, and meat that builds body tissue.",
+    "examples": [
+      "Eggs, lentils, and plain yogurt supply plenty of healthy morning protein for muscles.",
+      "Growing teenagers need balanced meals containing protein, fiber, and fresh vegetables daily.",
+      "Athletes often blend banana, oats, and plant protein powder after long runs."
+    ],
+    "explanation": "Usually uncountable in nutrition ('rich in protein', 'high-protein'), and countable in biology/biochemistry ('blood proteins').",
+    "ru": "белок, протеин",
+    "review": false
+  },
+  {
+    "id": "protester_noun",
+    "word": "protester",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who joins a public march or gathering to object to a policy.",
+    "examples": [
+      "Every peaceful protester carried handmade cardboard signs calling for cleaner city rivers.",
+      "Police opened wooden barriers so a student protester group could march safely.",
+      "Local reporters interviewed an elderly protester outside city hall before noon."
+    ],
+    "explanation": "Countable noun ('peaceful protesters'). Also occasionally spelled 'protestor', though 'protester' is standard.",
+    "ru": "протестующий, демонстрант",
+    "review": false
+  },
+  {
+    "id": "protocol_noun",
+    "word": "protocol",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official set of rules for formal behavior, lab safety, or computer data exchange.",
+    "examples": [
+      "Hospital staff follow a strict handwashing protocol before entering any surgical room.",
+      "Diplomats checked official seating protocol carefully before welcoming foreign presidents to dinner.",
+      "Secure internet connections rely on an encrypted transfer protocol protecting bank passwords."
+    ],
+    "explanation": "Countable or uncountable noun used in medicine/science ('safety protocol'), diplomacy ('breach of protocol'), and computing ('network protocol').",
+    "ru": "протокол, регламент, правила",
+    "review": false
+  },
+  {
+    "id": "province_noun",
+    "word": "province",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A large administrative region of a country such as Canada, with its own local government.",
+    "examples": [
+      "Quebec is a large French-speaking Canadian province famous for historic stone streets.",
+      "Heavy autumn rains flooded farm roads across the eastern coastal province yesterday.",
+      "Each province manages its own public schools, highways, and regional health clinics."
+    ],
+    "explanation": "Countable noun used for countries like Canada, China, or Argentina (unlike US 'states'). In plural, 'the provinces' sometimes means regions outside the capital.",
+    "ru": "провинция, область",
+    "review": false
+  }
+]

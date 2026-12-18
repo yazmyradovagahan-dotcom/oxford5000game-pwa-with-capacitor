@@ -1,0 +1,377 @@
+[
+  {
+    "id": "intervention_noun",
+    "word": "intervention",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Action taken deliberately to improve a bad situation, illness, or conflict.",
+    "examples": [
+      "Early reading intervention helps struggling first graders catch up with classmates quickly.",
+      "Prompt medical intervention saved the hiker suffering from severe winter cold exposure.",
+      "United Nations diplomats hoped peaceful negotiation would avoid costly military intervention abroad."
+    ],
+    "explanation": "Countable or uncountable formal noun ('early intervention', 'government intervention'). Often positive in education and medicine.",
+    "ru": "вмешательство, помощь, мера воздействия",
+    "review": false
+  },
+  {
+    "id": "intimate_adjective",
+    "word": "intimate",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very close, personal, and warm, or cozy and quiet for small gatherings.",
+    "examples": [
+      "They held an intimate wedding dinner for just twenty close friends and relatives.",
+      "The acoustic folk singer preferred playing inside intimate neighborhood clubs over huge arenas.",
+      "Journalists should respect private boundaries instead of sharing intimate family details online."
+    ],
+    "explanation": "Used for warm friendships, cozy places ('intimate cafe'), deep knowledge ('intimate knowledge of'), and romantic closeness. Ends in '-it' sound.",
+    "ru": "близкий, тесный, уютный, личный",
+    "review": false
+  },
+  {
+    "id": "intriguing_adjective",
+    "word": "intriguing",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very interesting and unusual in a way that makes you curious to know more.",
+    "examples": [
+      "The museum curator shared an intriguing story about a shipwrecked brass compass.",
+      "Mixing dark chocolate with sea salt sounded unusual yet turned out intriguing.",
+      "Scientists found an intriguing clue inside ancient ice cores from Antarctica."
+    ],
+    "explanation": "Polite, sophisticated synonym of 'fascinating' or 'curious' ('an intriguing idea', 'an intriguing question').",
+    "ru": "интригующий, любопытный, захватывающий",
+    "review": false
+  },
+  {
+    "id": "invade_verb",
+    "word": "invade",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To enter a country with armed forces, or crowd into a place or privacy.",
+    "examples": [
+      "Every July, hungry garden ants try to invade our warm kitchen counter.",
+      "History lessons explain why ancient armies tried to invade neighboring river valleys.",
+      "Paparazzi photographers should never invade a grieving family's private quiet backyard."
+    ],
+    "explanation": "Transitive verb used in war/history ('invade a country'), nature/pests, and privacy ('invade someone's privacy').",
+    "ru": "вторгаться, захватывать, нарушать",
+    "review": false
+  },
+  {
+    "id": "invasion_noun",
+    "word": "invasion",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An armed military entry into another country, or an unwelcome flood of people or privacy loss.",
+    "examples": [
+      "Reading secret phone messages without permission feels like a total invasion of privacy.",
+      "Coastal fortifications were built centuries ago to defend against a sea invasion.",
+      "August brings an annual tourist invasion to small sunny fishing harbors."
+    ],
+    "explanation": "Countable or uncountable noun. Key phrase: 'invasion of privacy'.",
+    "ru": "вторжение, нашествие, нарушение",
+    "review": false
+  },
+  {
+    "id": "inventory_noun",
+    "word": "inventory",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A complete detailed list of goods in stock, or the goods themselves.",
+    "examples": [
+      "Every January, bookstore staff count every shelf to update annual stock inventory.",
+      "Online shoppers can check real-time store inventory before driving across town.",
+      "Landlords prepare a room furniture inventory before new apartment tenants move in."
+    ],
+    "explanation": "Countable or uncountable business noun (plural 'inventories'). Common phrase: 'take inventory' (count all items on hand).",
+    "ru": "инвентарь, товарные запасы, опись",
+    "review": false
+  },
+  {
+    "id": "investigator_noun",
+    "word": "investigator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person whose job is to examine facts carefully to uncover causes or crimes.",
+    "examples": [
+      "An experienced fire investigator examined the burned kitchen wiring for safety clues.",
+      "Every air crash investigator spent months recovering tiny flight recorders from the snowy ridge.",
+      "The lead medical investigator presented promising vaccine trial results to doctors."
+    ],
+    "explanation": "Countable noun ('private investigator', 'lead investigator'). Covers police detectives, safety inspectors, and lead academic researchers.",
+    "ru": "следователь, исследователь, инспектор",
+    "review": false
+  },
+  {
+    "id": "investor_noun",
+    "word": "investor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person or organization that puts money into businesses or property seeking profit.",
+    "examples": [
+      "Every cautious investor spreads savings across several industries instead of one company.",
+      "A patient local investor helped the young baker buy larger bread ovens.",
+      "Foreign investor confidence rose quickly after the port authority modernized loading cranes."
+    ],
+    "explanation": "Countable finance noun ('private investor', 'foreign investor', 'angel investor'). Related verb: 'invest'.",
+    "ru": "инвестор, вкладчик",
+    "review": false
+  },
+  {
+    "id": "invisible_adjective",
+    "word": "invisible",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Impossible to see with ordinary human eyes, or overlooked by people around you.",
+    "examples": [
+      "Clean natural gas burns cleanly, making dangerous leaks nearly invisible without special sensors.",
+      "In the children's novel, a magic wool cloak makes the wearer completely invisible.",
+      "Night shift hospital cleaners do vital, often invisible work keeping wards spotless."
+    ],
+    "explanation": "Opposite of 'visible'. Used literally ('invisible ink', 'invisible to the naked eye') and figuratively for overlooked people or work.",
+    "ru": "невидимый, незаметный",
+    "review": false
+  },
+  {
+    "id": "invoke_verb",
+    "word": "invoke",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To mention a law, rule, or respected name as support, or call up feelings.",
+    "examples": [
+      "Tenants can invoke local housing laws if landlords refuse urgent winter heat repairs.",
+      "Politicians often invoke famous historical speeches to inspire voters during tough times.",
+      "Press the escape key to invoke the quick save menu inside this editor."
+    ],
+    "explanation": "Formal verb common in law ('invoke a right/rule'), rhetoric ('invoke a memory'), and software engineering ('invoke a function').",
+    "ru": "ссылаться на, призывать, вызывать",
+    "review": false
+  },
+  {
+    "id": "involvement_noun",
+    "word": "involvement",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of taking part in an activity, event, or close relationship.",
+    "examples": [
+      "Active parent involvement helps small neighborhood elementary schools run joyful reading fairs.",
+      "The retired coach denied any personal involvement in the ticket resale scandal.",
+      "Her weekly volunteer involvement at the clinic inspired three classmates to join."
+    ],
+    "explanation": "Uncountable or countable noun followed by 'in' ('involvement in sports'). Common verbs: 'encourage', 'deny', 'require'.",
+    "ru": "участие, вовлечённость, причастность",
+    "review": false
+  },
+  {
+    "id": "ironically_adverb",
+    "word": "ironically",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "In an unexpected, surprising, or funny way that seems the opposite of normal expectations.",
+    "examples": [
+      "Ironically, our rain umbrellas broke on the sunniest afternoon of the entire trip.",
+      "He left the noisy city for peace, yet ironically lived beside noisy trains.",
+      "Ironically enough, the spelling bee champion misspelled her own last name signing in."
+    ],
+    "explanation": "Common sentence adverb placed at the start ('Ironically, ...') to highlight an amusing or strange twist.",
+    "ru": "по иронии судьбы, как ни странно",
+    "review": false
+  },
+  {
+    "id": "irony_noun",
+    "word": "irony",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A strange twist opposite to expectations, or humor saying the opposite of literal meaning.",
+    "examples": [
+      "The gentle irony of getting locked outside while holding spare keys made everyone laugh.",
+      "Dry British comedy often relies on subtle irony rather than loud slapstick jokes.",
+      "Notice the sad irony that a famous swimmer feared riding on ferry boats."
+    ],
+    "explanation": "Uncountable for the humorous tone ('a hint of irony') and countable for an unexpected contradictory twist ('the irony of the situation').",
+    "ru": "ирония, насмешка судьбы",
+    "review": false
+  },
+  {
+    "id": "irrelevant_adjective",
+    "word": "irrelevant",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not connected with, useful to, or important for the subject being discussed.",
+    "examples": [
+      "The judge ordered lawyers to ignore any irrelevant rumors unrelated to the contract.",
+      "Personal hobbies are mostly irrelevant when applying for a technical forklift license.",
+      "Cut irrelevant background paragraphs so your main argument stays crisp and convincing."
+    ],
+    "explanation": "Opposite of 'relevant'. Usually followed by 'to' ('irrelevant to our discussion'). Never spell with one 'r'—it's 'i-r-r-e-l-e-v-a-n-t'.",
+    "ru": "неуместный, не относящийся к делу, неважный",
+    "review": false
+  },
+  {
+    "id": "isolate_verb",
+    "word": "isolate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To keep a person, animal, or problem separate and alone from others.",
+    "examples": [
+      "Sick patients with contagious measles must isolate quietly at home until fever clears.",
+      "Heavy snowstorms can isolate small mountain villages from main highways for several days.",
+      "Mechanics test each wire separately to isolate the broken switch inside old radios."
+    ],
+    "explanation": "Works with an object ('isolate the virus', 'isolate a village') or without one in health rules ('isolate for five days').",
+    "ru": "изолировать, отделять, уединяться",
+    "review": false
+  },
+  {
+    "id": "isolated_adjective",
+    "word": "isolated",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Far away from towns and other people, lonely, or happening only once.",
+    "examples": [
+      "They spent a peaceful summer painting inside an isolated wooden cabin near Alaska.",
+      "Police confirmed that the midnight mailbox theft was an isolated local incident.",
+      "Elderly residents living alone can feel deeply isolated during snowy winter weeks."
+    ],
+    "explanation": "Used for remote places ('isolated village'), rare single events ('isolated case'), and lonely feelings ('feel isolated').",
+    "ru": "изолированный, уединённый, единичный",
+    "review": false
+  },
+  {
+    "id": "isolation_noun",
+    "word": "isolation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of being completely alone, separated from others, or far from towns.",
+    "examples": [
+      "Working remotely every day can bring quiet focus alongside occasional social isolation.",
+      "Hospital nurses wear protective masks inside strict isolation wards to stop infections spreading.",
+      "After years in mountain isolation, the returning hiker found busy city streets loud."
+    ],
+    "explanation": "Uncountable noun. Common phrase: 'in isolation' (considered separately from everything else: 'don't judge facts in isolation').",
+    "ru": "изоляция, уединение, одиночество",
+    "review": false
+  },
+  {
+    "id": "jail_noun",
+    "word": "jail",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A building where people arrested or convicted of crimes are kept locked up.",
+    "examples": [
+      "The reckless driver spent thirty days in local county jail after the crash.",
+      "Strict safety inspectors warned factory owners that fraud carries real jail time.",
+      "Reporters waited outside the brick city jail hoping to interview defense lawyers."
+    ],
+    "explanation": "Countable or uncountable noun ('in jail', 'go to jail', 'out of jail'). In US English, 'jail' often holds short-term prisoners while 'prison' holds long-term ones.",
+    "ru": "тюрьма, камера",
+    "review": false
+  },
+  {
+    "id": "jail_verb",
+    "word": "jail",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To put someone officially in prison as legal punishment for a crime.",
+    "examples": [
+      "Judges rarely jail first-time minor offenders when community service makes better sense.",
+      "A strict magistrate decided to jail the repeat thief for eighteen months.",
+      "Courts can jail tax cheats who deliberately hide millions in overseas accounts."
+    ],
+    "explanation": "Transitive verb common in news headlines ('jailed for three years'). Synonym: 'imprison'.",
+    "ru": "сажать в тюрьму, заключать под стражу",
+    "review": false
+  },
+  {
+    "id": "jet_noun",
+    "word": "jet",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A fast modern airplane driven by turbine engines, or a strong thin stream of liquid.",
+    "examples": [
+      "A commercial passenger jet crossed the Atlantic Ocean in under seven smooth hours.",
+      "Gardeners used a sharp water jet from the hose to wash muddy steps.",
+      "Crossing four time zones gave tired travelers severe morning jet lag today."
+    ],
+    "explanation": "Countable noun ('private jet', 'jumbo jet', 'jet of water'). Also used in 'jet lag' (tiredness after long flights across time zones) and 'jet black'.",
+    "ru": "реактивный самолёт, струя",
+    "review": false
+  },
+  {
+    "id": "joint_adjective",
+    "word": "joint",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Shared, owned, or done together by two or more people or groups.",
+    "examples": [
+      "Both neighbors made a joint decision to build a neat cedar wood fence.",
+      "Married couples often open a joint bank account to pay shared household bills.",
+      "The two universities launched a joint research program studying clean ocean energy."
+    ],
+    "explanation": "Always used directly before nouns ('joint effort', 'joint statement', 'joint venture', 'joint custody').",
+    "ru": "совместный, общий, объединённый",
+    "review": false
+  },
+  {
+    "id": "joint_noun",
+    "word": "joint",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A place where two bones meet and bend, or where two pipes or parts connect.",
+    "examples": [
+      "Gentle swimming strengthens muscles around an aching knee joint without harsh impact.",
+      "Plumbers sealed the leaking brass pipe joint tightly using fresh waterproof tape.",
+      "Cold rainy mornings often make my grandfather's stiff shoulder joint ache slightly."
+    ],
+    "explanation": "Countable noun in anatomy ('knee joint') and mechanics/carpentry. In informal American English, 'a burger joint' means a casual restaurant.",
+    "ru": "сустав, стык, соединение",
+    "review": false
+  },
+  {
+    "id": "journalism_noun",
+    "word": "journalism",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The profession of collecting, verifying, and writing news for newspapers, radio, TV, or online.",
+    "examples": [
+      "Honest investigative journalism holds powerful public officials accountable for honest spending.",
+      "My cousin studied broadcast journalism in college and now reports evening weather.",
+      "Careful fact-checking separates serious local journalism from hasty neighborhood social media gossip."
+    ],
+    "explanation": "Uncountable noun (never 'a journalism'). Related word for the person: 'journalist'.",
+    "ru": "журналистика",
+    "review": false
+  },
+  {
+    "id": "judicial_adjective",
+    "word": "judicial",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with judges, law courts, and how legal justice is decided.",
+    "examples": [
+      "An independent judicial system ensures every citizen receives a fair, unbiased court hearing.",
+      "Lawmakers appointed a neutral judicial panel to review old city zoning disputes.",
+      "Judges hold strong judicial authority to cancel unfair rules violating national rights."
+    ],
+    "explanation": "Formal legal adjective placed before nouns ('judicial review', 'judicial branch'). Compare with 'judicious' (wise and sensible).",
+    "ru": "судебный, судейский",
+    "review": false
+  },
+  {
+    "id": "jurisdiction_noun",
+    "word": "jurisdiction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The official legal power of a court or police agency, or the area it covers.",
+    "examples": [
+      "Highway patrol officers have legal jurisdiction over state roads outside city limits.",
+      "That tax dispute falls outside our small local court's narrow financial jurisdiction.",
+      "Safety rules vary slightly from one regional jurisdiction to the next nearby."
+    ],
+    "explanation": "Uncountable for legal authority ('under the jurisdiction of') and countable for a territory or legal district ('across multiple jurisdictions').",
+    "ru": "юрисдикция, подсудность, полномочия",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "robust_adjective",
+    "word": "robust",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Strong, healthy, and sturdy enough to handle tough conditions or heavy use.",
+    "examples": [
+      "Gardeners need robust steel shovels rather than flimsy plastic tools for rocky soil.",
+      "Steady job growth kept local consumer demand robust throughout the chilly winter.",
+      "Our engineering team built a robust backup system able to survive power flickers."
+    ],
+    "explanation": "Formal positive adjective used for health ('robust health'), machines/software ('robust design'), economies, and bold flavors ('robust coffee').",
+    "ru": "крепкий, прочный, надёжный, устойчивый",
+    "review": false
+  },
+  {
+    "id": "rock_verb",
+    "word": "rock",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To move gently back and forth, shake violently, or shock people emotionally.",
+    "examples": [
+      "Fathers gently rock sleepy babies in wooden chairs while humming quiet lullabies.",
+      "Strong harbor waves made anchored wooden sailboats rock steadily from side to side.",
+      "Financial scandals rarely rock quiet small town banks like this week's news did."
+    ],
+    "explanation": "Works without an object ('the boat rocked') or with an object ('rock the baby', 'rock the boat' = cause trouble in a calm group).",
+    "ru": "качать, покачиваться, потрясать",
+    "review": false
+  },
+  {
+    "id": "rocket_noun",
+    "word": "rocket",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A tall cylindrical spacecraft or firework driven upward by burning fuel.",
+    "examples": [
+      "Crowds cheered watching the bright space rocket rise smoothly above coastal launch pads.",
+      "In British kitchens, peppery salad greens called rocket taste great with lemon juice.",
+      "Building safe reusable cargo rocket boosters cut satellite launch costs sharply."
+    ],
+    "explanation": "Countable noun in space/fireworks ('launch a rocket'). Idiom: 'It isn't rocket science' (it's not that hard!). In UK English, 'rocket' also means arugula salad.",
+    "ru": "ракета",
+    "review": false
+  },
+  {
+    "id": "romance_noun",
+    "word": "romance",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A loving romantic relationship, a love story, or exciting magical charm.",
+    "examples": [
+      "Their quiet college library friendship slowly blossomed into a happy lifelong romance.",
+      "She loves reading cozy historical romance novels beside the fireplace on rainy Sundays.",
+      "Old steam trains still carry a gentle sense of adventure and travel romance."
+    ],
+    "explanation": "Countable for a love affair or genre book ('a summer romance') and uncountable for romantic atmosphere ('no romance left').",
+    "ru": "роман, романтика, любовная история",
+    "review": false
+  },
+  {
+    "id": "rookie_noun",
+    "word": "rookie",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A new player or beginner doing a sport, job, or activity for the first time.",
+    "examples": [
+      "The nineteen-year-old basketball rookie surprised veteran defenders with calm three-point shots.",
+      "Every rookie firefighter learns how to handle heavy water hoses before summer fires.",
+      "Forgetting to save files before shutting down was a classic rookie mistake."
+    ],
+    "explanation": "Informal North American countable noun ('rookie season', 'rookie mistake'). Opposite: 'veteran'.",
+    "ru": "новичок, новобранец",
+    "review": false
+  },
+  {
+    "id": "rose_noun",
+    "word": "rose",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sweet-smelling garden flower with layered petals and thorny stems, or pink color.",
+    "examples": [
+      "He placed a single fresh red rose inside a glass vase on tables.",
+      "Trim dry wooden stems cleanly around each backyard rose bush every early spring.",
+      "Soft sunset clouds glowed gentle pale rose above the quiet harbor water."
+    ],
+    "explanation": "Countable flower noun ('a dozen roses'). Also uncountable for a soft pinkish color and a French wine style ('rosé'). Note: identical spelling to past tense of 'rise'!",
+    "ru": "роза, розовый цвет",
+    "review": false
+  },
+  {
+    "id": "roster_noun",
+    "word": "roster",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official list showing players on a team or workers scheduled for shifts.",
+    "examples": [
+      "Check the weekly hospital shift roster posted beside the nurse break room door.",
+      "Our soccer coach finalized the twenty-player tournament roster before Friday's bus trip.",
+      "Every volunteer added their phone number neatly onto Saturday's park cleanup roster."
+    ],
+    "explanation": "Countable noun common in sports ('team roster'), workplaces ('duty roster'), and schools.",
+    "ru": "список (команды, дежурств), график",
+    "review": false
+  },
+  {
+    "id": "rotate_verb",
+    "word": "rotate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To turn smoothly around a central point, or take turns in regular order.",
+    "examples": [
+      "Earth takes twenty-four hours to rotate completely once around its imaginary axis.",
+      "Farmers rotate corn and bean crops yearly to keep dark field soil fertile.",
+      "Click the square arrow icon to rotate sideways vacation photos upright easily."
+    ],
+    "explanation": "Works without an object ('wheels rotate') or with an object ('rotate tires', 'rotate duties' = share chores in turns).",
+    "ru": "вращать, вращаться, чередовать",
+    "review": false
+  },
+  {
+    "id": "rotation_noun",
+    "word": "rotation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Circular turning movement around a center, or regular turn-taking among people or crops.",
+    "examples": [
+      "Earth's steady daily rotation brings bright morning sunrise and quiet evening dusk everywhere.",
+      "Smart crop rotation naturally reduces garden pests without heavy chemical sprays.",
+      "Each medical student completes a four-week pediatric rotation at our neighborhood clinic."
+    ],
+    "explanation": "Uncountable or countable noun ('in rotation', 'crop rotation', 'clinical rotation').",
+    "ru": "вращение, чередование, ротация",
+    "review": false
+  },
+  {
+    "id": "roughly_adverb",
+    "word": "roughly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Approximately without exact counting, or forcefully without gentle care.",
+    "examples": [
+      "The train ride from central station to the coast takes roughly fifty minutes.",
+      "Do not toss fragile camera boxes roughly into the back of moving vans.",
+      "Roughly two hundred neighbors attended Saturday's sunny apple festival in the park."
+    ],
+    "explanation": "Very common in everyday speaking for 'about/approximately' ('roughly half', 'roughly $20'), and literally for harsh handling ('treated roughly').",
+    "ru": "приблизительно, примерно, грубо",
+    "review": false
+  },
+  {
+    "id": "ruin_verb",
+    "word": "ruin",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To spoil, destroy, or damage something completely so it loses value or joy.",
+    "examples": [
+      "Adding too much salt at the last minute can ruin homemade vegetable soup.",
+      "Do not let one brief morning shower ruin your cheerful weekend camping spirit.",
+      "Red wine spilled on white wool carpets can permanently ruin delicate fibers."
+    ],
+    "explanation": "Transitive verb stronger than 'spoil' ('ruin a party', 'ruin your health', 'be financially ruined').",
+    "ru": "разрушать, портить, разорять",
+    "review": false
+  },
+  {
+    "id": "ruin_noun",
+    "word": "ruin",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Complete destruction or financial collapse, or broken remains of old stone buildings.",
+    "examples": [
+      "Hikers explored an overgrown stone abbey ruin sitting quietly above green sheep fields.",
+      "Careless overspending brought the historic family print shop near complete financial ruin.",
+      "After heavy floods, historic wooden river mills stood in sad total ruin."
+    ],
+    "explanation": "Uncountable for destruction/bankruptcy ('in ruin', 'financial ruin') and countable—usually plural 'ruins'—for ancient broken buildings ('Roman ruins').",
+    "ru": "разорение, гибель, руины",
+    "review": false
+  },
+  {
+    "id": "ruling_noun",
+    "word": "ruling",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official legal decision made by a judge, court, or sports official.",
+    "examples": [
+      "The judge issued a clear written ruling protecting tenants from sudden winter evictions.",
+      "Both teams accepted the referee's close ruling without arguing along the sidelines.",
+      "Lawyers studied the supreme court ruling carefully before advising small local banks."
+    ],
+    "explanation": "Countable formal noun common in law and sports ('court ruling', 'landmark ruling'). Also an adjective ('ruling party' = party currently governing).",
+    "ru": "постановление, решение суда, вердикт",
+    "review": false
+  },
+  {
+    "id": "rumor_noun",
+    "word": "rumor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unverified story or piece of gossip passing from person to person.",
+    "examples": [
+      "Do not repeat an office rumor unless you checked verified facts yourself first.",
+      "A silly rumor spread online claiming the beloved corner bakery would close Friday.",
+      "The coach laughed off every wild transfer rumor during his morning press chat."
+    ],
+    "explanation": "Countable noun ('spread a rumor', 'hear a rumor'). American spelling is 'rumor'; British English spells it 'rumour'.",
+    "ru": "слух, молва, сплетня",
+    "review": false
+  },
+  {
+    "id": "sacred_adjective",
+    "word": "sacred",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with God or religion and deeply respected, or too precious to break.",
+    "examples": [
+      "Visitors removed muddy shoes quietly before stepping inside the ancient sacred temple.",
+      "Many families treat Sunday evening dinners together as a sacred weekly tradition.",
+      "Mountain hikers respect sacred tribal springs by keeping trails completely clean and quiet."
+    ],
+    "explanation": "Used in religion ('sacred site', 'sacred music') and figuratively for deeply cherished values ('sacred promise').",
+    "ru": "священный, святой, неприкосновенный",
+    "review": false
+  },
+  {
+    "id": "sacrifice_noun",
+    "word": "sacrifice",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Giving up something valuable for a higher purpose or someone else's good.",
+    "examples": [
+      "Working two jobs for children's college fees was a quiet loving parental sacrifice.",
+      "Moving into a smaller flat felt like a worthwhile sacrifice to live debt-free.",
+      "Ancient temples performed seasonal grain offerings alongside traditional animal sacrifice rituals."
+    ],
+    "explanation": "Countable or uncountable noun ('make a sacrifice', 'at great personal sacrifice'). Used in everyday gratitude, sports, and religious history.",
+    "ru": "жертва, жертвоприношение",
+    "review": false
+  },
+  {
+    "id": "sacrifice_verb",
+    "word": "sacrifice",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To give up something important or enjoyable in order to achieve something better.",
+    "examples": [
+      "Never sacrifice eight hours of healthy nightly sleep just to watch late movies.",
+      "Smart chess players sometimes sacrifice one pawn early to gain strong center control.",
+      "Parents gladly sacrifice quiet weekend mornings to drive kids toward rainy soccer matches."
+    ],
+    "explanation": "Transitive verb ('sacrifice time for family', 'sacrifice quality for speed'). Also used in chess and ancient rituals.",
+    "ru": "жертвовать, приносить в жертву",
+    "review": false
+  },
+  {
+    "id": "safeguard_verb",
+    "word": "safeguard",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To protect someone or something valuable carefully from harm, loss, or misuse.",
+    "examples": [
+      "Strong password rules help safeguard private medical records inside neighborhood clinics.",
+      "Town parks were created to safeguard clean drinking springs from factory pollution.",
+      "Always wear sturdy ear protection to safeguard your hearing around loud power saws."
+    ],
+    "explanation": "Formal transitive verb ('safeguard rights', 'safeguard privacy', 'safeguard health'). Written as one word.",
+    "ru": "охранять, защищать, оберегать",
+    "review": false
+  },
+  {
+    "id": "safeguard_noun",
+    "word": "safeguard",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A rule, safety device, or step taken to prevent danger, mistakes, or unfairness.",
+    "examples": [
+      "Two-step phone codes provide an extra digital safeguard against stolen bank passwords.",
+      "Smoke detectors serve as a simple life-saving safeguard in every home bedroom.",
+      "Clear contract reviews act as a practical safeguard for first-time apartment renters."
+    ],
+    "explanation": "Countable noun ('safeguard against', 'built-in safeguard'). Common in law, finance, and safety engineering.",
+    "ru": "гарантия, мера предосторожности, защита",
+    "review": false
+  },
+  {
+    "id": "sake_noun",
+    "word": "sake",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Used in fixed phrases meaning for the benefit, purpose, or love of someone.",
+    "examples": [
+      "Quit smoking today for the sake of your own lungs and your family.",
+      "Let us keep instructions short and plain for the sake of clarity.",
+      "Never argue just for argument's sake when both people actually want peace."
+    ],
+    "explanation": "Used almost exclusively in 'for the sake of ...' or 'for God's/goodness'/pet's sake!'. Note silent 'e' (unlike Japanese 'sake' rice wine).",
+    "ru": "ради, для блага",
+    "review": false
+  },
+  {
+    "id": "sanction_noun",
+    "word": "sanction",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official penalty restricting trade or rights, or formal permission/approval.",
+    "examples": [
+      "Repeated rule violations brought a heavy financial sanction against the careless bank.",
+      "Several nations imposed a trade sanction limiting luxury exports over the border dispute.",
+      "No new building work can begin downtown without official city council sanction."
+    ],
+    "explanation": "Careful: this word has two opposite senses! Plural 'sanctions' usually means trade/legal penalties ('impose sanctions'), while singular 'sanction' in formal prose can mean official approval.",
+    "ru": "санкция, наказание, разрешение",
+    "review": false
+  },
+  {
+    "id": "satisfaction_noun",
+    "word": "satisfaction",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A warm happy feeling of pride or pleasure after achieving or receiving something good.",
+    "examples": [
+      "Growing your own crisp tomatoes brings huge quiet satisfaction every summer evening.",
+      "Our neighborhood shop guarantees complete customer satisfaction or an easy cash refund.",
+      "She smiled with deep satisfaction after handing in her final typed thesis."
+    ],
+    "explanation": "Uncountable noun ('to my satisfaction', 'customer satisfaction', 'job satisfaction'). Opposite: 'dissatisfaction'.",
+    "ru": "удовлетворение, удовольствие",
+    "review": false
+  },
+  {
+    "id": "say_noun",
+    "word": "say",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The right or chance to express your opinion and influence an important decision.",
+    "examples": [
+      "Every neighborhood resident deserves a fair say in how park funds get spent.",
+      "Senior teachers usually have the final say on choosing new reading workbooks.",
+      "Students were thrilled to have some say over Friday afternoon club sports."
+    ],
+    "explanation": "Singular countable noun used in phrases like 'have a say in', 'have the final say on', and 'have no say'.",
+    "ru": "право голоса, мнение, решающее слово",
+    "review": false
+  },
+  {
+    "id": "scam_noun",
+    "word": "scam",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A dishonest clever trick designed to cheat people out of money or personal details.",
+    "examples": [
+      "Never click suspicious prize text messages because nearly every one is a scam.",
+      "Police warned elderly residents about a fake utility bill phone scam this week.",
+      "Checking official store addresses online helps shoppers avoid every holiday ticket scam."
+    ],
+    "explanation": "Informal yet ubiquitous countable noun ('online scam', 'phishing scam', 'fall for a scam').",
+    "ru": "афера, мошенничество, обман",
+    "review": false
+  },
+  {
+    "id": "scam_verb",
+    "word": "scam",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cheat or trick someone cleverly into giving away money or private data.",
+    "examples": [
+      "Fake rental listings often try to scam eager students out of upfront deposits.",
+      "Strong bank fraud alerts help stop criminals trying to scam busy shoppers online.",
+      "Never trust callers promising easy riches who only want to scam trusting people."
+    ],
+    "explanation": "Informal transitive verb ('scam someone out of $200'). Double 'm' in 'scammed' and 'scamming'.",
+    "ru": "обманывать, надувать, выманивать деньги",
+    "review": false
+  }
+]

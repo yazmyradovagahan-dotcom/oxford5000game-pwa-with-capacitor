@@ -1,0 +1,377 @@
+[
+  {
+    "id": "packet_noun",
+    "word": "packet",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small flat paper or plastic package holding snacks, seeds, or digital data.",
+    "examples": [
+      "Tear open a small foil packet of dry yeast before mixing bread dough.",
+      "Grandmother tucked two sugar cookies inside a neat paper packet for lunch.",
+      "Online video streams break films into tiny data packets, sending each packet fast."
+    ],
+    "explanation": "Countable noun ('a packet of seeds', 'a packet of soup'). In British English, 'a packet of chips/biscuits' is everyday speech (US uses 'bag/pack').",
+    "ru": "пакетик, упаковка, пакет (данных)",
+    "review": false
+  },
+  {
+    "id": "pad_noun",
+    "word": "pad",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A stack of blank sheets, a soft protective cushion, or a helicopter landing spot.",
+    "examples": [
+      "Keep a small yellow sticky note pad beside the phone for quick messages.",
+      "Every skateboard beginner should wear a sturdy knee pad before trying steep ramps.",
+      "Rescuers cleared tall weeds around the hospital roof helicopter landing pad."
+    ],
+    "explanation": "Countable noun with several everyday uses: writing paper ('notepad'), protective gear ('elbow pad'), flat landing area ('launch pad'), and animal paw cushions.",
+    "ru": "блокнот, накладка, подушечка, площадка",
+    "review": false
+  },
+  {
+    "id": "palm_noun",
+    "word": "palm",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The flat inner surface of your hand, or a tall tropical tree with fan leaves.",
+    "examples": [
+      "Hold the warm shiny chestnut gently inside the open palm of your hand.",
+      "Tall coconut palm trees swayed gracefully above the warm sandy island beach.",
+      "She read the tiny address written in ink across her left palm."
+    ],
+    "explanation": "Countable noun with two common meanings: the inside of your hand and tropical trees ('palm tree', 'palm oil'). Note the silent 'l' ('pahm').",
+    "ru": "ладонь, пальма",
+    "review": false
+  },
+  {
+    "id": "pandemic_noun",
+    "word": "pandemic",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A widespread outbreak of an infectious disease spreading across multiple countries worldwide.",
+    "examples": [
+      "During the global pandemic, neighborhood schools quickly shifted lessons onto laptop video calls.",
+      "Medical scientists share lab data globally to prepare faster before any future pandemic.",
+      "Libraries loaned free e-books continuously throughout every month of the quiet pandemic."
+    ],
+    "explanation": "Countable noun ('global pandemic'). Stronger and geographically wider than an 'epidemic' (which stays in one country or region).",
+    "ru": "пандемия",
+    "review": false
+  },
+  {
+    "id": "pandemic_adjective",
+    "word": "pandemic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Spreading widely across countries and continents and affecting huge populations.",
+    "examples": [
+      "Hospital nurses reviewed emergency pandemic response plans before the busy winter season.",
+      "Governments stored spare masks to prepare for any sudden pandemic flu outbreak.",
+      "Remote work tools expanded rapidly following recent pandemic travel restrictions across Europe."
+    ],
+    "explanation": "Used directly before nouns ('pandemic flu', 'pandemic planning', 'pandemic era').",
+    "ru": "пандемический",
+    "review": false
+  },
+  {
+    "id": "panic_noun",
+    "word": "panic",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sudden overwhelming feeling of fear that stops calm, clear thinking.",
+    "examples": [
+      "Practice slow deep breathing whenever sudden test panic hits during hard exams.",
+      "False fire alarms can trigger dangerous panic inside crowded theater hallways if unchecked.",
+      "In a moment of morning panic, he thought he had lost his passport."
+    ],
+    "explanation": "Uncountable or singular countable noun ('in a panic', 'pure panic', 'panic buying'). Also a verb (past tense adds 'k': 'panicked').",
+    "ru": "паника, переполох",
+    "review": false
+  },
+  {
+    "id": "parade_noun",
+    "word": "parade",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A festive public procession of marching bands, floats, and crowds down a street.",
+    "examples": [
+      "Children waved tiny flags along main street watching Saturday's colorful spring parade.",
+      "High school drummers practiced all summer for the annual Thanksgiving morning parade.",
+      "Rain clouds scattered just ten minutes before the holiday lantern parade began."
+    ],
+    "explanation": "Countable noun ('hold a parade', 'pride parade', 'fashion parade').",
+    "ru": "парад, шествие",
+    "review": false
+  },
+  {
+    "id": "parallel_adjective",
+    "word": "parallel",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Running side by side at the same distance without ever meeting, or very similar.",
+    "examples": [
+      "Steel train rails stay strictly parallel across hundreds of miles of open prairie.",
+      "Learning parallel parking takes patience yet becomes easy after practicing three weekends.",
+      "Two separate research teams reached remarkably parallel conclusions using different lab methods."
+    ],
+    "explanation": "Follow with 'to' or 'with' ('parallel to the river'). Spelling watch: double 'l' in the middle, single 'l' at the end ('p-a-r-a-l-l-e-l').",
+    "ru": "параллельный, схожий",
+    "review": false
+  },
+  {
+    "id": "parallel_noun",
+    "word": "parallel",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A clear similarity between two different situations, or an imaginary latitude line.",
+    "examples": [
+      "Historians drew an interesting parallel between nineteenth-century railways and modern fiber networks.",
+      "There is no exact historical parallel for how quickly smartphones reshaped daily reading.",
+      "Maps mark the forty-ninth parallel forming part of the border with Canada."
+    ],
+    "explanation": "Countable noun ('draw a parallel between A and B', 'without parallel' = unmatched).",
+    "ru": "параллель, аналогия, сходство",
+    "review": false
+  },
+  {
+    "id": "parameter_noun",
+    "word": "parameter",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A measurable limit, rule, or setting that controls how a system or plan operates.",
+    "examples": [
+      "Set a clear daily budget parameter before browsing expensive camera lenses online.",
+      "Engineers tested each wing parameter carefully inside the noisy campus wind tunnel.",
+      "Every search function uses an optional speed parameter to sort matching results quickly."
+    ],
+    "explanation": "Countable technical and formal noun, frequently plural ('within parameters', 'set parameters'). Do not confuse with 'perimeter' (outer boundary distance).",
+    "ru": "параметр, критерий, ограничение",
+    "review": false
+  },
+  {
+    "id": "parental_adjective",
+    "word": "parental",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to parents and their role, rights, or care for children.",
+    "examples": [
+      "Field trip forms require a signed parental permission note before Friday morning departure.",
+      "Both new mothers and fathers benefit from paid parental leave after birth.",
+      "Consistent parental encouragement helps shy young readers enjoy challenging chapter books."
+    ],
+    "explanation": "Formal adjective placed only before nouns ('parental guidance', 'parental leave', 'parental control').",
+    "ru": "родительский",
+    "review": false
+  },
+  {
+    "id": "parliament_noun",
+    "word": "parliament",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The elected national assembly in many countries that debates and passes laws.",
+    "examples": [
+      "Members of parliament debated cleaner national train funding late into Tuesday evening.",
+      "Tourists photographed the tall historic clock tower beside the riverside parliament building.",
+      "Canada's federal parliament meets inside stone gothic halls overlooking the Ottawa River."
+    ],
+    "explanation": "Countable noun, often capitalized without 'the' when naming a specific country's legislature ('Parliament passed the bill'). Related adjective: 'parliamentary'.",
+    "ru": "парламент",
+    "review": false
+  },
+  {
+    "id": "partial_adjective",
+    "word": "partial",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not complete or whole, or unfairly favoring one side over another.",
+    "examples": [
+      "Because rain interrupted the outdoor play, ticket holders received a partial refund.",
+      "Clouds parted slightly to offer a partial view of the summer moon eclipse.",
+      "Parents try never to appear partial toward one sibling during small household disputes."
+    ],
+    "explanation": "Opposite of 'total/complete' ('partial success') and of 'impartial' (unbiased). Informal British idiom: 'be partial to chocolate' means really like it.",
+    "ru": "частичный, неполный, предвзятый",
+    "review": false
+  },
+  {
+    "id": "partially_adverb",
+    "word": "partially",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Only partly and not completely.",
+    "examples": [
+      "Fallen autumn leaves partially covered the narrow stone path through the quiet woods.",
+      "Our sunny weekend picnic was partially spoiled by sudden afternoon wind gusts.",
+      "The historic theater's roof renovation is partially funded by local community donations."
+    ],
+    "explanation": "Formal synonym of 'partly' ('partially responsible', 'partially open', 'partially funded'). Opposite: 'completely' or 'fully'.",
+    "ru": "частично, отчасти",
+    "review": false
+  },
+  {
+    "id": "participation_noun",
+    "word": "participation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of joining in and taking an active part in an activity or decision.",
+    "examples": [
+      "Friendly group games encourage active participation from every quiet student in class.",
+      "High voter participation strengthens local town council decisions on parks and schools.",
+      "Thank you for your generous participation in Saturday's neighborhood river cleanup project!"
+    ],
+    "explanation": "Uncountable noun ('active participation', 'participation in'). Related verb: 'participate'.",
+    "ru": "участие, вовлечённость",
+    "review": false
+  },
+  {
+    "id": "partnership_noun",
+    "word": "partnership",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A close cooperative relationship between two people, organizations, or business owners.",
+    "examples": [
+      "Two talented sisters formed a joyful business partnership opening our favorite corner bakery.",
+      "Close partnership between local hospitals and schools keeps neighborhood clinics stocked year-round.",
+      "We worked in partnership with city foresters to plant two hundred oak saplings."
+    ],
+    "explanation": "Countable or uncountable noun ('in partnership with', 'equal partnership').",
+    "ru": "партнёрство, сотрудничество, товарищество",
+    "review": false
+  },
+  {
+    "id": "part-time_adjective",
+    "word": "part-time",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Involving fewer working or study hours per week than a standard full schedule.",
+    "examples": [
+      "She took a part-time weekend job at the campus bookstore during college.",
+      "Our clinic offers flexible part-time schedules for nurses caring for young toddlers.",
+      "Studying English in an evening part-time class fits easily around busy workdays."
+    ],
+    "explanation": "Hyphenated before nouns ('part-time job', 'part-time student'). Opposite: 'full-time'.",
+    "ru": "неполный, с частичной занятостью",
+    "review": false
+  },
+  {
+    "id": "part-time_adverb",
+    "word": "part-time",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "For only part of the normal working week rather than full daily hours.",
+    "examples": [
+      "My grandfather still enjoys working part-time three mornings weekly at the hardware shop.",
+      "After their baby arrived, both parents chose to work part-time for one year.",
+      "Many graduate students tutor high school math part-time while writing their research theses."
+    ],
+    "explanation": "Used after verbs ('work part-time', 'study part-time'). Hyphenated consistently in standard American style.",
+    "ru": "на полставки, неполный рабочий день",
+    "review": false
+  },
+  {
+    "id": "passing_noun",
+    "word": "passing",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The going by of time, a gentle polite way of saying death, or sports ball-throwing.",
+    "examples": [
+      "With the quiet passing of years, small oak saplings grew into tall shade trees.",
+      "Neighbors gathered warmly to honor the peaceful passing of our beloved retired postman.",
+      "Crisp short passing between midfielders helped our soccer team keep steady ball control."
+    ],
+    "explanation": "Used formally/gently for someone's death ('sad passing'), the flow of time ('the passing of time'), and ball sports. Idiom: 'in passing' (briefly/casually).",
+    "ru": "течение (времени), кончина, передача (паса)",
+    "review": false
+  },
+  {
+    "id": "passionate_adjective",
+    "word": "passionate",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Having very strong feelings, enthusiasm, or love for something or someone.",
+    "examples": [
+      "Our music teacher is deeply passionate about helping shy teenagers sing on stage.",
+      "The chef gave a passionate speech about protecting traditional family farms in Italy.",
+      "She has always been passionate about marine biology and protecting ocean reefs."
+    ],
+    "explanation": "Used with 'about' when naming an interest or cause ('passionate about art'). Common adverbs before it include 'deeply' and 'genuinely'.",
+    "ru": "страстный, увлечённый, пылкий",
+    "review": false
+  },
+  {
+    "id": "passive_adjective",
+    "word": "passive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Accepting what happens without acting or resisting, or a quiet grammar verb form.",
+    "examples": [
+      "Active spelling practice teaches words far faster than passive reading alone before bed.",
+      "Do not remain passive if unfair playground bullying happens right in front of you.",
+      "Students learned when to avoid passive verb forms in clear everyday emails."
+    ],
+    "explanation": "Opposite of 'active'. Used for quiet/unassertive behavior ('passive viewer'), solar/home design ('passive heating'), and grammar ('passive voice').",
+    "ru": "пассивный, бездействующий, страдательный",
+    "review": false
+  },
+  {
+    "id": "password_noun",
+    "word": "password",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A secret combination of letters and numbers typed to unlock an account or device.",
+    "examples": [
+      "Choose a unique long password for your bank account rather than reusing dates.",
+      "Never write your work email password on sticky notes glued to office monitors.",
+      "Click the reset link if you forgot your old library login password."
+    ],
+    "explanation": "Countable noun in security and computing ('password manager', 'reset your password').",
+    "ru": "пароль",
+    "review": false
+  },
+  {
+    "id": "pastor_noun",
+    "word": "pastor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A Christian minister or spiritual leader in charge of a local church congregation.",
+    "examples": [
+      "Our neighborhood pastor organized hot winter meals inside the church hall every Wednesday.",
+      "The kind young pastor visited sick hospital members with warm words and flowers.",
+      "Before starting the choir concert, Pastor Davis thanked every volunteer musician warmly."
+    ],
+    "explanation": "Countable noun used mainly in Protestant churches (like 'minister' or 'priest' in other traditions).",
+    "ru": "пастор, священник",
+    "review": false
+  },
+  {
+    "id": "patch_noun",
+    "word": "patch",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small piece of cloth or rubber covering a hole, or a small area of land.",
+    "examples": [
+      "Sew a sturdy denim patch over your torn jeans knee so they last.",
+      "Sunlight warmed a bright patch of wild daisies beside our wooden garden fence.",
+      "Check your bicycle tire carefully before gluing a rubber repair patch cleanly."
+    ],
+    "explanation": "Countable noun ('vegetable patch', 'rough patch' = temporary difficult time, 'software patch' = quick bug fix).",
+    "ru": "заплатка, участок, исправление",
+    "review": false
+  },
+  {
+    "id": "patent_noun",
+    "word": "patent",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official legal document giving an inventor sole rights to make or sell an invention.",
+    "examples": [
+      "The young engineer filed a legal patent for her folding solar bicycle lock.",
+      "Without a valid patent, rival factories could copy new medical tools immediately.",
+      "Pharmaceutical patent protections usually expire after twenty years, allowing cheaper generic pills."
+    ],
+    "explanation": "Countable noun ('apply for a patent', 'hold a patent', 'patent office'). Can also be a verb or adjective ('patent leather' = shiny leather).",
+    "ru": "патент",
+    "review": false
+  }
+]

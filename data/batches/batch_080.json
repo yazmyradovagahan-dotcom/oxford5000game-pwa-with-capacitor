@@ -1,0 +1,377 @@
+[
+  {
+    "id": "threshold_noun",
+    "word": "threshold",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The bottom sill of a doorway, or the starting level where a change begins.",
+    "examples": [
+      "Guests removed snowy boots neatly right inside the warm wooden front threshold.",
+      "Our noisy street sits just below the legal city nighttime noise threshold.",
+      "Graduating high school students stand proudly on the threshold of exciting adult life."
+    ],
+    "explanation": "Countable noun used physically ('cross the threshold'), scientifically ('pain threshold', 'income threshold'), and figuratively ('on the threshold of discovery').",
+    "ru": "порог, предел, преддверие",
+    "review": false
+  },
+  {
+    "id": "thrilled_adjective",
+    "word": "thrilled",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely happy, delighted, and excited about wonderful news or plans.",
+    "examples": [
+      "Parents were absolutely thrilled when both twins won full music college scholarships.",
+      "Our dog looks thrilled whenever anyone grabs his favorite red walking leash.",
+      "I am thrilled to hear your grandmother recovered smoothly from knee surgery!"
+    ],
+    "explanation": "Extreme adjective, so never say 'very thrilled'—use 'absolutely thrilled' or 'really thrilled'. Common patterns: 'thrilled with/about', 'thrilled to hear'.",
+    "ru": "в восторге, в восхищении, счастлив",
+    "review": false
+  },
+  {
+    "id": "thrive_verb",
+    "word": "thrive",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To grow, develop, and succeed vigorously in a healthy, lively way.",
+    "examples": [
+      "Sweet basil plants thrive best on sunny warm kitchen windowsills with steady water.",
+      "Small independent bakeries often thrive when neighbors walk downtown instead of driving.",
+      "Curious young learners thrive inside calm classrooms that encourage asking bold questions."
+    ],
+    "explanation": "Positive intransitive verb ('thrive on challenges', 'thrive in sunlight'). Regular ('thrived') or occasionally irregular ('throve', 'thriven').",
+    "ru": "процветать, буйно расти, преуспевать",
+    "review": false
+  },
+  {
+    "id": "thumb_noun",
+    "word": "thumb",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The short thick inner finger on each hand opposite the other four fingers.",
+    "examples": [
+      "Hold the wooden cutting board steady while keeping your thumb curled safely away.",
+      "Happy swimmers gave coaches a big cheerful thumb up before diving in.",
+      "I accidentally pressed my right thumb against the hot tea kettle lid."
+    ],
+    "explanation": "Countable body noun. Silent final 'b' ('thum'). Common idioms: 'rule of thumb' (practical rough rule) and 'thumbs up' (approval).",
+    "ru": "большой палец (руки)",
+    "review": false
+  },
+  {
+    "id": "tide_noun",
+    "word": "tide",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The regular daily rise and fall of ocean water, or a strong general trend.",
+    "examples": [
+      "Check coastal tide tables before walking out onto low sandy sea caves.",
+      "Rising evening tide slowly covered smooth warm pebbles along the quiet rocky beach.",
+      "Young voters helped turn the public tide toward cleaner solar bus fleets."
+    ],
+    "explanation": "Countable or singular noun ('high tide', 'low tide', 'turn the tide' = reverse an unfavorable situation).",
+    "ru": "прилив и отлив, волна, тенденция",
+    "review": false
+  },
+  {
+    "id": "tighten_verb",
+    "word": "tighten",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To make a screw, rope, or rule firmer and stricter, or become tighter.",
+    "examples": [
+      "Use a small wrench to tighten loose bicycle seat bolts before riding.",
+      "City schools will tighten morning gate security rules starting next Monday morning.",
+      "Rising grocery bills forced families to tighten monthly entertainment budgets slightly this winter."
+    ],
+    "explanation": "Works with an object ('tighten a belt', 'tighten rules') or without one ('her grip tightened'). Opposite: 'loosen' or 'relax'.",
+    "ru": "затягивать, ужесточать, сжиматься",
+    "review": false
+  },
+  {
+    "id": "timber_noun",
+    "word": "timber",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Trees grown for wood, or cut wooden beams used for building houses and furniture.",
+    "examples": [
+      "Workers stacked fresh pine timber neatly inside the dry carpenter's shed before rain.",
+      "Sustainable forestry protects northern timber reserves while planting two saplings per tree.",
+      "Heavy dark oak timber frames give the historic barn remarkable strength today."
+    ],
+    "explanation": "Uncountable for construction wood ('timber industry'), and countable for individual large wooden roof beams ('oak timbers'). In US construction, 'lumber' is also common.",
+    "ru": "древесина, лесоматериалы, брус",
+    "review": false
+  },
+  {
+    "id": "timely_adjective",
+    "word": "timely",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening at the exact right helpful moment when it is most needed.",
+    "examples": [
+      "Thank you for your timely reminder right before scholarship applications closed tonight!",
+      "Timely medical care prevented a mild summer ear infection from growing worse.",
+      "April rain arrived in a timely burst just after farmers planted corn seeds."
+    ],
+    "explanation": "Positive adjective ending in '-ly' (NOT an adverb!). Common collocations: 'timely manner', 'timely fashion', 'timely intervention'. Opposite: 'untimely'.",
+    "ru": "своевременный, удачный по времени",
+    "review": false
+  },
+  {
+    "id": "timeline_noun",
+    "word": "timeline",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A straight line or schedule showing dates and events in order over time.",
+    "examples": [
+      "Draw a clear historical timeline showing major railway inventions from 1800 to 1900.",
+      "Contractors shared a realistic kitchen repair timeline covering electrical work and painting.",
+      "Check the project timeline carefully so no spelling batch misses its Friday target."
+    ],
+    "explanation": "Countable noun ('project timeline', 'historical timeline', 'social media timeline'). Written as one solid word.",
+    "ru": "хронология, график, временная шкала",
+    "review": false
+  },
+  {
+    "id": "timing_noun",
+    "word": "timing",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "When something happens, or skill at choosing the exact best moment to act.",
+    "examples": [
+      "Good comic timing makes even a very simple joke sound twice as funny.",
+      "What terrible timing—our umbrella broke right as heavy rain started pouring!",
+      "Careful traffic light timing keeps morning buses moving smoothly along main street."
+    ],
+    "explanation": "Uncountable noun ('good/bad timing', 'perfect timing'). Never say 'a timing'.",
+    "ru": "выбор времени, синхронизация, чувство такта",
+    "review": false
+  },
+  {
+    "id": "tissue_noun",
+    "word": "tissue",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Soft thin paper for wiping noses or wrapping gifts, or living body cells.",
+    "examples": [
+      "Keep a small pocket tissue pack handy during chilly spring allergy season.",
+      "Wrap fragile glass mugs inside soft white tissue paper before packing moving boxes.",
+      "Healthy plant leaves and human muscle tissue both heal faster with water."
+    ],
+    "explanation": "Countable for disposable paper handkerchiefs ('a tissue', 'box of tissues') and uncountable in biology ('brain tissue', 'scar tissue').",
+    "ru": "бумажный платок, салфетка, ткань (биол.)",
+    "review": false
+  },
+  {
+    "id": "tobacco_noun",
+    "word": "tobacco",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Dried plant leaves used for making cigarettes, cigars, and pipe smoke.",
+    "examples": [
+      "Strict public health laws forbid selling tobacco products to anyone under twenty-one.",
+      "Broad green tobacco leaves once hung drying inside tall wooden southern farm barns.",
+      "Taxes on tobacco helped fund local hospital lung clinics across the region."
+    ],
+    "explanation": "Uncountable noun (never 'a tobacco' or 'tobaccos'). Spelling watch: one 'b', double 'c' ('t-o-b-a-c-c-o').",
+    "ru": "табак",
+    "review": false
+  },
+  {
+    "id": "tolerance_noun",
+    "word": "tolerance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Respectful patience toward differing beliefs, or ability to endure pain or cold.",
+    "examples": [
+      "Schools encourage mutual tolerance and kindness among students from diverse cultural backgrounds.",
+      "Regular winter hikes gradually build better physical tolerance for chilly northern winds.",
+      "Our clinic enforces zero tolerance for rude shouting toward hardworking reception nurses."
+    ],
+    "explanation": "Uncountable noun ('zero tolerance', 'religious tolerance', 'build tolerance to'). Opposite: 'intolerance'.",
+    "ru": "терпимость, толерантность, переносимость",
+    "review": false
+  },
+  {
+    "id": "tolerate_verb",
+    "word": "tolerate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To allow something you dislike without stopping it, or endure discomfort calmly.",
+    "examples": [
+      "Strict teachers will never tolerate loud whispering or cheating during final quizzes.",
+      "Hardy mountain goats easily tolerate freezing gusts where few leafy trees survive.",
+      "Neighbors politely tolerate occasional Saturday lawn mowing until noon."
+    ],
+    "explanation": "Transitive verb ('tolerate noise', 'tolerate heat'). Means 'put up with' rather than actively liking or approving.",
+    "ru": "терпеть, допускать, переносить",
+    "review": false
+  },
+  {
+    "id": "toll_noun",
+    "word": "toll",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money paid to cross a bridge or road, or total deaths and harm caused.",
+    "examples": [
+      "Drivers pay a three-dollar bridge toll electronically using small windshield cards today.",
+      "Sleepless night shifts can take a heavy physical toll on emergency doctors.",
+      "Emergency agencies updated the storm damage toll after inspecting flooded coastal roads."
+    ],
+    "explanation": "Countable noun ('highway toll', 'death toll'). Key idiom: 'take a heavy toll on' (cause serious harm or exhaustion over time).",
+    "ru": "пошлина, плата за проезд, число жертв, урон",
+    "review": false
+  },
+  {
+    "id": "top_verb",
+    "word": "top",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To be at the highest rank or amount, beat a record, or cover food.",
+    "examples": [
+      "Fresh whipped cream and sliced strawberries top our crisp golden weekend waffles nicely.",
+      "Her thoughtful mystery novel looks set to top national bestseller lists next week.",
+      "How could anyone possibly top such a thoughtful surprise birthday picnic?"
+    ],
+    "explanation": "Transitive verb ('top the charts', 'top a pizza with cheese', 'hard to top that'). Double 'p' in 'topped' and 'topping'.",
+    "ru": "возглавлять, превосходить, покрывать сверху",
+    "review": false
+  },
+  {
+    "id": "torture_noun",
+    "word": "torture",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Cruel physical or mental pain inflicted intentionally, or unbearable waiting/boredom (informal).",
+    "examples": [
+      "International treaties strictly ban torture of any prisoner under all circumstances worldwide.",
+      "Waiting three slow days for college exam results felt like pure mental torture!",
+      "Human rights courts prosecuted officials who tolerated secret prison torture."
+    ],
+    "explanation": "Uncountable legal/human-rights noun ('ban torture'), and used lightly as exaggeration in everyday speech ('sitting through that dull lecture was torture').",
+    "ru": "пытка, истязание, мучение",
+    "review": false
+  },
+  {
+    "id": "torture_verb",
+    "word": "torture",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cause extreme deliberate physical pain or mental suffering to someone.",
+    "examples": [
+      "International law strictly forbids soldiers to torture captured prisoners during wartime conflicts.",
+      "Do not torture yourself over one awkward mistake from three years ago.",
+      "Cruel animal laws punish owners who deliberately neglect or torture helpless pets."
+    ],
+    "explanation": "Transitive verb used in law/human rights and figuratively ('torture yourself with guilt').",
+    "ru": "пытать, мучить, терзать",
+    "review": false
+  },
+  {
+    "id": "toss_verb",
+    "word": "toss",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To throw something lightly and casually, flip a coin, or mix salad gently.",
+    "examples": [
+      "Referees toss a shiny silver coin before kickoff to choose field sides.",
+      "Lightly toss crisp lettuce leaves with lemon juice right before serving dinner.",
+      "Wait until you reach trash bins before you toss empty paper cups."
+    ],
+    "explanation": "Lighter and more casual than 'throw' ('toss a ball', 'toss a coin', 'toss and turn' = sleep restlessly).",
+    "ru": "бросать, подбрасывать, перемешивать (салат)",
+    "review": false
+  },
+  {
+    "id": "total_verb",
+    "word": "total",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To add up to a particular final sum or number, or wreck a car completely (US).",
+    "examples": [
+      "Monthly electricity and internet bills together total nearly one hundred forty dollars.",
+      "Volunteers cheered when donated library books began to total over three thousand volumes.",
+      "Sliding onto icy highway barriers can sadly total an older family car easily."
+    ],
+    "explanation": "Works as a linking/transitive verb meaning 'add up to' (never 'total up to'). In US informal speech, 'total a car' means damage it beyond repair.",
+    "ru": "составлять в сумме, насчитывать, разбить вдребезги",
+    "review": false
+  },
+  {
+    "id": "tournament_noun",
+    "word": "tournament",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An organized sports or game competition involving several matches to crown one winner.",
+    "examples": [
+      "Sixteen regional youth chess clubs competed in Saturday's friendly all-day tournament.",
+      "Our school volleyball squad trained hard all autumn for the winter tournament.",
+      "Tennis fans watched rain delays postpone the outdoor grass tournament semifinal."
+    ],
+    "explanation": "Countable sports and games noun ('win a tournament', 'knockout tournament', 'golf tournament').",
+    "ru": "турнир, соревнование",
+    "review": false
+  },
+  {
+    "id": "toxic_adjective",
+    "word": "toxic",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Poisonous and harmful to health or nature, or deeply unhealthy emotionally.",
+    "examples": [
+      "Never mix household bleach with ammonia cleaners because toxic fumes form immediately.",
+      "Keep colorful garden berries away from curious toddlers in case they prove toxic.",
+      "Leaving a toxic workplace environment noticeably improved her daily sleep and mood."
+    ],
+    "explanation": "Used in chemistry/environment ('toxic waste', 'toxic chemicals') and modern psychology ('toxic relationship', 'toxic atmosphere').",
+    "ru": "токсичный, ядовитый, отравляющий",
+    "review": false
+  },
+  {
+    "id": "trace_verb",
+    "word": "trace",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To find the origin or location of something, or copy lines through thin paper.",
+    "examples": [
+      "Historians can trace this spicy noodle recipe back three hundred coastal years.",
+      "Young artists place transparent paper over maps to trace curvy coastlines neatly.",
+      "Health inspectors worked quickly to trace the source of contaminated lettuce bags."
+    ],
+    "explanation": "Transitive verb ('trace back to', 'trace a missing parcel', 'trace a drawing').",
+    "ru": "прослеживать, находить следы, обводить по контуру",
+    "review": false
+  },
+  {
+    "id": "trace_noun",
+    "word": "trace",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A tiny amount, mark, or clue showing someone or something was there.",
+    "examples": [
+      "Our lost cat vanished without leaving a single paw trace across wet mud.",
+      "Lab tests detected a tiny trace of peanut oil inside the plain cookie.",
+      "Careful campers pack out all trash leaving zero trace beside forest streams."
+    ],
+    "explanation": "Countable or uncountable noun ('vanish without a trace', 'leave no trace', 'trace of humor').",
+    "ru": "след, отпечаток, крупица",
+    "review": false
+  },
+  {
+    "id": "trademark_noun",
+    "word": "trademark",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A legally registered brand name or symbol, or someone's famous recognizable habit.",
+    "examples": [
+      "Our small coffee roaster registered its green mountain logo as an official trademark.",
+      "Big red wool scarves became the cheerful weather presenter's famous television trademark.",
+      "Other bakeries cannot copy a protected business trademark without legal written permission."
+    ],
+    "explanation": "Countable noun ('registered trademark', ™). Also used as an adjective ('trademark smile' = signature style).",
+    "ru": "торговая марка, товарный знак, фирменный знак",
+    "review": false
+  }
+]

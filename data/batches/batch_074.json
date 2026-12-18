@@ -1,0 +1,377 @@
+[
+  {
+    "id": "spy_verb",
+    "word": "spy",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To secretly watch someone or collect private information about an organization or country.",
+    "examples": [
+      "The company fired a manager who tried to spy on rival research teams.",
+      "Hackers used hidden software to spy on users through their laptop webcams.",
+      "In the quiet village, neighbors sometimes spy on each other from behind curtains."
+    ],
+    "explanation": "Usually followed by 'on' ('spy on somebody'). In older or literary English, it can also mean 'suddenly notice'.",
+    "ru": "шпионить, выслеживать, подсматривать",
+    "review": false
+  },
+  {
+    "id": "squad_noun",
+    "word": "squad",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small group of people trained to work together, especially in sports or police.",
+    "examples": [
+      "The coach named twenty-three players in the national football squad for the tournament.",
+      "A special police squad arrived quickly to inspect the suspicious package.",
+      "She was proud to earn a place in the school swimming squad this autumn."
+    ],
+    "explanation": "Countable collective noun ('a bomb squad', 'the Olympic squad'); in British English, it can take either a singular or plural verb.",
+    "ru": "команда, отряд, состав",
+    "review": false
+  },
+  {
+    "id": "squeeze_verb",
+    "word": "squeeze",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To press something firmly from two sides, or to fit into a tight space.",
+    "examples": [
+      "Cut the fresh lemon in half and squeeze the juice over the grilled fish.",
+      "Five passengers had to squeeze into the small taxi with all their suitcases.",
+      "Gentle nurses sometimes squeeze a patient's hand to offer comfort before surgery."
+    ],
+    "explanation": "Used both transitively ('squeeze a tube of toothpaste') and intransitively ('squeeze through a narrow gap').",
+    "ru": "сжимать, выжимать, втискиваться",
+    "review": false
+  },
+  {
+    "id": "stab_verb",
+    "word": "stab",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To push a knife or other sharp object into someone or something.",
+    "examples": [
+      "Police arrested the suspect who threatened to stab the shopkeeper during the robbery.",
+      "Use a sharp fork to stab the potatoes and check if they are soft.",
+      "In the stage play, the villain tries to stab the king from behind."
+    ],
+    "explanation": "Past tense and past participle are 'stabbed' (double 'b'). Also used figuratively in 'stab someone in the back' (betray someone).",
+    "ru": "ударить ножом, вонзить, проткнуть",
+    "review": false
+  },
+  {
+    "id": "stability_noun",
+    "word": "stability",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of being steady, secure, and unlikely to change suddenly or collapse.",
+    "examples": [
+      "Small businesses need long-term economic stability in order to plan new investments.",
+      "Wide boots give hikers greater stability when walking across wet mountain rocks.",
+      "After years of moving cities, our family finally found peace and stability here."
+    ],
+    "explanation": "Uncountable noun often used with 'political', 'financial', or 'emotional'. Its opposite is 'instability'.",
+    "ru": "стабильность, устойчивость",
+    "review": false
+  },
+  {
+    "id": "stabilize_verb",
+    "word": "stabilize",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To become steady and stop changing, or to make something become steady.",
+    "examples": [
+      "Doctors worked quickly to stabilize the injured climber before moving him to intensive care.",
+      "Economists expect house prices to stabilize after rising sharply for three years.",
+      "Metal support beams help stabilize the old stone wall against strong winter winds."
+    ],
+    "explanation": "Used both transitively ('stabilize the currency') and intransitively ('his condition stabilized'). British spelling can also be 'stabilise'.",
+    "ru": "стабилизировать, стабилизироваться",
+    "review": false
+  },
+  {
+    "id": "stake_noun",
+    "word": "stake",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money or an interest risked in a business or game, or a wooden post.",
+    "examples": [
+      "The investor bought a twenty percent stake in the growing solar energy company.",
+      "With her entire career at stake, she prepared carefully for the final interview.",
+      "Tie the young rose bush to a wooden stake before the wind breaks it."
+    ],
+    "explanation": "Common in business ('hold a stake in') and in the idiom 'at stake' (at risk of being won or lost).",
+    "ru": "доля, ставка, кол",
+    "review": false
+  },
+  {
+    "id": "stall_noun",
+    "word": "stall",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A small table or open shop in a market, or an enclosed space for an animal.",
+    "examples": [
+      "Every Saturday morning, we buy fresh strawberries from a wooden stall at the market.",
+      "Each horse has its own clean stall inside the warm red barn.",
+      "The school set up a book stall in the hallway to raise charity funds."
+    ],
+    "explanation": "Countable noun also used in British English for an individual toilet cubicle or for the front seats in a theater ('the stalls').",
+    "ru": "прилавок, киоск, стойло",
+    "review": false
+  },
+  {
+    "id": "stance_noun",
+    "word": "stance",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A clear opinion or attitude toward an issue, or the way someone stands.",
+    "examples": [
+      "The university took a firm stance against cheating in all online exams.",
+      "Keep a balanced stance with your feet apart before swinging the golf club.",
+      "Voters wanted to know the candidate's stance on public transport and healthcare."
+    ],
+    "explanation": "Countable noun frequently paired with 'take a stance on' or 'adopt a stance'. Used in both politics and sports.",
+    "ru": "позиция, отношение, стойка",
+    "review": false
+  },
+  {
+    "id": "stark_adjective",
+    "word": "stark",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Very clear, harsh, or plain in a way that feels serious or unpleasant.",
+    "examples": [
+      "The photo showed a stark contrast between the glass skyscrapers and old huts.",
+      "The report gave a stark warning about rising temperatures across northern regions.",
+      "After the trees lost their leaves, the winter landscape looked empty and stark."
+    ],
+    "explanation": "Commonly collocates with 'contrast', 'difference', 'warning', and 'reality' to emphasize something sharp and undeniable.",
+    "ru": "резкий, суровый, голый",
+    "review": false
+  },
+  {
+    "id": "start-up_noun",
+    "word": "start-up",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A newly created small business, especially one focused on technology or new ideas.",
+    "examples": [
+      "Two college friends launched a software start-up from their small apartment last year.",
+      "Working at a young start-up can be exciting, though salaries are often modest.",
+      "Angel investors gave the medical start-up enough money to test its first device."
+    ],
+    "explanation": "Countable noun in business English, often written with a hyphen ('start-up') or as one word ('startup').",
+    "ru": "стартап, начинающая компания",
+    "review": false
+  },
+  {
+    "id": "start-up_adjective",
+    "word": "start-up",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with creating and running a new business in its early stage.",
+    "examples": [
+      "High start-up costs make it difficult for young chefs to open restaurants.",
+      "The bank offers special loans to support start-up companies during their first year.",
+      "We raised enough start-up capital from family members to rent a workshop."
+    ],
+    "explanation": "Used only before a noun, most commonly in business collocations like 'start-up costs', 'start-up capital', and 'start-up phase'.",
+    "ru": "начальный, стартовый",
+    "review": false
+  },
+  {
+    "id": "statistical_adjective",
+    "word": "statistical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with collecting, studying, or presenting numbers and data.",
+    "examples": [
+      "The researchers used statistical methods to compare sleep habits across five countries.",
+      "There is no statistical evidence that the new road reduced traffic accidents.",
+      "Our report includes a clear statistical summary of customer ages and preferences."
+    ],
+    "explanation": "Used before nouns in academic and scientific writing ('statistical analysis', 'statistical data', 'statistical significance').",
+    "ru": "статистический",
+    "review": false
+  },
+  {
+    "id": "steadily_adverb",
+    "word": "steadily",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a gradual, regular, and continuous way without sudden changes.",
+    "examples": [
+      "Membership at the community library has grown steadily over the past five years.",
+      "Heavy rain fell steadily all afternoon, turning the dirt path into deep mud.",
+      "Hold the ladder steadily while I climb up to clean the upper window."
+    ],
+    "explanation": "Commonly used with verbs of change ('increase steadily', 'improve steadily', 'decline steadily') in reports and descriptions.",
+    "ru": "неуклонно, стабильно, равномерно",
+    "review": false
+  },
+  {
+    "id": "steam_noun",
+    "word": "steam",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The hot gas or white mist produced when water boils.",
+    "examples": [
+      "Thick white steam rose from the kettle as the water began to boil.",
+      "Wait a few seconds for the hot steam to clear before opening the pot.",
+      "Historic steam trains still carry tourists along this scenic mountain railway."
+    ],
+    "explanation": "Uncountable noun ('full of steam'). Also used in idioms like 'let off steam' (release anger or extra energy).",
+    "ru": "пар",
+    "review": false
+  },
+  {
+    "id": "steer_verb",
+    "word": "steer",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To control the direction a vehicle, boat, or person moves in.",
+    "examples": [
+      "Use both hands to steer the car smoothly around the sharp mountain curve.",
+      "The captain had to steer the small boat carefully through the narrow rocks.",
+      "A good teacher can steer classroom discussions back toward the main topic."
+    ],
+    "explanation": "Regular verb. Also common in the idiom 'steer clear of something', meaning to avoid someone or something.",
+    "ru": "управлять, рулить, направлять",
+    "review": false
+  },
+  {
+    "id": "stem_noun",
+    "word": "stem",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The long, thin central part of a plant that supports leaves and flowers.",
+    "examples": [
+      "Cut each rose stem at an angle before placing the flowers in fresh water.",
+      "Tiny green insects were climbing slowly up the thick stem of the tomato plant.",
+      "Hold the wine glass by its thin stem so your hand stays cool."
+    ],
+    "explanation": "Countable noun also used for the narrow support of a wine glass or the base form of a word in grammar.",
+    "ru": "стебель, черенок, ножка",
+    "review": false
+  },
+  {
+    "id": "stem_verb",
+    "word": "stem",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To come from or be caused by something, or to stop something from spreading.",
+    "examples": [
+      "Many modern English words stem from ancient Latin and Greek roots.",
+      "Most of our scheduling problems stem from poor communication between departments.",
+      "Emergency crews built sandbag walls to stem the flow of floodwater."
+    ],
+    "explanation": "In the sense 'originate from', it is always followed by 'from' ('stem from'). In the sense 'stop' ('stem the bleeding'), past tense is 'stemmed'.",
+    "ru": "происходить из, останавливать, сдерживать",
+    "review": false
+  },
+  {
+    "id": "stereotype_noun",
+    "word": "stereotype",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A fixed, often unfair general idea about a particular type of person or group.",
+    "examples": [
+      "Movies sometimes repeat the unfair stereotype that all scientists wear thick glasses.",
+      "She worked hard to challenge the old gender stereotype in engineering.",
+      "Getting to know people personally is the best way to break a false stereotype."
+    ],
+    "explanation": "Countable noun often used with verbs like 'reinforce', 'challenge', or 'fit' ('fit a stereotype').",
+    "ru": "стереотип, шаблон",
+    "review": false
+  },
+  {
+    "id": "stimulate_verb",
+    "word": "stimulate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To encourage something to grow, develop, or become more active.",
+    "examples": [
+      "Lower interest rates are often used to stimulate spending during an economic slowdown.",
+      "Colorful picture books help stimulate a young child's curiosity and imagination.",
+      "Coffee can stimulate your brain temporarily, though water is better for hydration."
+    ],
+    "explanation": "Transitive verb common in economics, biology, and education ('stimulate growth', 'stimulate discussion', 'stimulate interest').",
+    "ru": "стимулировать, побуждать, активизировать",
+    "review": false
+  },
+  {
+    "id": "stimulus_noun",
+    "word": "stimulus",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something that causes a reaction or encourages activity, growth, or development.",
+    "examples": [
+      "The government passed a new tax stimulus to help small factories hire workers.",
+      "A bright flash of light acts as a strong visual stimulus for the eye.",
+      "International trade provided an important stimulus to the port city's economy."
+    ],
+    "explanation": "Formal countable noun with an irregular Latin plural: 'stimuli'. Common in psychology and economics ('economic stimulus').",
+    "ru": "стимул, раздражитель, побуждение",
+    "review": false
+  },
+  {
+    "id": "stir_verb",
+    "word": "stir",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To mix a liquid or soft food by moving a spoon around in it.",
+    "examples": [
+      "Use a wooden spoon to stir the tomato sauce gently so it does not burn.",
+      "Add two spoons of sugar to the hot tea and stir until dissolved.",
+      "Sad music can stir deep memories of people we have not seen for years."
+    ],
+    "explanation": "Past tense and -ing forms double the 'r': 'stirred', 'stirring'. Also means to move slightly or to awaken strong feelings.",
+    "ru": "помешивать, размешивать, пробуждать",
+    "review": false
+  },
+  {
+    "id": "storage_noun",
+    "word": "storage",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The act of keeping things in a place until needed, or the space for this.",
+    "examples": [
+      "Our small apartment does not have enough storage for winter coats and skis.",
+      "We put our heavy wooden furniture into safe storage while painting the house.",
+      "Cloud storage lets you back up photos and documents automatically from your phone."
+    ],
+    "explanation": "Uncountable noun used for physical space ('cold storage', 'in storage') as well as computer memory ('data storage').",
+    "ru": "хранение, склад, память",
+    "review": false
+  },
+  {
+    "id": "straightforward_adjective",
+    "word": "straightforward",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Easy to understand or do; honest and open without hiding anything.",
+    "examples": [
+      "Installing the new printer was a surprisingly straightforward task that took five minutes.",
+      "I appreciate her straightforward manner because you always know what she thinks.",
+      "The tax form looks complicated at first, yet the instructions are quite straightforward."
+    ],
+    "explanation": "Used for both tasks ('a straightforward process') and people ('a straightforward answer'). Always written as one word.",
+    "ru": "простой, понятный, прямолинейный",
+    "review": false
+  },
+  {
+    "id": "strain_noun",
+    "word": "strain",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Pressure or worry caused by difficult situations, or an injury to a muscle.",
+    "examples": [
+      "Long hours at the hospital put a heavy strain on nurses and doctors.",
+      "Sitting too close to a bright screen can cause eye strain and headaches.",
+      "Scientists identified a new strain of the flu virus early this winter."
+    ],
+    "explanation": "Can be countable or uncountable ('under strain', 'put a strain on'). Also used in biology for a specific type of virus or plant.",
+    "ru": "напряжение, нагрузка, растяжение",
+    "review": false
+  }
+]

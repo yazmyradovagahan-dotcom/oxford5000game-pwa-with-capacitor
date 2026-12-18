@@ -1,0 +1,377 @@
+[
+  {
+    "id": "deed_noun",
+    "word": "deed",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An intentional action, especially a brave or kind one, or a property ownership paper.",
+    "examples": [
+      "Helping an elderly neighbor carry heavy groceries upstairs is a small good deed.",
+      "We keep the signed house deed locked safely inside a bank deposit box.",
+      "True leadership shows through one honest daily deed after another rather than empty promises."
+    ],
+    "explanation": "Countable noun. Sounds slightly literary or moral for actions ('good deed', 'words and deeds'), and standard legal English for property papers ('property deed').",
+    "ru": "поступок, дело, документ на собственность",
+    "review": false
+  },
+  {
+    "id": "deem_verb",
+    "word": "deem",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To consider or judge something to be a certain quality in a formal way.",
+    "examples": [
+      "Safety inspectors may deem the old wooden bridge unsafe after spring flooding.",
+      "Schools will close early whenever officials deem winter road conditions too dangerous.",
+      "The judge did not deem those late receipts strong enough to prove payment."
+    ],
+    "explanation": "Very formal verb common in legal and official language, often in the passive ('be deemed necessary/unfair'). Everyday speech uses 'consider'.",
+    "ru": "считать, полагать, признавать",
+    "review": false
+  },
+  {
+    "id": "default_noun",
+    "word": "default",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A standard setting chosen automatically, or failure to pay a loan on time.",
+    "examples": [
+      "Leave the printer paper size at its default setting unless using legal forms.",
+      "Missing six straight mortgage payments can put a homeowner into serious loan default.",
+      "By default, new accounts keep user profiles private until you change settings."
+    ],
+    "explanation": "Used in computing ('by default', 'default setting') and finance ('loan default', 'in default'). Can also be a verb.",
+    "ru": "значение по умолчанию, неуплата, дефолт",
+    "review": false
+  },
+  {
+    "id": "defect_noun",
+    "word": "defect",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A fault or flaw in a product, system, or body part that makes it imperfect.",
+    "examples": [
+      "Quality inspectors rejected the shipment because one tiny glass defect appeared on screens.",
+      "Automakers recalled thousands of vans to fix a minor brake hose defect.",
+      "Early screening helps doctors treat a common heart defect safely during infancy."
+    ],
+    "explanation": "Countable noun ('manufacturing defect', 'design defect', 'birth defect'). Noun stress is usually on the first syllable ('DEE-fekt').",
+    "ru": "дефект, изъян, неисправность",
+    "review": false
+  },
+  {
+    "id": "defender_noun",
+    "word": "defender",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sports player protecting the goal, or someone speaking up to protect a cause.",
+    "examples": [
+      "Our tallest soccer defender headed the dangerous corner kick safely away from goal.",
+      "She has been a fearless defender of free public libraries for thirty years.",
+      "A tired defender tripped the fast striker right outside the penalty box."
+    ],
+    "explanation": "Countable noun used in team sports ('central defender') and public life ('defender of human rights').",
+    "ru": "защитник",
+    "review": false
+  },
+  {
+    "id": "defensive_adjective",
+    "word": "defensive",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Used to protect against attack, or quick to feel criticized and argue back.",
+    "examples": [
+      "Do not get defensive when an editor suggests cutting five unnecessary words.",
+      "The basketball coach focused all morning practice on smart defensive footwork drills.",
+      "Ancient stone walls around the harbor were built strictly for defensive protection."
+    ],
+    "explanation": "Used in sports/military ('defensive position') and psychology ('act defensive' = overreact to gentle feedback). Useful phrase: 'on the defensive'.",
+    "ru": "оборонительный, защитный, обидчивый",
+    "review": false
+  },
+  {
+    "id": "deficiency_noun",
+    "word": "deficiency",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A harmful lack or shortage of something essential, such as vitamins or quality.",
+    "examples": [
+      "A simple blood test revealed a mild vitamin D deficiency after winter ended.",
+      "Doctors treat iron deficiency with leafy green vegetables and daily mineral supplements.",
+      "Auditors pointed out a serious security deficiency in the old payroll software."
+    ],
+    "explanation": "Countable or uncountable formal noun (plural 'deficiencies'). Very common in nutrition and medicine ('vitamin deficiency') and engineering/audits.",
+    "ru": "нехватка, дефицит, недостаток",
+    "review": false
+  },
+  {
+    "id": "deficit_noun",
+    "word": "deficit",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The amount by which money spent exceeds money earned, or a serious shortage.",
+    "examples": [
+      "Higher tax revenue helped the city shrink its annual budget deficit this year.",
+      "Chronic late-night screen use leaves many teenagers with a dangerous sleep deficit.",
+      "The country's trade deficit widened slightly as fuel import costs climbed."
+    ],
+    "explanation": "Countable noun common in economics ('budget deficit', 'trade deficit') and health/sports ('sleep deficit', 'overcome a 2-goal deficit').",
+    "ru": "дефицит, нехватка, убыток",
+    "review": false
+  },
+  {
+    "id": "defy_verb",
+    "word": "defy",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To openly refuse to obey a rule or authority, or seem impossible to explain.",
+    "examples": [
+      "Few players dare defy the strict coach's rule about arriving before seven.",
+      "The stunning mountain sunset colors almost defy simple description in plain words.",
+      "Small local bakeries continue to defy predictions that online shops will replace them."
+    ],
+    "explanation": "Transitive verb ('defy orders', 'defy gravity', 'defy logic', 'defy expectations'). Stronger and more dramatic than 'disobey'.",
+    "ru": "бросать вызов, не подчиняться, не поддаваться",
+    "review": false
+  },
+  {
+    "id": "delegate_noun",
+    "word": "delegate",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person chosen or elected to speak and vote for a group at a meeting.",
+    "examples": [
+      "Every regional union branch sent one elected delegate to the autumn conference.",
+      "Each climate delegate presented local flood data during the afternoon panel session.",
+      "Please collect your printed name badge at the delegate registration desk downstairs."
+    ],
+    "explanation": "Countable noun. Note pronunciation difference: noun ends with '-it' ('DEL-uh-git'), whereas the verb 'delegate' ends with '-ayt'.",
+    "ru": "делегат, представитель",
+    "review": false
+  },
+  {
+    "id": "delegation_noun",
+    "word": "delegation",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official group of representatives sent to a meeting, or handing tasks to others.",
+    "examples": [
+      "A trade delegation from Osaka visited local solar factories for three days.",
+      "Good managers rely on smart delegation instead of trying to do every task.",
+      "The student delegation met the university president to discuss library hours."
+    ],
+    "explanation": "Countable for an official visiting group ('a delegation of doctors'), and uncountable for assigning work to staff ('delegation of duties').",
+    "ru": "делегация, делегирование",
+    "review": false
+  },
+  {
+    "id": "delete_verb",
+    "word": "delete",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To remove text, files, or data completely from a computer screen or memory.",
+    "examples": [
+      "Do not accidentally delete your final essay before saving a backup copy.",
+      "Press the backspace key twice to delete those extra spaces between words.",
+      "I always delete blurry vacation photos right away to save phone storage."
+    ],
+    "explanation": "Standard computing verb ('delete a file', 'delete an account'). Opposite of 'save', 'restore', or 'insert'.",
+    "ru": "удалять, стирать",
+    "review": false
+  },
+  {
+    "id": "delicate_adjective",
+    "word": "delicate",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Easily broken or damaged, pleasantly light, or requiring careful handling.",
+    "examples": [
+      "Wash delicate silk scarves gently in cold water rather than hot machines.",
+      "Negotiating water rights between neighboring towns is a very delicate political issue.",
+      "Fresh herbs add a delicate lemon aroma to simple baked white fish."
+    ],
+    "explanation": "Used for fragile objects ('delicate glass'), subtle flavors/colors, and sensitive topics ('delicate matter', 'delicate surgery').",
+    "ru": "хрупкий, нежный, тонкий, деликатный",
+    "review": false
+  },
+  {
+    "id": "delighted_adjective",
+    "word": "delighted",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Feeling extremely pleased, happy, and grateful about something.",
+    "examples": [
+      "Grandmother was delighted to receive handmade birthday cards from all five grandchildren.",
+      "We would be delighted to host your family for dinner next Saturday night.",
+      "The young chef looked genuinely delighted when judges praised her pumpkin soup."
+    ],
+    "explanation": "Extreme adjective, so do not say 'very delighted'—use 'absolutely delighted' or 'really delighted'. Common patterns: 'delighted with/by', 'delighted to do'.",
+    "ru": "восхищённый, в восторге, очень рад",
+    "review": false
+  },
+  {
+    "id": "democracy_noun",
+    "word": "democracy",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A system of government where citizens vote freely to choose leaders and laws.",
+    "examples": [
+      "Free newspapers and fair courts help keep a modern democracy healthy and open.",
+      "Citizens celebrated thirty years of peaceful democracy with music in the square.",
+      "Every parliamentary democracy relies on voters participating in regular local elections."
+    ],
+    "explanation": "Uncountable for the political system ('fight for democracy') and countable for a country with that system ('western democracies').",
+    "ru": "демократия",
+    "review": false
+  },
+  {
+    "id": "democratic_adjective",
+    "word": "democratic",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Based on free elections and equal voting rights, or fair and open to all.",
+    "examples": [
+      "Our hiking club makes trip plans in a democratic way by voting.",
+      "Independent observers watched closely to verify a fair and democratic election.",
+      "Public libraries are deeply democratic places where anyone can read for free."
+    ],
+    "explanation": "Used for political systems ('democratic elections') and fair group decisions ('democratic process'). Capitalized when referring to the US Democratic Party.",
+    "ru": "демократический, демократичный",
+    "review": false
+  },
+  {
+    "id": "demon_noun",
+    "word": "demon",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An evil spirit in stories or religion, or an inner fear or bad habit.",
+    "examples": [
+      "In the old folk tale, a clever traveler outsmarts a greedy forest demon.",
+      "The retired athlete spoke honestly about overcoming every personal inner demon after injury.",
+      "Colorful painted wooden demon masks hung along the walls of the theater museum."
+    ],
+    "explanation": "Countable noun used in myths/fantasy and figuratively (often plural: 'fight your demons') for painful memories or addictions.",
+    "ru": "демон, бес, внутренний страх",
+    "review": false
+  },
+  {
+    "id": "demonstration_noun",
+    "word": "demonstration",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A practical showing of how something works, or a public protest march.",
+    "examples": [
+      "The chef gave a lively twenty-minute demonstration on rolling fresh pasta dough.",
+      "Thousands joined a peaceful demonstration downtown calling for safer bike lanes.",
+      "Seeing a live fire safety demonstration helps workers remember how extinguishers work."
+    ],
+    "explanation": "Countable noun with two major meanings: showing how something works ('live demonstration', short form 'demo') and a public protest ('hold a demonstration').",
+    "ru": "демонстрация, показ, митинг",
+    "review": false
+  },
+  {
+    "id": "denial_noun",
+    "word": "denial",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A statement saying something is untrue, or refusing to accept an unpleasant reality.",
+    "examples": [
+      "The company issued an immediate denial after rumors of secret layoffs spread.",
+      "He stayed in complete denial about his failing eyesight until missing road signs.",
+      "Repeated visa denial forced the young musician to cancel her spring tour."
+    ],
+    "explanation": "Countable for an official statement ('issue a denial') and uncountable for psychological refusal ('in denial') or refusal of access ('denial of service').",
+    "ru": "отрицание, опровержение, отказ",
+    "review": false
+  },
+  {
+    "id": "denounce_verb",
+    "word": "denounce",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To publicly criticize someone or something very strongly as wrong or harmful.",
+    "examples": [
+      "Local teachers came together to denounce unfair budget cuts affecting art classes.",
+      "Community leaders were quick to denounce hateful graffiti painted near the train station.",
+      "Newspapers across the region used strong editorials to denounce illegal river dumping."
+    ],
+    "explanation": "Formal verb common in journalism and politics ('denounce violence', 'denounce someone as a fraud').",
+    "ru": "осуждать, обличать, расторгать",
+    "review": false
+  },
+  {
+    "id": "dense_adjective",
+    "word": "dense",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Thickly packed together and hard to see through, or packed with heavy detail.",
+    "examples": [
+      "A dense blanket of morning fog hid the suspension bridge until ten o'clock.",
+      "Travelers hacked narrow paths through dense tropical jungle along the river.",
+      "Break that dense legal paragraph into shorter bullet points so readers follow."
+    ],
+    "explanation": "Used for fog/forests/crowds ('dense smoke', 'dense population') and hard-to-read texts ('dense prose'). Informal slang: 'slow/stupid'.",
+    "ru": "плотный, густой, насыщенный",
+    "review": false
+  },
+  {
+    "id": "density_noun",
+    "word": "density",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "How closely packed things or people are inside a given space or volume.",
+    "examples": [
+      "High population density makes fast underground subways essential in major Asian cities.",
+      "In physics lab, students measured the exact density of oak versus pine wood.",
+      "Regular walking and calcium intake help protect bone density as people grow older."
+    ],
+    "explanation": "Usually uncountable noun in science ('bone density', 'energy density') and geography ('population density').",
+    "ru": "плотность, густота",
+    "review": false
+  },
+  {
+    "id": "depart_verb",
+    "word": "depart",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To leave a place, especially to begin a scheduled journey by train, plane, or bus.",
+    "examples": [
+      "Our morning express train will depart from platform four in five minutes.",
+      "Bad weather forced the ferry to depart slightly later than originally printed.",
+      "Every tour bus must depart promptly at eight so we arrive before noon."
+    ],
+    "explanation": "Formal verb seen on travel schedules ('depart from platform 2'). Also used in 'depart from tradition/the plan' (do something differently).",
+    "ru": "отправляться, отбывать, уезжать",
+    "review": false
+  },
+  {
+    "id": "dependence_noun",
+    "word": "dependence",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The state of needing someone or something continuously in order to survive or function.",
+    "examples": [
+      "Solar panels on neighborhood roofs help reduce our dependence on imported fossil fuels.",
+      "Doctors warn patients about the risk of physical dependence on strong sleeping pills.",
+      "Healthy independence grows slowly as children outgrow early childhood dependence on parents."
+    ],
+    "explanation": "Uncountable noun followed by 'on' ('dependence on oil'). Opposite is 'independence'.",
+    "ru": "зависимость, опора",
+    "review": false
+  },
+  {
+    "id": "dependent_adjective",
+    "word": "dependent",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Needing someone or something else to survive, succeed, or work properly.",
+    "examples": [
+      "Many coastal villages remain heavily dependent on summer tourism for local jobs.",
+      "Outdoor festival dates are completely dependent on dry weather and calm winds.",
+      "Young calves stay dependent on their mother's warm milk during their first months."
+    ],
+    "explanation": "Always followed by 'on' ('dependent on'). Note spelling: adjective ends in '-ent', whereas the verb is 'depend'.",
+    "ru": "зависимый, зависящий",
+    "review": false
+  }
+]

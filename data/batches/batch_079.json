@@ -1,0 +1,377 @@
+[
+  {
+    "id": "terms_noun",
+    "word": "terms",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Official conditions of an agreement, price arrangement, or personal relationship.",
+    "examples": [
+      "Read every single line of those rental terms carefully before signing your lease.",
+      "In practical terms, riding an electric bicycle cuts morning travel time nearly in half.",
+      "Both former business partners stayed on warm friendly terms long after retiring."
+    ],
+    "explanation": "Plural noun with key idioms: 'in terms of' (regarding), 'come to terms with' (accept a hard truth), 'on good terms' (friendly), 'terms and conditions'.",
+    "ru": "условия, отношения, положения",
+    "review": false
+  },
+  {
+    "id": "terrain_noun",
+    "word": "terrain",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The physical surface and natural features of an area of land, especially for travel.",
+    "examples": [
+      "Thick leather boots protect ankles when walking across steep rocky mountain terrain.",
+      "Mountain rescue jeeps handle muddy forest terrain much better than small city cars.",
+      "Maps show hilly northern terrain slowly flattening into sandy beaches near the sea."
+    ],
+    "explanation": "Uncountable or singular noun ('rough terrain', 'mountainous terrain'). Slightly more formal and technical than 'ground' or 'land'.",
+    "ru": "местность, рельеф, территория",
+    "review": false
+  },
+  {
+    "id": "terribly_adverb",
+    "word": "terribly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Very badly or seriously, or extremely (in polite or casual conversation).",
+    "examples": [
+      "I am terribly sorry for spilling warm coffee across your clean printed essay!",
+      "His small bakery suffered terribly during months of dusty road construction outside.",
+      "Nobody felt terribly surprised when dark November clouds brought cold afternoon sleet."
+    ],
+    "explanation": "Used literally ('terribly injured') and politely/intensively ('terribly sorry', 'not terribly helpful').",
+    "ru": "ужасно, страшно, крайне",
+    "review": false
+  },
+  {
+    "id": "terrific_adjective",
+    "word": "terrific",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Extremely good, wonderful, and enjoyable, or remarkably large and strong.",
+    "examples": [
+      "Our local jazz band put on a terrific outdoor concert despite cool breezes.",
+      "Thank you for sharing such a terrific quick recipe for lemon pasta tonight!",
+      "The goalkeeper made a terrific diving save right before the final whistle blew."
+    ],
+    "explanation": "Warm, enthusiastic positive adjective ('terrific idea', 'terrific job'). Never use 'very' before it—say 'absolutely terrific'.",
+    "ru": "потрясающий, великолепный, отличный",
+    "review": false
+  },
+  {
+    "id": "terrify_verb",
+    "word": "terrify",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To make someone or an animal feel extremely frightened.",
+    "examples": [
+      "Sudden loud midnight thunderclaps always terrify our poor nervous rescue puppy.",
+      "Steep glass mountain bridges can terrify visitors who dislike looking far downward.",
+      "Careless rumors about hospital closures only terrify elderly neighbors unnecessarily."
+    ],
+    "explanation": "Stronger than 'scare' or 'frighten'. Common adjectives: 'terrified' (feeling extreme fear) and 'terrifying' (causing extreme fear).",
+    "ru": "приводить в ужас, сильно пугать",
+    "review": false
+  },
+  {
+    "id": "territory_noun",
+    "word": "territory",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Land belonging to a country or ruler, or an animal's defended home area.",
+    "examples": [
+      "Wolves mark wide winter hunting territory across silent snowy pine forests.",
+      "Every map clearly marks the northern territory governed directly by local island councils.",
+      "Starting a brand-new career felt like stepping boldly into completely unfamiliar territory."
+    ],
+    "explanation": "Countable or uncountable noun (plural 'territories'). Used in geography, animal behavior, sales ('sales territory'), and idioms ('uncharted territory').",
+    "ru": "территория, область",
+    "review": false
+  },
+  {
+    "id": "terror_noun",
+    "word": "terror",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A feeling of extreme, overwhelming fear, or violent acts frightening the public.",
+    "examples": [
+      "Passengers gripped armrests in brief terror during sudden violent airplane turbulence.",
+      "Bright porch lights eased the lost child's nighttime terror until parents arrived.",
+      "Brave firefighters ran calmly inside smoky hallways despite every natural human terror."
+    ],
+    "explanation": "Uncountable noun ('scream in terror', 'sheer terror'). Stronger and more extreme than ordinary 'fear'.",
+    "ru": "ужас, страх, террор",
+    "review": false
+  },
+  {
+    "id": "terrorism_noun",
+    "word": "terrorism",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The illegal use of violence and fear against civilians for political or ideological aims.",
+    "examples": [
+      "International security teams cooperate daily to prevent dangerous acts of terrorism worldwide.",
+      "Careful airport luggage checks protect travelers against hidden threats of terrorism.",
+      "Peaceful communities stand united in rejecting fear, hatred, and political terrorism."
+    ],
+    "explanation": "Uncountable noun (never 'a terrorism' or 'terrorisms'). Common in news, law, and international politics.",
+    "ru": "терроризм",
+    "review": false
+  },
+  {
+    "id": "terrorist_noun",
+    "word": "terrorist",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who uses violence and fear against civilians for political purposes.",
+    "examples": [
+      "Security forces intercepted the dangerous terrorist before anyone near the station got hurt.",
+      "International law treats every violent terrorist equally under strict court rules.",
+      "Brave transit guards stopped a lone terrorist carrying fake passes outside town."
+    ],
+    "explanation": "Countable noun. Also frequently used as an adjective before nouns ('terrorist attack', 'terrorist threat').",
+    "ru": "террорист",
+    "review": false
+  },
+  {
+    "id": "testify_verb",
+    "word": "testify",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To give an official sworn statement as a witness in court, or prove truth.",
+    "examples": [
+      "Three eyewitnesses stepped forward bravely to testify about the midnight truck crash.",
+      "Doctors may testify as neutral medical experts during complex workplace safety trials.",
+      "Old stone milestones still testify to how Roman roads crossed these mountains."
+    ],
+    "explanation": "Legal verb ('testify against', 'testify in court', 'testify that...'). Also literary/formal with 'to' ('testify to his kindness' = prove it).",
+    "ru": "давать показания, свидетельствовать",
+    "review": false
+  },
+  {
+    "id": "testimony_noun",
+    "word": "testimony",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A formal spoken or written statement made by a witness under oath in court.",
+    "examples": [
+      "Jurors listened quietly to the firefighter's clear sworn testimony during morning court.",
+      "Her calm written testimony helped clear up confusing bank dates from last March.",
+      "Every green park bench is silent testimony to generous local neighborhood volunteers."
+    ],
+    "explanation": "Uncountable or countable legal noun (plural 'testimonies'). Also used in 'testimony to' (clear evidence proving something).",
+    "ru": "показания (в суде), свидетельство",
+    "review": false
+  },
+  {
+    "id": "testing_noun",
+    "word": "testing",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Checking whether a product, medicine, student, or system works safely and well.",
+    "examples": [
+      "Careful laboratory water testing keeps town drinking taps safe after spring floods.",
+      "Every new bicycle helmet passes strict drop testing before reaching store shelves.",
+      "Schools limit noisy standardized testing weeks so students keep joyful art classes."
+    ],
+    "explanation": "Uncountable noun ('animal testing', 'blood testing', 'safety testing', 'software testing'). Also an adjective meaning difficult/demanding.",
+    "ru": "тестирование, проверка, испытание",
+    "review": false
+  },
+  {
+    "id": "textbook_noun",
+    "word": "textbook",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official educational book explaining a school or college subject for students.",
+    "examples": [
+      "Open your biology textbook to page forty-two to view clear leaf diagrams.",
+      "Borrowing a used college textbook saves students hundreds of dollars every autumn semester.",
+      "A clear, well-illustrated math textbook makes tough fractions simple for sixth graders."
+    ],
+    "explanation": "Countable noun written as one solid word. Also used before nouns ('a textbook example' = a classic, completely typical example).",
+    "ru": "учебник",
+    "review": false
+  },
+  {
+    "id": "texture_noun",
+    "word": "texture",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The way a surface or food feels when touched or eaten (smooth, rough, crisp).",
+    "examples": [
+      "Toasted chopped walnuts add lovely crunchy texture to soft baked pumpkin bread.",
+      "Touch the warm wool blanket to feel its thick, cozy, soft texture.",
+      "Oil painters layer thick paint with palette knives to create dramatic wall texture."
+    ],
+    "explanation": "Countable or uncountable noun ('smooth texture', 'creamy texture'). Used in cooking, fabrics, art, and geology.",
+    "ru": "текстура, фактура, консистенция",
+    "review": false
+  },
+  {
+    "id": "thankfully_adverb",
+    "word": "thankfully",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Happily and with a strong feeling of relief that something bad did not happen.",
+    "examples": [
+      "Thankfully, every passenger walked off the skidded winter bus without a scratch.",
+      "The afternoon rain stopped right before outdoor wedding photos began, thankfully!",
+      "Thankfully, our neighbor spotted the open garden gate before the dog wandered out."
+    ],
+    "explanation": "Common sentence adverb placed at the beginning or end to express relief ('Thankfully, nobody was hurt').",
+    "ru": "к счастью, слава богу",
+    "review": false
+  },
+  {
+    "id": "theft_noun",
+    "word": "theft",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The crime of stealing money, vehicles, or someone else's personal property.",
+    "examples": [
+      "Strong U-shaped steel locks discourage bicycle theft outside busy downtown subway stations.",
+      "Never share bank codes by phone to protect yourself against online identity theft.",
+      "Store managers reported a sudden overnight theft of copper pipes to local police."
+    ],
+    "explanation": "Uncountable or countable legal noun ('car theft', 'identity theft', 'petty theft'). Related verb: 'steal' (NOT 'thief'!).",
+    "ru": "кража, воровство",
+    "review": false
+  },
+  {
+    "id": "theoretical_adjective",
+    "word": "theoretical",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Based on ideas, math, or abstract study rather than practical hands-on use.",
+    "examples": [
+      "Medical students combine theoretical textbook study with practical hospital visits every week.",
+      "There is still a small theoretical chance of snow showers even in May.",
+      "Theoretical physicists use elegant equations to explore hidden forces inside distant stars."
+    ],
+    "explanation": "Academic adjective ('theoretical physics', 'theoretical knowledge'). Contrasts with 'practical' or 'applied'.",
+    "ru": "теоретический",
+    "review": false
+  },
+  {
+    "id": "therapist_noun",
+    "word": "therapist",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A trained specialist helping people recover physical movement or emotional well-being.",
+    "examples": [
+      "A gentle physical therapist showed my aunt daily stretches for her stiff shoulder.",
+      "Talking with a licensed family therapist helped both stressed parents communicate calmly.",
+      "Our school speech therapist works patiently with young children practicing clear sounds."
+    ],
+    "explanation": "Countable healthcare noun ('physical therapist', 'speech therapist', 'massage therapist'). Related noun: 'therapy'.",
+    "ru": "терапевт, психотерапевт, физиотерапевт",
+    "review": false
+  },
+  {
+    "id": "thereafter_adverb",
+    "word": "thereafter",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Starting from that time onward; after that event.",
+    "examples": [
+      "The bakery opened in June and stayed busy every single weekend thereafter.",
+      "We climbed the steep pass first, enjoying easy downhill cycling all day thereafter.",
+      "Pay the initial deposit Monday, with small monthly bills due on Fridays thereafter."
+    ],
+    "explanation": "Very formal adverb used in legal contracts, biographies, and schedules ('shortly thereafter', 'every year thereafter').",
+    "ru": "впоследствии, после этого, впредь",
+    "review": false
+  },
+  {
+    "id": "thereby_adverb",
+    "word": "thereby",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "By means of that action; as a direct result of doing that.",
+    "examples": [
+      "Install low-flow showerheads, thereby cutting household warm water waste by thirty percent.",
+      "She booked train tickets three weeks early, thereby saving nearly half the fare.",
+      "Clear labels prevent mix-ups, thereby making busy shared kitchens much safer for cooks."
+    ],
+    "explanation": "Formal linking adverb very often followed by an '-ing' participle ('thereby reducing costs', 'thereby avoiding delays').",
+    "ru": "тем самым, таким образом",
+    "review": false
+  },
+  {
+    "id": "thesis_noun",
+    "word": "thesis",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A long university research paper for a degree, or an essay's main central claim.",
+    "examples": [
+      "My older sister spent eight months writing her biology master's thesis on honeybees.",
+      "State your clear main thesis sentence near the end of your opening paragraph.",
+      "Graduate students defend their doctoral thesis aloud before three experienced university professors."
+    ],
+    "explanation": "Academic countable noun (irregular plural: 'theses'). Covers both graduation books ('PhD thesis') and the core argument in a short essay ('thesis statement').",
+    "ru": "диссертация, дипломная работа, тезис",
+    "review": false
+  },
+  {
+    "id": "thorough_adjective",
+    "word": "thorough",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Done completely and very carefully so no small detail is missed.",
+    "examples": [
+      "Always give fresh strawberries a thorough cold water rinse before slicing them.",
+      "Mechanics performed a thorough safety inspection before our family left on vacation.",
+      "Our careful proofreader checks every batch with thorough attention to exact spelling."
+    ],
+    "explanation": "Watch pronunciation and spelling: 'THUR-oh' (not 'through'!). Common collocations: 'thorough search', 'thorough cleaning', 'thorough understanding'.",
+    "ru": "тщательный, основательный, глубокий",
+    "review": false
+  },
+  {
+    "id": "thoroughly_adverb",
+    "word": "thoroughly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Completely, carefully, and in every detail without skipping anything.",
+    "examples": [
+      "Wash your hands thoroughly with warm soap for twenty seconds before baking bread.",
+      "We thoroughly enjoyed walking along quiet sandy beaches during our warm autumn trip.",
+      "Test every kitchen smoke alarm battery thoroughly before winter heating starts."
+    ],
+    "explanation": "Commonly pairs with cleaning/checking verbs ('wash thoroughly', 'check thoroughly') and enjoyment verbs ('thoroughly enjoy').",
+    "ru": "тщательно, полностью, основательно",
+    "review": false
+  },
+  {
+    "id": "thoughtful_adjective",
+    "word": "thoughtful",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Kind and considerate of others' feelings, or deeply absorbed in quiet thinking.",
+    "examples": [
+      "Bringing warm soup to a sick coworker was such a thoughtful kind gesture.",
+      "She sat in thoughtful silence beside the window watching evening rain fall.",
+      "Our class gave thoughtful feedback that helped every speaker improve their slides."
+    ],
+    "explanation": "Has two positive senses: caring/polite ('thoughtful gift') and reflective/smart ('thoughtful question', 'look thoughtful'). Opposite: 'thoughtless'.",
+    "ru": "внимательный, заботливый, вдумчивый, задумчивый",
+    "review": false
+  },
+  {
+    "id": "thread_noun",
+    "word": "thread",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A thin cotton strand for sewing, a connected series of messages, or screw ridges.",
+    "examples": [
+      "Match dark blue sewing thread neatly before mending that tiny jacket tear.",
+      "Reading the whole online comment thread helped explain why users felt confused.",
+      "A single golden thread connected all five short stories in the winter book."
+    ],
+    "explanation": "Countable or uncountable noun ('needle and thread', 'message thread', 'common thread' = unifying theme, 'hang by a thread' = be in great danger).",
+    "ru": "нить, нитка, ветка обсуждения, резьба",
+    "review": false
+  }
+]

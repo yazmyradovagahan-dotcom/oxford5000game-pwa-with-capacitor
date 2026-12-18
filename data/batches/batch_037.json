@@ -1,0 +1,377 @@
+[
+  {
+    "id": "grip_verb",
+    "word": "grip",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hold something tightly and firmly, or strongly capture someone's full attention.",
+    "examples": [
+      "Nervous new cyclists often grip the rubber handlebars far too tightly at first.",
+      "That suspenseful mystery novel managed to grip readers from its very first page.",
+      "Freezing winter cold continued to grip northern mountain towns well into late March."
+    ],
+    "explanation": "Transitive verb ('grip the wheel', 'grip the audience'). Note double 'p' in 'gripped' and 'gripping' ('a gripping story' = thrilling).",
+    "ru": "крепко сжимать, захватывать, охватывать",
+    "review": false
+  },
+  {
+    "id": "gross_adjective",
+    "word": "gross",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Total before taxes or deductions, extremely obvious and unfair, or disgusting (informal).",
+    "examples": [
+      "Gross annual income is always higher than take-home pay after monthly taxes.",
+      "Leaving sharp broken glass near a children's playground shows gross carelessness by builders.",
+      "Forgotten sour milk inside that warm lunchbox smelled completely gross after three days!"
+    ],
+    "explanation": "Has three very different registers: finance ('gross profit' vs 'net profit'), formal/legal ('gross negligence'), and casual teen slang ('yucky/disgusting').",
+    "ru": "валовой, грубый, вопиющий, отвратительный",
+    "review": false
+  },
+  {
+    "id": "guidance_noun",
+    "word": "guidance",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Helpful advice, direction, or instruction given by someone wiser or more experienced.",
+    "examples": [
+      "Under careful guidance from her chemistry mentor, she completed the complex lab project.",
+      "School guidance counselors help high school juniors choose college courses and careers.",
+      "Government agencies published clear safety guidance for small bakery owners this week."
+    ],
+    "explanation": "Uncountable noun (never 'a guidance' or 'guidances'). Common phrases: 'seek guidance', 'under someone's guidance', 'guidance counselor'.",
+    "ru": "руководство, наставление, совет",
+    "review": false
+  },
+  {
+    "id": "guideline_noun",
+    "word": "guideline",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An official piece of advice or recommended rule explaining how to do something properly.",
+    "examples": [
+      "Every medical lab follows strict hygiene guidelines, starting with one basic cleaning guideline.",
+      "This clear writing guideline helps new interns keep client emails polite and brief.",
+      "Follow each national dietary guideline by eating fresh vegetables and fruit every single day."
+    ],
+    "explanation": "Countable noun, most commonly used in the plural ('follow guidelines', 'issue guidelines', 'safety guidelines'). Less strict than a formal law.",
+    "ru": "рекомендация, правило, руководство",
+    "review": false
+  },
+  {
+    "id": "guilt_noun",
+    "word": "guilt",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unhappy feeling that you did something wrong, or legal responsibility for a crime.",
+    "examples": [
+      "He felt sharp guilt after forgetting his best friend's birthday dinner completely.",
+      "Fingerprint evidence helped prove the suspect's guilt beyond any doubt in court.",
+      "Never carry unnecessary guilt when you honestly tried your very best."
+    ],
+    "explanation": "Uncountable noun ('feel guilt', 'admit guilt'). Opposite in court is 'innocence'. Adjective: 'guilty'.",
+    "ru": "вина, чувство вины, виновность",
+    "review": false
+  },
+  {
+    "id": "gut_noun",
+    "word": "gut",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The stomach and digestive tube, or strong instinctive feeling inside you.",
+    "examples": [
+      "Plain yogurt with live bacteria supports healthy balance inside the human gut.",
+      "My gut told me not to trust that suspicious email asking for passwords.",
+      "Running up those steep stadium stairs takes real grit and gut determination."
+    ],
+    "explanation": "Countable or uncountable noun. 'Gut feeling/instinct' means intuition; plural 'guts' informally means courage ('have the guts to') or internal organs.",
+    "ru": "кишечник, нутро, интуиция",
+    "review": false
+  },
+  {
+    "id": "habitat_noun",
+    "word": "habitat",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The natural home environment where a particular animal or plant normally lives.",
+    "examples": [
+      "Wet coastal marshes provide a vital nesting habitat for thousands of wild ducks.",
+      "Protecting old oak forests saves the natural habitat of rare owls and squirrels.",
+      "Zookeepers carefully recreate a warm desert habitat inside the indoor lizard house."
+    ],
+    "explanation": "Countable or uncountable noun in biology and conservation ('natural habitat', 'habitat loss', 'wildlife habitat').",
+    "ru": "среда обитания, местообитание",
+    "review": false
+  },
+  {
+    "id": "hack_verb",
+    "word": "hack",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To break into a computer system illegally, or cut something roughly with heavy blows.",
+    "examples": [
+      "Strong two-step passwords make it much harder for criminals to hack your email.",
+      "Explorers had to hack away thick thorny vines blocking the jungle footpath.",
+      "Never click suspicious links designed to hack personal bank accounts on public networks."
+    ],
+    "explanation": "Used in cybersecurity ('hack into a server') and rough cutting ('hack down branches'). Informal: 'can't hack it' means can't cope.",
+    "ru": "взламывать, рубить, прорубаться",
+    "review": false
+  },
+  {
+    "id": "hack_noun",
+    "word": "hack",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An illegal break-in to digital data, or a clever quick shortcut (informal).",
+    "examples": [
+      "The company updated passwords immediately after discovering a serious customer database hack.",
+      "Peeling garlic inside a shaking jar is my favorite quick kitchen hack.",
+      "A simple paperclip hack kept the loose headphone cable tidy inside my backpack."
+    ],
+    "explanation": "Countable noun ('security hack', 'life hack'). Can also refer negatively to an unoriginal writer ('a political hack').",
+    "ru": "взлом, хакерская атака, лайфхак",
+    "review": false
+  },
+  {
+    "id": "hail_verb",
+    "word": "hail",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To praise publicly, wave down a taxi, or drop small ice balls from clouds.",
+    "examples": [
+      "Critics were quick to hail the young violinist as a rare musical talent.",
+      "Stand near the bright corner streetlight to hail a yellow taxi after dinner.",
+      "When it started to hail loudly, drivers pulled under gas station roofs quickly."
+    ],
+    "explanation": "Has four distinct uses: praise ('hail as a hero'), call a cab ('hail a cab'), weather ('it's hailing'), and origin ('hail from Chicago').",
+    "ru": "приветствовать, прославлять, ловить (такси), идти (о граде)",
+    "review": false
+  },
+  {
+    "id": "halfway_adverb",
+    "word": "halfway",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "At an equal distance or middle point between two places, times, or goals.",
+    "examples": [
+      "We stopped at a cozy roadside diner roughly halfway between Boston and Montreal.",
+      "Halfway through the long movie, everyone got up to stretch and grab water.",
+      "Our small town sits halfway up the sunny hillside overlooking the harbor."
+    ],
+    "explanation": "Commonly followed by 'between', 'through', 'up/down', or 'across'. Idiom: 'meet someone halfway' means compromise fairly.",
+    "ru": "на полпути, наполовину",
+    "review": false
+  },
+  {
+    "id": "halt_verb",
+    "word": "halt",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To stop moving, happening, or continuing suddenly, often because of danger or rules.",
+    "examples": [
+      "Heavy lightning forced lifeguards to halt the outdoor swim race for forty minutes.",
+      "Doctors hope early vaccines will halt the spread of seasonal measles quickly.",
+      "Train traffic had to halt briefly while crews removed a fallen pine branch."
+    ],
+    "explanation": "Formal synonym of 'stop', common in news and official notices. Works with or without an object ('production halted' / 'halt production').",
+    "ru": "останавливать, прекращать, останавливаться",
+    "review": false
+  },
+  {
+    "id": "halt_noun",
+    "word": "halt",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A temporary or sudden stop in movement, work, or progress.",
+    "examples": [
+      "Thick snow brought morning highway traffic to a complete halt near the pass.",
+      "City officials called a temporary halt to bridge painting until winds died down.",
+      "The express train made a brief two-minute halt at the quiet mountain village."
+    ],
+    "explanation": "Countable singular noun, most commonly used in 'come to a halt' (stop moving) and 'bring something to a halt'.",
+    "ru": "остановка, прекращение, привал",
+    "review": false
+  },
+  {
+    "id": "hammer_noun",
+    "word": "hammer",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A heavy metal-headed hand tool used for hitting nails or breaking hard things.",
+    "examples": [
+      "Grab a sturdy steel hammer from the toolbox to tap that loose nail.",
+      "Every basic home repair kit should include pliers, tape, screwdrivers, and one hammer.",
+      "The auctioneer tapped a small wooden hammer to mark the final winning bid."
+    ],
+    "explanation": "Countable noun. Also used for the heavy metal ball thrown in track-and-field athletics ('hammer throw') and piano strings' felt hammers.",
+    "ru": "молоток, молот",
+    "review": false
+  },
+  {
+    "id": "hammer_verb",
+    "word": "hammer",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hit something hard and repeatedly, especially with a heavy tool or your fist.",
+    "examples": [
+      "The carpenter had to hammer the bent nail straight into the wooden frame.",
+      "Heavy rain began to hammer against the bedroom windows throughout the stormy night.",
+      "Angry customers started to hammer on the locked shop door after closing time."
+    ],
+    "explanation": "Can also be used figuratively to mean criticizing or defeating someone strongly. Often pairs with prepositions like 'on', 'into', or 'against'.",
+    "ru": "вбивать, стучать, колотить",
+    "review": false
+  },
+  {
+    "id": "handful_noun",
+    "word": "handful",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The amount held in one hand, or a small number of people or things.",
+    "examples": [
+      "Toss a handful of fresh blueberries onto your warm morning oatmeal bowl.",
+      "Only a small handful of brave swimmers entered the chilly ocean in April.",
+      "Our energetic new puppy can be a real handful before his morning walk."
+    ],
+    "explanation": "Countable noun (plural 'handfuls'). Followed by 'of' ('a handful of coins', 'a handful of guests'). Informally, 'a handful' means someone hard to control.",
+    "ru": "горсть, пригоршня, горстка",
+    "review": false
+  },
+  {
+    "id": "handling_noun",
+    "word": "handling",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The way someone touches, carries, or manages a delicate object or difficult situation.",
+    "examples": [
+      "Safe food handling keeps summer picnic salads fresh and prevents stomach illness.",
+      "Fans praised the manager's calm handling of last week's unexpected travel delay.",
+      "Online shops sometimes add a small packing and handling fee to fragile orders."
+    ],
+    "explanation": "Uncountable noun ('careful handling', 'rough handling', 'crisis handling'). Also refers to how smoothly a car steers.",
+    "ru": "обращение, управление, обработка",
+    "review": false
+  },
+  {
+    "id": "handy_adjective",
+    "word": "handy",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Useful and convenient to have nearby, or skilled at fixing things by hand.",
+    "examples": [
+      "Keep a small flashlight handy inside your kitchen drawer during autumn storm season.",
+      "My father is very handy around the house and repairs leaky faucets quickly.",
+      "That folding canvas bag comes in handy whenever groceries turn out heavier."
+    ],
+    "explanation": "Informal everyday adjective. Useful phrase: 'come in handy' (prove useful later). Opposite is 'awkward' or 'inconvenient'.",
+    "ru": "удобный, под рукой, умелый",
+    "review": false
+  },
+  {
+    "id": "harassment_noun",
+    "word": "harassment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Repeated aggressive, unwanted behavior or remarks that frighten, upset, or annoy someone.",
+    "examples": [
+      "Every modern workplace enforces strict zero-tolerance policies against bullying and personal harassment.",
+      "Platform moderators deleted abusive accounts to protect young creators from online harassment.",
+      "Victims should report ongoing phone harassment immediately to local police or supervisors."
+    ],
+    "explanation": "Uncountable legal and workplace noun ('workplace harassment', 'sexual harassment', 'online harassment'). Related verb: 'harass'.",
+    "ru": "притеснение, травля, домогательство",
+    "review": false
+  },
+  {
+    "id": "harbor_noun",
+    "word": "harbor",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sheltered coastal water area where boats and ships anchor safely.",
+    "examples": [
+      "Dozens of white fishing boats bobbed gently inside the sheltered stone harbor.",
+      "Our sunny ferry terminal overlooks the busy harbor and historic brick lighthouse.",
+      "Sailors hurried back into harbor before dark storm clouds reached the bay."
+    ],
+    "explanation": "Countable noun ('in the harbor', 'harbor tour'). American spelling is 'harbor', whereas British English spells it 'harbour'.",
+    "ru": "гавань, порт, бухта",
+    "review": false
+  },
+  {
+    "id": "hardware_noun",
+    "word": "hardware",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Physical computer equipment, or metal tools and screws used for building repairs.",
+    "examples": [
+      "Stop by the corner hardware store for wood glue, brass hinges, and paintbrushes.",
+      "Computer hardware ages quickly, though good memory upgrades extend a laptop's useful life.",
+      "Software updates alone cannot fix scratched screens or broken physical keyboard hardware."
+    ],
+    "explanation": "Uncountable noun (never 'a hardware' or 'hardwares'). Contrasts with 'software' in computing, and covers tools/fasteners in home repair.",
+    "ru": "оборудование, аппаратное обеспечение, скобяные изделия",
+    "review": false
+  },
+  {
+    "id": "harmony_noun",
+    "word": "harmony",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Peaceful friendly agreement between people, or pleasing musical notes sounding together.",
+    "examples": [
+      "Respecting quiet hours helps neighbors live together in peaceful harmony inside apartments.",
+      "Three sisters sang the folk chorus in sweet, natural three-part vocal harmony.",
+      "Clean timber cottages blend in complete harmony with the surrounding pine forest."
+    ],
+    "explanation": "Uncountable in social/visual use ('live in harmony', 'in harmony with nature') and countable/uncountable in music ('rich harmonies').",
+    "ru": "гармония, согласие, лад",
+    "review": false
+  },
+  {
+    "id": "harsh_adjective",
+    "word": "harsh",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Cruel and severe, unpleasant to eyes or ears, or painfully cold and tough.",
+    "examples": [
+      "Thick wool coats protect outdoor workers during harsh January winds up north.",
+      "Giving a beginner such harsh criticism on day one could ruin their confidence.",
+      "Bright overhead hospital lights felt harsh after sleeping in a dark room."
+    ],
+    "explanation": "Used for severe weather ('harsh winter'), strict punishments/words ('harsh penalty', 'harsh tone'), and bright/loud sensations ('harsh glare').",
+    "ru": "суровый, резкий, жёсткий, суровый",
+    "review": false
+  },
+  {
+    "id": "harvest_noun",
+    "word": "harvest",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The seasonal gathering of ripe crops, or the total crop collected that year.",
+    "examples": [
+      "Sunny late-summer days brought a bumper apple harvest across every local orchard.",
+      "Entire farming families work long hours together throughout the autumn grape harvest.",
+      "Early frost damaged part of the corn harvest before combines reached fields."
+    ],
+    "explanation": "Countable or uncountable noun ('harvest season', 'good harvest', 'grain harvest').",
+    "ru": "урожай, сбор урожая, жатва",
+    "review": false
+  },
+  {
+    "id": "harvest_verb",
+    "word": "harvest",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cut and gather ripe farm crops, or collect natural energy or data.",
+    "examples": [
+      "Farmers usually harvest golden wheat fields in late July when grain is dry.",
+      "Roof gutters help gardeners harvest clean rainwater into plastic barrels for dry weeks.",
+      "Beekeepers wear protective veils when they harvest fresh honey from wooden frames."
+    ],
+    "explanation": "Transitive verb used in farming ('harvest crops'), nature/energy ('harvest rainwater', 'harvest solar power'), and technology ('harvest user data').",
+    "ru": "собирать урожай, жать, добывать",
+    "review": false
+  }
+]

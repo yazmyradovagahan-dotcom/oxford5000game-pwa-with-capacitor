@@ -1,0 +1,377 @@
+[
+  {
+    "id": "indication_noun",
+    "word": "indication",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A sign, fact, or remark that suggests something is true or likely to happen.",
+    "examples": [
+      "Dark clouds over the harbor gave a clear indication of an approaching storm.",
+      "There was no indication that the train would leave earlier than scheduled.",
+      "Her calm smile was a good indication that the difficult meeting went well."
+    ],
+    "explanation": "Often used with 'of' or a 'that'-clause ('give an indication of', 'no indication that'). Can be countable or uncountable.",
+    "ru": "признак, указание, знак",
+    "review": false
+  },
+  {
+    "id": "indicator_noun",
+    "word": "indicator",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A measurement, signal, or device that shows the condition, level, or direction of something.",
+    "examples": [
+      "Consumer spending is often treated as a reliable indicator of economic confidence.",
+      "A flashing red indicator on the dashboard warned the driver about low oil.",
+      "Sleep quality can serve as an early indicator of growing workplace stress."
+    ],
+    "explanation": "Common in economics, science, and everyday technology. In British English, it also refers to a car's turn signal.",
+    "ru": "показатель, индикатор",
+    "review": false
+  },
+  {
+    "id": "indictment_noun",
+    "word": "indictment",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An official written statement accusing someone of a serious crime, or strong criticism of a system.",
+    "examples": [
+      "The grand jury issued a formal indictment against the former company director.",
+      "Rising homelessness is a damning indictment of current urban housing policies.",
+      "His lawyer argued that the indictment lacked solid evidence from witnesses."
+    ],
+    "explanation": "Pronounced with a silent 'c'. Frequently appears in legal news and formal commentary ('a damning indictment of').",
+    "ru": "обвинительное заключение, обвинение",
+    "review": false
+  },
+  {
+    "id": "indigenous_adjective",
+    "word": "indigenous",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Belonging naturally to a place, or referring to the original people living in a region.",
+    "examples": [
+      "Museum curators worked closely with indigenous elders to preserve traditional weaving techniques.",
+      "Many indigenous plants survive long droughts without needing extra garden water.",
+      "The documentary explores how indigenous communities protect ancient forest rivers."
+    ],
+    "explanation": "Used for both native peoples and local plants or animals. Often collocates with 'peoples', 'languages', and 'species'.",
+    "ru": "коренной, местный",
+    "review": false
+  },
+  {
+    "id": "induce_verb",
+    "word": "induce",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cause something to happen, or to persuade someone to act in a certain way.",
+    "examples": [
+      "Doctors sometimes use safe medication to induce labor when a pregnancy is overdue.",
+      "No discount could induce him to sign the long-term contract right away.",
+      "High caffeine intake late at night may induce restlessness before sleep."
+    ],
+    "explanation": "Formal verb used in medicine, science, and law. Common patterns are 'induce someone to do something' and 'induce sleep/stress'.",
+    "ru": "вызывать, побуждать, стимулировать",
+    "review": false
+  },
+  {
+    "id": "indulge_verb",
+    "word": "indulge",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To allow yourself or someone else to enjoy something pleasant, especially too often or freely.",
+    "examples": [
+      "After finishing exams, we decided to indulge in warm chocolate cake.",
+      "Grandparents often love to indulge their grandchildren with small weekend treats.",
+      "She rarely had time to indulge her lifelong passion for watercolor painting."
+    ],
+    "explanation": "Used both with 'in' ('indulge in a dessert') and with a direct object ('indulge a hobby', 'indulge a child').",
+    "ru": "баловать, потакать, позволять себе",
+    "review": false
+  },
+  {
+    "id": "inequality_noun",
+    "word": "inequality",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unfair situation in which different people or groups do not have equal rights or opportunities.",
+    "examples": [
+      "New scholarship programs aim to reduce inequality between rural and city schools.",
+      "Economic inequality widened after housing prices rose much faster than wages.",
+      "Speakers at the forum discussed gender inequality in senior leadership roles."
+    ],
+    "explanation": "Often uncountable when discussing society in general, though plural 'inequalities' is also common. Frequently paired with 'income', 'social', or 'reduce'.",
+    "ru": "неравенство",
+    "review": false
+  },
+  {
+    "id": "inevitable_adjective",
+    "word": "inevitable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Certain to happen and impossible to avoid or prevent.",
+    "examples": [
+      "With so many cars on narrow streets, traffic delays seemed almost inevitable.",
+      "When two strong teams meet in the final, intense rivalry is inevitable.",
+      "Accepting change as inevitable helped the staff adapt smoothly to new software."
+    ],
+    "explanation": "Commonly follows 'be' or 'seem' ('it is inevitable that...'). Often collocates with nouns like 'consequence', 'result', and 'delay'.",
+    "ru": "неизбежный, неминуемый",
+    "review": false
+  },
+  {
+    "id": "inevitably_adverb",
+    "word": "inevitably",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "In a way that is certain to happen and cannot be avoided.",
+    "examples": [
+      "Skipping regular maintenance will inevitably lead to expensive repairs later.",
+      "Long winter nights inevitably make morning walks feel much harder.",
+      "When large crowds gather indoors, noise levels inevitably rise very quickly."
+    ],
+    "explanation": "Often placed before the main verb or at the start of a sentence to comment on an unavoidable outcome.",
+    "ru": "неизбежно, неминуемо",
+    "review": false
+  },
+  {
+    "id": "infamous_adjective",
+    "word": "infamous",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Well known to many people for something bad, cruel, or dishonest.",
+    "examples": [
+      "The narrow mountain pass is infamous for sudden fog and icy turns.",
+      "Reporters revisited the infamous prison where daring escapes once made headlines.",
+      "That restaurant became infamous among tourists for its rude service and high prices."
+    ],
+    "explanation": "Do not confuse with 'famous': this word always carries a negative meaning. Commonly followed by 'for' ('infamous for').",
+    "ru": "печально известный, позорный",
+    "review": false
+  },
+  {
+    "id": "infant_noun",
+    "word": "infant",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A very young baby or child, especially one who cannot yet walk or talk.",
+    "examples": [
+      "The nurse gently weighed the newborn infant before returning him to his mother.",
+      "Parents should always place an infant to sleep on a firm mattress.",
+      "A special seat belt kept the infant safe during the short flight."
+    ],
+    "explanation": "More formal than 'baby' and common in medical, legal, and official contexts. Also used before nouns like 'mortality' or 'care'.",
+    "ru": "младенец, грудной ребёнок",
+    "review": false
+  },
+  {
+    "id": "infect_verb",
+    "word": "infect",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To pass a disease or harmful bacteria to a person, animal, or computer system.",
+    "examples": [
+      "Unclean bandages can quickly infect a small cut if left unchanged.",
+      "Opening unknown email attachments may infect your laptop with harmful software.",
+      "One sick traveler can infect dozens of passengers inside a crowded cabin."
+    ],
+    "explanation": "Used in both health and computing contexts ('infect someone with a virus'). Notice the passive form 'be infected with'.",
+    "ru": "заражать, инфицировать",
+    "review": false
+  },
+  {
+    "id": "infectious_adjective",
+    "word": "infectious",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Able to spread easily from one person to another, whether a disease or a strong feeling.",
+    "examples": [
+      "Patients with an infectious illness stayed in separate rooms to protect visitors.",
+      "Her infectious laugh quickly cheered up everyone waiting at the delayed gate.",
+      "Health officials monitored an infectious outbreak reported across three coastal towns."
+    ],
+    "explanation": "Used literally for diseases and figuratively for positive emotions like laughter or enthusiasm ('infectious enthusiasm').",
+    "ru": "заразный, инфекционный, заразительный",
+    "review": false
+  },
+  {
+    "id": "infer_verb",
+    "word": "infer",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To form an opinion or conclusion based on evidence and reasoning rather than direct statements.",
+    "examples": [
+      "From the wet umbrellas by the door, we could infer it was raining.",
+      "Readers often infer a character's feelings from small gestures and quiet pauses.",
+      "Scientists infer past climate patterns by studying ancient ice cores."
+    ],
+    "explanation": "Do not confuse with 'imply': a speaker implies (hints), while a listener infers (concludes). Often used with 'from' or 'that'.",
+    "ru": "делать вывод, заключать",
+    "review": false
+  },
+  {
+    "id": "inflation_noun",
+    "word": "inflation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A general rise in the prices of goods and services that reduces what money can buy.",
+    "examples": [
+      "High inflation made everyday groceries noticeably more expensive for young families.",
+      "The central bank raised interest rates slowly to bring inflation under control.",
+      "Workers asked for pay increases that matched the annual rate of inflation."
+    ],
+    "explanation": "Usually uncountable in economics. Common collocations include 'inflation rate', 'curb inflation', and 'fight inflation'.",
+    "ru": "инфляция",
+    "review": false
+  },
+  {
+    "id": "inflict_verb",
+    "word": "inflict",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To force someone or something to experience pain, damage, or an unpleasant situation.",
+    "examples": [
+      "Heavy hailstorms can inflict severe damage on ripe fruit crops in minutes.",
+      "Cruel online comments often inflict lasting emotional harm on teenagers.",
+      "The visiting team managed to inflict a rare home defeat on the champions."
+    ],
+    "explanation": "Almost always used with 'on' or 'upon' ('inflict harm/damage/pain on someone'). Carries a strong negative sense.",
+    "ru": "наносить, причинять",
+    "review": false
+  },
+  {
+    "id": "influential_adjective",
+    "word": "influential",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having great power or authority to change how people think, vote, or behave.",
+    "examples": [
+      "She wrote an influential cookbook that changed how home cooks use fresh herbs.",
+      "Several influential community leaders spoke in favor of building a new library.",
+      "His mentor was highly influential in shaping his early architectural style."
+    ],
+    "explanation": "Positive or neutral adjective describing people, books, or ideas. Often pairs with 'in' ('influential in shaping').",
+    "ru": "влиятельный, авторитетный",
+    "review": false
+  },
+  {
+    "id": "info_noun",
+    "word": "info",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Facts or details about a person, place, event, or subject.",
+    "examples": [
+      "Check the festival website for useful info on ticket prices and parking.",
+      "Please send me all the basic info before tomorrow's client phone call.",
+      "The tourist desk handed out free maps with local info for hikers."
+    ],
+    "explanation": "Informal uncountable shortening of 'information'. Avoid it in formal academic essays, where 'information' is preferred.",
+    "ru": "информация, сведения",
+    "review": false
+  },
+  {
+    "id": "infrastructure_noun",
+    "word": "infrastructure",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The basic physical systems and services, such as roads, bridges, and power grids, that a country needs.",
+    "examples": [
+      "Modern rail infrastructure helps commuters travel quickly between suburbs and city centers.",
+      "City engineers inspected aging water infrastructure after several winter pipe breaks.",
+      "Fast internet infrastructure is essential for remote workers in small mountain towns."
+    ],
+    "explanation": "Usually uncountable, though 'infrastructures' appears occasionally. Common phrases include 'public infrastructure' and 'transport infrastructure'.",
+    "ru": "инфраструктура",
+    "review": false
+  },
+  {
+    "id": "inhabitant_noun",
+    "word": "inhabitant",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person or animal that lives permanently in a particular city, region, or building.",
+    "examples": [
+      "Every inhabitant of the quiet island knew the local ferry schedule by heart.",
+      "Archaeologists found pottery showing how each ancient inhabitant cooked daily meals.",
+      "Not a single permanent inhabitant of the mountain village owns a car."
+    ],
+    "explanation": "Slightly more formal than 'resident', often used in geography, history, and population statistics.",
+    "ru": "житель, обитатель",
+    "review": false
+  },
+  {
+    "id": "inherent_adjective",
+    "word": "inherent",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Existing as a natural, permanent, and inseparable part of something.",
+    "examples": [
+      "Climbing steep icy peaks carries an inherent risk that no gear removes.",
+      "Honesty is an inherent quality of every fair and respectful friendship.",
+      "Designers worked hard to fix an inherent flaw in the early battery."
+    ],
+    "explanation": "Formal adjective often followed by 'in' ('inherent in the system'). Common collocations: 'inherent risk', 'inherent flaw', 'inherent value'.",
+    "ru": "присущий, неотъемлемый",
+    "review": false
+  },
+  {
+    "id": "inherit_verb",
+    "word": "inherit",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To receive money, property, or traits from a relative after they die or through genetics.",
+    "examples": [
+      "Did you inherit your grandmother's old wooden clock or her silver ring?",
+      "Many children inherit curly hair and green eyes from one of their parents.",
+      "New managers often inherit unfinished projects left behind by the previous team."
+    ],
+    "explanation": "Used for family property, genetic traits, and also situations passed down at work ('inherit a problem').",
+    "ru": "наследовать, унаследовать",
+    "review": false
+  },
+  {
+    "id": "inhibit_verb",
+    "word": "inhibit",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To slow down a process, or to stop someone from feeling relaxed and acting naturally.",
+    "examples": [
+      "Cold soil temperatures can inhibit seed growth during an unusually chilly spring.",
+      "Fear of making grammar mistakes should never inhibit you from speaking aloud.",
+      "Strict rules may inhibit creative thinking inside a young design studio."
+    ],
+    "explanation": "Formal verb used in science and psychology. Common pattern: 'inhibit someone from doing something'.",
+    "ru": "сдерживать, подавлять, тормозить",
+    "review": false
+  },
+  {
+    "id": "initiate_verb",
+    "word": "initiate",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To cause a plan, process, or discussion to begin, often through official action.",
+    "examples": [
+      "Neighborhood volunteers helped initiate a weekly food drive for elderly residents.",
+      "The company decided to initiate formal safety reviews after the minor accident.",
+      "She was too shy to initiate conversations with strangers at big conferences."
+    ],
+    "explanation": "More formal than 'start' or 'begin'. Common collocations include 'initiate talks', 'initiate a project', and 'initiate legal action'.",
+    "ru": "начинать, инициировать, запускать",
+    "review": false
+  },
+  {
+    "id": "inject_verb",
+    "word": "inject",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To put liquid into the body with a needle, or to add a new quality into a situation.",
+    "examples": [
+      "The vet will inject a small vaccine dose into the puppy's shoulder.",
+      "A lively drummer helped inject fresh energy into the tired evening rehearsal.",
+      "Bakers sometimes inject sweet raspberry jam into the center of warm doughnuts."
+    ],
+    "explanation": "Used literally in medicine and cooking, and figuratively with abstract nouns ('inject humor', 'inject funds into a project').",
+    "ru": "вводить, впрыскивать, привносить",
+    "review": false
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "tribute_noun",
+    "word": "tribute",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Something said, written, or done to show respect, gratitude, or admiration for someone.",
+    "examples": [
+      "Colleagues paid a warm tribute to the retiring nurse for thirty years of care.",
+      "The concert was organized as a musical tribute to the late jazz pianist.",
+      "Her calm leadership during the crisis is a lasting tribute to her experience."
+    ],
+    "explanation": "Often used in the phrase 'pay tribute to someone' or 'a tribute to'. Can be countable (a speech or event) or uncountable (respect in general).",
+    "ru": "дань уважения, признание, трибьют",
+    "review": false
+  },
+  {
+    "id": "trigger_verb",
+    "word": "trigger",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To cause something sudden, such as a reaction, event, or alarm, to start happening.",
+    "examples": [
+      "Even small amounts of peanut dust can trigger a dangerous allergic reaction.",
+      "Opening the emergency door at night will trigger a loud alarm upstairs.",
+      "Higher fuel prices often trigger public complaints across the whole country."
+    ],
+    "explanation": "Transitive verb commonly paired with 'a reaction', 'an alarm', 'protests', or 'a debate'. Stronger and more sudden than simply 'cause'.",
+    "ru": "вызывать, провоцировать, запускать",
+    "review": false
+  },
+  {
+    "id": "trigger_noun",
+    "word": "trigger",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A small lever pressed to fire a gun, or something that causes a reaction.",
+    "examples": [
+      "The hunter kept his finger safely away from the trigger while walking.",
+      "Sudden lack of sleep is a common trigger for my afternoon headaches.",
+      "Economists argued over the main trigger behind the sudden drop in housing prices."
+    ],
+    "explanation": "Countable noun used both literally for a gun part ('pull the trigger') and figuratively for any event or substance that sets off a reaction or crisis.",
+    "ru": "спусковой крючок, триггер, причина",
+    "review": false
+  },
+  {
+    "id": "trillion_number",
+    "word": "trillion",
+    "pos": "number",
+    "level": "B2",
+    "definition": "The number 1,000,000,000,000, equal to a thousand billion.",
+    "examples": [
+      "The global technology market is now worth more than two trillion dollars.",
+      "Scientists estimate that a human body contains nearly forty trillion tiny cells.",
+      "National debt figures reached a trillion euros for the first time this year."
+    ],
+    "explanation": "Always singular after a specific number ('three trillion dollars', not 'trillions'). Use plural 'trillions of' only for vague huge amounts.",
+    "ru": "триллион",
+    "review": false
+  },
+  {
+    "id": "trio_noun",
+    "word": "trio",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A group of three people, musicians, or things that belong or work together.",
+    "examples": [
+      "A lively jazz trio played soft acoustic music during our anniversary dinner.",
+      "The comedy trio performed three sold-out shows at the city theater.",
+      "This dessert plate features a sweet trio of chocolate, berry, and vanilla cakes."
+    ],
+    "explanation": "Countable noun commonly used for musical bands, performers, or three closely linked items. In the plural, write 'trios'.",
+    "ru": "трио, тройка",
+    "review": false
+  },
+  {
+    "id": "triumph_noun",
+    "word": "triumph",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A great victory or major achievement, or the feeling of joy from winning.",
+    "examples": [
+      "Winning the marathon after knee surgery was a remarkable personal triumph.",
+      "The young runners raised their arms in triumph as they crossed the finish line.",
+      "Restoring the historic theater became a triumph of community teamwork and patience."
+    ],
+    "explanation": "Can be countable (a specific big success) or uncountable (pride and joy at winning, as in 'in triumph'). Often followed by 'of' or 'over'.",
+    "ru": "триумф, победа, торжество",
+    "review": false
+  },
+  {
+    "id": "troop_noun",
+    "word": "troop",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Soldiers in a group, or an organized unit of young scouts.",
+    "examples": [
+      "Our local scout troop meets every Wednesday evening to practice camping skills.",
+      "Peacekeeping forces sent an extra troop of engineers to rebuild the damaged bridge.",
+      "A curious troop of monkeys watched tourists from the tall temple wall."
+    ],
+    "explanation": "When talking about soldiers in general, English almost always uses the plural form 'troops'. Singular 'troop' is common for scouts or groups of monkeys.",
+    "ru": "отряд, группа, войска",
+    "review": false
+  },
+  {
+    "id": "trophy_noun",
+    "word": "trophy",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A silver cup or decorative prize given to the winner of a competition.",
+    "examples": [
+      "The school chess club displayed its shiny golden trophy in the front hall.",
+      "After five intense matches, the captain lifted the championship trophy overhead.",
+      "Each player received a small medal even though only one team keeps the trophy."
+    ],
+    "explanation": "Countable noun with plural 'trophies'. Common verbs used with it are 'win', 'lift', and 'award'.",
+    "ru": "трофей, кубок, приз",
+    "review": false
+  },
+  {
+    "id": "troubled_adjective",
+    "word": "troubled",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Having many serious problems, worries, or difficulties, or showing deep anxiety.",
+    "examples": [
+      "The new director worked hard to rescue the troubled regional airline from debt.",
+      "She looked deeply troubled after reading the unexpected message on her phone.",
+      "Youth mentors offer steady guidance to troubled teenagers who struggle at school."
+    ],
+    "explanation": "Used before nouns ('a troubled economy', 'a troubled childhood') or after linking verbs like 'look' or 'seem'.",
+    "ru": "обеспокоенный, неблагополучный, тревожный",
+    "review": false
+  },
+  {
+    "id": "trustee_noun",
+    "word": "trustee",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A person legally appointed to manage money, property, or an organization for others.",
+    "examples": [
+      "Each university trustee attends four board meetings every year to review budgets.",
+      "The family appointed a trusted lawyer as trustee of the children's inheritance.",
+      "Volunteers elected a new charity trustee to oversee local food bank donations."
+    ],
+    "explanation": "Countable noun used in law, charities, museums, and universities ('board of trustees'). Note the double 'e' at the end.",
+    "ru": "попечитель, доверенное лицо, опекун",
+    "review": false
+  },
+  {
+    "id": "tsunami_noun",
+    "word": "tsunami",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An extremely large and destructive ocean wave usually caused by an undersea earthquake.",
+    "examples": [
+      "Coastal towns tested their sirens to prepare residents for a possible tsunami.",
+      "The strong undersea earthquake did not produce a dangerous tsunami after all.",
+      "Clear evacuation signs along the beach show the quickest route away from a tsunami."
+    ],
+    "explanation": "Countable noun borrowed from Japanese; the initial 't' is silent in standard English pronunciation. Often paired with 'warning', 'alert', or 'wave'.",
+    "ru": "цунами",
+    "review": false
+  },
+  {
+    "id": "tuition_noun",
+    "word": "tuition",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Money paid for teaching at a school or university, or private instruction.",
+    "examples": [
+      "Many students apply for scholarships to help cover rising college tuition costs.",
+      "She took extra evening tuition in mathematics before her final entrance exam.",
+      "Our local museum offers free art tuition for children during summer holidays."
+    ],
+    "explanation": "Uncountable noun. In American English, 'tuition' almost always means university fees ('tuition fees' is common in British English); in British English, it also means small-group teaching.",
+    "ru": "плата за обучение, обучение",
+    "review": false
+  },
+  {
+    "id": "tumor_noun",
+    "word": "tumor",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An abnormal mass of growing cells inside a person's or animal's body.",
+    "examples": [
+      "The medical scan showed a small benign tumor that did not require surgery.",
+      "Doctors removed the tumor safely during a three-hour operation at the hospital.",
+      "Early screening tests help doctors detect a lung tumor much more effectively."
+    ],
+    "explanation": "Countable medical noun. Spelled 'tumor' in American English and 'tumour' in British English; often paired with 'benign' (harmless) or 'malignant' (cancerous).",
+    "ru": "опухоль, новообразование",
+    "review": false
+  },
+  {
+    "id": "turnout_noun",
+    "word": "turnout",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The number of people who attend an event or vote in an election.",
+    "examples": [
+      "Sunny spring weather encouraged a record voter turnout in the city election.",
+      "Organizers were pleased by the huge turnout at the neighborhood book fair.",
+      "Rainy evening traffic caused a lower turnout than expected for the lecture."
+    ],
+    "explanation": "Usually singular or uncountable ('a high/low turnout'). Very common in news reporting about elections ('voter turnout') and public events.",
+    "ru": "явка, посещаемость, количество участников",
+    "review": false
+  },
+  {
+    "id": "turnover_noun",
+    "word": "turnover",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Total business sales in a period, or the rate workers leave and join.",
+    "examples": [
+      "The family bakery doubled its annual turnover after opening an online store.",
+      "Better working conditions helped the hospital reduce its high staff turnover.",
+      "Supermarkets rely on rapid stock turnover so fruit and bread stay fresh."
+    ],
+    "explanation": "Business noun with two key meanings: total revenue (British English) and employee replacement rate ('staff turnover'). Also refers to a folded pastry ('apple turnover').",
+    "ru": "оборот, выручка, текучесть кадров",
+    "review": false
+  },
+  {
+    "id": "twist_verb",
+    "word": "twist",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To turn something around, bend it out of shape, or injure a joint.",
+    "examples": [
+      "You need to twist the metal lid firmly to open the jam jar.",
+      "Be careful on wet pavement so you do not twist your ankle while running.",
+      "Old olive trees twist dramatically along the windy hillside above the sea."
+    ],
+    "explanation": "Can be transitive ('twist a cap', 'twist someone's words') or intransitive ('the path twists through the woods'). Very common for minor ankle or wrist injuries.",
+    "ru": "крутить, скручивать, подвернуть",
+    "review": false
+  },
+  {
+    "id": "twist_noun",
+    "word": "twist",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "An unexpected change or surprising development in a story or situation.",
+    "examples": [
+      "The mystery novel ends with a shocking twist that nobody saw coming.",
+      "In a strange twist of fate, the two rivals ended up working together.",
+      "Our traditional lemon tart gets a fresh twist with a pinch of ginger."
+    ],
+    "explanation": "Countable noun common in storytelling and journalism ('plot twist', 'twist of fate'). Also refers to a sharp bend in a road or a turning motion.",
+    "ru": "неожиданный поворот, поворот сюжета",
+    "review": false
+  },
+  {
+    "id": "ultimate_adjective",
+    "word": "ultimate",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Final and most important, or the best and most extreme of its kind.",
+    "examples": [
+      "Our ultimate goal is to make clean drinking water available to every village.",
+      "The board of directors holds the ultimate responsibility for major company decisions.",
+      "For many outdoor fans, sleeping under desert stars is the ultimate adventure."
+    ],
+    "explanation": "Always used before a noun, never after 'be' ('the ultimate decision', not 'the decision is ultimate'). Do not use with 'most' or '-er'.",
+    "ru": "конечный, окончательный, высший",
+    "review": false
+  },
+  {
+    "id": "unacceptable_adjective",
+    "word": "unacceptable",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "So bad, rude, or unfair that it cannot be allowed or tolerated.",
+    "examples": [
+      "The principal made it clear that bullying in hallways is completely unacceptable.",
+      "Waiting three hours without any update from the airline was totally unacceptable.",
+      "Health inspectors closed the kitchen due to unacceptable food storage conditions."
+    ],
+    "explanation": "Often modified by strong adverbs like 'completely', 'totally', or 'wholly'. Common before nouns ('unacceptable behavior') or after 'be'.",
+    "ru": "неприемлемый, недопустимый",
+    "review": false
+  },
+  {
+    "id": "uncertainty_noun",
+    "word": "uncertainty",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A state of not knowing what will happen or feeling unsure about something.",
+    "examples": [
+      "Economic uncertainty made several small firms delay hiring new staff this autumn.",
+      "Clear communication from teachers reduces student uncertainty before national exams.",
+      "There is still considerable uncertainty about when the repaired bridge will reopen."
+    ],
+    "explanation": "Usually uncountable ('a period of uncertainty', 'uncertainty about/over'), though plural 'uncertainties' can refer to specific doubts or risks.",
+    "ru": "неопределённость, неуверенность",
+    "review": false
+  },
+  {
+    "id": "unconstitutional_adjective",
+    "word": "unconstitutional",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Not allowed by a country's fundamental governing laws and basic citizen rights.",
+    "examples": [
+      "The supreme court ruled that the proposed tax law was completely unconstitutional.",
+      "Legal scholars argued that banning peaceful protests would be clearly unconstitutional.",
+      "Judges overturned the local ordinance after declaring its search rules unconstitutional."
+    ],
+    "explanation": "Formal legal and political adjective. Most often used after verbs like 'be', 'rule', or 'declare' in court reporting.",
+    "ru": "неконституционный, противоречащий конституции",
+    "review": false
+  },
+  {
+    "id": "undergo_verb",
+    "word": "undergo",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To experience something difficult, unpleasant, or involving major change or medical treatment.",
+    "examples": [
+      "My uncle had to undergo minor knee surgery after slipping on winter ice.",
+      "All new pilots undergo strict safety training before flying commercial passenger routes.",
+      "The historic train station will undergo major repairs over the next two summers."
+    ],
+    "explanation": "Formal transitive verb (past: 'underwent', past participle: 'undergone'). Commonly pairs with 'surgery', 'treatment', 'training', 'testing', or 'change'.",
+    "ru": "проходить, подвергаться, перенести",
+    "review": false
+  },
+  {
+    "id": "underlying_adjective",
+    "word": "underlying",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Real and fundamental, even though it is hidden beneath the surface.",
+    "examples": [
+      "Doctors ran blood tests to find the underlying cause of his constant fatigue.",
+      "Despite polite smiles, there was an underlying tension throughout the budget meeting.",
+      "The report examined underlying economic trends rather than short-term monthly figures."
+    ],
+    "explanation": "Always used before a noun ('underlying cause', 'underlying issue', 'underlying assumption'). Never used after 'be'.",
+    "ru": "лежащий в основе, глубинный, скрытый",
+    "review": false
+  },
+  {
+    "id": "undermine_verb",
+    "word": "undermine",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To gradually weaken someone's confidence, authority, or the success of a system.",
+    "examples": [
+      "Broken promises quickly undermine public trust in local government institutions.",
+      "Constant criticism can seriously undermine a young student's confidence in class.",
+      "Heavy floodwaters began to undermine the stone foundations of the old bridge."
+    ],
+    "explanation": "Most often used figuratively with abstract nouns like 'confidence', 'authority', 'trust', or 'efforts'. Literally means digging under a structure.",
+    "ru": "подрывать, ослаблять",
+    "review": false
+  },
+  {
+    "id": "undertake_verb",
+    "word": "undertake",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To agree to do a serious, difficult, or important piece of work.",
+    "examples": [
+      "University researchers plan to undertake a five-year study on urban air quality.",
+      "No single builder can undertake such an enormous bridge project alone.",
+      "By signing the contract, you undertake to deliver all goods before Friday."
+    ],
+    "explanation": "Formal verb (past: 'undertook', past participle: 'undertaken'). Often paired with 'research', 'a task', 'a project', or 'to do something' (promise).",
+    "ru": "предпринимать, брать на себя, обязываться",
+    "review": false
+  }
+]

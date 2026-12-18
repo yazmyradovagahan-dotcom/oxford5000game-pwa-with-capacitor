@@ -1,0 +1,377 @@
+[
+  {
+    "id": "motivation_noun",
+    "word": "motivation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The strong inner reason or enthusiasm that makes someone want to act or succeed.",
+    "examples": [
+      "Friendly study partners help keep your daily learning motivation high throughout long winters.",
+      "What was his main motivation for leaving a steady bank job to teach?",
+      "Small weekly goals give beginner runners clear motivation during rainy training weeks."
+    ],
+    "explanation": "Uncountable or countable noun ('lose motivation', 'lack of motivation'). Often followed by 'for' or 'to do something'.",
+    "ru": "мотивация, побуждение",
+    "review": false
+  },
+  {
+    "id": "motive_noun",
+    "word": "motive",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The specific hidden or personal reason why someone chooses to do something.",
+    "examples": [
+      "Police detectives searched carefully for a clear financial motive behind the art theft.",
+      "Never doubt a neighbor's kind motive when she brings warm soup after surgery.",
+      "Saving monthly fuel bills was my main motive for buying an electric bike."
+    ],
+    "explanation": "Countable noun, common in detective stories/law ('establish a motive', 'ulterior motive') and personal explanations ('motive for').",
+    "ru": "мотив, побудительная причина, повод",
+    "review": false
+  },
+  {
+    "id": "moving_adjective",
+    "word": "moving",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Causing deep warm sadness or sympathy, or physically changing position.",
+    "examples": [
+      "Grandfather gave a deeply moving speech thanking every volunteer who saved the school.",
+      "Do not jump off a moving bus before it stops completely at the curb.",
+      "That quiet family film has a remarkably moving ending that made everyone smile."
+    ],
+    "explanation": "Two common senses: emotionally touching ('a moving story') and in motion ('a moving vehicle').",
+    "ru": "трогательный, волнующий, движущийся",
+    "review": false
+  },
+  {
+    "id": "municipal_adjective",
+    "word": "municipal",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Relating to a city, town, or local government and its public services.",
+    "examples": [
+      "Our municipal library lends garden tools and musical instruments alongside hardcover books.",
+      "Voters elected three new members to the municipal council during Tuesday's quiet election.",
+      "Every resident relies on clean municipal tap water and weekly street trash pickup."
+    ],
+    "explanation": "Formal adjective used before nouns ('municipal elections', 'municipal government', 'municipal swimming pool').",
+    "ru": "муниципальный, городской",
+    "review": false
+  },
+  {
+    "id": "mutual_adjective",
+    "word": "mutual",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Felt or done equally by two or more people toward each other.",
+    "examples": [
+      "We first met Maya through a mutual college friend at a summer picnic.",
+      "Lasting business partnerships depend on clear communication, honesty, and genuine mutual respect.",
+      "Both neighbors reached a mutual agreement to trim tall hedges together every July."
+    ],
+    "explanation": "Always used directly before nouns ('mutual friend', 'mutual trust', 'mutual benefit'). Never say 'mutual to each other'—'mutual' already means shared.",
+    "ru": "взаимный, обоюдный, общий",
+    "review": false
+  },
+  {
+    "id": "myth_noun",
+    "word": "myth",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "An ancient traditional story about gods or heroes, or a widely believed false idea.",
+    "examples": [
+      "Ancient Greek myth explains the changing seasons through Persephone's yearly return to Earth.",
+      "It is a complete myth that goldfish only remember things for three seconds.",
+      "Nutritionists debunked the common myth about avoiding every single healthy fruit sugar."
+    ],
+    "explanation": "Countable or uncountable noun ('ancient myths', 'popular myth', 'explode a myth'). Related adjective: 'mythical'.",
+    "ru": "миф, предание, вымысел",
+    "review": false
+  },
+  {
+    "id": "naked_adjective",
+    "word": "naked",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Wearing no clothes, completely uncovered, or visible without tools.",
+    "examples": [
+      "Bright planets like Venus are easily visible to the naked eye at dusk.",
+      "Toddlers laughed running naked across the warm grass under summer garden sprinklers.",
+      "Never leave an open naked candle flame burning near dry bedroom curtains overnight."
+    ],
+    "explanation": "Used for bare skin ('without clothes'), uncovered flames ('naked flame'), and unaided sight ('the naked eye'). Note: 'bare' is preferred for feet/hands ('barefoot').",
+    "ru": "голый, обнажённый, невооружённый (глаз)",
+    "review": false
+  },
+  {
+    "id": "namely_adverb",
+    "word": "namely",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Used right before naming the exact people, items, or facts just referred to.",
+    "examples": [
+      "Only one city bus reaches the mountain trailhead, namely route forty-two every hour.",
+      "We need three basic kitchen tools today, namely a sharp knife, board, and bowl.",
+      "She chose studying abroad for one clear reason, namely learning fluent Italian daily."
+    ],
+    "explanation": "Formal linking adverb meaning 'specifically' or 'that is to say'. Always introduces the exact item(s) mentioned just before.",
+    "ru": "а именно, то есть",
+    "review": false
+  },
+  {
+    "id": "nasty_adjective",
+    "word": "nasty",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Very unpleasant, unkind, painful, or dirty in look, taste, or behavior.",
+    "examples": [
+      "He caught a nasty winter cold after walking home without gloves in sleet.",
+      "Our cheerful mail carrier rarely says anything nasty even during pouring Monday rain.",
+      "Watch that rusty garden gate latch so it does not leave a nasty scratch."
+    ],
+    "explanation": "Common conversational adjective ('nasty weather', 'nasty cut', 'nasty smell', 'nasty habit'). Stronger than 'unpleasant'.",
+    "ru": "неприятный, противный, скверный, злой",
+    "review": false
+  },
+  {
+    "id": "nationwide_adjective",
+    "word": "nationwide",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Happening, existing, or available across every part of an entire country.",
+    "examples": [
+      "The popular bookstore launched a nationwide summer reading challenge for young elementary students.",
+      "Strong winter storms caused a brief nationwide delay in overnight postal parcel deliveries.",
+      "A nationwide health survey tracked sleep habits across thirty thousand working adults."
+    ],
+    "explanation": "Used before nouns ('nationwide search', 'nationwide ban') and also as an adverb after verbs ('sold nationwide').",
+    "ru": "общенациональный, по всей стране",
+    "review": false
+  },
+  {
+    "id": "navigate_verb",
+    "word": "navigate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To find the right route across land, sea, menus, or tricky situations.",
+    "examples": [
+      "Sailors used bright northern stars to navigate wooden ships safely across dark oceans.",
+      "Clear screen icons help first-time visitors navigate our vocabulary app without reading manuals.",
+      "Mentors help college graduates navigate tricky first interviews and salary talks smoothly."
+    ],
+    "explanation": "Works with an object ('navigate narrow streets', 'navigate a website') or without one ('navigate by compass').",
+    "ru": "ориентироваться, прокладывать курс, управлять",
+    "review": false
+  },
+  {
+    "id": "navigation_noun",
+    "word": "navigation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The skill or system of steering vehicles, ships, or users along the right route.",
+    "examples": [
+      "Modern GPS navigation guides ambulance drivers around traffic jams within seconds.",
+      "Clean top navigation menus let website shoppers find winter boots in two clicks.",
+      "Campers still practice basic paper map and compass navigation before mountain hikes."
+    ],
+    "explanation": "Uncountable noun used in travel/sailing ('satellite navigation', abbreviated satnav) and web/app design ('site navigation').",
+    "ru": "навигация, ориентирование",
+    "review": false
+  },
+  {
+    "id": "nearby_adjective",
+    "word": "nearby",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Located only a short distance away from a particular place.",
+    "examples": [
+      "We grabbed quick sandwiches at a nearby cafe before catching our afternoon train.",
+      "Smoke from the forest fire forced families in several nearby towns to leave.",
+      "There is a small park nearby where children play soccer after school."
+    ],
+    "explanation": "Most often used directly before a noun ('a nearby hotel'), though it also works as an adverb after a verb ('live nearby').",
+    "ru": "близлежащий, соседний, ближайший",
+    "review": false
+  },
+  {
+    "id": "nearby_adverb",
+    "word": "nearby",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Not far away; only a short walk or drive from a place.",
+    "examples": [
+      "Thankfully, a friendly neighbor lived nearby and brought spare car jumper cables.",
+      "Let us eat lunch outside if there is a sunny bench sitting nearby.",
+      "When owls hoot softly nearby, hikers stop quietly under pine trees to listen."
+    ],
+    "explanation": "Placed after a verb ('work nearby', 'wait nearby'). Never use 'to' after 'nearby'—say 'near the station', NOT 'nearby the station'.",
+    "ru": "рядом, поблизости, неподалёку",
+    "review": false
+  },
+  {
+    "id": "necessity_noun",
+    "word": "necessity",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Something essential that you cannot live or work without, or urgent need.",
+    "examples": [
+      "Clean running water is an absolute daily necessity for every healthy household.",
+      "Out of sheer necessity, stranded campers learned to light matches in damp wind.",
+      "Warm gloves become a winter necessity once January frost hits northern streets."
+    ],
+    "explanation": "Countable for essential items ('basic necessities') and uncountable for urgent need ('out of necessity'). Proverb: 'Necessity is the mother of invention.'",
+    "ru": "необходимость, предмет первой необходимости",
+    "review": false
+  },
+  {
+    "id": "neglect_verb",
+    "word": "neglect",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To fail to give proper care, attention, or maintenance to someone or something.",
+    "examples": [
+      "Never neglect small toothaches because delaying dental care makes simple repairs harder.",
+      "Busy office weeks sometimes tempt workers to neglect regular evening exercise and sleep.",
+      "Old wooden boats rot quickly if owners neglect fresh waterproof paint each spring."
+    ],
+    "explanation": "Transitive verb ('neglect your health', 'neglect to lock the door'). Can mean forgetting a duty or failing to care for people/things.",
+    "ru": "пренебрегать, запускать, не заботиться",
+    "review": false
+  },
+  {
+    "id": "neglect_noun",
+    "word": "neglect",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The failure to look after someone, an animal, or property properly.",
+    "examples": [
+      "Years of quiet neglect left the historic stone fountain covered in thick weeds.",
+      "Animal welfare inspectors rescued three thin dogs suffering from severe owner neglect.",
+      "Broken roof tiles showed obvious neglect before our family restored the farmhouse."
+    ],
+    "explanation": "Uncountable noun ('fall into neglect', 'child neglect', 'years of neglect'). Always carries serious disapproval.",
+    "ru": "пренебрежение, запущенность, безнадзорность",
+    "review": false
+  },
+  {
+    "id": "negotiate_verb",
+    "word": "negotiate",
+    "pos": "verb",
+    "level": "B2",
+    "definition": "To discuss formally with others in order to reach a fair agreement or price.",
+    "examples": [
+      "Both teams met peacefully to negotiate fair work hours and summer holiday schedules.",
+      "Experienced buyers politely negotiate used car prices before signing final sales papers.",
+      "Skilled mountain cyclists learn how to negotiate sharp muddy turns without braking hard."
+    ],
+    "explanation": "Works with or without an object ('negotiate a deal', 'negotiate with suppliers'). Also means getting safely past a tricky obstacle/corner.",
+    "ru": "вести переговоры, договариваться, преодолевать",
+    "review": false
+  },
+  {
+    "id": "negotiation_noun",
+    "word": "negotiation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Formal discussion between opposing sides aiming to reach an agreement.",
+    "examples": [
+      "Patient negotiation helped both city officials and transit drivers avoid a bus strike.",
+      "After three weeks of careful negotiation, the bookstore signed a five-year lease.",
+      "Good salary negotiation stays polite, calm, and focused on clear skills you bring."
+    ],
+    "explanation": "Countable or uncountable noun ('under negotiation', 'enter negotiations', 'peace negotiations').",
+    "ru": "переговоры, обсуждение условий",
+    "review": false
+  },
+  {
+    "id": "neighboring_adjective",
+    "word": "neighboring",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Located right next to or immediately near another country, town, or building.",
+    "examples": [
+      "Fire crews from three neighboring towns rushed to help stop the forest fire.",
+      "Fresh apples arrive daily at our market from a neighboring hillside farm.",
+      "She took a short morning train across the border into a neighboring country."
+    ],
+    "explanation": "Always used directly before a noun ('neighboring village', 'neighboring room'). British spelling is 'neighbouring'.",
+    "ru": "соседний, смежный, ближайший",
+    "review": false
+  },
+  {
+    "id": "nest_noun",
+    "word": "nest",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A cozy structure built by birds, insects, or small animals for eggs and young.",
+    "examples": [
+      "Two songbirds wove dry grass into a neat round nest inside our maple.",
+      "Never disturb a wild wasp nest hanging near the porch without protective help.",
+      "After college, young adults slowly leave the family nest to rent apartments."
+    ],
+    "explanation": "Countable noun ('bird's nest', 'build a nest'). Useful idiom: 'nest egg' means savings kept carefully for retirement or emergencies.",
+    "ru": "гнездо, нора",
+    "review": false
+  },
+  {
+    "id": "net_adjective",
+    "word": "net",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Remaining after all taxes, costs, or packaging weight have been subtracted.",
+    "examples": [
+      "Check your net monthly paycheck after income taxes and insurance are deducted.",
+      "Always check the printed net weight of rice inside heavy glass jars.",
+      "Our neighborhood bake sale earned a net profit of four hundred dollars."
+    ],
+    "explanation": "Used directly before finance/weight nouns ('net income', 'net worth', 'net weight'). Opposite of 'gross' (total before deductions).",
+    "ru": "чистый (доход, вес), нетто",
+    "review": false
+  },
+  {
+    "id": "neutral_adjective",
+    "word": "neutral",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Not taking sides in a fight or debate, or mild and plain in color.",
+    "examples": [
+      "Switzerland remained officially neutral during major European conflicts over the last century.",
+      "A good mediator stays completely neutral while listening to both angry neighbors equally.",
+      "Soft beige and warm gray are popular neutral paint colors for bright living rooms."
+    ],
+    "explanation": "Used in politics/disputes ('stay neutral'), colors ('neutral tones'), and car gears ('put the car in neutral').",
+    "ru": "нейтральный, беспристрастный",
+    "review": false
+  },
+  {
+    "id": "newly_adverb",
+    "word": "newly",
+    "pos": "adverb",
+    "level": "B2",
+    "definition": "Very recently done, built, married, or appointed.",
+    "examples": [
+      "Volunteers planted fifty shade trees along the newly paved neighborhood bicycle path.",
+      "The newly elected city mayor promised faster evening buses within her first year.",
+      "Stay off the newly painted porch steps until tomorrow morning's sunshine dries them."
+    ],
+    "explanation": "Used right before past participles ('newly married', 'newly opened', 'newly discovered'). Never used before verbs like 'went'—say 'recently'.",
+    "ru": "недавно, только что, вновь",
+    "review": false
+  },
+  {
+    "id": "newsletter_noun",
+    "word": "newsletter",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A short printed or emailed report sent regularly with news about an organization.",
+    "examples": [
+      "Subscribe to our free weekly library newsletter for updates on author readings.",
+      "Every Friday afternoon, the school principal sends parents a colorful email newsletter.",
+      "Small local bakeries share seasonal bread recipes inside a cozy monthly newsletter."
+    ],
+    "explanation": "Countable compound noun written as one word ('email newsletter', 'weekly newsletter').",
+    "ru": "информационный бюллетень, рассылка",
+    "review": false
+  }
+]

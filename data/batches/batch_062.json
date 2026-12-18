@@ -1,0 +1,377 @@
+[
+  {
+    "id": "provincial_adjective",
+    "word": "provincial",
+    "pos": "adjective",
+    "level": "C1",
+    "definition": "Connected with a region outside the capital, or narrow-minded and old-fashioned.",
+    "examples": [
+      "The provincial government announced extra spring funding for rural school bus routes.",
+      "We visited a charming provincial town known for handmade cheese and quiet cafes.",
+      "Traveling abroad helped him outgrow some narrow provincial habits from youth."
+    ],
+    "explanation": "Neutral in geography/politics ('provincial capital', 'provincial elections'), and mildly negative when describing sheltered attitudes ('provincial thinking').",
+    "ru": "провинциальный, областной",
+    "review": false
+  },
+  {
+    "id": "provision_noun",
+    "word": "provision",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "Supplying something needed, a specific legal clause, or food supplies (plural).",
+    "examples": [
+      "Every rental contract includes a clear provision explaining emergency winter heating repairs.",
+      "Public provision of clean drinking fountains makes hot summer park walks safer.",
+      "Public provision of clean drinking fountains makes hot summer park walks much safer."
+    ],
+    "explanation": "Uncountable for supplying ('make provision for'), countable for contract/law clauses ('legal provision'), and plural ('provisions') for food/camp supplies.",
+    "ru": "обеспечение, положение (договора), припасы",
+    "review": false
+  },
+  {
+    "id": "provoke_verb",
+    "word": "provoke",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To deliberately make someone angry, or trigger a strong reaction or debate.",
+    "examples": [
+      "Do not tease sleepy guard dogs or provoke them behind closed wooden fences.",
+      "The mayor's bold car-free street plan managed to provoke lively public debate.",
+      "Strong spring pollen levels often provoke sudden sneezing fits among allergy sufferers."
+    ],
+    "explanation": "Transitive verb ('provoke anger', 'provoke a reaction', 'provoke someone into doing something').",
+    "ru": "провоцировать, вызывать, раздражать",
+    "review": false
+  },
+  {
+    "id": "psychological_adjective",
+    "word": "psychological",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with the human mind, emotions, thoughts, and behavior.",
+    "examples": [
+      "Long dark winter months can have a real psychological effect on daily energy.",
+      "Friendly support from family speeds up psychological recovery after frightening car accidents.",
+      "That suspenseful mystery thriller relies on clever psychological tension rather than loud chases."
+    ],
+    "explanation": "Used before nouns ('psychological impact', 'psychological support'). Silent 'p' at the start ('sy-kuh-LOJ-ih-kul').",
+    "ru": "психологический",
+    "review": false
+  },
+  {
+    "id": "publicity_noun",
+    "word": "publicity",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Public attention and media coverage about a person, event, or product.",
+    "examples": [
+      "Winning the local baking prize gave the tiny shop wonderful free publicity.",
+      "Shy novelists sometimes dislike noisy television publicity tours after finishing a book.",
+      "Bad safety publicity forced the toy maker to recall faulty plastic whistles immediately."
+    ],
+    "explanation": "Uncountable noun (never 'a publicity'). Common collocations: 'good/bad publicity', 'attract publicity', 'avoid publicity'.",
+    "ru": "публичность, огласка, реклама",
+    "review": false
+  },
+  {
+    "id": "publishing_noun",
+    "word": "publishing",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The business and work of editing, printing, and selling books, magazines, or digital texts.",
+    "examples": [
+      "My sister moved to New York after finding work in children's book publishing.",
+      "Digital e-readers brought rapid changes across the traditional newspaper publishing industry.",
+      "Careful proofreading remains essential in academic textbook publishing before printing begins."
+    ],
+    "explanation": "Uncountable industry noun ('book publishing', 'publishing house'). Related verb: 'publish'.",
+    "ru": "издательское дело, публикация",
+    "review": false
+  },
+  {
+    "id": "pulse_noun",
+    "word": "pulse",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "The regular beat of blood felt in your wrist, or a short burst of energy.",
+    "examples": [
+      "The nurse pressed two fingers gently against my wrist to count my pulse.",
+      "Smartwatches track your resting heart pulse while you sleep quietly at night.",
+      "Fast jazz drumming kept a steady lively pulse underneath the saxophone solo."
+    ],
+    "explanation": "Countable noun ('take your pulse', 'racing pulse', 'finger on the pulse' = staying well informed). Also used in British English for dried beans/lentils ('pulses').",
+    "ru": "пульс, импульс, ритм",
+    "review": false
+  },
+  {
+    "id": "pump_verb",
+    "word": "pump",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To push liquid or gas using a machine, or move up and down steadily.",
+    "examples": [
+      "Use a sturdy hand pump to pump fresh air into soft bike tires.",
+      "Strong healthy hearts pump blood smoothly through miles of tiny body vessels.",
+      "Emergency crews worked all night to pump rainwater out of flooded basements."
+    ],
+    "explanation": "Transitive verb ('pump water', 'pump gas/petrol', 'pump air'). Figuratively, 'pump money into' means invest huge sums.",
+    "ru": "качать, накачивать, перекачивать",
+    "review": false
+  },
+  {
+    "id": "pump_noun",
+    "word": "pump",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A device that forces water, air, or fuel to move through pipes or into tires.",
+    "examples": [
+      "Keep a compact bicycle tire pump clipped onto your frame on long rides.",
+      "Drivers pulled beside the brightly lit gas pump before heading toward the highway.",
+      "Our basement sump pump automatically turns on whenever heavy spring rain collects."
+    ],
+    "explanation": "Countable noun ('bicycle pump', 'fuel pump', 'heat pump'). Also refers to a type of flat or heeled slip-on shoe.",
+    "ru": "насос, помпа, бензоколонка",
+    "review": false
+  },
+  {
+    "id": "punch_noun",
+    "word": "punch",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A hard hit with a closed fist, a hole-making tool, or a party fruit drink.",
+    "examples": [
+      "The fast boxer ducked smoothly underneath his opponent's heavy left punch.",
+      "Use a metal hole punch before storing printed class notes inside ring binders.",
+      "Guests ladled cool sparkling apple punch from a wide glass party bowl."
+    ],
+    "explanation": "Countable for a fist blow ('throw a punch') or paper tool ('hole punch'), and uncountable for fruit party drinks. Idiom: 'pack a punch' (be surprisingly strong).",
+    "ru": "удар кулаком, дырокол, пунш",
+    "review": false
+  },
+  {
+    "id": "punch_verb",
+    "word": "punch",
+    "pos": "verb",
+    "level": "C1",
+    "definition": "To hit someone or something hard with a closed fist, or press holes or keys.",
+    "examples": [
+      "Boxers train by learning how to punch heavy leather sandbags safely with wraps.",
+      "Conductors used to punch small round holes into every commuter paper train ticket.",
+      "Please punch your four-digit door code slowly on the silver keypad."
+    ],
+    "explanation": "Transitive verb ('punch someone', 'punch a hole', 'punch in a code').",
+    "ru": "бить кулаком, пробивать (дыру), набирать (код)",
+    "review": false
+  },
+  {
+    "id": "punk_noun",
+    "word": "punk",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Fast, loud rock music from the 1970s, a fan of that style, or a rude young troublemaker.",
+    "examples": [
+      "My older cousin still listens to classic 1970s London punk rock vinyl albums.",
+      "As a cheerful young punk with bright green hair, he played loud guitar.",
+      "Movies sometimes show an annoying movie punk picking fights in parking alleys."
+    ],
+    "explanation": "Uncountable for the music/fashion movement ('punk rock') and countable for a fan or (in US informal speech) a petty troublemaker.",
+    "ru": "панк-рок, панк, хулиган",
+    "review": false
+  },
+  {
+    "id": "purely_adverb",
+    "word": "purely",
+    "pos": "adverb",
+    "level": "C1",
+    "definition": "Only and completely for one reason, with no other motive or mixture.",
+    "examples": [
+      "We stopped at the seaside village purely by chance while taking wrong turns.",
+      "She reads cozy mystery novels purely for fun rather than for serious study.",
+      "That wooden bench was added purely for decoration rather than heavy daily seating."
+    ],
+    "explanation": "Commonly pairs with prepositional phrases ('purely by accident', 'purely for pleasure') and adjectives ('purely decorative', 'purely coincidental').",
+    "ru": "чисто, исключительно, сугубо",
+    "review": false
+  },
+  {
+    "id": "pursuit_noun",
+    "word": "pursuit",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "The act of chasing someone, or spending time trying to achieve a goal or hobby.",
+    "examples": [
+      "Police helicopters joined the highway pursuit of the stolen red delivery van.",
+      "She moved abroad in pursuit of better orchestral training and chamber music work.",
+      "Painting tiny landscapes became his favorite quiet weekend pursuit after retiring."
+    ],
+    "explanation": "Uncountable for chasing ('in pursuit of') and goals ('in pursuit of happiness'), and countable for hobbies/activities ('outdoor pursuits').",
+    "ru": "погоня, преследование, стремление, занятие",
+    "review": false
+  },
+  {
+    "id": "puzzle_noun",
+    "word": "puzzle",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A game or problem testing clever thinking, or something confusing and mysterious.",
+    "examples": [
+      "Our family spent rainy Sunday afternoon finishing a five-hundred-piece mountain jigsaw puzzle.",
+      "Why the ancient stone circle was built remains an intriguing historical puzzle.",
+      "Solving one quick morning crossword puzzle keeps grandfather's vocabulary wonderfully sharp."
+    ],
+    "explanation": "Countable noun ('jigsaw puzzle', 'crossword puzzle', 'solve a puzzle'). Also a verb ('that question puzzled me').",
+    "ru": "головоломка, пазл, загадка",
+    "review": false
+  },
+  {
+    "id": "query_noun",
+    "word": "query",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A question asking for missing information, or a formal database search request.",
+    "examples": [
+      "Customer support agents reply to every billing query within one working day.",
+      "If you have any query regarding ticket refunds, please email our desk.",
+      "Developers optimized the database search query so results load in milliseconds."
+    ],
+    "explanation": "Countable noun (plural 'queries'). Common in formal customer service (British/business English) and software databases ('SQL query').",
+    "ru": "запрос, вопрос, сомнение",
+    "review": false
+  },
+  {
+    "id": "quest_noun",
+    "word": "quest",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A long and difficult search for something important or hard to achieve.",
+    "examples": [
+      "The brave knights set off on a dangerous quest to find the lost crown.",
+      "Scientists continue their quest for a safe vaccine against the rare tropical virus.",
+      "His lifelong quest for better coffee took him to small farms across Colombia."
+    ],
+    "explanation": "Literary or journalistic countable noun, stronger and more dramatic than 'search'. Usually followed by 'for' ('a quest for truth').",
+    "ru": "поиск, стремление, квест",
+    "review": false
+  },
+  {
+    "id": "questionnaire_noun",
+    "word": "questionnaire",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A written or online list of questions used to gather opinions or facts from people.",
+    "examples": [
+      "Please fill out this short five-minute customer satisfaction questionnaire after your visit.",
+      "Researchers mailed a health habit questionnaire to two thousand households across the city.",
+      "Simple yes-or-no questions make any travel survey questionnaire much quicker to finish."
+    ],
+    "explanation": "Countable noun ('complete a questionnaire'). Spelling watch: double 'n' ('q-u-e-s-t-i-o-n-n-a-i-r-e').",
+    "ru": "анкета, опросник",
+    "review": false
+  },
+  {
+    "id": "quota_noun",
+    "word": "quota",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A fixed official limit on the number or amount of something allowed or required.",
+    "examples": [
+      "Fishing boats must respect the strict annual salmon quota protecting river populations.",
+      "Every salesperson works hard to meet their monthly store membership quota.",
+      "Trade officials removed the old steel import quota between the two countries."
+    ],
+    "explanation": "Countable noun used in trade ('import quota'), conservation ('fishing quota'), sales targets, and immigration.",
+    "ru": "квота, норма, доля",
+    "review": false
+  },
+  {
+    "id": "racial_adjective",
+    "word": "racial",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Connected with people's race, skin color, or ethnic ancestry and relations.",
+    "examples": [
+      "Fair workplace rules protect every job applicant against any unfair racial discrimination.",
+      "Community workshops promote deeper racial understanding and friendship among neighborhood schools.",
+      "Civil rights leaders campaigned peacefully for full racial equality under national law."
+    ],
+    "explanation": "Always used directly before nouns ('racial equality', 'racial justice', 'racial diversity').",
+    "ru": "расовый",
+    "review": false
+  },
+  {
+    "id": "racism_noun",
+    "word": "racism",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Unfair treatment, hatred, or beliefs claiming one race is better than another.",
+    "examples": [
+      "Sports leagues run clear educational campaigns to stamp out racism inside stadiums.",
+      "Schools teach kindness and mutual respect early so racism never takes root.",
+      "Honest history lessons help communities recognize and confront past racism openly."
+    ],
+    "explanation": "Uncountable noun (never 'a racism' or 'racisms'). Common verbs: 'fight racism', 'experience racism', 'condemn racism'.",
+    "ru": "расизм",
+    "review": false
+  },
+  {
+    "id": "racist_adjective",
+    "word": "racist",
+    "pos": "adjective",
+    "level": "B2",
+    "definition": "Showing unfair prejudice or hatred against people because of their race.",
+    "examples": [
+      "Stadium security immediately removed spectators who shouted racist insults at visiting players.",
+      "Moderators quickly delete racist comments posted beneath public news articles online.",
+      "Modern courts struck down old racist housing rules that once separated neighborhoods."
+    ],
+    "explanation": "Used for remarks, laws, attitudes, or people ('racist joke', 'racist policy'). Strong negative word.",
+    "ru": "расистский",
+    "review": false
+  },
+  {
+    "id": "racist_noun",
+    "word": "racist",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "A person who holds unfair prejudice or hatred toward people of another race.",
+    "examples": [
+      "Nobody wants to work alongside an open racist who bullies coworkers.",
+      "Being called a racist is a serious moral accusation in modern public life.",
+      "Brave witnesses stood up together against the loud racist harassing commuters."
+    ],
+    "explanation": "Countable noun describing someone with racist beliefs or actions.",
+    "ru": "расист",
+    "review": false
+  },
+  {
+    "id": "radar_noun",
+    "word": "radar",
+    "pos": "noun",
+    "level": "C1",
+    "definition": "A radio-wave detection system tracking planes, ships, speed, or incoming rainstorms.",
+    "examples": [
+      "Airport tower controllers watch bright radar screens to guide every landing plane safely.",
+      "Police use handheld radar guns to check speeding cars near school crossings.",
+      "Live weather radar showed heavy green rain bands moving rapidly eastward toward town."
+    ],
+    "explanation": "Uncountable noun ('on the radar', 'weather radar'). Useful idiom: 'under the radar' (staying quiet and unnoticed).",
+    "ru": "радар, радиолокатор",
+    "review": false
+  },
+  {
+    "id": "radiation_noun",
+    "word": "radiation",
+    "pos": "noun",
+    "level": "B2",
+    "definition": "Invisible energy waves or particles sent out by the sun, X-rays, or nuclear fuel.",
+    "examples": [
+      "Broad-spectrum sunscreen shields your skin from harmful ultraviolet radiation at the beach.",
+      "Hospital technicians step behind lead glass walls to avoid daily X-ray radiation.",
+      "Space suits protect astronauts from strong cosmic radiation outside Earth's atmosphere."
+    ],
+    "explanation": "Uncountable science and medical noun ('solar radiation', 'nuclear radiation', 'radiation therapy').",
+    "ru": "излучение, радиация",
+    "review": false
+  }
+]
