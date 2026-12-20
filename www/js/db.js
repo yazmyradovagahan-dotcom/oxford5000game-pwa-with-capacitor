@@ -5,19 +5,21 @@
  * - progress: key = word id -> { id, seen, correct, wrong, weight, lastSeen }
  * - stats:    single record (id = 'main') -> { id, totals, currentStreak, bestStreak, playedDays }
  * - reports:  key = word id -> { id, note, date }
+ * - learn:    single record (id = 'main') -> { id, currentWordId, filter, hideTranslation, learnedIds }
  *
  * Every function catches storage errors and falls back to an in-memory store
  * so the game continues running even if IndexedDB is blocked or fails.
  */
 
 const DB_NAME = 'oxford5000_game';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 const STATS_ID = 'main';
 
 export const STORES = {
   PROGRESS: 'progress',
   STATS: 'stats',
   REPORTS: 'reports',
+  LEARN: 'learn',
 };
 
 /**
@@ -38,11 +40,26 @@ export function createDefaultStats() {
   };
 }
 
+/**
+ * Creates a fresh default learning-progress object.
+ * @returns {{ id: string, currentWordId: string|null, filter: string, hideTranslation: boolean, learnedIds: string[] }}
+ */
+export function createDefaultLearnState() {
+  return {
+    id: STATS_ID,
+    currentWordId: null,
+    filter: 'all',
+    hideTranslation: false,
+    learnedIds: [],
+  };
+}
+
 // In-memory fallback used automatically whenever IndexedDB is unavailable or fails.
 const memoryFallback = {
   progress: new Map(),
   stats: createDefaultStats(),
   reports: new Map(),
+  learn: createDefaultLearnState(),
 };
 
 let dbPromise = null;
@@ -80,6 +97,9 @@ function openDB() {
         }
         if (!db.objectStoreNames.contains(STORES.REPORTS)) {
           db.createObjectStore(STORES.REPORTS, { keyPath: 'id' });
+        }
+        if (!db.objectStoreNames.contains(STORES.LEARN)) {
+          db.createObjectStore(STORES.LEARN, { keyPath: 'id' });
         }
       };
 
@@ -295,14 +315,53 @@ export async function getAllReports() {
 }
 
 /**
+ * Fetches the learning-progress record (resume word, filter, and studied IDs).
+ * @returns {Promise<ReturnType<createDefaultLearnState>>}
+ */
+export async function getLearnState() {
+  const { ok, value } = await runRequest(STORES.LEARN, 'readonly', (store) => store.get(STATS_ID));
+  if (ok) {
+    if (!value) {
+      return createDefaultLearnState();
+    }
+    const defaults = createDefaultLearnState();
+    return {
+      ...defaults,
+      ...value,
+      learnedIds: Array.isArray(value.learnedIds) ? value.learnedIds : [],
+    };
+  }
+  return structuredClone(memoryFallback.learn);
+}
+
+/**
+ * Saves the learning-progress record.
+ * @param {object} learnState
+ * @returns {Promise<boolean>}
+ */
+export async function saveLearnState(learnState) {
+  if (!learnState || typeof learnState !== 'object') return false;
+  const record = {
+    ...createDefaultLearnState(),
+    ...learnState,
+    id: STATS_ID,
+    learnedIds: Array.isArray(learnState.learnedIds) ? [...learnState.learnedIds] : [],
+  };
+  memoryFallback.learn = structuredClone(record);
+  const { ok } = await runRequest(STORES.LEARN, 'readwrite', (store) => store.put(record));
+  return ok;
+}
+
+/**
  * Exports all stored data in a single JSON-friendly object (for backup).
- * @returns {Promise<{ version: number, exportedAt: string, progress: object[], stats: object, reports: object[] }>}
+ * @returns {Promise<{ version: number, exportedAt: string, progress: object[], stats: object, reports: object[], learn: object }>}
  */
 export async function exportAllData() {
-  const [progressMap, stats, reports] = await Promise.all([
+  const [progressMap, stats, reports, learn] = await Promise.all([
     getAllProgress(),
     getStats(),
     getAllReports(),
+    getLearnState(),
   ]);
 
   return {
@@ -311,12 +370,13 @@ export async function exportAllData() {
     progress: Object.values(progressMap),
     stats,
     reports,
+    learn,
   };
 }
 
 /**
  * Replaces all stores with validated backup data in a single transaction.
- * @param {{ progress: object[], stats: object, reports: object[] }} data
+ * @param {{ progress: object[], stats: object, reports: object[], learn?: object }} data
  * @returns {Promise<boolean>}
  */
 export async function importAllData(data) {
@@ -329,6 +389,12 @@ export async function importAllData(data) {
     ...(data.stats || {}),
     id: STATS_ID,
   };
+  const learnRecord = {
+    ...createDefaultLearnState(),
+    ...(data.learn || {}),
+    id: STATS_ID,
+    learnedIds: Array.isArray(data.learn?.learnedIds) ? [...data.learn.learnedIds] : [],
+  };
 
   // Update in-memory fallback first so even if IndexedDB fails, session state stays consistent.
   memoryFallback.progress.clear();
@@ -340,6 +406,7 @@ export async function importAllData(data) {
   for (const item of reportsList) {
     if (item && item.id) memoryFallback.reports.set(item.id, { ...item });
   }
+  memoryFallback.learn = structuredClone(learnRecord);
 
   try {
     const db = await openDB();
@@ -347,10 +414,14 @@ export async function importAllData(data) {
 
     return await new Promise((resolve) => {
       try {
-        const tx = db.transaction([STORES.PROGRESS, STORES.STATS, STORES.REPORTS], 'readwrite');
+        const tx = db.transaction(
+          [STORES.PROGRESS, STORES.STATS, STORES.REPORTS, STORES.LEARN],
+          'readwrite'
+        );
         const progressStore = tx.objectStore(STORES.PROGRESS);
         const statsStore = tx.objectStore(STORES.STATS);
         const reportsStore = tx.objectStore(STORES.REPORTS);
+        const learnStore = tx.objectStore(STORES.LEARN);
 
         progressStore.clear();
         for (const item of progressList) {
@@ -364,6 +435,9 @@ export async function importAllData(data) {
         for (const item of reportsList) {
           if (item && item.id) reportsStore.put(item);
         }
+
+        learnStore.clear();
+        learnStore.put(learnRecord);
 
         tx.oncomplete = () => resolve(true);
         tx.onerror = () => {

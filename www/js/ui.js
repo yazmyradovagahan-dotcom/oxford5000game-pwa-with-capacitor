@@ -5,6 +5,7 @@
 
 const screens = {
   start: document.getElementById('screen-start'),
+  learn: document.getElementById('screen-learn'),
   game: document.getElementById('screen-game'),
   stats: document.getElementById('screen-stats'),
   backup: document.getElementById('screen-backup'),
@@ -12,6 +13,31 @@ const screens = {
 
 const els = {
   statusBanner: document.getElementById('status-banner'),
+  learnResumeMeta: document.getElementById('learn-resume-meta'),
+  learnProgressPill: document.getElementById('learn-progress-pill'),
+  btnLearnModeToggle: document.getElementById('btn-learn-mode-toggle'),
+  learnSearch: document.getElementById('learn-search'),
+  learnFilters: document.getElementById('learn-filters'),
+  learnCardView: document.getElementById('learn-card-view'),
+  learnEmptyCard: document.getElementById('learn-empty-card'),
+  learnStudyCard: document.getElementById('learn-study-card'),
+  learnNavRow: document.getElementById('learn-nav-row'),
+  learnPos: document.getElementById('learn-pos'),
+  learnLevel: document.getElementById('learn-level'),
+  learnPosition: document.getElementById('learn-position'),
+  btnLearnSpeak: document.getElementById('btn-learn-speak'),
+  btnLearnStudied: document.getElementById('btn-learn-studied'),
+  learnWord: document.getElementById('learn-word'),
+  learnRu: document.getElementById('learn-ru'),
+  btnLearnToggleRu: document.getElementById('btn-learn-toggle-ru'),
+  learnDefinition: document.getElementById('learn-definition'),
+  learnExplanation: document.getElementById('learn-explanation'),
+  learnExamples: document.getElementById('learn-examples'),
+  btnLearnPrev: document.getElementById('btn-learn-prev'),
+  btnLearnNext: document.getElementById('btn-learn-next'),
+  learnListView: document.getElementById('learn-list-view'),
+  learnListCount: document.getElementById('learn-list-count'),
+  learnList: document.getElementById('learn-list'),
   hudScore: document.getElementById('hud-score'),
   hudStreak: document.getElementById('hud-streak'),
   wordPos: document.getElementById('word-pos'),
@@ -361,4 +387,184 @@ export function setAutoBackupStatus(meta) {
   const countPart =
     typeof meta.totalAnswers === 'number' ? ` (${meta.totalAnswers} answers)` : '';
   els.autobackupStatus.textContent = `Last auto-backup: ${when}${countPart}.`;
+}
+
+/**
+ * Updates the Start screen's "Learn Words" button subtitle with resume info.
+ * @param {string|null} resumeWord
+ * @param {number} studiedCount
+ * @param {number} totalCount
+ */
+export function setLearnResumeMeta(resumeWord, studiedCount, totalCount) {
+  if (!totalCount) {
+    els.learnResumeMeta.textContent = 'Loading...';
+    return;
+  }
+  if (resumeWord) {
+    els.learnResumeMeta.textContent = `Continue: ${resumeWord} (${studiedCount}/${totalCount})`;
+  } else {
+    els.learnResumeMeta.textContent = `Start (${totalCount} words)`;
+  }
+}
+
+/**
+ * Updates the Learn header counter, List/Card toggle, and active filter pill.
+ * @param {number} studiedCount
+ * @param {number} totalCount
+ * @param {boolean} isListMode
+ * @param {string} activeFilter
+ */
+export function setLearnHeader(studiedCount, totalCount, isListMode, activeFilter) {
+  els.learnProgressPill.textContent = `${studiedCount} / ${totalCount} studied`;
+  els.btnLearnModeToggle.textContent = isListMode ? 'Card' : 'List';
+  els.learnCardView.hidden = isListMode;
+  els.learnListView.hidden = !isListMode;
+
+  for (const pill of els.learnFilters.querySelectorAll('.filter-pill')) {
+    pill.classList.toggle('is-active', pill.dataset.filter === activeFilter);
+  }
+}
+
+/**
+ * Renders the current word's Study Card in Learn mode.
+ * @param {{
+ *   wordEntry: object|null,
+ *   position: number,
+ *   totalInFilter: number,
+ *   isStudied: boolean,
+ *   hideTranslation: boolean,
+ *   examplePartsList: Array<Array<{ text: string, match: boolean }>>,
+ *   canSpeak: boolean
+ * }} params
+ */
+export function renderLearnCard({
+  wordEntry,
+  position,
+  totalInFilter,
+  isStudied,
+  hideTranslation,
+  examplePartsList,
+  canSpeak,
+}) {
+  if (!wordEntry) {
+    els.learnEmptyCard.hidden = false;
+    els.learnStudyCard.hidden = true;
+    els.learnNavRow.hidden = true;
+    return;
+  }
+
+  els.learnEmptyCard.hidden = true;
+  els.learnStudyCard.hidden = false;
+  els.learnNavRow.hidden = false;
+
+  els.learnPos.textContent = wordEntry.pos || '';
+  els.learnLevel.textContent = wordEntry.level || '';
+  els.learnLevel.hidden = !wordEntry.level;
+  els.learnPosition.textContent = `${position + 1} / ${totalInFilter}`;
+
+  els.btnLearnSpeak.hidden = !canSpeak;
+  els.btnLearnStudied.textContent = isStudied ? 'Studied ✓' : 'Mark studied';
+  els.btnLearnStudied.classList.toggle('btn-studied-active', isStudied);
+
+  els.learnWord.textContent = wordEntry.word;
+
+  if (hideTranslation) {
+    els.learnRu.textContent = 'Translation hidden — tap Show';
+    els.learnRu.classList.add('learn-ru-hidden');
+    els.btnLearnToggleRu.textContent = 'Show';
+  } else {
+    els.learnRu.textContent = wordEntry.ru || '';
+    els.learnRu.classList.remove('learn-ru-hidden');
+    els.btnLearnToggleRu.textContent = 'Hide';
+  }
+
+  els.learnDefinition.textContent = wordEntry.definition || '';
+  els.learnExplanation.textContent = wordEntry.explanation || '';
+
+  els.learnExamples.innerHTML = '';
+  for (const parts of examplePartsList) {
+    const li = document.createElement('li');
+    for (const part of parts) {
+      if (part.match) {
+        const mark = document.createElement('mark');
+        mark.className = 'word-highlight';
+        mark.textContent = part.text;
+        li.appendChild(mark);
+      } else {
+        li.appendChild(document.createTextNode(part.text));
+      }
+    }
+    els.learnExamples.appendChild(li);
+  }
+
+  els.btnLearnPrev.disabled = totalInFilter <= 1;
+  els.btnLearnNext.disabled = totalInFilter <= 1;
+}
+
+/**
+ * Renders the searchable/filterable Browse List in Learn mode.
+ * Caps visible rows to keep mobile scrolling fast.
+ *
+ * @param {Array<{ id: string, word: string, pos: string, level: string, ru: string }>} words
+ * @param {{ currentWordId: string|null, learnedSet: Set<string>, onSelectWord: (wordId: string) => void }} options
+ */
+export function renderLearnList(words, { currentWordId, learnedSet, onSelectWord }) {
+  const MAX_ROWS = 120;
+  const slice = words.slice(0, MAX_ROWS);
+
+  if (words.length > MAX_ROWS) {
+    els.learnListCount.textContent = `Showing first ${MAX_ROWS} of ${words.length} matching words — type to narrow down.`;
+  } else {
+    els.learnListCount.textContent = `${words.length} ${words.length === 1 ? 'word' : 'words'}`;
+  }
+
+  els.learnList.innerHTML = '';
+  for (const entry of slice) {
+    const li = document.createElement('li');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'learn-list-item';
+    if (entry.id === currentWordId) {
+      btn.classList.add('is-current');
+    }
+
+    const main = document.createElement('div');
+    main.className = 'learn-list-main';
+
+    const wordSpan = document.createElement('span');
+    wordSpan.className = 'learn-list-word';
+    wordSpan.textContent = entry.word;
+
+    const ruSpan = document.createElement('span');
+    ruSpan.className = 'learn-list-ru';
+    ruSpan.textContent = entry.ru || entry.definition || '';
+
+    main.appendChild(wordSpan);
+    main.appendChild(ruSpan);
+
+    const badges = document.createElement('div');
+    badges.className = 'learn-list-badges';
+
+    if (learnedSet.has(entry.id)) {
+      const check = document.createElement('span');
+      check.className = 'studied-dot';
+      check.textContent = '✓';
+      check.title = 'Studied';
+      badges.appendChild(check);
+    }
+
+    if (entry.level) {
+      const lvl = document.createElement('span');
+      lvl.className = 'badge badge-muted';
+      lvl.textContent = entry.level;
+      badges.appendChild(lvl);
+    }
+
+    btn.appendChild(main);
+    btn.appendChild(badges);
+    btn.addEventListener('click', () => onSelectWord(entry.id));
+
+    li.appendChild(btn);
+    els.learnList.appendChild(li);
+  }
 }

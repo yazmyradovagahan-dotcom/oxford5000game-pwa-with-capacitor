@@ -14,6 +14,8 @@ import {
   getHardestWords,
   buildActivityGrid,
   validateBackupData,
+  splitHighlightParts,
+  filterLearnWords,
   UNSEEN_WEIGHT,
 } from './engine.js';
 import {
@@ -23,9 +25,12 @@ import {
   saveStats,
   addReport,
   getAllReports,
+  getLearnState,
+  saveLearnState,
   exportAllData,
   importAllData,
   createDefaultStats,
+  createDefaultLearnState,
 } from './db.js';
 import {
   showScreen,
@@ -45,6 +50,10 @@ import {
   showBackupMessage,
   hideBackupMessage,
   setAutoBackupStatus,
+  setLearnResumeMeta,
+  setLearnHeader,
+  renderLearnCard,
+  renderLearnList,
 } from './ui.js';
 import {
   isNativePlatform,
@@ -59,6 +68,8 @@ const state = {
   words: [],
   progressMap: {},
   stats: createDefaultStats(),
+  learnState: createDefaultLearnState(),
+  learnedSet: new Set(),
   reportedIds: new Set(),
   recentIds: [],
   extraCount: 2,
@@ -71,15 +82,29 @@ const state = {
   roundFinished: false,
   outcome: null,
   pendingImportData: null,
+  learnListMode: false,
+  learnQuery: '',
+  learnCurrentWord: null,
 };
 
 /**
  * Navigates to a screen and tracks it for the Android hardware Back button.
- * @param {'start'|'game'|'stats'|'backup'} name
+ * @param {'start'|'learn'|'game'|'stats'|'backup'} name
  */
 function navigateTo(name) {
   state.currentScreen = name;
   showScreen(name);
+  if (name === 'start') {
+    updateStartLearnMeta();
+  }
+}
+
+/**
+ * Updates the Start screen's "Learn Words" subtitle with the saved resume word.
+ */
+function updateStartLearnMeta() {
+  const resumeEntry = state.words.find((w) => w.id === state.learnState.currentWordId);
+  setLearnResumeMeta(resumeEntry ? resumeEntry.word : null, state.learnedSet.size, state.words.length);
 }
 
 /**
@@ -103,10 +128,11 @@ function refreshBoard() {
 }
 
 /**
- * Starts a new word round using the weighted picker.
+ * Starts a new word round using the weighted picker, or a specific word if provided.
+ * @param {object|null} [forcedWordEntry=null]
  */
-function startNextRound() {
-  const wordEntry = pickNext(state.words, state.progressMap, state.recentIds);
+function startNextRound(forcedWordEntry = null) {
+  const wordEntry = forcedWordEntry || pickNext(state.words, state.progressMap, state.recentIds);
   if (!wordEntry) {
     showBanner('No words available to play.');
     return;
@@ -465,14 +491,18 @@ async function handleConfirmImport() {
   await importAllData(data);
 
   // Reload in-memory state from storage so the app reflects the restored backup.
-  const [progressMap, stats, reports] = await Promise.all([
+  const [progressMap, stats, reports, learnState] = await Promise.all([
     getAllProgress(),
     getStats(),
     getAllReports(),
+    getLearnState(),
   ]);
   state.progressMap = progressMap;
   state.stats = stats;
   state.reportedIds = new Set(reports.map((r) => r.id));
+  state.learnState = learnState;
+  state.learnedSet = new Set(learnState.learnedIds);
+  updateStartLearnMeta();
 
   showBackupMessage(
     `Backup restored (${Object.keys(progressMap).length} word records loaded).`,
@@ -512,12 +542,197 @@ async function initPwa() {
 }
 
 /**
+ * Persists the current learning progress (current word, filter, translation toggle, studied IDs).
+ */
+async function persistLearnState() {
+  state.learnState.learnedIds = Array.from(state.learnedSet);
+  await saveLearnState(state.learnState);
+}
+
+/**
+ * Returns the filtered word list for Learn mode.
+ * @returns {Array<object>}
+ */
+function getFilteredLearnList() {
+  return filterLearnWords(state.words, state.progressMap, state.learnedSet, {
+    filter: state.learnState.filter,
+    query: state.learnQuery,
+  });
+}
+
+/**
+ * Marks a word as studied (if not already) and updates the saved resume pointer.
+ * @param {string} wordId
+ * @param {boolean} [autoMarkStudied=true]
+ */
+function setCurrentLearnWord(wordId, autoMarkStudied = true) {
+  state.learnState.currentWordId = wordId;
+  if (autoMarkStudied && wordId) {
+    state.learnedSet.add(wordId);
+  }
+  persistLearnState();
+}
+
+/**
+ * Renders the Learn screen (either Study Card or Browse List) for the active filter & search.
+ * @param {{ autoMark?: boolean }} [options]
+ */
+function renderLearnView({ autoMark = false } = {}) {
+  const list = getFilteredLearnList();
+  const canSpeak =
+    typeof window.speechSynthesis !== 'undefined' && typeof SpeechSynthesisUtterance !== 'undefined';
+
+  setLearnHeader(
+    state.learnedSet.size,
+    state.words.length,
+    state.learnListMode,
+    state.learnState.filter
+  );
+
+  if (state.learnListMode) {
+    renderLearnList(list, {
+      currentWordId: state.learnState.currentWordId,
+      learnedSet: state.learnedSet,
+      onSelectWord: (wordId) => {
+        state.learnListMode = false;
+        setCurrentLearnWord(wordId, true);
+        renderLearnView();
+      },
+    });
+    return;
+  }
+
+  if (list.length === 0) {
+    state.learnCurrentWord = null;
+    renderLearnCard({
+      wordEntry: null,
+      position: 0,
+      totalInFilter: 0,
+      isStudied: false,
+      hideTranslation: state.learnState.hideTranslation,
+      examplePartsList: [],
+      canSpeak,
+    });
+    return;
+  }
+
+  let index = list.findIndex((w) => w.id === state.learnState.currentWordId);
+  if (index === -1) {
+    index = 0;
+    setCurrentLearnWord(list[0].id, autoMark);
+  } else if (autoMark) {
+    setCurrentLearnWord(list[index].id, true);
+  }
+
+  const wordEntry = list[index];
+  state.learnCurrentWord = wordEntry;
+
+  const examples = Array.isArray(wordEntry.examples) ? wordEntry.examples : [];
+  const examplePartsList = examples.map((ex) => splitHighlightParts(ex, wordEntry.word));
+
+  renderLearnCard({
+    wordEntry,
+    position: index,
+    totalInFilter: list.length,
+    isStudied: state.learnedSet.has(wordEntry.id),
+    hideTranslation: state.learnState.hideTranslation,
+    examplePartsList,
+    canSpeak,
+  });
+}
+
+/**
+ * Opens Learn mode starting from the saved word & filter where the user left off.
+ */
+function openLearnScreen() {
+  state.learnListMode = false;
+  navigateTo('learn');
+  renderLearnView({ autoMark: true });
+}
+
+/**
+ * Moves to the previous or next word in the current Learn list and marks it studied.
+ * @param {number} delta -1 or +1
+ */
+function stepLearnWord(delta) {
+  const list = getFilteredLearnList();
+  if (list.length === 0) return;
+
+  const currentIdx = list.findIndex((w) => w.id === state.learnState.currentWordId);
+  const baseIdx = currentIdx === -1 ? 0 : currentIdx;
+  const nextIdx = (baseIdx + delta + list.length) % list.length;
+
+  setCurrentLearnWord(list[nextIdx].id, true);
+  renderLearnView();
+}
+
+/**
+ * Speaks the current Learn word aloud using the device's built-in TTS.
+ */
+function speakLearnWord() {
+  const wordEntry = state.learnCurrentWord;
+  if (!wordEntry || typeof window.speechSynthesis === 'undefined') return;
+
+  try {
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(wordEntry.word);
+    utterance.lang = 'en-US';
+    utterance.rate = 0.92;
+    window.speechSynthesis.speak(utterance);
+  } catch (err) {
+    console.warn('Speech synthesis failed:', err);
+  }
+}
+
+/**
+ * Toggles whether the current Learn word is marked as studied.
+ */
+function toggleCurrentWordStudied() {
+  const wordEntry = state.learnCurrentWord;
+  if (!wordEntry) return;
+
+  if (state.learnedSet.has(wordEntry.id)) {
+    state.learnedSet.delete(wordEntry.id);
+  } else {
+    state.learnedSet.add(wordEntry.id);
+  }
+  persistLearnState();
+  renderLearnView();
+}
+
+/**
+ * Toggles hiding/showing the Russian translation in Learn mode.
+ */
+function toggleLearnTranslation() {
+  state.learnState.hideTranslation = !state.learnState.hideTranslation;
+  persistLearnState();
+  renderLearnView();
+}
+
+/**
+ * Jumps straight into the spelling quiz for the word currently shown in Learn mode.
+ */
+function practiceCurrentLearnWord() {
+  const wordEntry = state.learnCurrentWord;
+  if (!wordEntry) return;
+
+  navigateTo('game');
+  startNextRound(wordEntry);
+}
+
+/**
  * Handles the Android hardware Back button:
- * returns to the Start screen from sub-screens, or exits from Start.
+ * returns from Learn list to card, or to Start screen from sub-screens, or exits from Start.
  */
 function handleHardwareBack() {
   if (state.currentScreen === 'start') {
     exitNativeApp();
+    return;
+  }
+
+  if (state.currentScreen === 'learn' && state.learnListMode) {
+    state.learnListMode = false;
+    renderLearnView();
     return;
   }
 
@@ -530,6 +745,9 @@ function handleHardwareBack() {
  * Attaches UI event listeners and loads initial data.
  */
 async function init() {
+  const btnOpenLearn = document.getElementById('btn-open-learn');
+  btnOpenLearn.addEventListener('click', openLearnScreen);
+
   const difficultyButtons = document.querySelectorAll('.btn-difficulty');
   for (const btn of difficultyButtons) {
     btn.disabled = true;
@@ -544,8 +762,31 @@ async function init() {
   }
 
   document.getElementById('btn-clear').addEventListener('click', handleClear);
-  document.getElementById('btn-next').addEventListener('click', startNextRound);
+  document.getElementById('btn-next').addEventListener('click', () => startNextRound());
   document.getElementById('btn-report').addEventListener('click', handleReportWord);
+
+  // Learn screen controls
+  document.getElementById('btn-learn-mode-toggle').addEventListener('click', () => {
+    state.learnListMode = !state.learnListMode;
+    renderLearnView();
+  });
+  document.getElementById('learn-search').addEventListener('input', (e) => {
+    state.learnQuery = e.target.value;
+    renderLearnView();
+  });
+  document.getElementById('learn-filters').addEventListener('click', (e) => {
+    const pill = e.target.closest('.filter-pill');
+    if (!pill) return;
+    state.learnState.filter = pill.dataset.filter || 'all';
+    persistLearnState();
+    renderLearnView();
+  });
+  document.getElementById('btn-learn-prev').addEventListener('click', () => stepLearnWord(-1));
+  document.getElementById('btn-learn-next').addEventListener('click', () => stepLearnWord(1));
+  document.getElementById('btn-learn-speak').addEventListener('click', speakLearnWord);
+  document.getElementById('btn-learn-studied').addEventListener('click', toggleCurrentWordStudied);
+  document.getElementById('btn-learn-toggle-ru').addEventListener('click', toggleLearnTranslation);
+  document.getElementById('btn-learn-practice').addEventListener('click', practiceCurrentLearnWord);
 
   document.getElementById('btn-back-start').addEventListener('click', () => navigateTo('start'));
   document.getElementById('btn-open-stats').addEventListener('click', openStatsScreen);
@@ -571,19 +812,24 @@ async function init() {
   navigateTo('start');
 
   try {
-    const [words, progressMap, stats, reports] = await Promise.all([
+    const [words, progressMap, stats, reports, learnState] = await Promise.all([
       loadWords(),
       getAllProgress(),
       getStats(),
       getAllReports(),
+      getLearnState(),
     ]);
 
     state.words = words;
     state.progressMap = progressMap;
     state.stats = stats;
     state.reportedIds = new Set(reports.map((r) => r.id));
+    state.learnState = learnState;
+    state.learnedSet = new Set(learnState.learnedIds);
 
     hideBanner();
+    btnOpenLearn.disabled = false;
+    updateStartLearnMeta();
     for (const btn of difficultyButtons) {
       btn.disabled = false;
     }

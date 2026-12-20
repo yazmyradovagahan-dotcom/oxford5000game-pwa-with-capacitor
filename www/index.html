@@ -19,12 +19,20 @@
     <section id="screen-start" class="screen">
       <header class="start-header">
         <p class="eyebrow">Oxford 5000</p>
-        <h1>Spell the Word</h1>
-        <p class="subtitle">Read the definition and examples, then build the missing word.</p>
+        <h1>Learn &amp; Spell</h1>
+        <p class="subtitle">Study words with definitions and examples, then test yourself.</p>
       </header>
 
       <div class="card">
-        <h2 class="section-label">Choose difficulty</h2>
+        <h2 class="section-label">Study</h2>
+        <button type="button" id="btn-open-learn" class="btn btn-primary btn-learn-entry" disabled>
+          <span class="btn-title">Learn Words</span>
+          <span id="learn-resume-meta" class="btn-meta">Loading...</span>
+        </button>
+      </div>
+
+      <div class="card">
+        <h2 class="section-label">Play (Test Yourself)</h2>
         <div class="difficulty-list">
           <button type="button" class="btn btn-difficulty" data-extra="2">
             <span class="btn-title">Easy</span>
@@ -86,6 +94,79 @@
           <button type="button" id="btn-report" class="btn btn-ghost btn-small">Report wrong word</button>
         </div>
       </article>
+    </section>
+
+    <!-- LEARN SCREEN -->
+    <section id="screen-learn" class="screen" hidden>
+      <header class="top-bar">
+        <button type="button" class="btn btn-ghost btn-to-start">← Menu</button>
+        <div class="hud">
+          <span id="learn-progress-pill" class="hud-pill">0 / 0</span>
+          <button type="button" id="btn-learn-mode-toggle" class="btn btn-secondary btn-small">List</button>
+        </div>
+      </header>
+
+      <div class="learn-toolbar">
+        <input
+          type="search"
+          id="learn-search"
+          class="search-input"
+          placeholder="Search English or Russian..."
+          autocomplete="off"
+        >
+        <div id="learn-filters" class="filter-row" role="tablist" aria-label="Filter words">
+          <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="unstudied">Unstudied</button>
+          <button type="button" class="filter-pill" data-filter="hard">Hard</button>
+          <button type="button" class="filter-pill" data-filter="B2">B2</button>
+          <button type="button" class="filter-pill" data-filter="C1">C1</button>
+          <button type="button" class="filter-pill" data-filter="studied">Studied</button>
+        </div>
+      </div>
+
+      <!-- STUDY CARD VIEW -->
+      <div id="learn-card-view" class="learn-card-view">
+        <article id="learn-empty-card" class="card" hidden>
+          <p class="subtitle">No words match this filter or search.</p>
+        </article>
+
+        <article id="learn-study-card" class="card learn-card">
+          <div class="learn-card-top">
+            <div class="word-meta">
+              <span id="learn-pos" class="badge"></span>
+              <span id="learn-level" class="badge badge-muted"></span>
+              <span id="learn-position" class="stat-sub"></span>
+            </div>
+            <div class="learn-card-tools">
+              <button type="button" id="btn-learn-speak" class="btn btn-secondary btn-small" aria-label="Pronounce word">🔊 Speak</button>
+              <button type="button" id="btn-learn-studied" class="btn btn-ghost btn-small">Studied</button>
+            </div>
+          </div>
+
+          <h2 id="learn-word" class="learn-word"></h2>
+
+          <div class="learn-translation-row">
+            <p id="learn-ru" class="reveal-ru"></p>
+            <button type="button" id="btn-learn-toggle-ru" class="btn btn-ghost btn-small">Hide</button>
+          </div>
+
+          <p id="learn-definition" class="definition"></p>
+          <p id="learn-explanation" class="reveal-explanation"></p>
+          <ul id="learn-examples" class="examples-list learn-examples"></ul>
+        </article>
+
+        <div id="learn-nav-row" class="learn-nav-row">
+          <button type="button" id="btn-learn-prev" class="btn btn-secondary">← Prev</button>
+          <button type="button" id="btn-learn-practice" class="btn btn-secondary">Practice</button>
+          <button type="button" id="btn-learn-next" class="btn btn-primary">Next →</button>
+        </div>
+      </div>
+
+      <!-- BROWSE LIST VIEW -->
+      <div id="learn-list-view" class="learn-list-view" hidden>
+        <p id="learn-list-count" class="stat-sub"></p>
+        <ul id="learn-list" class="learn-list"></ul>
+      </div>
     </section>
 
     <!-- STATS SCREEN -->

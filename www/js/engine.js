@@ -102,6 +102,39 @@ export function blankWord(example, word) {
 }
 
 /**
+ * Splits an example sentence into plain and matched-word segments so the UI
+ * can highlight whole-word occurrences safely without innerHTML.
+ *
+ * @param {string} example
+ * @param {string} word
+ * @returns {Array<{ text: string, match: boolean }>}
+ */
+export function splitHighlightParts(example, word) {
+  if (!example) return [];
+  if (!word) return [{ text: example, match: false }];
+
+  const escaped = escapeRegExp(word);
+  const pattern = new RegExp(`(?<![\\p{L}\\p{N}_])${escaped}(?![\\p{L}\\p{N}_])`, 'giu');
+  const parts = [];
+  let lastIndex = 0;
+
+  for (const m of example.matchAll(pattern)) {
+    const start = m.index ?? 0;
+    if (start > lastIndex) {
+      parts.push({ text: example.slice(lastIndex, start), match: false });
+    }
+    parts.push({ text: m[0], match: true });
+    lastIndex = start + m[0].length;
+  }
+
+  if (lastIndex < example.length) {
+    parts.push({ text: example.slice(lastIndex), match: false });
+  }
+
+  return parts.length > 0 ? parts : [{ text: example, match: false }];
+}
+
+/**
  * Reads a word's current weight from a Map or plain-object progress lookup.
  * @param {Map<string, object>|Record<string, object>|null|undefined} progress
  * @param {string} id
@@ -416,5 +449,76 @@ export function validateBackupData(payload) {
     }
   }
 
+  // Optional `learn` section (preserved in backups, backwards-compatible with older v1 files)
+  if (payload.learn !== undefined) {
+    const learn = payload.learn;
+    if (
+      !learn ||
+      typeof learn !== 'object' ||
+      Array.isArray(learn) ||
+      (learn.currentWordId !== null && typeof learn.currentWordId !== 'string') ||
+      typeof learn.filter !== 'string' ||
+      !Array.isArray(learn.learnedIds) ||
+      learn.learnedIds.some((id) => typeof id !== 'string')
+    ) {
+      return { ok: false, error: 'Backup contains invalid "learn" progress data.' };
+    }
+  }
+
   return { ok: true, data: payload };
+}
+
+/**
+ * Filters and optionally searches words for Learn mode.
+ *
+ * @param {Array<{ id: string, word: string, level?: string, definition?: string, ru?: string }>} words
+ * @param {Record<string, { seen?: number, wrong?: number }>|Map<string, object>} progressMap
+ * @param {Set<string>|string[]} learnedIds
+ * @param {{ filter?: string, query?: string }} [options]
+ * @returns {Array<object>}
+ */
+export function filterLearnWords(words, progressMap, learnedIds, { filter = 'all', query = '' } = {}) {
+  if (!Array.isArray(words)) return [];
+
+  const learnedSet = learnedIds instanceof Set ? learnedIds : new Set(learnedIds || []);
+  const getProgressRec = (id) => {
+    if (!progressMap) return null;
+    return progressMap instanceof Map ? progressMap.get(id) : progressMap[id];
+  };
+
+  let list = words;
+
+  if (filter === 'unstudied') {
+    list = list.filter((w) => !learnedSet.has(w.id));
+  } else if (filter === 'studied') {
+    list = list.filter((w) => learnedSet.has(w.id));
+  } else if (filter === 'hard') {
+    list = list
+      .filter((w) => {
+        const rec = getProgressRec(w.id);
+        return rec && rec.wrong > 0;
+      })
+      .sort((a, b) => {
+        const ra = getProgressRec(a.id);
+        const rb = getProgressRec(b.id);
+        const rateA = ra.wrong / Math.max(1, ra.seen);
+        const rateB = rb.wrong / Math.max(1, rb.seen);
+        if (rateB !== rateA) return rateB - rateA;
+        return rb.wrong - ra.wrong;
+      });
+  } else if (filter === 'B2' || filter === 'C1') {
+    list = list.filter((w) => w.level === filter);
+  }
+
+  const q = String(query || '').trim().toLowerCase();
+  if (q) {
+    list = list.filter(
+      (w) =>
+        w.word.toLowerCase().includes(q) ||
+        String(w.ru || '').toLowerCase().includes(q) ||
+        String(w.definition || '').toLowerCase().includes(q)
+    );
+  }
+
+  return list;
 }

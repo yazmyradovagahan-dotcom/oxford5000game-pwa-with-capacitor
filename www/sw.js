@@ -3,7 +3,7 @@
  * Bump CACHE_NAME whenever static assets or words.json change.
  */
 
-const CACHE_NAME = 'oxford5000-v2';
+const CACHE_NAME = 'oxford5000-v3';
 
 const APP_SHELL = [
   './',

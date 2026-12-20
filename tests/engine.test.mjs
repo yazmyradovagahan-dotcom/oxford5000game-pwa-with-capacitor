@@ -12,6 +12,8 @@ import {
   getHardestWords,
   buildActivityGrid,
   validateBackupData,
+  splitHighlightParts,
+  filterLearnWords,
   UNSEEN_WEIGHT,
   MIN_WEIGHT,
   MAX_WEIGHT,
@@ -25,6 +27,8 @@ import {
   saveStats,
   addReport,
   getAllReports,
+  getLearnState,
+  saveLearnState,
   isStorageAvailable,
 } from '../www/js/db.js';
 
@@ -365,4 +369,87 @@ test('validateBackupData accepts valid v1 backup and rejects malformed payloads'
     }).ok,
     false
   );
+  assert.equal(
+    validateBackupData({
+      ...valid,
+      learn: {
+        id: 'main',
+        currentWordId: 'a',
+        filter: 'all',
+        hideTranslation: false,
+        learnedIds: ['a'],
+      },
+    }).ok,
+    true
+  );
+  assert.equal(
+    validateBackupData({
+      ...valid,
+      learn: { currentWordId: 123, filter: 'all', learnedIds: [] },
+    }).ok,
+    false
+  );
+});
+
+// --- Learn mode pure helpers & persistence ---
+
+test('splitHighlightParts highlights whole-word matches without matching substrings', () => {
+  const parts = splitHighlightParts('A cat saw a caterpillar.', 'cat');
+  assert.deepEqual(parts, [
+    { text: 'A ', match: false },
+    { text: 'cat', match: true },
+    { text: ' saw a caterpillar.', match: false },
+  ]);
+});
+
+test('filterLearnWords filters by studied, unstudied, level, hard, and search query', () => {
+  const words = [
+    { id: 'a', word: 'abolish', level: 'C1', ru: 'отменять', definition: 'end a law' },
+    { id: 'b', word: 'absent', level: 'C1', ru: 'отсутствующий', definition: 'not present' },
+    { id: 'c', word: 'access', level: 'B2', ru: 'доступ', definition: 'way to enter' },
+  ];
+  const progress = {
+    a: { seen: 3, wrong: 2 },
+    b: { seen: 2, wrong: 0 },
+  };
+  const learned = new Set(['a']);
+
+  assert.deepEqual(
+    filterLearnWords(words, progress, learned, { filter: 'unstudied' }).map((w) => w.id),
+    ['b', 'c']
+  );
+  assert.deepEqual(
+    filterLearnWords(words, progress, learned, { filter: 'studied' }).map((w) => w.id),
+    ['a']
+  );
+  assert.deepEqual(
+    filterLearnWords(words, progress, learned, { filter: 'hard' }).map((w) => w.id),
+    ['a']
+  );
+  assert.deepEqual(
+    filterLearnWords(words, progress, learned, { filter: 'B2' }).map((w) => w.id),
+    ['c']
+  );
+  assert.deepEqual(
+    filterLearnWords(words, progress, learned, { query: 'доступ' }).map((w) => w.id),
+    ['c']
+  );
+});
+
+test('db.js saves and restores learnState in fallback mode', async () => {
+  const initial = await getLearnState();
+  assert.equal(initial.currentWordId, null);
+
+  await saveLearnState({
+    currentWordId: 'abolish_verb',
+    filter: 'C1',
+    hideTranslation: true,
+    learnedIds: ['abolish_verb'],
+  });
+
+  const loaded = await getLearnState();
+  assert.equal(loaded.currentWordId, 'abolish_verb');
+  assert.equal(loaded.filter, 'C1');
+  assert.equal(loaded.hideTranslation, true);
+  assert.deepEqual(loaded.learnedIds, ['abolish_verb']);
 });
