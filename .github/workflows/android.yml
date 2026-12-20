@@ -45,7 +45,7 @@ jobs:
       - name: Decode Android signing keystore
         if: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
         run: |
-          echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 --decode > android/app/release.keystore
+          printf '%s' "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | tr -d '[:space:]' | base64 --decode > android/app/release.keystore
 
       - name: Verify signing secrets are configured
         if: ${{ secrets.ANDROID_KEYSTORE_BASE64 == '' }}
