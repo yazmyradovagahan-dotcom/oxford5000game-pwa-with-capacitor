@@ -9,6 +9,7 @@ jobs:
   build:
     name: Build Signed Release APK
     runs-on: ubuntu-latest
+    environment: env1
 
     steps:
       - name: Check out repository
